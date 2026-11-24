@@ -3,11 +3,6 @@
 declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Filament;
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_rIvYp9
-=======
->>>>>>> laraxot/dev
 
 use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Support\Collection;
@@ -24,7 +19,6 @@ use Modules\Activity\Tests\Fixtures\ListLogActivitiesMountablePage;
 use Modules\Activity\Tests\Fixtures\ListLogActivitiesNestedFormPage;
 use Modules\Activity\Tests\Fixtures\ListLogActivitiesNonSchemaFormPage;
 use Modules\Activity\Tests\Fixtures\ListLogActivitiesPageHarness;
-<<<<<<< HEAD
 use Modules\Activity\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 use ReflectionProperty;
@@ -118,15 +112,3 @@ test('ListLogActivities resolveActivity Invalid record non-Model', function (): 
     expect(fn (): Activity => $page->exposeResolveActivity(1))
         ->toThrow(\Exception::class, 'Invalid record');
 });
-=======
-<<<<<<< .merge_file_PTA4hA
-<<<<<<< .merge_file_l7C9QE
-<<<<<<< .merge_file_SFfRjb
->>>>>>> .merge_file_5R9Z5H
-=======
->>>>>>> .merge_file_vcB5v6
-=======
->>>>>>> .merge_file_I2ZY8P
-=======
->>>>>>> .merge_file_daTlq3
->>>>>>> laraxot/dev

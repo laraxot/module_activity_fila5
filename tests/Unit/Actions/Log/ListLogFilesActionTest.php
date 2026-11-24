@@ -1,16 +1,10 @@
 <?php
 
 declare(strict_types=1);
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_NM6W9i
-=======
->>>>>>> laraxot/dev
 use Illuminate\Support\Facades\File;
 use Modules\Activity\Actions\Log\ListLogFilesAction;
 use Modules\Activity\Datas\LogFileData;
 use Safe\Exceptions\FilesystemException;
-<<<<<<< HEAD
 use Modules\Activity\Tests\TestCase;
 
 use function Safe\symlink;
@@ -109,15 +103,3 @@ it('does not list a symlink that points outside the log directory', function ():
 it('returns an empty list when the log directory does not exist', function (): void {
     expect((new ListLogFilesAction)->execute($this->root.'/non-esiste'))->toBe([]);
 });
-=======
-<<<<<<< .merge_file_CvwCfe
-<<<<<<< .merge_file_QEMUv9
-<<<<<<< .merge_file_4TdGyS
->>>>>>> .merge_file_CPvIms
-=======
->>>>>>> .merge_file_A3ptW0
-=======
->>>>>>> .merge_file_2HIZhz
-=======
->>>>>>> .merge_file_AN4B02
->>>>>>> laraxot/dev
