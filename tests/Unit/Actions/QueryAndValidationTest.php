@@ -3,6 +3,11 @@
 declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Actions;
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_NrHKsA
+=======
+>>>>>>> laraxot/dev
 
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Model;
@@ -24,6 +29,7 @@ use Modules\User\Models\User;
 use PHPUnit\Framework\Assert;
 use Webmozart\Assert\InvalidArgumentException as AssertInvalidArgumentException;
 
+<<<<<<< HEAD
 uses(TestCase::class);
 
 describe('Query Actions validation', function (): void {
@@ -137,3 +143,15 @@ describe('RestoreActivityAction validation', function (): void {
             ->toThrow(AssertInvalidArgumentException::class);
     });
 });
+=======
+<<<<<<< .merge_file_IJJF9N
+<<<<<<< .merge_file_Hi14Xn
+<<<<<<< .merge_file_xaqWlF
+>>>>>>> .merge_file_wUlVxX
+=======
+>>>>>>> .merge_file_pEtZUf
+=======
+>>>>>>> .merge_file_iFnUgG
+=======
+>>>>>>> .merge_file_lbzmtD
+>>>>>>> laraxot/dev

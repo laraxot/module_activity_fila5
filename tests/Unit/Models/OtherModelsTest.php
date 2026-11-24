@@ -15,7 +15,27 @@ test('Snapshot model can be instantiated', function (): void {
 });
 
 test('BaseModel model can be instantiated', function (): void {
+<<<<<<< HEAD
     $baseModel = new class extends BaseModel
+=======
+<<<<<<< .merge_file_bo6lcg
+<<<<<<< .merge_file_Ih7das
+<<<<<<< .merge_file_h7ssOe
+<<<<<<< .merge_file_nRWDdA
+    $baseModel = new class extends BaseModel
+=======
+    $baseModel = new class() extends BaseModel
+>>>>>>> .merge_file_RN4ZGC
+=======
+    $baseModel = new class() extends BaseModel
+>>>>>>> .merge_file_XGc7sZ
+=======
+    $baseModel = new class() extends BaseModel
+>>>>>>> .merge_file_k9nKon
+=======
+    $baseModel = new class() extends BaseModel
+>>>>>>> .merge_file_Ig9L8G
+>>>>>>> laraxot/dev
     {
         protected $table = 'activity_base_models';
     };
@@ -24,19 +44,79 @@ test('BaseModel model can be instantiated', function (): void {
 });
 
 test('Snapshot model has correct connection', function (): void {
+<<<<<<< HEAD
     $snapshot = new Snapshot;
+=======
+<<<<<<< .merge_file_bo6lcg
+<<<<<<< .merge_file_Ih7das
+<<<<<<< .merge_file_h7ssOe
+<<<<<<< .merge_file_nRWDdA
+    $snapshot = new Snapshot;
+=======
+    $snapshot = new Snapshot();
+>>>>>>> .merge_file_RN4ZGC
+=======
+    $snapshot = new Snapshot();
+>>>>>>> .merge_file_XGc7sZ
+=======
+    $snapshot = new Snapshot();
+>>>>>>> .merge_file_k9nKon
+=======
+    $snapshot = new Snapshot();
+>>>>>>> .merge_file_Ig9L8G
+>>>>>>> laraxot/dev
 
     Assert::assertIsString($snapshot->getConnectionName());
 });
 
 test('StoredEvent model has correct connection', function (): void {
+<<<<<<< HEAD
     $storedEvent = new StoredEvent;
+=======
+<<<<<<< .merge_file_bo6lcg
+<<<<<<< .merge_file_Ih7das
+<<<<<<< .merge_file_h7ssOe
+<<<<<<< .merge_file_nRWDdA
+    $storedEvent = new StoredEvent;
+=======
+    $storedEvent = new StoredEvent();
+>>>>>>> .merge_file_RN4ZGC
+=======
+    $storedEvent = new StoredEvent();
+>>>>>>> .merge_file_XGc7sZ
+=======
+    $storedEvent = new StoredEvent();
+>>>>>>> .merge_file_k9nKon
+=======
+    $storedEvent = new StoredEvent();
+>>>>>>> .merge_file_Ig9L8G
+>>>>>>> laraxot/dev
 
     Assert::assertIsString($storedEvent->getConnectionName());
 });
 
 test('BaseModel model has correct connection', function (): void {
+<<<<<<< HEAD
     $baseModel = new class extends BaseModel
+=======
+<<<<<<< .merge_file_bo6lcg
+<<<<<<< .merge_file_Ih7das
+<<<<<<< .merge_file_h7ssOe
+<<<<<<< .merge_file_nRWDdA
+    $baseModel = new class extends BaseModel
+=======
+    $baseModel = new class() extends BaseModel
+>>>>>>> .merge_file_RN4ZGC
+=======
+    $baseModel = new class() extends BaseModel
+>>>>>>> .merge_file_XGc7sZ
+=======
+    $baseModel = new class() extends BaseModel
+>>>>>>> .merge_file_k9nKon
+=======
+    $baseModel = new class() extends BaseModel
+>>>>>>> .merge_file_Ig9L8G
+>>>>>>> laraxot/dev
     {
         protected $table = 'activity_base_models';
     };

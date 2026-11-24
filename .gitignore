@@ -202,7 +202,10 @@ graphify-out
 Activity/
 tests/coverage-*.*
 tests/graphify-out/
+<<<<<<< HEAD
 
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
+=======
+>>>>>>> laraxot/dev

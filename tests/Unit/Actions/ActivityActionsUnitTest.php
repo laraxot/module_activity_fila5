@@ -3,6 +3,11 @@
 declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Actions;
+<<<<<<< HEAD
+=======
+<<<<<<< .merge_file_24gLQx
+=======
+>>>>>>> laraxot/dev
 
 use Illuminate\Database\Eloquent\Model;
 use InvalidArgumentException;
@@ -12,6 +17,7 @@ use Modules\Activity\Actions\LogModelDeletedAction;
 use Modules\Activity\Actions\LogModelUpdatedAction;
 use Modules\Activity\Actions\LogUserLoginAction;
 use Modules\Activity\Actions\LogUserLogoutAction;
+<<<<<<< HEAD
 use Modules\Activity\Tests\TestCase;
 use Modules\User\Models\User;
 use PHPUnit\Framework\Assert;
@@ -69,3 +75,15 @@ test('LogUserLoginAction e LogUserLogoutAction accettano User', function (): voi
     $logout = new LogUserLogoutAction(user: $user);
     Assert::assertSame($user, $logout->user);
 });
+=======
+<<<<<<< .merge_file_t2Wj0N
+<<<<<<< .merge_file_zfwhhc
+<<<<<<< .merge_file_7QLT1n
+>>>>>>> .merge_file_Y3eplE
+=======
+>>>>>>> .merge_file_EQYOsv
+=======
+>>>>>>> .merge_file_dBOX3v
+=======
+>>>>>>> .merge_file_7H9762
+>>>>>>> laraxot/dev
