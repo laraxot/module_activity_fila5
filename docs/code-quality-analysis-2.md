@@ -447,8 +447,8 @@ $defaultRecordsPerPageSelectOption → $defaultPerPageOption
 <<<<<<< .merge_file_uywfw3
 <<<<<<< .merge_file_tmdeqe
 <<<<<<< .merge_file_L3PZ1a
-- [ACTIVITY_LOG_OPTIMIZATION.md](./performance/ACTIVITY_LOG_OPTIMIZATION.md)
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./QUERY_OPTIMIZATION_ANALYSIS.md)
+- [ACTIVITY_LOG_OPTIMIZATION.md](performance/activity-log-optimization-2.md)
+- [query-optimization-analysis-3.md](./query-optimization-analysis-3.md)
 =======
 =======
 >>>>>>> .merge_file_F54Tdh
@@ -457,20 +457,20 @@ $defaultRecordsPerPageSelectOption → $defaultPerPageOption
 =======
 >>>>>>> .merge_file_aJCRfS
 <<<<<<< HEAD
-- [ACTIVITY_LOG_OPTIMIZATION.md](./performance/activity_log_optimization.md)
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./query_optimization_analysis.md)
+- [ACTIVITY_LOG_OPTIMIZATION.md](./performance/activity-log-optimization-2.md)
+- [query-optimization-analysis-3.md](query-optimization-analysis-3.md)
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
-- [ACTIVITY_LOG_OPTIMIZATION.md](./performance/ACTIVITY_LOG_OPTIMIZATION.md)
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./QUERY_OPTIMIZATION_ANALYSIS.md)
+- [ACTIVITY_LOG_OPTIMIZATION.md](performance/activity-log-optimization-2.md)
+- [query-optimization-analysis-3.md](./query-optimization-analysis-3.md)
 =======
-- [ACTIVITY_LOG_OPTIMIZATION.md](./performance/activity_log_optimization.md)
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./query_optimization_analysis.md)
+- [ACTIVITY_LOG_OPTIMIZATION.md](./performance/activity-log-optimization-2.md)
+- [query-optimization-analysis-3.md](query-optimization-analysis-3.md)
 >>>>>>> laraxot/dev
 =======
-- [ACTIVITY_LOG_OPTIMIZATION.md](./performance/activity_log_optimization.md)
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./query_optimization_analysis.md)
+- [ACTIVITY_LOG_OPTIMIZATION.md](./performance/activity-log-optimization-2.md)
+- [query-optimization-analysis-3.md](query-optimization-analysis-3.md)
 >>>>>>> laraxot/dev
 >>>>>>> laraxot/dev
 <<<<<<< .merge_file_n6wPfv

@@ -5,7 +5,7 @@ updated: 2026-10-07
 tags: [docs, activity, filament]
 qmd: "filament v4 upgrade documentation activity"
 status: superseded
-superseded_by: ../filament_v4_upgrade.md
+superseded_by: ../filament-v4-upgrade-3.md
 ---
 # Filament v4 Upgrade Documentation
 

@@ -3,7 +3,7 @@ title: "quality status (alias)"
 type: alias
 status: deprecated
 updated: 2026-11-17
-qmd: "alias superseded quality-status-.md"
+qmd: "alias superseded quality-status-3.md"
 superseded_by: "./quality-status.md"
 ---
 

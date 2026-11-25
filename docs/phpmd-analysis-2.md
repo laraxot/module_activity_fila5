@@ -1,7 +1,7 @@
 ---
 module: theme
 topic: PHPMD_ANALYSIS
-canonical: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
+canonical: phpmd-analysis-2.md
 title: "phpmd analysis"
 type: note
 status: stub
@@ -10,10 +10,10 @@ tags: [docs, activity]
 qmd: "phpmd analysis activity"
 ---
 
-See canonical documentation: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
+See canonical documentation: phpmd-analysis-2.md
 topic: phpmd_analysis
 topic: PHPMD_ANALYSIS
-canonical: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
+canonical: phpmd-analysis-2.md
 title: "phpmd analysis"
 type: note
 status: stub
@@ -22,14 +22,14 @@ tags: [docs, activity]
 qmd: "phpmd analysis activity"
 ---
 
-See canonical documentation: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
+See canonical documentation: phpmd-analysis-2.md
 *
 *Status: In Progress - Complexity Fixes*
-See canonical documentation: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
-See canonical documentation: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
-See canonical documentation: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
-See canonical documentation: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md*
+See canonical documentation: phpmd-analysis-2.md
+See canonical documentation: phpmd-analysis-2.md
+See canonical documentation: phpmd-analysis-2.md
+See canonical documentation: phpmd-analysis-2.md*
 *Status: In Progress - Complexity Fixes*
-See canonical documentation: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
-See canonical documentation: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
-See canonical documentation: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
+See canonical documentation: phpmd-analysis-2.md
+See canonical documentation: phpmd-analysis-2.md
+See canonical documentation: phpmd-analysis-2.md
