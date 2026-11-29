@@ -7,8 +7,6 @@ updated: 2026-12-05
 tags: [activity, audit, event-sourcing, laravel-module]
 ---
 
-<div align="center">
-
 # Activity
 
 **Audit trail e event sourcing per applicazioni Laravel**
@@ -20,8 +18,6 @@ tags: [activity, audit, event-sourcing, laravel-module]
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contribuire)
 
 <img src="https://raw.githubusercontent.com/laraxot/module_activity_fila5/dev/docs/manuals/assets/activity-admin-dashboard.webp" alt="Dashboard del pannello Activity" width="880">
-
-</div>
 
 Modulo Laravel per il **tracciamento delle attività degli utenti** e la gestione di un audit trail: logging delle azioni, store eventi CQRS e visualizzazione in pannello Filament.
 
