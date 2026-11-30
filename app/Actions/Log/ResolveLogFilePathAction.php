@@ -21,6 +21,8 @@ use function Safe\realpath;
  * - solo estensione .log (controllata sia sull'input sia sul file risolto);
  * - `realpath()` risolve `..` e link simbolici: se il risultato non e' dentro la cartella base
  *   (per esempio un link simbolico verso /etc) il file e' rifiutato.
+ *
+ * @contract docs/contracts/resolve-log-file-path-action.md
  */
 class ResolveLogFilePathAction
 {
@@ -31,7 +33,7 @@ class ResolveLogFilePathAction
      */
     public function execute(string $relativePath, ?string $baseDirectory = null): ResolvedLogFileData
     {
-        $base = app(ResolveLogDirectoryAction::class)->execute($baseDirectory);
+        $base = app(GetLogDirectoryAction::class)->execute($baseDirectory);
 
         if ($relativePath === '' || str_contains($relativePath, "\0")) {
             throw InvalidLogFileException::invalidPath();
