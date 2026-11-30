@@ -178,15 +178,7 @@ v8-compile-cache-*
 /.windsurf
 /.windsurf/
 .windsurf~*
-tests/activity_coverage.xml
-Activity/
-
-# screenshot di comparazione visiva (artefatti locali)
-docs/project/visual-comparison/
-docs/visual-comparison/
-tests/coverage-*.*
 docs/screenshots/
-# screenshot di comparazione visiva (artefatti locali)
 workbench
 workbench/
 yarn-error.log
@@ -195,3 +187,6 @@ yarn.lock
 *:Zone.Identifier
 # Indice vettoriale locale (non versionare)
 ruvector.db
+# Dipendenze: mai nel repo di un modulo/tema, a qualsiasi profondita' (ADR Xot 0044)
+node_modules/
+vendor/
