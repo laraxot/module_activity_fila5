@@ -13,7 +13,11 @@ uses(TestCase::class);
 
 describe('Can Paginate', function (): void {
     test('trait exists', function (): void {
+<<<<<<< HEAD
         /** @var \Modules\Activity\Tests\TestCase $this */
+=======
+        /** @var TestCase $this */
+>>>>>>> laraxot/dev
         Assert::assertTrue(trait_exists(CanPaginate::class));
     });
 

@@ -8,8 +8,11 @@ use Illuminate\Database\Eloquent\Model;
 
 final class ListLogActivitiesActionTestResource
 {
+<<<<<<< HEAD
    
 
+=======
+>>>>>>> laraxot/dev
     /**
      * @param  array<string, mixed>  $parameters
      */

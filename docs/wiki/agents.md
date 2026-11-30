@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "Activity Module LLM Wiki Agent Instructions======="
 type: note
 status: draft
@@ -12,6 +13,15 @@ tags: [agents, coding-agent, llm-wiki]
 created: 2026-07-01
 updated: 2026-07-01
 qmd: "istruzioni agenti LLM wiki modulo"
+=======
+title: "Agent instructions"
+type: reference
+status: draft
+tags: [agents, coding-agent, llm-wiki, docs, activity]
+created: 2026-07-01
+updated: 2026-10-08
+qmd: "istruzioni agenti LLM wiki modulo activity"
+>>>>>>> laraxot/dev
 issues: []
 discussions: []
 related:
@@ -19,8 +29,11 @@ related:
 ---
 
 # Activity Module LLM Wiki Agent Instructions
+<<<<<<< HEAD
 # Activity Module LLM Wiki Agent Instructions=======
 # Activity {{TYPE^}} LLM Wiki Agent Instructions
+=======
+>>>>>>> laraxot/dev
 
 > **Module/Theme:** Activity
 > **Scope:** Activity-specific knowledge only
@@ -160,6 +173,7 @@ Related:
 - [Project Wiki Integration](../../docs/wiki/README.md)
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Project Wiki Agent Instructions](../../docs/wiki/AGENTS.md)
 =======
 - [Project Wiki Agent Instructions](agents.md)
@@ -170,4 +184,7 @@ Related:
 - [Module Documentation](../README.md)=======
 - [Module Documentation](../README.md)
 - [Module Documentation](../README.md)
+=======
+- [Project Wiki Agent Instructions](../../../../../AGENTS.md)
+>>>>>>> laraxot/dev
 - [Module Documentation](../README.md)

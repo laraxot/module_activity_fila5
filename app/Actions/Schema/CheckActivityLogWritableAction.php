@@ -7,6 +7,16 @@ namespace Modules\Activity\Actions\Schema;
 use Illuminate\Support\Facades\Schema;
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * CheckActivityLogWritableAction.
+ *
+ * @see docs/contracts/check-activity-log-writable-action.md
+ *
+ * @contract docs/contracts/check-activity-log-writable-action.md
+ */
+>>>>>>> laraxot/dev
 final class CheckActivityLogWritableAction
 {
     use QueueableAction;

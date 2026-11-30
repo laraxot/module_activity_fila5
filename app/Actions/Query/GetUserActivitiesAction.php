@@ -13,6 +13,13 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Get activities caused by a user.
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/get-user-activities-action.md
+ *
+ * @contract docs/contracts/get-user-activities-action.md
+>>>>>>> laraxot/dev
  */
 class GetUserActivitiesAction
 {

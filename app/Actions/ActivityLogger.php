@@ -18,6 +18,13 @@ use Spatie\QueueableAction\QueueableAction;
  * Activity Logger Action.
  *
  * Logs user activities and system events using Queueable Actions
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/activity-logger.md
+ *
+ * @contract docs/contracts/activity-logger.md
+>>>>>>> laraxot/dev
  */
 class ActivityLogger
 {

@@ -5,6 +5,10 @@ declare(strict_types=1);
 namespace Modules\Activity\Tests\Feature;
 
 use Closure;
+<<<<<<< HEAD
+=======
+use Illuminate\Contracts\Support\Arrayable;
+>>>>>>> laraxot/dev
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Str;
 use Modules\Activity\Database\Factories\ActivityFactory;
@@ -306,14 +310,22 @@ test('activity module handles data consistency across models', function () {
     // SchemalessAttributes is Arrayable (toArray), not Collection (all).
     $activityProperties = is_array($activityPropertiesValue)
         ? $activityPropertiesValue
+<<<<<<< HEAD
         : ($activityPropertiesValue instanceof \Illuminate\Contracts\Support\Arrayable
+=======
+        : ($activityPropertiesValue instanceof Arrayable
+>>>>>>> laraxot/dev
             ? $activityPropertiesValue->toArray()
             : []);
     $snapshotStateValue = $snapshot->state;
     Assert::assertNotNull($snapshotStateValue);
     $snapshotState = is_array($snapshotStateValue)
         ? $snapshotStateValue
+<<<<<<< HEAD
         : ($snapshotStateValue instanceof \Illuminate\Contracts\Support\Arrayable
+=======
+        : ($snapshotStateValue instanceof Arrayable
+>>>>>>> laraxot/dev
             ? $snapshotStateValue->toArray()
             : (array) $snapshotStateValue);
     $storedEventPropertiesValue = $storedEvent->event_properties;
@@ -336,7 +348,11 @@ test('activity module handles data consistency across models', function () {
     Assert::assertNotNull($freshActivityPropertiesValue);
     $freshActivityProperties = is_array($freshActivityPropertiesValue)
         ? $freshActivityPropertiesValue
+<<<<<<< HEAD
         : ($freshActivityPropertiesValue instanceof \Illuminate\Contracts\Support\Arrayable
+=======
+        : ($freshActivityPropertiesValue instanceof Arrayable
+>>>>>>> laraxot/dev
             ? $freshActivityPropertiesValue->toArray()
             : []);
     $freshSnapshotState = $freshSnapshot->state;
@@ -389,14 +405,22 @@ test('activity module supports bulk operations efficiently', function () {
     Assert::assertNotNull($firstActivityPropertiesValue);
     $firstActivityProperties = is_array($firstActivityPropertiesValue)
         ? $firstActivityPropertiesValue
+<<<<<<< HEAD
         : ($firstActivityPropertiesValue instanceof \Illuminate\Contracts\Support\Arrayable
+=======
+        : ($firstActivityPropertiesValue instanceof Arrayable
+>>>>>>> laraxot/dev
             ? $firstActivityPropertiesValue->toArray()
             : []);
     $lastActivityPropertiesValue = $lastActivity->properties;
     Assert::assertNotNull($lastActivityPropertiesValue);
     $lastActivityProperties = is_array($lastActivityPropertiesValue)
         ? $lastActivityPropertiesValue
+<<<<<<< HEAD
         : ($lastActivityPropertiesValue instanceof \Illuminate\Contracts\Support\Arrayable
+=======
+        : ($lastActivityPropertiesValue instanceof Arrayable
+>>>>>>> laraxot/dev
             ? $lastActivityPropertiesValue->toArray()
             : []);
 

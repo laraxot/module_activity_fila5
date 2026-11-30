@@ -28,6 +28,15 @@ return [
         'refresh' => [
             'label' => 'Aggiorna',
         ],
+<<<<<<< HEAD
+=======
+        'logout' => [
+            'label' => 'logout',
+        ],
+        'profile' => [
+            'label' => 'profile',
+        ],
+>>>>>>> laraxot/dev
     ],
     'messages' => [
         'no_files' => 'Nessun file di log trovato in storage/logs.',

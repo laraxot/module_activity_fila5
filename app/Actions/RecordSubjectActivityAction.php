@@ -9,6 +9,13 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Record activity for a subject identified by class and id (no Model instance required).
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/record-subject-activity-action.md
+ *
+ * @contract docs/contracts/record-subject-activity-action.md
+>>>>>>> laraxot/dev
  */
 class RecordSubjectActivityAction
 {

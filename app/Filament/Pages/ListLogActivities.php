@@ -25,7 +25,10 @@ use Modules\Activity\Models\Activity;
 use Modules\Xot\Filament\Resources\Pages\XotBasePage;
 use Stringable;
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 /**
  * Classe base per visualizzare lo storico delle attività di un record.
  *

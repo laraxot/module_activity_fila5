@@ -63,6 +63,12 @@ return [
             'label' => 'Visualizza',
             'tooltip' => 'Visualizza i dettagli dello snapshot',
         ],
+<<<<<<< HEAD
+=======
+        'layout' => [
+            'label' => 'layout',
+        ],
+>>>>>>> laraxot/dev
     ],
     'messages' => [
         'success' => [

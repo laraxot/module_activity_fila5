@@ -59,7 +59,11 @@ use Spatie\SchemalessAttributes\Casts\SchemalessAttributes;
  *
  * @method static EloquentStoredEventQueryBuilder<static>|StoredEvent whereUpdatedAt($value)
  */
+<<<<<<< HEAD
 // @see Modules/Xot/docs/spatie-schemaless-attributes.md
+=======
+// @see Modules/Xot/docs/models.md
+>>>>>>> laraxot/dev
 class StoredEvent extends SpatieStoredEvent
 {
     /** > */

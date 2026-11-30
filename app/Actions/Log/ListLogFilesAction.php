@@ -15,6 +15,13 @@ use Symfony\Component\Finder\Finder;
  *
  * I file il cui percorso reale (link simbolici risolti) esce dalla cartella base non vengono
  * elencati. Il numero di file restituiti e' limitato per non appesantire la pagina.
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/list-log-files-action.md
+ *
+ * @contract docs/contracts/list-log-files-action.md
+>>>>>>> laraxot/dev
  */
 class ListLogFilesAction
 {
@@ -30,7 +37,11 @@ class ListLogFilesAction
     public function execute(?string $baseDirectory = null, int $limit = self::DEFAULT_LIMIT): array
     {
         try {
+<<<<<<< HEAD
             $base = app(ResolveLogDirectoryAction::class)->execute($baseDirectory);
+=======
+            $base = app(GetLogDirectoryAction::class)->execute($baseDirectory);
+>>>>>>> laraxot/dev
         } catch (InvalidLogFileException) {
             return [];
         }

@@ -11,6 +11,13 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Get the most recent activities.
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/get-recent-activities-action.md
+ *
+ * @contract docs/contracts/get-recent-activities-action.md
+>>>>>>> laraxot/dev
  */
 class GetRecentActivitiesAction
 {

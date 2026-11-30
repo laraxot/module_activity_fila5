@@ -33,7 +33,11 @@ class ResolveLogFilePathAction
      */
     public function execute(string $relativePath, ?string $baseDirectory = null): ResolvedLogFileData
     {
+<<<<<<< HEAD
         $base = app(ResolveLogDirectoryAction::class)->execute($baseDirectory);
+=======
+        $base = app(GetLogDirectoryAction::class)->execute($baseDirectory);
+>>>>>>> laraxot/dev
 
         if ($relativePath === '' || str_contains($relativePath, "\0")) {
             throw InvalidLogFileException::invalidPath();

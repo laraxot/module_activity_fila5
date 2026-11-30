@@ -9,6 +9,13 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Rimuove attributi sensibili prima della persistenza nel log attività.
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/redact-model-attributes-action.md
+ *
+ * @contract docs/contracts/redact-model-attributes-action.md
+>>>>>>> laraxot/dev
  */
 final class RedactModelAttributesAction
 {

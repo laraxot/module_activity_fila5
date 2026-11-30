@@ -41,6 +41,10 @@ trait CanPaginate
         if (is_numeric($page)) {
             return (int) $page;
         }
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev
         return 1;
     }
 
@@ -78,6 +82,10 @@ trait CanPaginate
 
     /**
      * @template TModel of Model
+<<<<<<< HEAD
+=======
+     *
+>>>>>>> laraxot/dev
      * @param  Builder<TModel>  $query
      * @return Paginator<int, TModel>|CursorPaginator<int, TModel>|LengthAwarePaginator<int, TModel>
      */

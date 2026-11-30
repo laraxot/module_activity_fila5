@@ -24,6 +24,7 @@ Entry point del pack. Indice storico/legacy: [index.md](./index.md).
 | [stories/module-bmad-audit.story.md](./stories/module-bmad-audit.story.md) | story dell'audit |
 | [ECC](../ecc/00-index.md) | checklist e stato controlli |
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 <<<<<<< HEAD
 | [purpose.md (root docs)](../purpose.md) | scopo del modulo nella documentazione generale |
@@ -36,4 +37,7 @@ Entry point del pack. Indice storico/legacy: [index.md](./index.md).
 <<<<<<< HEAD
 =======
 >>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+| [purpose.md (root docs)](../purpose.md) | scopo del modulo nella documentazione generale |
 >>>>>>> laraxot/dev

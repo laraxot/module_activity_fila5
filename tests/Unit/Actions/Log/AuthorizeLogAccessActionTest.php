@@ -4,9 +4,15 @@ declare(strict_types=1);
 use Illuminate\Contracts\Auth\Authenticatable;
 use Mockery\MockInterface;
 use Modules\Activity\Actions\Log\AuthorizeLogAccessAction;
+<<<<<<< HEAD
 use Modules\Xot\Contracts\UserContract;
 use Spatie\Permission\Exceptions\PermissionDoesNotExist;
 use Modules\Activity\Tests\TestCase;
+=======
+use Modules\Activity\Tests\TestCase;
+use Modules\Xot\Contracts\UserContract;
+use Spatie\Permission\Exceptions\PermissionDoesNotExist;
+>>>>>>> laraxot/dev
 
 uses(TestCase::class);
 
