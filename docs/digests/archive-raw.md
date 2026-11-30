@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 archive-raw"
 
 # Digest raw
 
-Sorgenti fuse da `raw/` (2 file):
+Sorgenti fuse da `raw/` (1 file):
 
-- `raw/root-import/documentation.md` — documentation
-- `raw/root-import/filament.md` — filament
+- `raw/root-import/test.md` — test
