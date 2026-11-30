@@ -1,21 +1,4 @@
 ---
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_OnWwmx
-title: Brainstorming
-module: Activity
----
-
----
-=======
->>>>>>> .merge_file_t4sByR
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
 title: "Activity — brainstorming BMAD"
 type: concept
 tags: [brainstorming, activity, decisioni, debito-tecnico, event-sourcing]

@@ -8,7 +8,3 @@ qmd: "test"
 issues: []
 discussions: []
 ---
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev

@@ -2,9 +2,6 @@
 
 declare(strict_types=1);
 
-<<<<<<< HEAD
-return [];
-=======
 return [
     'fields' => [
         'batch_uuid' => [
@@ -33,4 +30,3 @@ return [
         ],
     ],
 ];
->>>>>>> laraxot/dev

@@ -11,13 +11,10 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Filtra le voci di un log per livello e per testo (senza distinguere maiuscole/minuscole) e le
  * restituisce dalla piu' recente alla piu' vecchia, limitate a un massimo per non appesantire la pagina.
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/filter-log-entries-action.md
  *
  * @contract docs/contracts/filter-log-entries-action.md
->>>>>>> laraxot/dev
  */
 class FilterLogEntriesAction
 {

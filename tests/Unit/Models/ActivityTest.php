@@ -7,22 +7,13 @@ use Modules\Activity\Models\Activity;
 use Modules\Activity\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
-<<<<<<< HEAD
-uses(\Modules\Activity\Tests\TestCase::class);
-=======
 uses(TestCase::class);
->>>>>>> laraxot/dev
 
 beforeEach(function () {
     // Skip if database not available
     try {
-<<<<<<< HEAD
-        \DB::connection()->getPdo();
-    } catch (\Exception $e) {
-=======
         DB::connection()->getPdo();
     } catch (Exception $e) {
->>>>>>> laraxot/dev
         $this->markTestSkipped('Database not available: '.$e->getMessage());
     }
 });

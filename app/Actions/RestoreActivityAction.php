@@ -10,13 +10,9 @@ use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
 /**
-<<<<<<< HEAD
- * Riporta un record ai valori precedenti registrati in un'attivita' (properties.old).
-=======
  * RestoreActivityAction: riporta un record ai valori precedenti registrati in un'attivita' (properties.old).
  *
  * @see docs/contracts/restore-activity-action.md
->>>>>>> laraxot/dev
  *
  * @contract docs/contracts/restore-activity-action.md
  */

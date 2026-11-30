@@ -12,13 +12,10 @@ use Spatie\QueueableAction\QueueableAction;
  * Log Model Created Action.
  *
  * Logs when a model is created using Queueable Actions
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/log-model-created-action.md
  *
  * @contract docs/contracts/log-model-created-action.md
->>>>>>> laraxot/dev
  */
 class LogModelCreatedAction
 {

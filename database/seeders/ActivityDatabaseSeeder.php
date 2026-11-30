@@ -14,13 +14,7 @@ class ActivityDatabaseSeeder extends Seeder
     public function run(): void
     {
         if ($this->command !== null) {
-<<<<<<< HEAD
-
             $this->command->info('ActivityDatabaseSeeder: entity seeders…');
-
-=======
-            $this->command->info('ActivityDatabaseSeeder: entity seeders…');
->>>>>>> laraxot/dev
         }
 
         $this->call([
@@ -30,13 +24,7 @@ class ActivityDatabaseSeeder extends Seeder
         ]);
 
         if ($this->command !== null) {
-<<<<<<< HEAD
-
             $this->command->info('ActivityDatabaseSeeder: completato.');
-
-=======
-            $this->command->info('ActivityDatabaseSeeder: completato.');
->>>>>>> laraxot/dev
         }
     }
 }

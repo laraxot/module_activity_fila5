@@ -12,13 +12,10 @@ use Spatie\QueueableAction\QueueableAction;
  * Log Model Deleted Action.
  *
  * Logs when a model is deleted using Queueable Actions
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/log-model-deleted-action.md
  *
  * @contract docs/contracts/log-model-deleted-action.md
->>>>>>> laraxot/dev
  */
 class LogModelDeletedAction
 {

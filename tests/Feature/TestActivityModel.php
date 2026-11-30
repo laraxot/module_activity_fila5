@@ -6,10 +6,7 @@ namespace Modules\Activity\Tests\Feature;
 
 use Illuminate\Support\Carbon;
 use Modules\Activity\Models\BaseModel;
-<<<<<<< HEAD
 use Modules\Xot\Models\Traits\HasXotFactory;
-=======
->>>>>>> laraxot/dev
 
 /**
  * Classe concreta di test per BaseModel.
@@ -33,7 +30,6 @@ class TestActivityModel extends BaseModel
     /**
      * @use HasFactory<Factory<self>>
      *
-<<<<<<< HEAD
         HasXotFactory::factory insteadof HasFactory;
     }
 
@@ -46,8 +42,6 @@ class TestActivityModel extends BaseModel
     /**
      * Get the attributes that should be cast.
      *
-=======
->>>>>>> laraxot/dev
      * @return array<string, string>
      */
     protected function casts(): array

@@ -5,20 +5,12 @@ declare(strict_types=1);
 use Modules\Activity\Models\Policies\ActivityBasePolicy;
 use Modules\Activity\Models\Policies\ActivityPolicy;
 use Modules\Activity\Models\Policies\SnapshotPolicy;
-<<<<<<< HEAD
-use Modules\Activity\Models\Policies\StoredEventPolicy;
-=======
->>>>>>> laraxot/dev
 use Modules\Activity\Tests\TestCase;
 use Modules\User\Models\Policies\UserBasePolicy;
 use PHPUnit\Framework\Assert;
 use ReflectionClass;
 
-<<<<<<< HEAD
-uses(\Modules\Activity\Tests\TestCase::class);
-=======
 uses(TestCase::class);
->>>>>>> laraxot/dev
 
 test('ActivityPolicy can be instantiated', function () {
     $reflection = new ReflectionClass(ActivityPolicy::class);
@@ -39,11 +31,7 @@ test('SnapshotPolicy can be instantiated', function (): void {
 });
 
 test('ActivityPolicy method signatures', function () {
-<<<<<<< HEAD
-    $policy = new ActivityPolicy();
-=======
     $policy = new ActivityPolicy;
->>>>>>> laraxot/dev
     $reflection = new ReflectionClass($policy);
     $expectedMethods = ['view', 'create', 'update', 'delete', 'restore', 'forceDelete'];
 

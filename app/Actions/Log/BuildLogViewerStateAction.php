@@ -19,13 +19,10 @@ use function Safe\filemtime;
  *
  * Un file non valido o non leggibile non solleva eccezioni: lo stato ha `error` valorizzato con un messaggio
  * generico (quello dell'eccezione contiene il percorso richiesto e non va mostrato).
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/build-log-viewer-state-action.md
  *
  * @contract docs/contracts/build-log-viewer-state-action.md
->>>>>>> laraxot/dev
  */
 class BuildLogViewerStateAction
 {
@@ -56,11 +53,7 @@ class BuildLogViewerStateAction
 
         if ($file !== '') {
             try {
-<<<<<<< HEAD
                 $resolved = app(ResolveLogFilePathAction::class)->execute($file);
-=======
-                $resolved = app(GetLogFilePathAction::class)->execute($file);
->>>>>>> laraxot/dev
                 $tail = app(ReadLogTailAction::class)->execute($resolved->absolutePath, $this->windowBytes($window));
                 $filtered = app(FilterLogEntriesAction::class)->execute(
                     app(ParseLogEntriesAction::class)->execute($tail->content),

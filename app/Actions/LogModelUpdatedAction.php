@@ -13,11 +13,8 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * Logs when a model is updated using Queueable Actions
  *
-<<<<<<< HEAD
-=======
  * @see docs/contracts/log-model-updated-action.md
  *
->>>>>>> laraxot/dev
  * @contract docs/contracts/log-model-updated-action.md
  */
 class LogModelUpdatedAction

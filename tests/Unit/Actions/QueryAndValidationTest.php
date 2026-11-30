@@ -24,8 +24,6 @@ use Modules\User\Models\User;
 use PHPUnit\Framework\Assert;
 use Webmozart\Assert\InvalidArgumentException as AssertInvalidArgumentException;
 
-<<<<<<< HEAD
-=======
 uses(TestCase::class);
 
 describe('Query Actions validation', function (): void {
@@ -138,4 +136,3 @@ describe('RestoreActivityAction validation', function (): void {
             ->toThrow(AssertInvalidArgumentException::class);
     });
 });
->>>>>>> laraxot/dev

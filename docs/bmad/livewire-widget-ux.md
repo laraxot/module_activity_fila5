@@ -1,9 +1,5 @@
 ---
-<<<<<<< HEAD
 title: "UX — Activity"
-=======
-title: "UX: Activity"
->>>>>>> laraxot/dev
 type: ux-design
 module: Activity
 related:

@@ -13,11 +13,7 @@ use Modules\User\Database\Factories\UserFactory;
 use Modules\User\Models\User;
 use PHPUnit\Framework\Assert;
 
-<<<<<<< HEAD
-uses(\Modules\Activity\Tests\TestCase::class);
-=======
 uses(TestCase::class);
->>>>>>> laraxot/dev
 
 /**
  * @param  array<string, mixed>  $attributes
@@ -28,10 +24,6 @@ function createUser(array $attributes = []): User
 }
 
 test('Activity Lifecycle Actions', function () {
-<<<<<<< HEAD
-
-=======
->>>>>>> laraxot/dev
     test('can log model creation via LogModelCreatedAction', function () {
         $user = createUser(['name' => 'New User']);
         $action = new LogModelCreatedAction;

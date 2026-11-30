@@ -38,8 +38,6 @@ return [
     ],
     'label' => 'Snapshot',
     'plural_label' => 'Snapshot',
-<<<<<<< HEAD
-=======
     'actions' => [
         'logout' => [
             'label' => 'logout',
@@ -66,5 +64,4 @@ return [
             'label' => 'reorder',
         ],
     ],
->>>>>>> laraxot/dev
 ];

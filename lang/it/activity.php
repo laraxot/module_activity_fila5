@@ -88,8 +88,6 @@ return [
         ],
         'logout' => [
             'tooltip' => 'logout',
-<<<<<<< HEAD
-=======
             'label' => 'logout',
         ],
         'profile' => [
@@ -115,7 +113,6 @@ return [
         ],
         'reorder' => [
             'label' => 'reorder',
->>>>>>> laraxot/dev
         ],
     ],
     'messages' => [

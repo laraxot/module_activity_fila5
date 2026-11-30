@@ -236,8 +236,6 @@ return [
             'confirmation' => 'ATTENZIONE: Vuoi eseguire il replay di tutti gli eventi selezionati? Questa è un\'operazione critica.',
             'requires_permission' => 'events.bulk_replay',
         ],
-<<<<<<< HEAD
-=======
         'logout' => [
             'label' => 'logout',
         ],
@@ -262,7 +260,6 @@ return [
         'reorder' => [
             'label' => 'reorder',
         ],
->>>>>>> laraxot/dev
     ],
     'messages' => [
         'no_events' => 'Nessun evento trovato',
@@ -347,32 +344,19 @@ return [
     'pagination' => [
         'per_page' => 50,
         'options' => [
-<<<<<<< HEAD
             25,
             50,
             100,
             200,
-=======
-            0 => 25,
-            1 => 50,
-            2 => 100,
-            3 => 200,
->>>>>>> laraxot/dev
         ],
         'simple' => false,
     ],
     'cache' => [
         'ttl' => 600,
         'tags' => [
-<<<<<<< HEAD
             'stored_events',
             'event_sourcing',
             'monitoring',
-=======
-            0 => 'stored_events',
-            1 => 'event_sourcing',
-            2 => 'monitoring',
->>>>>>> laraxot/dev
         ],
     ],
     'event_sourcing' => [

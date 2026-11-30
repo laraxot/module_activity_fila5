@@ -1,11 +1,8 @@
-<<<<<<< HEAD
-=======
 ---
 title: "Git Conflict Inventory"
 type: guide
 qmd: "git merge conflict inventory april"
 ---
->>>>>>> laraxot/dev
 # Git Conflict Inventory
 
 - Date: 2026-04-28

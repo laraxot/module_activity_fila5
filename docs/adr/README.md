@@ -1,28 +1,16 @@
 ---
 title: "ADR del modulo Activity"
 type: index
-<<<<<<< HEAD
-tags: [adr, decisioni, activity]
-created: 2026-11-18
-updated: 2026-11-24
-=======
 module: Activity
 status: active
 created: 2026-11-18
 updated: 2026-11-26
 qmd: "Activity adr architecture decision records madr formato"
 tags: [adr, decisioni, activity]
->>>>>>> laraxot/dev
 ---
 
 # ADR del modulo Activity
 
-<<<<<<< HEAD
-Il **perche'** delle forme di Activity che sembrano eccessive: i modelli su una connessione dedicata (`activity`) invece
-della default, il visualizzatore dei log che fa passare ogni percorso scelto dall'utente da un solo risolutore, e la
-cronologia di audit che non si riscrive. Una decisione per file, con le alternative scartate; il nome del file e' l'argomento,
-senza date ne' numeri (la data sta nella frontmatter).
-=======
 Un ADR registra una scelta difficile da invertire, sorprendente o frutto di un trade-off reale, e il suo perche'.
 Non e' un diario ne' una spiegazione retroattiva: se la decisione non e' dimostrabile dal codice o da una story/doc del repo, non si scrive.
 Il nome del file e' `NNNN-argomento.md` (kebab-case, prefisso numerico come negli ADR di Xot), senza date: la data sta nella frontmatter. Eccezioni al prefisso: `README.md`, `index.md`, `0000-template.md`.
@@ -30,29 +18,12 @@ Il nome del file e' `NNNN-argomento.md` (kebab-case, prefisso numerico come negl
 Il **perche'** delle forme di Activity che sembrano eccessive: i modelli su una connessione dedicata (`activity`) invece
 della default, il visualizzatore dei log che fa passare ogni percorso scelto dall'utente da un solo risolutore, e la
 cronologia di audit che non si riscrive. Una decisione per file, con le alternative scartate.
->>>>>>> laraxot/dev
 
 Leggili prima di: cambiare `$connection` di un modello del modulo o la configurazione `activitylog`, aggiungere un modo di
 leggere o scaricare file da `storage/logs`, toccare i permessi del visualizzatore, o modificare righe di `activity_log` gia' scritte.
 
 ## Metodo
 
-<<<<<<< HEAD
-Scrivere un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale; non e' un diario ne'
-una spiegazione retroattiva inventata. Le decisioni si verificano contro codice e test correnti. Una modifica sostanziale crea
-un nuovo ADR e segna il precedente `superseded` o `deprecated`. Regole: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md)
-e [ADR di Xot](../../../Xot/docs/adr/README.md).
-
-## Formato
-
-```markdown
----
-title: "ADR - <decisione in una riga>"
-type: decision
-status: proposed | accepted | superseded | deprecated
-created: AAAA-MM-GG
-updated: AAAA-MM-GG
-=======
 Scrivere un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale. Le decisioni si
 verificano contro codice e test correnti. Chi cambia una decisione scrive un nuovo ADR e segna il precedente `superseded`
 o `deprecated` (`superseded by <file>`). Regole: [behavioral-contract-governance](../../../Xot/docs/adr/0012-behavioral-contract-governance.md)
@@ -72,7 +43,6 @@ created: AAAA-MM-GG
 updated: AAAA-MM-GG
 decision-makers: [team back office]
 issues: []
->>>>>>> laraxot/dev
 ---
 
 # ADR: <decisione>
@@ -80,13 +50,6 @@ issues: []
 ## Contesto
 Fatti e vincoli che hanno reso necessaria la scelta (misure, norme, policy, incidenti).
 
-<<<<<<< HEAD
-## Decisione
-Cosa si fa, in concreto, e dove sta nel codice.
-
-## Alternative scartate
-Ogni alternativa seria, con il motivo per cui non e' stata scelta.
-=======
 ## Driver della decisione
 Le forze che pesano sulla scelta, in elenco; ogni voce verificabile nel codice o in un documento del repo.
 
@@ -95,24 +58,10 @@ Ogni alternativa seria, con il motivo per cui non è stata scelta.
 
 ## Decisione
 Cosa si fa, in concreto, e dove sta nel codice.
->>>>>>> laraxot/dev
 
 ## Conseguenze
 Pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un nuovo ADR e segna questo `superseded`.
 
-<<<<<<< HEAD
-## Verifica
-Comandi o test che esistono e falliscono se la decisione viene violata; solo cio' che si puo' ripetere.
-```
-
-Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma`.
-
-## Decisioni
-
-- [L'audit delle attivita' e' append-oriented](activity-audit-is-append-oriented.md) — la cronologia non si riscrive per correggere una visualizzazione; le viste la interpretano.
-- [I modelli di Activity usano la connessione 'activity'](activity-models-on-dedicated-connection.md) — log separabile in un altro database e rollback dei test coerente; debito: Spatie scrive sulla default.
-- [Visualizzatore dei log: un solo risolutore di percorsi](log-viewer-single-path-resolver.md) — `realpath` e solo `.log` dentro `storage/logs`, una regola di accesso, download a blocchi.
-=======
 ## Conferma
 Test (percorso e, se c'è, `--group`), comando eseguibile da `laravel/` o regola di review che falliscono se la decisione viene violata. Se non esiste una conferma automatica: «Nessuna conferma automatica oggi; proposta: …». Se il codice contraddice la decisione, prima di Conferma c'è `## Stato attuale`.
 ```
@@ -150,4 +99,3 @@ Questo indice appartiene a **module_activity_fila5**: ogni decisione su codice, 
 - **BMAD**: la story owner-local conserva `scope`, `must_not_change`, `evidence`, `approval_required` nei cambi rischiosi.
 - **ECC**: nessun marker di merge; distinguere la prova eseguita dal semplice riferimento a un test; se la conferma non è disponibile segnare `non eseguita`.
 - **Second Brain**: QMD/Graphify e `.harness/memory/{facts,lessons}.md` sono puntatori a evidenza datata, non copie degli ADR. [Runbook](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/harness/README.md) · [Rollout #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
->>>>>>> laraxot/dev

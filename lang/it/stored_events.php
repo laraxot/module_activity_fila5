@@ -2,9 +2,6 @@
 
 declare(strict_types=1);
 
-<<<<<<< HEAD
-return [];
-=======
 return [
     'actions' => [
         'delete' => [
@@ -47,4 +44,3 @@ return [
         ],
     ],
 ];
->>>>>>> laraxot/dev

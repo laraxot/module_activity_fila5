@@ -5,11 +5,7 @@ use Modules\Activity\Actions\Schema\IsActivityLogSchemaWritableAction;
 use Modules\Activity\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
-<<<<<<< HEAD
-uses(\Modules\Activity\Tests\TestCase::class);
-=======
 uses(TestCase::class);
->>>>>>> laraxot/dev
 
 test('returns false when activity log is disabled', function (): void {
     config(['activitylog.enabled' => false]);

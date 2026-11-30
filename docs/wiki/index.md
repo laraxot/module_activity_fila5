@@ -11,13 +11,8 @@ issues:
 discussions:
   - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
 related:
-<<<<<<< HEAD
-  - ../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
-  - ../../../../docs/wiki/bmad/architecture.md
-=======
   - ../../../../../bashscripts/ai/wiki/concepts/agents-harness-tooling.md#hackernoon-ai-coding-tips-fixcity-map
   - ../../../../../docs/wiki/bmad/architecture.md
->>>>>>> laraxot/dev
   - ../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md
   - ../../docs/wiki/concepts/ai-harness-module-discipline.md
 ---
@@ -25,13 +20,8 @@ related:
 # Wiki Index — Activity
 ## AI / second brain
 
-<<<<<<< HEAD
-- [hackernoon-ai-coding-tips-fixcity-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md)
-- [bmad/architecture](../../../../docs/wiki/bmad/architecture.md)
-=======
 - [hackernoon-ai-coding-tips-fixcity-map](../../../../../bashscripts/ai/wiki/concepts/agents-harness-tooling.md#hackernoon-ai-coding-tips-fixcity-map)
 - [bmad/architecture](../../../../../docs/wiki/bmad/architecture.md)
->>>>>>> laraxot/dev
 - [frontmatter + GitHub](../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md)
 - [ai-harness-module-discipline](../../docs/wiki/concepts/ai-harness-module-discipline.md)
 - [second-brain-local-discipline](./concepts/second-brain-local-discipline.md) → canon Xot
@@ -43,19 +33,8 @@ related:
 ## Completamento
 
 - [overviews/completion-status.md](./overviews/completion-status.md) — stato modulo post gate chef
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [PROJECT-ROADMAP.md](./PROJECT-ROADMAP.md) — milestone Activity
-=======
 - [PROJECT-ROADMAP.md](./project-roadmap.md) — milestone Activity
->>>>>>> laraxot/dev
-=======
-- [PROJECT-ROADMAP.md](./project-roadmap.md) — milestone Activity
->>>>>>> laraxot/dev
-=======
 - [roadmap](../roadmap/README.md) — milestone Activity
->>>>>>> laraxot/dev
 - [platform-completion-roadmap (Xot)](../../Xot/docs/wiki/overviews/platform-completion-roadmap.md)
 
 ## Concepts
@@ -76,28 +55,8 @@ _No entities tracked yet._
 
 ## On-Demand References
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [rules-index](./rules/INDEX.md) — entrypoint locale per regole ricorrenti del modulo
-- [skills-index](./skills/INDEX.md) — skill on-demand, incluse skill condivise Xot
-=======
 - [rules-index](./rules/index.md) — entrypoint locale per regole ricorrenti del modulo
 - [skills-index](./skills/index.md) — skill on-demand, incluse skill condivise Xot
->>>>>>> laraxot/dev
-=======
-<<<<<<< .merge_file_ct4Tfr
-- [rules-index](./rules/INDEX.md) — entrypoint locale per regole ricorrenti del modulo
-- [skills-index](skills/index.md) — skill on-demand, incluse skill condivise Xot
-=======
-- [rules-index](./rules/index.md) — entrypoint locale per regole ricorrenti del modulo
-- [skills-index](./skills/index.md) — skill on-demand, incluse skill condivise Xot
->>>>>>> .merge_file_wuMCaK
->>>>>>> laraxot/dev
-=======
-- [rules-index](./rules/index.md) — entrypoint locale per regole ricorrenti del modulo
-- [skills-index](./skills/index.md) — skill on-demand, incluse skill condivise Xot
->>>>>>> laraxot/dev
 
 ## Comparisons
 

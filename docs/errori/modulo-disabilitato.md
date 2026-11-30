@@ -320,15 +320,7 @@ Se `module:enable Activity` non funziona:
 
 ### Documentazione Correlata
 - [No Hint Path Defined - Guida Completa](./no-hint-path-defined.md)
-<<<<<<< HEAD
-<<<<<<< HEAD
-- [Activity Module - README](../readme.md)
-=======
 - [Activity Module - README](../README.md)
->>>>>>> laraxot/dev
-=======
-- [Activity Module - README](../README.md)
->>>>>>> laraxot/dev
 - [Service Provider Architecture](../../xot/docs/service-provider-architecture.md)
 
 ### Issue Simili
@@ -347,7 +339,6 @@ Se `module:enable Activity` non funziona:
 
 **Ultimo aggiornamento**: 27 Ottobre 2025
 
-**=======
 **Caso Reale**: personale2022.prov.tv.local
 **Soluzione Verificata**: ✅ Testata e funzionante
 **Severità**: Critica (blocca completamente feature Activity Log)

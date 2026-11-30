@@ -1,9 +1,5 @@
 ---
-<<<<<<< HEAD
 title: "Decision log — Activity"
-=======
-title: "Decision log: Activity"
->>>>>>> laraxot/dev
 type: decision-log
 module: Activity
 related:

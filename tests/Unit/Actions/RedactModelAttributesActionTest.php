@@ -24,11 +24,7 @@ describe('coverage senza database activity_log', function (): void {
         ]);
 
         Assert::assertSame(['name' => 'Marco', 'email' => 'a@b.it'], $redacted);
-<<<<<<< HEAD
-    });
-=======
     })->group('ACT-REDACT-INV-1');
->>>>>>> laraxot/dev
 
     test('Activity espone connection e scopes SQL', function (): void {
         $batchUuid = 'batch-123';

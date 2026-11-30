@@ -14,13 +14,10 @@ use Spatie\QueueableAction\QueueableAction;
  * Maintenance operations (cleanup) for the activity log.
  *
  * Extracted from ActivityLogger to separate write and maintenance responsibilities.
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/activity-maintenance-action.md
  *
  * @contract docs/contracts/activity-maintenance-action.md
->>>>>>> laraxot/dev
  */
 class ActivityMaintenanceAction
 {

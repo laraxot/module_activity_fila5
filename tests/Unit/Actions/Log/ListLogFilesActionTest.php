@@ -4,9 +4,6 @@ declare(strict_types=1);
 use Illuminate\Support\Facades\File;
 use Modules\Activity\Actions\Log\ListLogFilesAction;
 use Modules\Activity\Datas\LogFileData;
-<<<<<<< HEAD
-use Safe\Exceptions\FilesystemException;
-=======
 use Modules\Activity\Tests\TestCase;
 use Safe\Exceptions\FilesystemException;
 
@@ -106,4 +103,3 @@ it('does not list a symlink that points outside the log directory', function ():
 it('returns an empty list when the log directory does not exist', function (): void {
     expect((new ListLogFilesAction)->execute($this->root.'/non-esiste'))->toBe([]);
 })->group('ACT-LOGLIST-INV-3');
->>>>>>> laraxot/dev

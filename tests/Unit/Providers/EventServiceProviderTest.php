@@ -3,10 +3,7 @@
 declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Providers;
-<<<<<<< HEAD
-=======
 
->>>>>>> laraxot/dev
 use Illuminate\Auth\Events\Login;
 use Illuminate\Auth\Events\Logout;
 use Modules\Activity\Listeners\LoginListener;
@@ -15,11 +12,7 @@ use Modules\Activity\Providers\EventServiceProvider;
 use Modules\Activity\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
-<<<<<<< HEAD
-uses(\Modules\Activity\Tests\TestCase::class);
-=======
 uses(TestCase::class);
->>>>>>> laraxot/dev
 
 test('event service provider registers login and logout listeners', function () {
     $provider = new EventServiceProvider(app());

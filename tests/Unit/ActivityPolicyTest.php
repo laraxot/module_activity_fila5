@@ -4,11 +4,8 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit;
 
-<<<<<<< HEAD
-=======
 use Mockery;
 use Mockery\MockInterface;
->>>>>>> laraxot/dev
 use Modules\Activity\Models\Policies\ActivityPolicy;
 use Modules\Activity\Tests\TestCase;
 use Modules\User\Models\User;
@@ -18,17 +15,10 @@ uses(TestCase::class);
 
 describe('Activity Policy', function (): void {
     test('user with permission can view', function (): void {
-<<<<<<< HEAD
-        /** @var TestCase $this */
-        // Create a mock user with permission
-        $user = $this->createUnitMock(User::class);
-        $user->method('hasPermissionTo')->willReturn(true);
-=======
         // Create a mock user with permission
         /** @var MockInterface&User $user */
         $user = Mockery::mock(User::class);
         $user->shouldReceive('hasPermissionTo')->with('activity.view')->andReturn(true);
->>>>>>> laraxot/dev
 
         $policy = new ActivityPolicy;
         $result = $policy->view($user);
@@ -38,14 +28,9 @@ describe('Activity Policy', function (): void {
 
     test('user without permission cannot view', function (): void {
         // Create a mock user without permission
-<<<<<<< HEAD
-        $user = $this->createUnitMock(User::class);
-        $user->method('hasPermissionTo')->willReturn(false);
-=======
         /** @var MockInterface&User $user */
         $user = Mockery::mock(User::class);
         $user->shouldReceive('hasPermissionTo')->with('activity.view')->andReturn(false);
->>>>>>> laraxot/dev
 
         $policy = new ActivityPolicy;
         $result = $policy->view($user);

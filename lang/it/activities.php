@@ -78,14 +78,11 @@ return [
         'delete' => [
             'label' => 'Elimina Activities',
         ],
-<<<<<<< HEAD
-=======
         'view' => [
             'label' => 'view',
         ],
         'layout' => [
             'label' => 'layout',
         ],
->>>>>>> laraxot/dev
     ],
 ];

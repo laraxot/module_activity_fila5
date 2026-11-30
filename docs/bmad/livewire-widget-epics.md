@@ -1,9 +1,5 @@
 ---
-<<<<<<< HEAD
 title: "Epics — Activity"
-=======
-title: "Epics: Activity"
->>>>>>> laraxot/dev
 type: epics
 module: Activity
 related:

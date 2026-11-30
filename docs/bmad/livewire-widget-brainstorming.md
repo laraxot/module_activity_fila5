@@ -1,9 +1,5 @@
 ---
-<<<<<<< HEAD
 title: "Brainstorming — Activity"
-=======
-title: "Brainstorming: Activity"
->>>>>>> laraxot/dev
 type: brainstorming
 module: Activity
 related:

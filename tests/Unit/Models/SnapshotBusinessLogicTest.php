@@ -4,18 +4,12 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Models;
 
-<<<<<<< HEAD
-use Illuminate\Database\Eloquent\Builder;
 use Modules\Activity\Models\Snapshot;
 use Modules\Activity\Tests\TestCase;
 use Modules\Xot\Models\Traits\HasXotFactory;
 use PHPUnit\Framework\Assert;
-use Spatie\EventSourcing\Snapshots\EloquentSnapshot as SpatieSnapshot;
-
-=======
-use Modules\Activity\Models\Snapshot;
-use Modules\Activity\Tests\TestCase;
 use ReflectionClass;
+use Spatie\EventSourcing\Snapshots\EloquentSnapshot as SpatieSnapshot;
 
 uses(TestCase::class);
 
@@ -49,5 +43,12 @@ describe('Snapshot Business Logic', function (): void {
             ->toContain('@property int $aggregate_version')
             ->toContain('$state');
     });
+
+    test('snapshot extends the spatie eloquent snapshot', function (): void {
+        Assert::assertInstanceOf(SpatieSnapshot::class, new Snapshot);
+    });
+
+    test('snapshot uses the xot factory trait', function (): void {
+        Assert::assertContains(HasXotFactory::class, class_uses_recursive(Snapshot::class));
+    });
 });
->>>>>>> laraxot/dev

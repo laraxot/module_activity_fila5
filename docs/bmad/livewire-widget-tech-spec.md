@@ -1,9 +1,5 @@
 ---
-<<<<<<< HEAD
 title: "Tech spec — Activity"
-=======
-title: "Tech spec: Activity"
->>>>>>> laraxot/dev
 type: tech-spec
 module: Activity
 related:

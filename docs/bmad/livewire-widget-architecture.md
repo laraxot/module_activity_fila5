@@ -1,9 +1,5 @@
 ---
-<<<<<<< HEAD
 title: "Architecture — Activity"
-=======
-title: "Architecture: Activity"
->>>>>>> laraxot/dev
 type: architecture
 module: Activity
 related:

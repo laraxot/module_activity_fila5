@@ -18,11 +18,7 @@ final class ListLogActivitiesActionTestPage extends ListRecords
     {
         self::$resourceClass = $resourceClass;
 
-<<<<<<< HEAD
-        return new self();
-=======
         return new self;
->>>>>>> laraxot/dev
     }
 
     public static function getResource(): string

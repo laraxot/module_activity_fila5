@@ -1,9 +1,5 @@
 ---
-<<<<<<< HEAD
 title: "Product brief — Activity"
-=======
-title: "Product brief: Activity"
->>>>>>> laraxot/dev
 type: product-brief
 module: Activity
 related:

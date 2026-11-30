@@ -11,13 +11,10 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Get activities for a given subject model.
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/get-model-activities-action.md
  *
  * @contract docs/contracts/get-model-activities-action.md
->>>>>>> laraxot/dev
  */
 class GetModelActivitiesAction
 {

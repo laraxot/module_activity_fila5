@@ -16,11 +16,8 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * Logs a single activity using Queueable Actions
  *
-<<<<<<< HEAD
-=======
  * @see docs/contracts/log-activity-action.md
  *
->>>>>>> laraxot/dev
  * @contract docs/contracts/log-activity-action.md
  */
 class LogActivityAction
