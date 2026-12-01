@@ -140,8 +140,9 @@ Modifica applicata durante la verifica: le etichette del form Attività (`lang/i
 - Pagine: `app/Filament/Pages/` (Dashboard, LogViewer, SettingPage, ListLogActivities).
 - Risorse e form: `app/Filament/Resources/` (ActivityResource, SnapshotResource, StoredEventResource).
 - Traduzioni: `lang/it/activity_form.php`, `lang/it/setting.php`.
-<<<<<<< .merge_file_lNmsUb
-- Screenshot e metadati di cattura: `docs/manuals/screenshots.json` e `docs/manuals/assets/`.
+- Metadati di cattura degli screenshot: `docs/manuals/screenshots.json`. La cartella
+  `docs/manuals/assets/` **non esiste**: le immagini vanno aggiunte prima di citarla,
+  perche' un manuale senza figure non spiega niente a chi parte da zero.
 
 ## Riferimenti semantici per gli agenti AI (@see)
 
@@ -155,6 +156,3 @@ Modifica applicata durante la verifica: le etichette del form Attività (`lang/i
 @see laravel/Modules/Activity/lang/it/activity_form.php
 @see laravel/Modules/Activity/lang/it/setting.php
 @see laravel/Modules/Activity/docs/manuals/screenshots.json
-=======
-- Screenshot e metadati di cattura: `docs/manuals/screenshots.json` e `docs/manuals/assets/`.
->>>>>>> .merge_file_nuQh9V
