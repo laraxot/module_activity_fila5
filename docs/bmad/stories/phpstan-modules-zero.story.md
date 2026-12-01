@@ -74,3 +74,16 @@ Pest non dichiarato verde qui — ripetere in ambiente testing con DB raggiungib
 ## Chiusura
 
 PHPStan Activity **[OK] No errors** (2026-11-16). Unlock `phpstan-activity`.
+
+## Ricaduta: `typeCoverage.paramTypeCoverage` (2026-12-01, campagna `Modules`, issue base_trade_fila5#6)
+
+Con `Modules` intero PHPStan misura anche la copertura dei tipi dei parametri (soglia 99%): ogni parametro senza tipo
+nativo e' una segnalazione, e il modulo da solo non la mostra. Due closure nei test.
+
+| Famiglia | Scopo codice | Fix |
+|----------|--------------|-----|
+| `where(function ($query))` in `ActivityIntegrationTest` | Raggruppa le due condizioni sul `causer_id` dentro una query composta su `Activity` | `Illuminate\Database\Eloquent\Builder $query`: e' il tipo che Eloquent passa alla closure |
+| `array_map(fn ($file))` in `BuildLogViewerStateActionTest` | Estrae i percorsi dei file di log dallo stato del visualizzatore | `LogFileData $file`: `LogViewerStateData::$files` e' `list<LogFileData>` |
+
+Verifica: `php -l` e Pint puliti, PHPStan mirato sui due file `[OK] No errors`, Pest sui due file 11 test verdi (137 asserzioni).
+Il conteggio del modulo intero si misura nel run `Modules` del coordinatore, non qui.
