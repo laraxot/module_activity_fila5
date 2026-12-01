@@ -7,19 +7,11 @@
       "fullPage": false,
       "settleMs": 1500,
       "captured": {
-<<<<<<< .merge_file_3iCyOi
         "at": "2026-12-01T11:23:06.599Z",
         "status": 200,
         "url": "http://trade.local/activity/admin/login",
         "bytes": 9306,
         "sha256": "32c02e107e32648f1d6af58df2f0ce2cc06fa519fde90a7b36be206f8b2f9cd5"
-=======
-        "at": "2026-12-01T11:29:19.903Z",
-        "status": 200,
-        "url": "http://localhost/activity/admin/login",
-        "bytes": 9126,
-        "sha256": "08e946c7b82c5e99ce8b019b4b17de95c11aa6685341d5ee3efeb5cf5264b216"
->>>>>>> .merge_file_t0UQXo
       }
     },
     {
@@ -29,19 +21,11 @@
       "fullPage": false,
       "settleMs": 1500,
       "captured": {
-<<<<<<< .merge_file_3iCyOi
         "at": "2026-12-01T11:23:15.205Z",
         "status": 200,
         "url": "http://trade.local/activity/admin",
         "bytes": 14266,
         "sha256": "dd6f70db537e753eb3a546b8ab33b20b6409e200ee828151d383363f5d3ec703"
-=======
-        "at": "2026-12-01T11:29:26.193Z",
-        "status": 200,
-        "url": "http://localhost/activity/admin",
-        "bytes": 13120,
-        "sha256": "e3e57780b0ac1a6ec78eed591d385c067b47eb3e2bf32f95091afe962d45d957"
->>>>>>> .merge_file_t0UQXo
       }
     },
     {
@@ -51,19 +35,11 @@
       "fullPage": false,
       "settleMs": 1500,
       "captured": {
-<<<<<<< .merge_file_3iCyOi
         "at": "2026-12-01T11:23:20.384Z",
         "status": 200,
         "url": "http://trade.local/activity/admin/activities",
         "bytes": 21808,
         "sha256": "24f6b5ddb49961093b448dead121fe384917412c166ce1bebe1f43ab2839c25e"
-=======
-        "at": "2026-12-01T11:29:29.818Z",
-        "status": 200,
-        "url": "http://localhost/activity/admin/activities",
-        "bytes": 19620,
-        "sha256": "ca2095f08cb0a820a5527679aaca848de32ca44c3a77dc38ab3c861859b4d1d8"
->>>>>>> .merge_file_t0UQXo
       }
     },
     {
@@ -73,19 +49,11 @@
       "fullPage": false,
       "settleMs": 1500,
       "captured": {
-<<<<<<< .merge_file_3iCyOi
         "at": "2026-12-01T11:23:25.259Z",
         "status": 200,
         "url": "http://trade.local/activity/admin/activities/create",
         "bytes": 21390,
         "sha256": "e4e870e50ee97da411be73519b62dec8f0bb118fe9603c069514deaac8c94f43"
-=======
-        "at": "2026-12-01T11:29:33.175Z",
-        "status": 200,
-        "url": "http://localhost/activity/admin/activities/create",
-        "bytes": 20674,
-        "sha256": "2012de7ab5b1d72be5e3045c0d0e4b52bc7c012d574fd65d224e34e2757b4138"
->>>>>>> .merge_file_t0UQXo
       }
     },
     {
@@ -95,19 +63,11 @@
       "fullPage": false,
       "settleMs": 1500,
       "captured": {
-<<<<<<< .merge_file_3iCyOi
         "at": "2026-12-01T11:23:29.803Z",
         "status": 200,
         "url": "http://trade.local/activity/admin/snapshots",
         "bytes": 24046,
         "sha256": "62a9e96249f19687e0cf67e117bd2a2ecddfa5fe9b205e4800e1e8b9f389c391"
-=======
-        "at": "2026-12-01T11:29:36.518Z",
-        "status": 200,
-        "url": "http://localhost/activity/admin/snapshots",
-        "bytes": 21768,
-        "sha256": "5aefd6ad2dedbd865fe01e1c75e90c775e781c2da2d5577d541142490e61d0b3"
->>>>>>> .merge_file_t0UQXo
       }
     },
     {
@@ -117,19 +77,11 @@
       "fullPage": false,
       "settleMs": 1500,
       "captured": {
-<<<<<<< .merge_file_3iCyOi
         "at": "2026-12-01T11:23:33.618Z",
         "status": 200,
         "url": "http://trade.local/activity/admin/snapshots/create",
         "bytes": 21690,
         "sha256": "e85a7bd1090b302775207123b44e5daba254870366ae7dc89daf676c3af4e743"
-=======
-        "at": "2026-12-01T11:29:39.786Z",
-        "status": 200,
-        "url": "http://localhost/activity/admin/snapshots/create",
-        "bytes": 19470,
-        "sha256": "c8629e3e5e8b756cbc0d770d5023c8b6ec78a9504ba87bcbb64e5f7431d023aa"
->>>>>>> .merge_file_t0UQXo
       }
     },
     {
@@ -139,19 +91,11 @@
       "fullPage": false,
       "settleMs": 1500,
       "captured": {
-<<<<<<< .merge_file_3iCyOi
         "at": "2026-12-01T11:23:37.531Z",
         "status": 200,
         "url": "http://trade.local/activity/admin/stored-events",
         "bytes": 25102,
         "sha256": "05400ff3b716792fea81e2c95b9dc59e935dc5b99d2a1fcc7bff10e444aa8c6a"
-=======
-        "at": "2026-12-01T11:29:43.079Z",
-        "status": 200,
-        "url": "http://localhost/activity/admin/stored-events",
-        "bytes": 22412,
-        "sha256": "02453d0a4054c393056deefdfff6e7b02cbe387df55a3390646d404355db373f"
->>>>>>> .merge_file_t0UQXo
       }
     },
     {
@@ -161,19 +105,11 @@
       "fullPage": false,
       "settleMs": 1500,
       "captured": {
-<<<<<<< .merge_file_3iCyOi
         "at": "2026-12-01T11:23:41.534Z",
         "status": 200,
         "url": "http://trade.local/activity/admin/stored-events/create",
         "bytes": 25790,
         "sha256": "75896b9648702a6a4c21d74e7acc4e58b29adec461f5a65ef4dbc7577639227d"
-=======
-        "at": "2026-12-01T11:29:46.440Z",
-        "status": 200,
-        "url": "http://localhost/activity/admin/stored-events/create",
-        "bytes": 22908,
-        "sha256": "faa2042bd8aaa933144f8e22037133caf4873e9de7626431e95a4eb8548fb07c"
->>>>>>> .merge_file_t0UQXo
       }
     },
     {
@@ -183,19 +119,11 @@
       "fullPage": false,
       "settleMs": 1500,
       "captured": {
-<<<<<<< .merge_file_3iCyOi
         "at": "2026-12-01T11:23:45.609Z",
         "status": 200,
         "url": "http://trade.local/activity/admin/log-viewer",
         "bytes": 28864,
         "sha256": "3cb6721a4f331f37f6b3acd692870deee58cb6683e76fb739832ad7200fa1542"
-=======
-        "at": "2026-12-01T11:29:50.100Z",
-        "status": 200,
-        "url": "http://localhost/activity/admin/log-viewer",
-        "bytes": 65712,
-        "sha256": "d0ad2a9a8e2d2747503d4d0d632b76310bc341876211925b8a0b312686dda1f2"
->>>>>>> .merge_file_t0UQXo
       }
     },
     {
@@ -205,19 +133,11 @@
       "fullPage": false,
       "settleMs": 1500,
       "captured": {
-<<<<<<< .merge_file_3iCyOi
         "at": "2026-12-01T11:23:49.455Z",
         "status": 200,
         "url": "http://trade.local/activity/admin/setting",
         "bytes": 39152,
         "sha256": "39c028e7754ff8697fa6715203ec91195d385b8f06e5faa09407711f656feea6"
-=======
-        "at": "2026-12-01T11:29:53.270Z",
-        "status": 200,
-        "url": "http://localhost/activity/admin/setting",
-        "bytes": 34832,
-        "sha256": "c65d41c4b8790b533d97f9c8096c435561ffe45c79b3513ecec3b45931084beb"
->>>>>>> .merge_file_t0UQXo
       }
     }
   ]
