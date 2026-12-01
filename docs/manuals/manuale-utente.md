@@ -3,7 +3,7 @@ title: "Manuale utente — Pannello Activity"
 type: user-manual
 status: active
 module: Activity
-updated: 2026-11-25
+updated: 2026-12-01
 qmd: "manuale utente activity pannello admin"
 ---
 
@@ -140,4 +140,21 @@ Modifica applicata durante la verifica: le etichette del form Attività (`lang/i
 - Pagine: `app/Filament/Pages/` (Dashboard, LogViewer, SettingPage, ListLogActivities).
 - Risorse e form: `app/Filament/Resources/` (ActivityResource, SnapshotResource, StoredEventResource).
 - Traduzioni: `lang/it/activity_form.php`, `lang/it/setting.php`.
+<<<<<<< .merge_file_lNmsUb
 - Screenshot e metadati di cattura: `docs/manuals/screenshots.json` e `docs/manuals/assets/`.
+
+## Riferimenti semantici per gli agenti AI (@see)
+
+@see laravel/Modules/Activity/app/Filament/Pages/Dashboard.php
+@see laravel/Modules/Activity/app/Filament/Pages/LogViewer.php
+@see laravel/Modules/Activity/app/Filament/Pages/SettingPage.php
+@see laravel/Modules/Activity/app/Filament/Pages/ListLogActivities.php
+@see laravel/Modules/Activity/app/Filament/Resources/ActivityResource
+@see laravel/Modules/Activity/app/Filament/Resources/SnapshotResource
+@see laravel/Modules/Activity/app/Filament/Resources/StoredEventResource
+@see laravel/Modules/Activity/lang/it/activity_form.php
+@see laravel/Modules/Activity/lang/it/setting.php
+@see laravel/Modules/Activity/docs/manuals/screenshots.json
+=======
+- Screenshot e metadati di cattura: `docs/manuals/screenshots.json` e `docs/manuals/assets/`.
+>>>>>>> .merge_file_nuQh9V

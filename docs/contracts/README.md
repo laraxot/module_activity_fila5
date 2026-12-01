@@ -3,6 +3,7 @@ title: "Contratti del modulo Activity"
 type: index
 module: Activity
 status: active
+tags: [contracts, actions, interfaces, activity, audit, log-viewer]
 created: 2026-11-18
 updated: 2026-11-26
 qmd: "activity contracts readme formato contratto di comportamento azioni invarianti marker contract docblock"
@@ -12,9 +13,21 @@ qmd: "activity contracts readme formato contratto di comportamento azioni invari
 
 Un contratto descrive il comportamento promesso da una Action con effetti collaterali o invarianti di dominio: cosa riceve, cosa restituisce, cosa garantisce, cosa tocca, quando fallisce e cosa **non** fa. Regola e governance: `Modules/Xot/docs/rules/action-behavioral-contract.md`.
 
+Leggili prima di chiamare, modificare o imitare una di queste Action. Le invarianti con group si verificano con
+`cd laravel && vendor/bin/pest Modules/Activity/tests --group=<ID>`; `—` è debito dichiarato.
+
+## Metodo Harness
+
+Un contratto descrive una singola operazione pubblica con effetti collaterali, chiamate esterne o invarianti di dominio. Documenta il comportamento osservabile, inclusi errori e non-goals, senza trasformare ogni metodo interno in un contratto.
+
+Ogni invariante ha un ID stabile nel formato `ACTIVITY-INV-N`; il test Pest corrispondente usa lo stesso ID come group. La classe implementatrice deve contenere `@contract docs/contracts/<file>.md`; contratto, codice e test cambiano nello stesso commit.
+
+Cosa promette la superficie pubblica di questo pacchetto: le Action che scrivono dati, chiamano servizi esterni o hanno
+effetti collaterali, e le interfacce (`app/Contracts`).
+
 ## Formato
 
-Un file per Action, nome in kebab-case della classe (`log-activity-action.md`), frontmatter con `type: contract` e `action: "Modules\\Activity\\Actions\\..."`, e queste sei sezioni nell'ordine:
+Un file per Action, nome in kebab-case della classe (`log-activity-action.md`), frontmatter con `type: contract` e `action: "Modules\Activity\Actions\..."`, e queste sei sezioni nell'ordine:
 
 ```markdown
 ## Input
@@ -25,7 +38,7 @@ Un file per Action, nome in kebab-case della classe (`log-activity-action.md`), 
 ## Non fa
 ```
 
-Gli invarianti hanno ID stabili `<SCOPE>-INV-<N>` (oggi con due sigle, `ACT-…` e `ACTIVITY-…`: non si rinominano, gli ID sono già citati nei test) e il test Pest che li verifica usa lo stesso ID come `->group('<ID>')`. Il docblock dell'Action rimanda al file con `@contract docs/contracts/<file>.md`; chi cambia il comportamento aggiorna contratto, codice e test nello stesso commit. Il test `Modules/Xot/tests/Unit/Docs/ActionContractsAreCompleteTest.php` controlla che ogni file `type: contract` abbia le sei sezioni, un'`action:` esistente e il `@contract` nel docblock di quella classe.
+Gli invarianti hanno ID stabili `<SCOPE>-INV-<N>` (oggi con due sigle, `ACT-…` e `ACTIVITY-…`: non si rinominano, gli ID sono già citati nei test) e il test Pest che li verifica usa lo stesso ID come `->group('<ID>')`. Il docblock dell'Action rimanda al file con `@contract docs/contracts/<file>.md` (la riga legacy `Contratto di comportamento: docs/contracts/<file>.md` può restare); chi cambia il comportamento aggiorna contratto, codice e test nello stesso commit. Il test `Modules/Xot/tests/Unit/Docs/ActionContractsAreCompleteTest.php` controlla che ogni file `type: contract` abbia le sei sezioni, un'`action:` esistente e il `@contract` nel docblock di quella classe.
 
 ## Quali Action hanno un file
 
@@ -33,6 +46,8 @@ Ogni Action del modulo che scrive il registro, legge i file di log o ha invarian
 l'inventario completo e' in [index.md](./index.md) (indice machine-readable in [INDEX.md](INDEX.md)). Se una Action
 acquisisce effetti collaterali rilevanti (dati personali, servizi esterni), si estrae in un file qui e si aggiorna
 il docblock con `@contract docs/contracts/<file>.md`.
+
+Indici e template: [INDEX.md](INDEX.md) — inventario machine-readable del modulo; [_template.md](_template.md) — template minimo `type: contract` con `action: <FQCN>` e le sei sezioni.
 
 Le decisioni dietro i contratti stanno in [../adr/](../adr/README.md).
 
