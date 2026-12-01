@@ -25,7 +25,15 @@ test('LogActivityAction execute rifiuta user non User', function (): void {
 
     expect(fn (): Activity => $action->execute())
         ->toThrow(InvalidArgumentException::class, 'User must implement UserContract');
+<<<<<<< .merge_file_mtEOpN
+<<<<<<< .merge_file_j63jiV
 });
+=======
+})->group('ACTIVITY-LOG-INV-2');
+>>>>>>> .merge_file_7gn209
+=======
+})->group('ACTIVITY-LOG-INV-2');
+>>>>>>> .merge_file_LNUnNg
 
 test('LogActivityAction execute accetta user null senza persistenza', function (): void {
     $action = new LogActivityAction(type: 'anonymous_event');

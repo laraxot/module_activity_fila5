@@ -151,4 +151,21 @@ Related:
 
 - [Project Wiki Integration](../../docs/wiki/README.md)
 - [Project Wiki Agent Instructions](agents.md)
+<<<<<<< .merge_file_s0wpJu
+=======
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [Project Wiki Agent Instructions](../../../Lang/docs/wiki/agents-3.md)
+=======
+- [Project Wiki Agent Instructions](agents.md)
+>>>>>>> laraxot/dev
+=======
+- [Project Wiki Agent Instructions](agents.md)
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+- [Module Documentation](../README.md)=======
+- [Module Documentation](../README.md)
+- [Module Documentation](../README.md)
+>>>>>>> .merge_file_kTVKaj
 - [Module Documentation](../README.md)

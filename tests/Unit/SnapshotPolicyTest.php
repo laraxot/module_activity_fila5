@@ -31,7 +31,11 @@ describe('Snapshot Policy', function (): void {
         $user = $this->createUnitMock(User::class);
         $user->method('hasPermissionTo')->willReturn(true);
 
+<<<<<<< .merge_file_C4Zpo7
         $policy = new SnapshotPolicy;
+=======
+        $policy = new SnapshotPolicy();
+>>>>>>> .merge_file_De1joP
         $result = $policy->view($user);
 
         Assert::assertTrue($result);
@@ -42,7 +46,11 @@ describe('Snapshot Policy', function (): void {
         $user = $this->createUnitMock(User::class);
         $user->method('hasPermissionTo')->willReturn(false);
 
+<<<<<<< .merge_file_C4Zpo7
         $policy = new SnapshotPolicy;
+=======
+        $policy = new SnapshotPolicy();
+>>>>>>> .merge_file_De1joP
         $result = $policy->view($user);
 
         Assert::assertFalse($result);

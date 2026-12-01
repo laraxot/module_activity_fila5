@@ -34,9 +34,25 @@ Chi cambia una decisione scrive un nuovo ADR e segna il precedente `superseded b
 
 ## ADR presenti
 
-- [activity-audit-is-append-oriented](activity-audit-is-append-oriented.md)
+- [activity-audit-is-append-oriented](0001-activity-audit-is-append-oriented.md)
 
+<<<<<<< .merge_file_VLovpa
+<<<<<<< .merge_file_1p86Bl
 Elenco con stato: [INDEX.md](INDEX.md).
+=======
+Elenco con stato: [index-2.md](index-2.md).
+=======
+=======
+>>>>>>> .merge_file_sdNCPs
+=======
+>>>>>>> .merge_file_FdGNGw
+=======
+>>>>>>> .merge_file_2t9laO
+<<<<<<< HEAD
+>>>>>>> .merge_file_nNT21c
+=======
+Elenco con stato: [INDEX.md](index.md).
+>>>>>>> .merge_file_jZiaU4
 Il **perché** delle scelte di questo pacchetto: una decisione per file, con le alternative scartate. Oggi spiegano due
 forme di Activity che sembrano eccessive: i modelli su una connessione dedicata (`activity`) invece della default, e il
 visualizzatore dei log che fa passare ogni percorso scelto dall'utente da un solo risolutore.
@@ -77,5 +93,5 @@ Pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un 
 
 ## Indice
 
-- [I modelli di Activity usano la connessione 'activity'](activity-models-on-dedicated-connection.md) — log separabile in un altro database e rollback dei test coerente; debito: Spatie scrive sulla default.
-- [Visualizzatore dei log: un solo risolutore di percorsi](log-viewer-single-path-resolver.md) — `realpath` e solo `.log` dentro `storage/logs`, una regola di accesso, download a blocchi.
+- [I modelli di Activity usano la connessione 'activity'](0002-activity-models-on-dedicated-connection.md) — log separabile in un altro database e rollback dei test coerente; debito: Spatie scrive sulla default.
+- [Visualizzatore dei log: un solo risolutore di percorsi](0003-log-viewer-single-path-resolver.md) — `realpath` e solo `.log` dentro `storage/logs`, una regola di accesso, download a blocchi.

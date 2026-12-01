@@ -4,8 +4,14 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Providers;
 
+<<<<<<< .merge_file_5DvlBh
+<<<<<<< .merge_file_LydWkc
 use function Safe\json_encode;
 
+=======
+>>>>>>> .merge_file_xbD75Q
+=======
+>>>>>>> .merge_file_LraE0P
 use Modules\Activity\Providers\ActivityServiceProvider;
 use Modules\Activity\Tests\TestCase;
 use PHPUnit\Framework\Assert;

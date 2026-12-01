@@ -11,7 +11,7 @@ issues:
 discussions:
   - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
 related:
-  - ../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md
+  - ../../../../../bashscripts/ai/wiki/concepts/agents-harness-tooling.md#hackernoon-ai-coding-tips-fixcity-map
   - ../../../../docs/wiki/bmad/architecture.md
   - ../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md
   - ../../docs/wiki/concepts/ai-harness-module-discipline.md
@@ -20,7 +20,7 @@ related:
 # Wiki Index — Activity
 ## AI / second brain
 
-- [hackernoon-ai-coding-tips-fixcity-map](../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md)
+- [hackernoon-ai-coding-tips-fixcity-map](../../../../../bashscripts/ai/wiki/concepts/agents-harness-tooling.md#hackernoon-ai-coding-tips-fixcity-map)
 - [bmad/architecture](../../../../docs/wiki/bmad/architecture.md)
 - [frontmatter + GitHub](../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md)
 - [ai-harness-module-discipline](../../docs/wiki/concepts/ai-harness-module-discipline.md)
@@ -55,8 +55,46 @@ _No entities tracked yet._
 
 ## On-Demand References
 
+<<<<<<< .merge_file_txFuae
 - [rules-index](./rules/INDEX.md) — entrypoint locale per regole ricorrenti del modulo
+<<<<<<< .merge_file_ze1kTu
 - [skills-index](./skills/INDEX.md) — skill on-demand, incluse skill condivise Xot
+=======
+<<<<<<< .merge_file_alDsDb
+<<<<<<< .merge_file_ywWXUV
+<<<<<<< .merge_file_TVBeIz
+<<<<<<< .merge_file_imDhTN
+- [rules-index](./rules/INDEX.md) — entrypoint locale per regole ricorrenti del modulo
+- [skills-index](skills/index-3.md) — skill on-demand, incluse skill condivise Xot
+=======
+=======
+>>>>>>> .merge_file_6AHns7
+=======
+>>>>>>> .merge_file_NrCIqo
+=======
+>>>>>>> .merge_file_Z8kmnP
+<<<<<<< HEAD
+<<<<<<< HEAD
+- [rules-index](./rules/index.md) — entrypoint locale per regole ricorrenti del modulo
+- [skills-index](./skills/index.md) — skill on-demand, incluse skill condivise Xot
+=======
+<<<<<<< HEAD
+- [rules-index](./rules/INDEX.md) — entrypoint locale per regole ricorrenti del modulo
+- [skills-index](skills/index-3.md) — skill on-demand, incluse skill condivise Xot
+=======
+- [rules-index](./rules/index.md) — entrypoint locale per regole ricorrenti del modulo
+- [skills-index](./skills/index.md) — skill on-demand, incluse skill condivise Xot
+>>>>>>> laraxot/dev
+>>>>>>> laraxot/dev
+=======
+<<<<<<< .merge_file_ct4Tfr
+- [rules-index](./rules/INDEX.md) — entrypoint locale per regole ricorrenti del modulo
+- [skills-index](skills/index.md) — skill on-demand, incluse skill condivise Xot
+=======
+>>>>>>> .merge_file_TiANEu
+=======
+- [skills-index](skills/index.md) — skill on-demand, incluse skill condivise Xot
+>>>>>>> .merge_file_6JcLl8
 - [rules-index](./rules/index.md) — entrypoint locale per regole ricorrenti del modulo
 - [skills-index](./skills/index.md) — skill on-demand, incluse skill condivise Xot
 

@@ -10,7 +10,15 @@ use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
 /**
+<<<<<<< .merge_file_tpbEHO
+<<<<<<< .merge_file_HTZfVe
  * RestoreActivityAction.
+=======
+ * Riporta un record ai valori precedenti registrati in un'attivita' (properties.old).
+>>>>>>> .merge_file_Nsp8u4
+=======
+ * RestoreActivityAction: riporta un record ai valori precedenti registrati in un'attivita' (properties.old).
+>>>>>>> .merge_file_YrBeHn
  *
  * @see docs/contracts/restore-activity-action.md
  *

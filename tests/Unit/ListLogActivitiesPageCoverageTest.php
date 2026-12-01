@@ -14,6 +14,14 @@ use PHPUnit\Framework\Assert;
 uses(TestCase::class);
 
 beforeEach(function (): void {
+<<<<<<< .merge_file_uMfQwY
+<<<<<<< .merge_file_ZxIvcz
+=======
+    /** @var TestCase $this */
+>>>>>>> .merge_file_HxwVJX
+=======
+    /** @var TestCase $this */
+>>>>>>> .merge_file_6U67yI
     $this->page = new class extends ListLogActivities
     {
         public static function getResource(): string
@@ -35,6 +43,14 @@ beforeEach(function (): void {
 
 describe('List Log Activities Page Coverage', function (): void {
     test('get breadcrumb returns string', function (): void {
+<<<<<<< .merge_file_uMfQwY
+<<<<<<< .merge_file_ZxIvcz
+=======
+        /** @var TestCase $this */
+>>>>>>> .merge_file_HxwVJX
+=======
+        /** @var TestCase $this */
+>>>>>>> .merge_file_6U67yI
         $result = $this->requirePage()->getBreadcrumb();
 
         Assert::assertNotEmpty($result);
@@ -72,12 +88,28 @@ describe('List Log Activities Page Coverage', function (): void {
     });
 
     test('get pagination mode returns default', function (): void {
+<<<<<<< .merge_file_uMfQwY
+<<<<<<< .merge_file_ZxIvcz
+=======
+        /** @var TestCase $this */
+>>>>>>> .merge_file_HxwVJX
+=======
+        /** @var TestCase $this */
+>>>>>>> .merge_file_6U67yI
         $mode = $this->requirePage()->getPaginationMode();
 
         Assert::assertSame(PaginationMode::Default, $mode);
     });
 
     test('get field label returns name when not in map', function (): void {
+<<<<<<< .merge_file_uMfQwY
+<<<<<<< .merge_file_ZxIvcz
+=======
+        /** @var TestCase $this */
+>>>>>>> .merge_file_HxwVJX
+=======
+        /** @var TestCase $this */
+>>>>>>> .merge_file_6U67yI
         try {
             $label = $this->requirePage()->getFieldLabel('nonexistent_field');
             Assert::assertSame('nonexistent_field', $label);
@@ -144,6 +176,14 @@ describe('List Log Activities Page Coverage', function (): void {
     });
 
     test('can restore activity with record executes resource check', function (): void {
+<<<<<<< .merge_file_uMfQwY
+<<<<<<< .merge_file_ZxIvcz
+=======
+        /** @var TestCase $this */
+>>>>>>> .merge_file_HxwVJX
+=======
+        /** @var TestCase $this */
+>>>>>>> .merge_file_6U67yI
         $result = $this->requirePage()->canRestoreActivity();
         Assert::assertFalse($result);
     });
