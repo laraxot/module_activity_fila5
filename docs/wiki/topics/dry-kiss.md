@@ -7,7 +7,15 @@ qmd: "digest ceiling 100 dry-kiss"
 
 # Topic dry-kiss
 
-Sintesi automatica di 3 documenti (chiave `dry-kiss`).
+Sintesi automatica di 4 documenti (chiave `dry-kiss`).
+
+## dry-kiss-analysis-1
+
+_Fonte: `dry-kiss-analysis-1.md`_
+
+See canonical documentation: ../../../Themes/docs/shared-components/dry-kiss-analysis-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/dry-kiss-analysis-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/dry-kiss-analysis-1.md
 
 ## DRY & KISS Analysis - Modulo Activity
 

@@ -7,7 +7,75 @@ qmd: "digest ceiling 100 business-logic"
 
 # Topic business-logic
 
-Sintesi automatica di 3 documenti (chiave `business-logic`).
+Sintesi automatica di 5 documenti (chiave `business-logic`).
+
+## Activity Module - Business Logic Analysis
+
+_Fonte: `business-logic-analysis-1.md`_
+
+# Activity Module - Business Logic Analysis
+
+## Overview
+The Activity module provides comprehensive audit logging and event sourcing capabilities for the healthcare_app platform. It tracks user actions, system events, and data changes across all modules.
+The Activity module provides comprehensive audit logging and event sourcing capabilities for the Quaeris platform. It tracks user actions, system events, and data changes across all modules.
+The Activity module provides comprehensive audit logging and event sourcing capabilities for the healthcare_app platform. It tracks user actions, system events, and data changes across all modules.
+
+## Business Purpose
+- **Audit Trail**: Maintain complete audit trails for compliance and security
+- **Event Sourcing**: Implement event sourcing patterns for data reconstruction
+- **Activity Monitoring**: Monitor user behavior and system performance
+- **Compliance**: Support GDPR and other regulatory requirements
+
+## Core Business Logic
+
+### 1. Activity Logging
+**Purpose**: Track all significant actions within the application
+**Scope**: Cross-module activity tracking
+
+**Key Components**:
+- `Activity` model extends Spatie's ActivityLog
+- Automatic logging through model observers
+- Manual logging for custom events
+- Batch processing for bulk operations
+
+**Business Rules**:
+- All user actions must be logged
+- System actions should be attributed to the system user
+- Sensitive data should be masked in activity logs
+- Activities must include suffici
+
+## Activity Module - Business Logic Analysis
+
+_Fonte: `business-logic-analysis-2.md`_
+
+# Activity Module - Business Logic Analysis
+
+## Overview
+The Activity module provides comprehensive audit logging and event sourcing capabilities for the <nome progetto> platform. It tracks user actions, system events, and data changes across all modules.
+
+## Business Purpose
+- **Audit Trail**: Maintain complete audit trails for compliance and security
+- **Event Sourcing**: Implement event sourcing patterns for data reconstruction
+- **Activity Monitoring**: Monitor user behavior and system performance
+- **Compliance**: Support GDPR and other regulatory requirements
+
+## Core Business Logic
+
+### 1. Activity Logging
+**Purpose**: Track all significant actions within the application
+**Scope**: Cross-module activity tracking
+
+**Key Components**:
+- `Activity` model extends Spatie's ActivityLog
+- Automatic logging through model observers
+- Manual logging for custom events
+- Batch processing for bulk operations
+
+**Business Rules**:
+- All user actions must be logged
+- System actions should be attributed to the system user
+- Sensitive data should be masked in activity logs
+- Activities must include sufficient context for reconstruction
 
 ## Activity Module - Business Logic Analysis
 

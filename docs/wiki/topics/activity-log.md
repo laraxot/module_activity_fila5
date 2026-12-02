@@ -7,7 +7,42 @@ qmd: "digest ceiling 100 activity-log"
 
 # Topic activity-log
 
-Sintesi automatica di 7 documenti (chiave `activity-log`).
+Sintesi automatica di 9 documenti (chiave `activity-log`).
+
+## Activity Log Optimization - Activity Module
+
+_Fonte: `performance/activity-log-optimization-2.md`_
+
+# Activity Log Optimization - Activity Module
+
+## 🚨 Critical Issues Identified
+
+Based on the comprehensive performance analysis, the Activity module has **MEDIUM** priority performance issues affecting activity listing and batch processing.
+
+### Issue #1: Activity Listing Performance (MEDIUM)
+**Location**: Activity log listing and filtering
+**Impact**: 50-100 queries per page load
+
+#### Problem
+- N+1 queries when loading activity logs
+- No proper indexing for common queries
+- Missing eager loading for relationships
+
+#### Solution
+```php
+// EMERGENCY FIX - Optimized activity listing with eager loading
+public function getActivities($filters = [])
+{
+    $query = ActivityLog::with(['causer', 'subject'])
+        ->select([
+            'id',
+            'log_name',
+            'description',
+            'subject_type',
+            'subject_id',
+            'causer_type',
+            'causer_id',
+            'properties',
 
 ## Activity Log Optimization - Activity Module
 
@@ -43,11 +78,46 @@ public function getActivities($filters = [])
             'causer_type',
             'causer_id',
 
+## Activity Log Optimization - Activity Module
+
+_Fonte: `performance/archive/activity-log-optimization-2.md`_
+
+# Activity Log Optimization - Activity Module
+
+## 🚨 Critical Issues Identified
+
+Based on the comprehensive performance analysis, the Activity module has **MEDIUM** priority performance issues affecting activity listing and batch processing.
+
+### Issue #1: Activity Listing Performance (MEDIUM)
+**Location**: Activity log listing and filtering
+**Impact**: 50-100 queries per page load
+
+#### Problem
+- N+1 queries when loading activity logs
+- No proper indexing for common queries
+- Missing eager loading for relationships
+
+#### Solution
+```php
+// EMERGENCY FIX - Optimized activity listing with eager loading
+public function getActivities($filters = [])
+{
+    $query = ActivityLog::with(['causer', 'subject'])
+        ->select([
+            'id',
+            'log_name',
+            'description',
+            'subject_type',
+            'subject_id',
+            'causer_type',
+            'causer_id',
+            'properties',
+
 ## activity-log-optimization-renamed
 
 _Fonte: `performance/archive/activity-log-optimization-renamed.md`_
 
-See canonical documentation: ../../../../../Themes/docs/shared-components/ACTIVITY_LOG_OPTIMIZATION.md
+See canonical documentation: activity-log-optimization-2.md
 
 ## Activity Log Optimization - Activity Module
 

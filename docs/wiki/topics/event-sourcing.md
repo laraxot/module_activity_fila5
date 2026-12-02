@@ -7,7 +7,7 @@ qmd: "digest ceiling 100 event-sourcing"
 
 # Topic event-sourcing
 
-Sintesi automatica di 10 documenti (chiave `event-sourcing`).
+Sintesi automatica di 13 documenti (chiave `event-sourcing`).
 
 ## Event Sourcing in Laravel
 
@@ -35,6 +35,41 @@ L'Event Sourcing è un approccio architetturale in cui ogni cambiamento allo sta
 
 ### 1. Design Orientato agli Eventi
 Il design orientato agli eventi si concentra sul
+
+## Practical Event Sourcing Examples for Healthcare
+
+_Fonte: `event-sourcing-examples-2.md`_
+
+# Practical Event Sourcing Examples for Healthcare
+
+## Table of Contents
+- [Patient Management](#patient-management)
+- [Appointment Scheduling](#appointment-scheduling)
+- [Medical Records](#medical-records)
+- [Billing and Insurance](#billing-and-insurance)
+- [Pharmacy and Prescriptions](#pharmacy-and-prescriptions)
+- [Integration Patterns](#integration-patterns)
+- [Testing Strategies](#testing-strategies)
+
+## Patient Management
+
+### 1. Patient Registration
+
+**Event**: `PatientRegistered`
+```php
+class PatientRegistered implements ShouldBeStored
+{
+    public function __construct(
+        public string $patientId,
+        public string $firstName,
+        public string $lastName,
+        public string $email,
+        public DateTimeImmutable $registeredAt
+    ) {}
+}
+
+// Usage in Aggregate
+public function registerPatient(
 
 ## Practical Event Sourcing Examples for Healthcare
 
@@ -104,6 +139,31 @@ class PatientRegistered implements ShouldBeStored
 // Usage in Aggregate
 public function registerPatient(
     string $patientId,
+
+## Event Sourcing in `saluteora`
+
+_Fonte: `event-sourcing-introduction-2.md`_
+
+# Event Sourcing in `saluteora`
+
+## Introduction to Event Sourcing
+Event Sourcing is an architectural pattern where application state is derived from a sequence of events. Instead of storing the current state in a database, the application stores all events that led to the current state. This approach is particularly beneficial in a healthcare context like `saluteora` for tracking patient activities, medical records, and system interactions with full auditability.
+
+### Key Concepts
+- **Events**: Discrete actions or changes in the system (e.g., `PatientRegistered`, `AppointmentScheduled`).
+- **Event Store**: A database or log where all events are stored in sequence.
+- **Aggregates**: Domain objects that handle commands and produce events (e.g., a `Patient` aggregate).
+- **Projectors**: Components that listen to events and build read models or projections for querying.
+- **Reactors**: Components that react to events to trigger side effects (e.g., sending notifications).
+
+### Benefits for Healthcare Applications
+- **Audit Trail**: Every action is recorded, crucial for compliance with healthcare regulations.
+- **Reconstruction**: Ability to reconstruct past states for debugging or analysis.
+- **Flexibility**: Easy to extend with new features by adding new event types and projectors.
+- **Accuracy**: Ensures data integrity by replaying events to validate current state.
+
+## Spatie Laravel Event Sourcing
+The `spatie/laravel-event-sourcing` package provides a robust implementation of 
 
 ## Event Sourcing in `<nome progetto>`
 
@@ -188,6 +248,12 @@ events represent something that happened in the system (e.g., `activity_logged`,
 
 ### 3. aggregate roots
 aggregate roots encapsulate business logic for a specific entity, ensuring state consistency. for example, an `activity_aggregate_root` could handl
+
+## event-sourcing-2
+
+_Fonte: `guides/event-sourcing-2.md`_
+
+See canonical documentation: ../../../../Themes/docs/shared-components/event-sourcing.md
 
 ## introduction to event sourcing
 
