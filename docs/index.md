@@ -32,40 +32,12 @@ The module follows the Laraxot architecture principles:
 - `ActivityLog` - Detailed activity logging
 
 - [architecture.md](architecture.md) — architettura generale del modulo.
-<<<<<<< .merge_file_r2jtEs
-=======
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_rbZ8Fn
-- [architecture.md](architecture-3.md) — architettura generale del modulo.
-=======
-- [architecture.md](architecture.md) — architettura generale del modulo.
->>>>>>> .merge_file_zeRy6x
-=======
-- [architecture.md](architecture.md) — architettura generale del modulo.
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Vxxf5d
-<<<<<<< .merge_file_SNdWf9
-<<<<<<< .merge_file_uZk3xr
->>>>>>> .merge_file_5JIQBX
-=======
->>>>>>> .merge_file_CthHor
-=======
->>>>>>> .merge_file_o1eFoZ
-=======
->>>>>>> .merge_file_2TfMdv
->>>>>>> .merge_file_x0pvQv
 - [architecture/structure.md](architecture/structure.md) — organizzazione interna dettagliata.
 - [structure.md](structure.md) — nota: contenuto quasi identico a `architecture/structure.md` (stesso titolo "Modulo Activity", 414 vs 413 righe); vedi Storico.
 - [architecture-rules.md](architecture-rules.md) — puntatore alle regole architetturali generali.
 - [architecture/dedicated-connection.md](architecture/dedicated-connection.md) — pattern corretto per la connessione DB dedicata.
 - [contracts-naming.md](contracts-naming.md) — naming e posizionamento dei Contracts.
-- [patterns.md](patterns.md) — pattern architetturali del modulo (patterns-2.md e' un duplicato per sola maiuscola, vedi Storico).
+- [patterns.md](patterns.md) — pattern architetturali del modulo (PATTERNS.md e' un duplicato per sola maiuscola, vedi Storico).
 - [accessor-delegation-pattern.md](accessor-delegation-pattern.md) — pattern "sacro" di delega degli accessor.
 - [actions-convention.md](actions-convention.md) — convenzione Actions (Spatie QueueableAction).
 - [queueable-actions.md](queueable-actions.md) — dottrina Queueable Actions nel modulo.
@@ -75,13 +47,8 @@ The module follows the Laraxot architecture principles:
 - [third-party-model-patterns.md](third-party-model-patterns.md) — pattern per modelli di terze parti.
 - [business-logic-overview.md](business-logic-overview.md) — panoramica sintetica della business logic.
 - [business-logic-analysis.md](business-logic-analysis.md) — analisi estesa (392 righe, versione piu' completa; varianti in Storico).
-<<<<<<< .merge_file_b4rdbN
-- [module.md](module.md) — "Modulo Activity - Logging e Event Sourcing" (vedi nota Storico su `module-analysis-3.md`).
-- [module-analysis.md](module-analysis.md) — analisi comprensiva del modulo (contenuto diverso da `module.md`/`module-analysis-3.md` nonostante il nome simile — collisione di naming, non duplicato di contenuto).
-=======
 - [module.md](module.md) — "Modulo Activity - Logging e Event Sourcing" (vedi nota Storico su `module-analysis.md`).
 - [module-analysis.md](module-analysis.md) — analisi comprensiva del modulo (contenuto diverso da `module.md`/`module-analysis.md` nonostante il nome simile — collisione di naming, non duplicato di contenuto).
->>>>>>> .merge_file_Iz6NJU
 - [module-root-hygiene.md](module-root-hygiene.md) — perche' la root del modulo resta pulita.
 - [module-path-assets-resolution.md](module-path-assets-resolution.md) — risoluzione path/assets del modulo.
 - [anti-pattern-model-env-hack.md](anti-pattern-model-env-hack.md) — anti-pattern: logica env-specifica nei model.
@@ -90,42 +57,6 @@ The module follows the Laraxot architecture principles:
 - [_integration/filament.md](_integration/filament.md) — nota minima con link esterno di confronto pacchetti activity log.
 - [domain-logic.md](domain-logic.md), [data-models.md](data-models.md), [validation.md](validation.md), [integration.md](integration.md), [workflows.md](workflows.md), [troubleshooting.md](troubleshooting.md) — placeholder vuoti (solo titolo, nessun contenuto); non cancellati, da popolare o rimuovere in un task dedicato.
 
-<<<<<<< .merge_file_r2jtEs
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_rbZ8Fn
-## Database, connessioni e migrazioni
-
-- [database-connections.md](database-connections.md) — regola sulle connessioni DB del modulo.
-- [basemodel-connection-why-activity-not-null.md](basemodel-connection-why-activity-not-null.md) — perche' `$connection = 'activity'` e non null.
-- [database-schema.md](database-schema.md) — schema del database (database-schema-2.md e' duplicato per maiuscole, vedi Storico).
-- [schema.md](schema.md) — schema modulo (documento distinto, piu' esteso).
-- [database/migrations.md](database/migrations.md) — guida alle migrazioni del modulo.
-- [migrations.md](migrations.md) — "Activity — Migrazioni" (migrations-3.md duplicato per maiuscole, vedi Storico).
-- [migration-policy.md](migration-policy.md) — politica di gestione delle migrazioni.
-- [critical-migration-constraints-3.md](critical-migration-constraints-3.md) — vincolo critico: mai `migrate:refresh/fresh/rollback --force` (critical-migration-constraints-2.md duplicato, vedi Storico).
-- [rules-testing-no-migrate-fresh.md](rules-testing-no-migrate-fresh.md) — regola test: no `migrate:fresh`.
-- [nestedset-migration-best-practices.md](nestedset-migration-best-practices.md) — best practice migrazioni NestedSet.
-- [migration-spatie-integration.md](migration-spatie-integration.md) — integrazione migrazioni con Spatie Activity Log.
-- [errori/activity-factory-uuid-consistency.md](errori/activity-factory-uuid-consistency.md) — fix: `ActivityFactory` e coerenza UUID.
-- [errori/subject-id-causer-id-uuid-migration-fix.md](errori/subject-id-causer-id-uuid-migration-fix.md) — fix: `subject_id`/`causer_id` e supporto UUID.
-- [errori-migrazione-activity-table-lezioni.md](errori-migrazione-activity-table-lezioni.md) — lezioni apprese dagli errori di migrazione (versione piu' estesa, 355 righe; varianti in Storico).
-
-## Filament / UI
-=======
->>>>>>> .merge_file_zeRy6x
-=======
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> .merge_file_x0pvQv
 ### Services
 - `ActivityService` - Core activity management logic
 - `ActivityLogger` - Activity logging service
@@ -138,11 +69,7 @@ The module follows the Laraxot architecture principles:
 activity()->log('User logged in');
 
 - [filament.md](filament.md) — nota minima (2 righe).
-<<<<<<< .merge_file_b4rdbN
-- [filament-resources.md](filament-resources.md) — risorse Filament nel modulo (versione piu' estesa, 339 righe; `filament-resources-3.md` duplicato in Storico).
-=======
 - [filament-resources.md](filament-resources.md) — risorse Filament nel modulo (versione piu' estesa, 339 righe; `filament-resources.md` duplicato in Storico).
->>>>>>> .merge_file_Iz6NJU
 - [filament-resource-guidelines.md](filament-resource-guidelines.md) — linee guida risorse (versione piu' estesa, 221 righe; varianti in Storico).
 - [filament-5-nested-resources-complete-guide.md](filament-5-nested-resources-complete-guide.md) — guida completa risorse annidate Filament 5.x.
 - [filament-5-nested-resources.md](filament-5-nested-resources.md) — guida piu' breve, stesso argomento (da valutare fusione con la guida completa, non e' un duplicato letterale).
@@ -170,7 +97,7 @@ activity()->log('User logged in');
 
 - [activity-pdf-reports.md](activity-pdf-reports.md) — report PDF del log attivita'.
 - [html2pdf/index.md](html2pdf/index.md) — indice pacchetto html2pdf.
-- [html2pdf/usage.md](html2pdf/usage.md), [html2pdf/advanced.md](html2pdf/advanced.md), [html2pdf/laravel.md](html2pdf/laravel.md), [../../Geo/docs/root-md-files/security-2.md](html2pdf/security.md), [html2pdf/styling.md](html2pdf/styling.md) — guide specifiche html2pdf.
+- [html2pdf/usage.md](html2pdf/usage.md), [html2pdf/advanced.md](html2pdf/advanced.md), [html2pdf/laravel.md](html2pdf/laravel.md), [html2pdf/SECURITY.md](html2pdf/security.md), [html2pdf/styling.md](html2pdf/styling.md) — guide specifiche html2pdf.
 - [charts/README.md](charts/README.md) — integrazione widget Filament per i grafici.
 - [dual-label-chart-widget-implementation.md](dual-label-chart-widget-implementation.md) — analisi qualita' `SimpleChartWidget` a doppia etichetta.
 - [simplechartwidget-problems-analysis.md](simplechartwidget-problems-analysis.md) — analisi problemi/miglioramenti UI/UX `SimpleChartWidget`.
@@ -183,19 +110,11 @@ activity()->log('User logged in');
 
 - [module.md](module.md) — vedi sopra (logging + event sourcing).
 - [event-sourcing-duplicate.md](event-sourcing-duplicate.md) — "Event Sourcing in Laravel" (nome storico "duplicate" ma e' l'unica versione con contenuto reale; `event-sourcing.md` e' uno stub puntatore, vedi Storico).
-<<<<<<< .merge_file_b4rdbN
-- [event-sourcing-examples-3.md](event-sourcing-examples-3.md) — esempi pratici di event sourcing per healthcare (`event-sourcing-examples-duplicate.md` identico, vedi Storico).
-- [event-sourcing-introduction-3.md](event-sourcing-introduction-3.md) — introduzione event sourcing (`event-sourcing-introduction-duplicate.md` variante, vedi Storico).
-- [advanced-event-sourcing-patterns.md](advanced-event-sourcing-patterns.md) — pattern avanzati per applicazioni healthcare (versione piu' estesa 224 righe; 4 varianti quasi identiche in Storico).
-- [advanced-event-sourcings.md](advanced-event-sourcings.md) — variante con titolo identico ma nome file diverso (non intercettata dal raggruppamento automatico; contenuto da confrontare con `advanced-event-sourcing-patterns.md`).
-- [guides/archive/event-sourcing.md](guides/archive/event-sourcing.md) — guida completa event sourcing, archiviata (`guides/event-sourcing.md` e `guides/event-sourcing-2.md` sono stub puntatori vuoti, vedi Storico).
-=======
 - [event_sourcing_examples.md](event-sourcing-examples.md) — esempi pratici di event sourcing per healthcare (`event-sourcing-examples-duplicate.md` identico, vedi Storico).
 - [event_sourcing_introduction.md](event-sourcing-introduction.md) — introduzione event sourcing (`event-sourcing-introduction-duplicate.md` variante, vedi Storico).
 - [advanced-event-sourcing-patterns.md](advanced-event-sourcing-patterns.md) — pattern avanzati per applicazioni healthcare (versione piu' estesa 224 righe; 4 varianti quasi identiche in Storico).
 - [advanced-event-sourcings.md](advanced-event-sourcings.md) — variante con titolo identico ma nome file diverso (non intercettata dal raggruppamento automatico; contenuto da confrontare con `advanced-event-sourcing-patterns.md`).
 - [guides/archive/event-sourcing.md](guides/archive/event-sourcing.md) — guida completa event sourcing, archiviata (`guides/event-sourcing.md` e `guides/event-sourcing.md` sono stub puntatori vuoti, vedi Storico).
->>>>>>> .merge_file_Iz6NJU
 
 ## Casi d'uso Event Sourcing (approfondimenti didattici)
 
@@ -237,11 +156,7 @@ sono elencati nello Storico.
 - [coverage-analysis.md](coverage-analysis.md), [coverage-plan.md](coverage-plan.md), [coverage-status.md](coverage-status.md), [coverage-coordination-workflow.md](coverage-coordination-workflow.md) — analisi, piano e stato coverage.
 - [coverage.md](coverage.md) — nota di sessione PHPStan 2026-09-02 (contiene anche un puntatore boilerplate a Themes; il contenuto rilevante e' la nota di sessione in fondo al file).
 - [coverage-full.md](coverage-full.md) — output esteso (2930 righe) di una run di coverage/PHPStan; da trattare come log grezzo, non come guida.
-<<<<<<< .merge_file_b4rdbN
-- [coverage-clean.md](coverage-clean.md) / [coverage-clean-3.md](coverage-clean-3.md) — varianti dello stesso log ripulito (vedi Storico).
-=======
 - [coverage-clean.md](coverage-clean.md) / [coverage_clean.md](coverage-clean.md) — varianti dello stesso log ripulito (vedi Storico).
->>>>>>> .merge_file_Iz6NJU
 - [login-test-implementation-summary.md](login-test-implementation-summary.md) — login test implementation summary (versione piu' estesa 429 righe; 4 varianti in Storico).
 - [testing-structure-login-analysis.md](testing-structure-login-analysis.md) — vedi sopra.
 
@@ -253,39 +168,14 @@ sono elencati nello Storico.
 - [phpstan-analysis.md](phpstan-analysis.md) — analisi PHPStan generale del modulo.
 - [phpstan-analysis-activity.md](phpstan-analysis-activity.md) — analisi PHPStan specifica Activity.
 - [phpstan-ignore-audit.md](phpstan-ignore-audit.md) — audit degli `@phpstan-ignore`.
-- [phpstan-errors-2.md](phpstan-errors-2.md), [phpstan-findings.md](phpstan-findings.md) — errori e findings PHPStan.
+- [phpstan-errors.md](phpstan-errors.md), [phpstan-findings.md](phpstan-findings.md) — errori e findings PHPStan.
 - [phpstan-errors-activitylogger-analysis.md](phpstan-errors-activitylogger-analysis.md), [phpstan-errors-activitylogger.md](phpstan-errors-activitylogger.md), [phpstan-errors-activitylogger-reasoning.md](phpstan-errors-activitylogger-reasoning.md) — tre documenti distinti (analisi, sintesi, ragionamento) sugli stessi errori in `ActivityLogger.php`.
 - [phpstan-syntax-fixes.md](phpstan-syntax-fixes.md), [phpstan-baseline-fixes.md](phpstan-baseline-fixes.md), [phpstan-complete-fixes.md](phpstan-complete-fixes.md), [phpstan-tests-corrections.md](phpstan-tests-corrections.md) — correzioni per area.
-- [phpstan-override-fix-roadmap.md](phpstan-override-fix-roadmap.md), [phpstan-roadmap-2.md](phpstan-roadmap-2.md), [phpstan-stabilization.md](phpstan-stabilization.md) — roadmap di stabilizzazione.
+- [phpstan-override-fix-roadmap.md](phpstan-override-fix-roadmap.md), [phpstan-roadmap.md](phpstan-roadmap.md), [phpstan-stabilization.md](phpstan-stabilization.md) — roadmap di stabilizzazione.
 - [wiki/concepts/phpstan-module-config-zero.md](wiki/concepts/phpstan-module-config-zero.md), [wiki/concepts/phpstan-pest-discipline.md](wiki/concepts/phpstan-pest-discipline.md) — regole PHPStan modulo/config e disciplina Pest.
 - [wiki/concepts/pest-bootstrap-extend-ignore.md](wiki/concepts/pest-bootstrap-extend-ignore.md) — bootstrap Pest con `pest()->extend()` e ignore inline.
-<<<<<<< .merge_file_b4rdbN
-<<<<<<< .merge_file_r2jtEs
-- Cronologia interventi PHPStan (snapshot puntuali, non duplicati tra loro): [phpstan-activity-fix.md](phpstan-activity-fix.md), [phpstan-analysis-november.md](phpstan-analysis-november.md), [phpstan-compliance-dec.md](phpstan-compliance-dec.md), [phpstan-corrections-january.md](phpstan-corrections-january.md), [phpstan-corrections.md](phpstan-corrections.md), [phpstan-fixes.md](phpstan-fixes.md), [phpstan-fixes-1.md](phpstan-fixes-correzioni-modulo-activity.md), [phpstan-fixes-activity.md](phpstan-fixes-activity.md), [phpstan-fixes-activity-1.md](phpstan-fixes-activity-correzioni-modulo.md).
-=======
 - Cronologia interventi PHPStan (snapshot puntuali, non duplicati tra loro): [reports-audits.md#phpstan-activity-fix](reports-audits.md#phpstan-activity-fix), [phpstan-analysis-november.md](phpstan-analysis-november.md), [phpstan-compliance-dec.md](phpstan-compliance-dec.md), [phpstan-corrections-january.md](phpstan-corrections-january.md), [phpstan-corrections.md](phpstan-corrections.md), [phpstan-fixes.md](phpstan-fixes.md), [phpstan-fixes-1.md](phpstan-fixes-correzioni-modulo-activity.md), [phpstan-fixes-activity.md](phpstan-fixes-activity.md), [phpstan-fixes-activity-1.md](phpstan-fixes-activity-correzioni-modulo.md).
->>>>>>> .merge_file_Iz6NJU
 - [phpmd-analysis.md](phpmd-analysis.md) — analisi e fix PHPMD (PHPMD-ANALYSIS.md duplicato maiuscolo, vedi Storico).
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_rbZ8Fn
-- Cronologia interventi PHPStan (snapshot puntuali, non duplicati tra loro): [phpstan-activity-fix.md](phpstan-activity-fix.md), [phpstan-analysis-november.md](phpstan-analysis-november.md), [phpstan-compliance-dec.md](phpstan-compliance-dec.md), [phpstan-corrections-january.md](phpstan-corrections-january.md), [phpstan-corrections-2.md](phpstan-corrections-2.md), [phpstan-fixes.md](phpstan-fixes.md), [phpstan-fixes-1.md](phpstan-fixes-1.md), [phpstan-fixes-activity.md](phpstan-fixes-activity.md), [phpstan-fixes-activity-1.md](phpstan-fixes-activity-1.md).
-=======
->>>>>>> .merge_file_zeRy6x
-=======
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-- Cronologia interventi PHPStan (snapshot puntuali, non duplicati tra loro): [phpstan-activity-fix.md](phpstan-activity-fix.md), [phpstan-analysis-november.md](phpstan-analysis-november.md), [phpstan-compliance-dec.md](phpstan-compliance-dec.md), [phpstan-corrections-january.md](phpstan-corrections-january.md), [phpstan-corrections-2.md](phpstan-corrections-2.md), [phpstan-fixes.md](phpstan-fixes.md), [phpstan-fixes-1.md](phpstan-fixes-correzioni-modulo-activity.md), [phpstan-fixes-activity.md](phpstan-fixes-activity.md), [phpstan-fixes-activity-1.md](phpstan-fixes-activity-correzioni-modulo.md).
-- [phpmd-analysis.md](phpmd-analysis.md) — analisi e fix PHPMD (phpmd-analysis-2.md duplicato maiuscolo, vedi Storico).
->>>>>>> .merge_file_x0pvQv
 - [phpmd-fixes.md](phpmd-fixes.md), [phpmd-errors.md](phpmd-errors.md) — fix ed errori PHPMD.
 - [phpinsights-errors.md](phpinsights-errors.md) — errori PHPInsights.
 - [cyclomatic-complexity-report.md](cyclomatic-complexity-report.md) — report complessita' ciclomatica.
@@ -294,80 +184,22 @@ sono elencati nello Storico.
 - [code-redundancy-audit.md](code-redundancy-audit.md) — audit ridondanza codice.
 - [duplicate-methods-analysis.md](duplicate-methods-analysis.md) — analisi metodi duplicati (documento principale in inglese).
 - [metodi-duplicati-analisi.md](metodi-duplicati-analisi.md) — "SUPER MUCCA EDITION", 1098 righe, versione piu' estesa dell'analisi in italiano (varianti in Storico).
-<<<<<<< .merge_file_b4rdbN
-- [duplicate-methods-3.md](duplicate-methods-3.md), [duplicate-methods-report-3.md](duplicate-methods-report-3.md) — report correlati su metodi con nome duplicato nei moduli/temi.
-=======
 - [duplicate_methods.md](duplicate-methods.md), [duplicate_methods_report.md](duplicate-methods-report.md) — report correlati su metodi con nome duplicato nei moduli/temi.
->>>>>>> .merge_file_Iz6NJU
 - [wiki/concepts/duplicate-method-bodies.md](wiki/concepts/duplicate-method-bodies.md), [wiki/concepts/method-name-homonyms.md](wiki/concepts/method-name-homonyms.md) — censimento corpi/metodi omonimi (wiki, piu' recenti).
-<<<<<<< .merge_file_r2jtEs
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_rbZ8Fn
-- [redundancy-audit.md](redundancy-audit.md) — audit ridondanza 2026-05-21 (`redundancy-audit-2.md` e' lo stesso contenuto con nome datato, vedi Storico).
-=======
->>>>>>> .merge_file_zeRy6x
-=======
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> .merge_file_x0pvQv
 - [redundancy-audit.md](redundancy-audit.md) — audit ridondanza 2026-05-21 (`redundancy-audit-activity.md` e' lo stesso contenuto con nome datato, vedi Storico).
 - [copilot-redundancy-audit.md](copilot-redundancy-audit.md) — audit ridondanza (variante `-2026-05-25` identica, vedi Storico).
-<<<<<<< .merge_file_b4rdbN
-- [consolidation-analysis-3.md](consolidation-analysis-3.md) — analisi di consolidamento (consolidation-analysis-2.md duplicato maiuscolo, vedi Storico).
-=======
 - [consolidation_analysis.md](consolidation-analysis.md) — analisi di consolidamento (CONSOLIDATION_ANALYSIS.md duplicato maiuscolo, vedi Storico).
->>>>>>> .merge_file_Iz6NJU
 - [dry-kiss-analysis.md](dry-kiss-analysis.md) — analisi DRY & KISS (varianti `-latest`/`-.md` identiche, vedi Storico).
 - [dry-kiss.md](dry-kiss.md) — versione piu' corta, stesso argomento.
 - [ottimizzazioni-dry-kiss.md](ottimizzazioni-dry-kiss.md) — ottimizzazioni DRY+KISS (documento distinto, piu' esteso).
 - [optimization-analysis.md](optimization-analysis.md), [analisi-ottimizzazioni.md](analisi-ottimizzazioni.md), [ottimizzazioni-correzioni.md](ottimizzazioni-correzioni.md), [modules-optimization-analysis.md](modules-optimization-analysis.md) — quattro audit di ottimizzazione distinti nel tempo, forte sovrapposizione tematica ma non identici: candidati a consolidamento futuro (vedi `task-consolidare-documentazione.md`).
 - [bottlenecks.md](bottlenecks.md) — colli di bottiglia e soluzioni.
-<<<<<<< .merge_file_b4rdbN
-- [query-optimization-analysis.md](query-optimization-analysis.md) — nota: file quasi vuoto (7 righe); il contenuto reale (316 righe) e' in `query-optimization-analysis-3.md` (vedi Storico).
-- [logging-optimization.md](logging-optimization.md) — ottimizzazione logging (`logging-optimization-3.md` e' uno stub puntatore vuoto, vedi Storico).
-- [quality-analysis/activity-module-quality-report.md](quality-analysis/activity-module-quality-report.md) — report qualita' modulo.
-- [quality-audit.md](quality-audit.md) — audit di qualita'.
-<<<<<<< .merge_file_r2jtEs
-- [quality_report.md](quality_report.md) — quality report (QUALITY_REPORT.md duplicato maiuscolo, vedi Storico).
-- [quality-status.md](quality-status.md) — stato qualita' novembre 2025 (`quality-status-.md` identico, `quality-status-activity-module-november.md` quasi identico, `quality-status-nov.md` e' stub puntatore vuoto; vedi Storico).
-=======
-- [quality-report-3.md](quality-report-3.md) — quality report (quality-report-2.md duplicato maiuscolo, vedi Storico).
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_rbZ8Fn
-- [quality-status.md](quality-status.md) — stato qualita' novembre 2025 (`quality-status-3.md` identico, `quality-status-2025-11.md` quasi identico, `quality-status-nov.md` e' stub puntatore vuoto; vedi Storico).
-=======
->>>>>>> .merge_file_zeRy6x
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-- [quality-status.md](quality-status.md) — stato qualita' novembre 2025 (`quality-status-3.md` identico, `quality-status-activity-module-november.md` quasi identico, `quality-status-nov.md` e' stub puntatore vuoto; vedi Storico).
-=======
-- [quality-status.md](quality-status.md) — stato qualita' novembre 2025 (`quality-status.md` identico, `quality-status-activity-module-november.md` quasi identico, `quality-status-nov.md` e' stub puntatore vuoto; vedi Storico).
->>>>>>> laraxot/dev
->>>>>>> .merge_file_x0pvQv
-=======
 - [query-optimization-analysis.md](query-optimization-analysis.md) — nota: file quasi vuoto (7 righe); il contenuto reale (316 righe) e' in `query-optimization-analysis.md` (vedi Storico).
 - [logging-optimization.md](logging-optimization.md) — ottimizzazione logging (`logging-optimization.md` e' uno stub puntatore vuoto, vedi Storico).
 - [quality-analysis/activity-module-quality-report.md](quality-analysis/activity-module-quality-report.md) — report qualita' modulo.
 - [quality-audit.md](quality-audit.md) — audit di qualita'.
 - [quality_report.md](quality-report.md) — quality report (QUALITY_REPORT.md duplicato maiuscolo, vedi Storico).
 - [quality-status.md](quality-status.md) — stato qualita' novembre 2025 (`quality-status.md` identico, `quality-status-activity-module-november.md` quasi identico, `quality-status-nov.md` e' stub puntatore vuoto; vedi Storico).
->>>>>>> .merge_file_Iz6NJU
 - [psr4-autoloading-fix.md](psr4-autoloading-fix.md) — fix compliance PSR-4.
 - [case-variant-collisions.md](case-variant-collisions.md) — collisioni di nome file per sola differenza di maiuscole nel codice PHP del modulo (documento gemello di questo problema, ma sui sorgenti, non sui docs).
 - [ponytail-audit-over-engineering.md](ponytail-audit-over-engineering.md) e [wiki/concepts/quality-testing-verification.md#ponytail-audit](wiki/concepts/quality-testing-verification.md#ponytail-audit) — audit over-engineering.
@@ -400,16 +232,6 @@ sono elencati nello Storico.
 - [stabilization-roadmap.md](stabilization-roadmap.md) — roadmap di stabilizzazione.
 - [prd.md](prd.md) — PRD del modulo.
 - [product-requirements.md](product-requirements.md) — product requirements document esteso.
-<<<<<<< .merge_file_b4rdbN
-- [product-roadmap.md](product-roadmap.md) — product roadmap (product-roadmap-3.md duplicati, vedi Storico).
-- [product-strategy.md](product-strategy.md) — product strategy (varianti maiuscole/underscore in Storico).
-- [product-launch-plan.md](product-launch-plan.md) — piano di lancio (varianti in Storico).
-- [launch-plan.md](launch-plan.md) — piano di lancio sintetico (documento distinto, molto piu' corto).
-- [tech-spec-3.md](tech-spec-3.md) — technical specification (tech-spec-2.md duplicato maiuscolo, vedi Storico).
-- [sprint-planning-meeting.md](sprint-planning-meeting.md) — verbale sprint planning.
-- [sprint-planning-3.md](sprint-planning-3.md) — sprint planning esteso (sprint-planning-3.md duplicato, `sprint-planning.md` e' una versione molto piu' corta dello stesso argomento, vedi Storico).
-- [user-research.md](user-research.md) / [user-research-3.md](user-research-3.md) — user research (versione estesa in underscore, 101 righe; vedi Storico).
-=======
 - product-roadmap.md — product roadmap (product_roadmap.md/product_roadmap.md duplicati, vedi Storico).
 - product-strategy.md — product strategy (varianti maiuscole/underscore in Storico).
 - product-launch-plan.md — piano di lancio (varianti in Storico).
@@ -418,10 +240,9 @@ sono elencati nello Storico.
 - sprint-planning-meeting.md — verbale sprint planning.
 - sprint_planning.md — sprint planning esteso (sprint_planning.md duplicato, `sprint-planning.md` e' una versione molto piu' corta dello stesso argomento, vedi Storico).
 - user-research.md / user_research.md — user research (versione estesa in underscore, 101 righe; vedi Storico).
->>>>>>> .merge_file_Iz6NJU
 - [release-marketing-standard.md](release-marketing-standard.md) — standard release/README marketing.
 - [readme-en.md](readme-en.md) — presentazione in inglese del modulo.
-- [readme-update.md](readme-update.md) — aggiornamento README, sezione testing (readme-update-3.md duplicato, vedi Storico).
+- [readme-update.md](readme-update.md) — aggiornamento README, sezione testing (readme_update.md duplicato, vedi Storico).
 
 ## BMAD — Epic e Story
 
@@ -490,11 +311,7 @@ solo in [llm-wiki/AGENTS.md](llm-wiki/agents.md) e [llm-wiki/log.md](llm-wiki/lo
 - [no-git-lfs.md](no-git-lfs.md) — Git LFS non si usa in questo progetto.
 - [case-variant-collisions.md](case-variant-collisions.md) — collisioni di nome per sola differenza di maiuscole (nel codice sorgente; vedi anche la sezione Storico di questo stesso indice per il fenomeno equivalente nei `.md`).
 - [second-brain.md](second-brain.md) — nota sul second brain di modulo.
-<<<<<<< .merge_file_b4rdbN
-- [agent-confidence-discipline.md](agent-confidence-discipline.md), [agent-confidence-protocol.md](agent-confidence-protocol.md), [confidence-guidelines-3.md](confidence-guidelines-3.md) — tre documenti quasi gemelli sulla disciplina di confidenza dell'agente (contenuto simile ma non identico, candidati a fusione futura).
-=======
 - [agent-confidence-discipline.md](agent-confidence-discipline.md), [agent-confidence-protocol.md](agent-confidence-protocol.md), confidence_guidelines.md — tre documenti quasi gemelli sulla disciplina di confidenza dell'agente (contenuto simile ma non identico, candidati a fusione futura).
->>>>>>> .merge_file_Iz6NJU
 - [agent-edit-discipline.md](agent-edit-discipline.md) — puntatore a disciplina edit/qualita'.
 - [architecture-rules.md](architecture-rules.md) — puntatore regole architetturali.
 - [dependencies.md](dependencies.md), [dependency-intelligence.md](dependency-intelligence.md) — dipendenze del modulo.
@@ -513,15 +330,9 @@ solo in [llm-wiki/AGENTS.md](llm-wiki/agents.md) e [llm-wiki/log.md](llm-wiki/lo
 
 - [env-development-configuration.md](env-development-configuration.md) — configurazione ambiente di sviluppo.
 - [mcp-configuration.md](mcp-configuration.md) — configurazione server MCP.
-<<<<<<< .merge_file_b4rdbN
-- [mcp-server-recommended.md](mcp-server-recommended.md) — MCP consigliati per il modulo (mcp-server-recommended-2.md duplicato maiuscolo; `mcp-server-recommended-3.md`/`mcp-server-recommended.md` sono invece stub puntatori a Themes, vedi Storico — attenzione: 4 file quasi omonimi con due ruoli diversi).
-- [qmd-setup.md](qmd-setup.md) — setup QMD per il modulo (qmd-setup.md duplicato maiuscolo, vedi Storico).
-- [boost-skill-fix-summary.md](boost-skill-fix-summary.md) — fix skill Boost (`boost-skill-fix-summary-3.md` e' invece uno stub puntatore Themes, vedi Storico).
-=======
 - [mcp-server-recommended.md](mcp-server-recommended.md) — MCP consigliati per il modulo (MCP-SERVER-RECOMMENDED.md duplicato maiuscolo; `mcp-server-recommended.md`/`mcp-server-recommended.md` sono invece stub puntatori a Themes, vedi Storico — attenzione: 4 file quasi omonimi con due ruoli diversi).
 - [qmd-setup.md](qmd-setup.md) — setup QMD per il modulo (qmd-setup.md duplicato maiuscolo, vedi Storico).
 - [boost-skill-fix-summary.md](boost-skill-fix-summary.md) — fix skill Boost (`boost-skill-fix-summary.md` e' invece uno stub puntatore Themes, vedi Storico).
->>>>>>> .merge_file_Iz6NJU
 - [laravel-13-upgrade.md](laravel-13-upgrade.md) — upgrade Laravel 13 (contenuto simile a `wiki/integrations/laravel-13-upgrade.md`, non identico).
 
 ## Git, conflitti e sync multi-organizzazione
@@ -545,17 +356,13 @@ solo in [llm-wiki/AGENTS.md](llm-wiki/agents.md) e [llm-wiki/log.md](llm-wiki/lo
 - [modelli-factory-seeder-analisi.md](modelli-factory-seeder-analisi.md) — analisi modelli/factory/seeder multi-modulo (versione piu' estesa 373 righe; varianti in Storico).
 - [models-analysis.md](models-analysis.md), [models-factory-seeder-analysis.md](models-factory-seeder-analysis.md) — analisi equivalenti in inglese, scope solo Activity.
 - [folio-volt-best-practices.md](folio-volt-best-practices.md) — best practice Folio + Volt.
-- [frameworks.md](frameworks.md) — note di integrazione framework (frameworks-3.md duplicato maiuscolo, vedi Storico).
+- [frameworks.md](frameworks.md) — note di integrazione framework (FRAMEWORKS.md duplicato maiuscolo, vedi Storico).
 - [project-structure.md](project-structure.md) — struttura di progetto (project-structure.md duplicato, vedi Storico).
 - [quick-start.md](quick-start.md) — quick start (quick-start.md duplicato, vedi Storico).
 - [on-demand-pattern.md](on-demand-pattern.md) — pattern on-demand del modulo (on-demand-pattern.md duplicato, vedi Storico).
 - [performance-optimization.md](performance-optimization.md) — performance optimization (performance-optimization.md duplicato, vedi Storico).
 - [performance/activity-log-optimization.md](performance/activity-log-optimization.md) — ottimizzazione log attivita' (versione piu' estesa 567 righe; 3 varianti + 3 copie in `performance/archive/` in Storico).
-<<<<<<< .merge_file_b4rdbN
-- [pandoc-guide-3.md](pandoc-guide-3.md) — generazione documentazione con Pandoc (pandoc-guide-2.md duplicato maiuscolo, vedi Storico).
-=======
 - [pandoc_guide.md](pandoc-guide.md) — generazione documentazione con Pandoc (PANDOC_GUIDE.md duplicato maiuscolo, vedi Storico).
->>>>>>> .merge_file_Iz6NJU
 - [tecnico/laraxot/module-activity.md](tecnico/laraxot/module-activity.md) — overview tecnica modulo (contiene anche un puntatore Themes in testa; `tecnico/laraxot/archive/module-activity.md` e' una versione archiviata piu' corta, vedi Storico).
 - [CHANGELOG.md](CHANGELOG.md) — changelog del modulo (CHANGELOG.md e' un "documento unificato" diverso, non lo stesso changelog: verificarne il ruolo prima di consolidare).
 
@@ -568,18 +375,10 @@ variante e' collegata come riferimento primario nelle sezioni sopra.
 
 ### Varianti di sola maiuscola/minuscola o underscore/trattino (stesso contenuto)
 
-<<<<<<< .merge_file_b4rdbN
-<<<<<<< .merge_file_r2jtEs
-`api.md`/`API.md` · `architecture.md`/`architecture.md` · `bad_practices.md`/`bad_practices.md` ·
-`best_practices.md`/`best_practices.md` · `business_logic_analysis.md`/`business_logic_analysis.md` ·
-`code_quality_analysis.md`/`CODE_QUALITY_ANALYSIS.md` · `consolidation_analysis.md`/`CONSOLIDATION_ANALYSIS.md` ·
-`critical_migration_constraints.md`/`CRITICAL_MIGRATION_CONSTRAINTS.md` · `database-schema.md`/`database-schema.md` ·
-=======
 `api.md`/`API.md` · `architecture.md`/`architecture.md` · `bad-practices.md`/`bad-practices.md` ·
 `best-practices.md`/`best-practices.md` · `business-logic-analysis.md`/`business-logic-analysis.md` ·
 `code-quality-analysis.md`/`CODE_QUALITY_ANALYSIS.md` · `consolidation-analysis.md`/`CONSOLIDATION_ANALYSIS.md` ·
 `critical-migration-constraints.md`/`CRITICAL_MIGRATION_CONSTRAINTS.md` · `database-schema.md`/`database-schema.md` ·
->>>>>>> .merge_file_Iz6NJU
 `frameworks.md`/`FRAMEWORKS.md` · `index.md`/`index.md` · `migrations.md`/`MIGRATIONS.md` ·
 `metodi-duplicati-analisi.md`/`metodi-duplicati-analisi.md` · `on-demand-pattern.md`/`on-demand-pattern.md` ·
 `pandoc-guide.md`/`PANDOC_GUIDE.md` · `patterns.md`/`PATTERNS.md` · `performance-optimization.md`/`performance-optimization.md` ·
@@ -589,100 +388,14 @@ variante e' collegata come riferimento primario nelle sezioni sopra.
 `qmd-setup.md`/`qmd-setup.md` · `quality-report.md`/`QUALITY_REPORT.md` ·
 `query-optimization-analysis.md`/`QUERY_OPTIMIZATION_ANALYSIS.md` (+ stub quasi vuoto `query-optimization-analysis.md`) ·
 `quick-start.md`/`quick-start.md` · `SECURITY.md`/`SECURITY.md` · `sprint_planning.md`/`sprint_planning.md` ·
-<<<<<<< .merge_file_b4rdbN
-`tech_spec.md`/`TECH_SPEC.md` · `user_research.md`/`user_research.md` · `readme-update.md`/`readme_update.md` ·
-`redundancy_analysis.md`/`redundancy_analysis.md` (entrambi stub vuoti) ·
-=======
-`api.md`/`api-2.md` · `architecture.md`/`architecture.md` · `bad-practices-3.md`/`bad-practices-3.md` ·
-`best-practices-3.md`/`best-practices-3.md` · `business-logic-analysis-3.md`/`business-logic-analysis-3.md` ·
-`code-quality-analysis-3.md`/`code-quality-analysis-2.md` · `consolidation-analysis-3.md`/`consolidation-analysis-2.md` ·
-`critical-migration-constraints-3.md`/`critical-migration-constraints-2.md` · `database-schema.md`/`database-schema.md` ·
-`frameworks.md`/`frameworks-3.md` · `index.md`/`index.md` · `migrations.md`/`migrations-3.md` ·
-`metodi-duplicati-analisi-3.md`/`metodi-duplicati-analisi-3.md` · `on-demand-pattern.md`/`on-demand-pattern.md` ·
-`pandoc-guide-3.md`/`pandoc-guide-2.md` · `patterns.md`/`patterns-2.md` · `performance-optimization.md`/`performance-optimization.md` ·
-`phpmd-analysis.md`/`phpmd-analysis-2.md` (+ stub `phpmd-analysis-3.md`/`phpmd-analysis-2.md`) ·
-`product-launch-plan-3.md`/`product-launch-plan-3.md` · `product-roadmap-3.md`/`product-roadmap-3.md` ·
-`product-strategy-3.md`/`product-strategy-3.md` · `project-structure.md`/`project-structure.md` ·
-`qmd-setup.md`/`qmd-setup.md` · `quality-report-3.md`/`quality-report-2.md` ·
-`query-optimization-analysis-3.md`/`query-optimization-analysis-3.md` (+ stub quasi vuoto `query-optimization-analysis.md`) ·
-<<<<<<< .merge_file_Vxxf5d
-<<<<<<< .merge_file_SNdWf9
-<<<<<<< .merge_file_uZk3xr
-<<<<<<< .merge_file_VFq3CJ
-`quick-start.md`/`quick-start.md` · `SECURITY.md`/`SECURITY.md` · `sprint-planning-3.md`/`sprint-planning-3.md` ·
-`tech-spec-3.md`/`tech-spec-2.md` · `user-research-3.md`/`user-research-3.md` · `readme-update.md`/`readme-update-3.md` ·
-`redundancy-analysis-3.md`/`redundancy-analysis-3.md` (entrambi stub vuoti) ·
-=======
-=======
->>>>>>> .merge_file_CthHor
-=======
->>>>>>> .merge_file_o1eFoZ
-=======
->>>>>>> .merge_file_2TfMdv
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-`quick-start.md`/`quick-start.md` · `SECURITY.md`/`SECURITY.md` · `sprint-planning-3.md`/`sprint-planning-3.md` ·
-`tech-spec-3.md`/`tech-spec-2.md` · `user-research-3.md`/`user-research-3.md` · `readme-update.md`/`readme-update-3.md` ·
-`redundancy-analysis-3.md`/`redundancy-analysis-3.md` (entrambi stub vuoti) ·
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_rbZ8Fn
-`quick-start.md`/`QUICK-START.md` · `security.md`/`SECURITY.md` · `sprint-planning-3.md`/`sprint-planning-2.md` ·
-`tech-spec-3.md`/`tech-spec-2.md` · `user-research-3.md`/`user-research-2.md` · `readme-update.md`/`readme-update-3.md` ·
-`redundancy-analysis-3.md`/`redundancy-analysis-2.md` (entrambi stub vuoti) ·
-`filament/filament-v4-icon-size-fix.md` (+ `-2.md`, `FILAMENT_V4_ICON_SIZE_FIX.md`, `filament_v4_icon_size_fix.md`) ·
-`filament/filament-v4-upgrade.md` (+ `-2.md`, `FILAMENT_V4_UPGRADE.md`, `filament_v4_upgrade.md`) ·
-=======
-`quick-start.md`/`quick-start.md` · `SECURITY.md`/`SECURITY.md` · `sprint-planning-3.md`/`sprint-planning-3.md` ·
-`tech-spec-3.md`/`tech-spec-2.md` · `user-research-3.md`/`user-research-3.md` · `readme-update.md`/`readme-update-3.md` ·
-`redundancy-analysis-3.md`/`redundancy-analysis-3.md` (entrambi stub vuoti) ·
->>>>>>> .merge_file_zeRy6x
-=======
-`quick-start.md`/`quick-start.md` · `SECURITY.md`/`SECURITY.md` · `sprint-planning-3.md`/`sprint-planning-3.md` ·
-`tech-spec-3.md`/`tech-spec-2.md` · `user-research-3.md`/`user-research-3.md` · `readme-update.md`/`readme-update-3.md` ·
-`redundancy-analysis-3.md`/`redundancy-analysis-3.md` (entrambi stub vuoti) ·
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Vxxf5d
-<<<<<<< .merge_file_SNdWf9
-<<<<<<< .merge_file_uZk3xr
->>>>>>> .merge_file_5JIQBX
-=======
->>>>>>> .merge_file_CthHor
-=======
->>>>>>> .merge_file_o1eFoZ
-=======
->>>>>>> .merge_file_2TfMdv
->>>>>>> .merge_file_x0pvQv
-=======
 `tech-spec.md`/`TECH_SPEC.md` · `user_research.md`/`user_research.md` · `readme-update.md`/`readme-update.md` ·
 `redundancy-analysis.md`/`redundancy-analysis.md` (entrambi stub vuoti) ·
->>>>>>> .merge_file_Iz6NJU
 `filament/filament-v4-icon-size-fix.md` (+ `filament-v4-icon-size-fix-attribute.md`, ex `-2.md`, `FILAMENT_V4_ICON_SIZE_FIX.md`, `filament_v4_icon_size_fix.md`) ·
 `filament/filament-v4-upgrade.md` (+ `filament-v4-upgrade-documentation.md`, ex `-2.md`, `FILAMENT_V4_UPGRADE.md`, `filament_v4_upgrade.md`) ·
 `filament/archive/filament-v4-icon-size-fix.md` (+ maiuscolo/underscore) ·
 `filament/archive/filament-v4-upgrade.md` (+ maiuscolo/underscore) ·
-<<<<<<< .merge_file_b4rdbN
-<<<<<<< .merge_file_r2jtEs
-`guides/event-sourcing.md`/`guides/event_sourcing.md` (stub) ·
-`guides/archive/event-sourcing.md`/`guides/archive/event_sourcing.md` ·
-=======
-`guides/event-sourcing.md`/`guides/event-sourcing-2.md` (stub) ·
-`guides/archive/event-sourcing.md`/`guides/archive/event-sourcing-2.md` ·
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_x0pvQv
-=======
 `guides/event-sourcing.md`/`guides/event-sourcing.md` (stub) ·
 `guides/archive/event-sourcing.md`/`guides/archive/event-sourcing.md` ·
->>>>>>> .merge_file_Iz6NJU
 `llm-wiki/agents.md`/`llm-wiki/AGENTS.md` ·
 `performance/activity-log-optimization.md` (+ `activity-log-optimization-module.md`, ex `-2.md`, `ACTIVITY_LOG_OPTIMIZATION.md`, `activity_log_optimization.md`) ·
 `performance/archive/activity-log-optimization.md` (+ maiuscolo/underscore/`-renamed.md`) ·
@@ -694,114 +407,36 @@ variante e' collegata come riferimento primario nelle sezioni sopra.
 `use_cases/shop/archive/console-commands.md`/`console_commands.md` (entrambi stub vuoti) ·
 `00-index.md`/`00-index.md` (+ `00-index-documentation.md` quasi vuoto).
 
-<<<<<<< .merge_file_b4rdbN
-**Nota**: `bad-practices.md`, `best-practices.md`, `code-quality.md`, `mcp-server-recommended-3.md`/`mcp-server-recommended.md`,
-`boost-skill-fix-summary-3.md`, `phpmd-analysis-3.md`/`phpmd-analysis-2.md` non sono duplicati del contenuto reale:
-=======
 **Nota**: `bad-practices.md`, `best-practices.md`, `code-quality.md`, `mcp-server-recommended.md`/`mcp-server-recommended.md`,
 `boost-skill-fix-summary.md`, `phpmd-analysis.md`/`PHPMD_ANALYSIS.md` non sono duplicati del contenuto reale:
->>>>>>> .merge_file_Iz6NJU
 sono stub con frontmatter `canonical:` che puntano a `Themes/docs/shared-components/...` (vedi sezione dedicata
 sotto). Coesistono per coincidenza di nome con le varianti che invece hanno contenuto reale — non vanno confusi.
 
 ### Numerazioni progressive (`-1`, `-2`, `-duplicate`, `-latest`) con contenuto quasi identico
 
-<<<<<<< .merge_file_b4rdbN
-`advanced-event-sourcing-patterns.md` (+ `-1.md`, `-duplicate.md`, `advanced-event-sourcing-patterns-3.md`, e imparentato `advanced-event-sourcings.md`) ·
-`business-logic-analysis.md` (+ `-1.md`) · `dry-kiss-analysis.md` (+ `-latest.md`, `-.md`) ·
-`errori-migrazione-activity-table-lezioni.md` (+ `-1.md`, `errori-migrazione-activity-table-lezioni-3.md`) ·
-`filament-errors.md` (+ `-duplicate.md`, `filament-errors-3.md`) ·
-`filament-resource-guidelines.md` (+ `-1.md`, maiuscolo, underscore) ·
-`lang-link.md` (+ `-1.md`, `-duplicate.md`, `lang-link-3.md`) ·
-=======
 `advanced-event-sourcing-patterns.md` (+ `-1.md`, `-duplicate.md`, `advanced-event-sourcing-patterns.md`, e imparentato `advanced-event-sourcings.md`) ·
 `business-logic-analysis.md` (+ `-1.md`) · `dry-kiss-analysis.md` (+ `-latest.md`, `-.md`) ·
 `errori-migrazione-activity-table-lezioni.md` (+ `-1.md`, `errori-migrazione-activity-table-lezioni.md`) ·
 `filament-errors.md` (+ `-duplicate.md`, `filament-errors.md`) ·
 `filament-resource-guidelines.md` (+ `-1.md`, maiuscolo, underscore) ·
 `lang-link.md` (+ `-1.md`, `-duplicate.md`, `lang-link.md`) ·
->>>>>>> .merge_file_Iz6NJU
 `login-test-implementation-summary.md` (+ `-1.md`, underscore) ·
 `login-test-implementation-sumy.md` (+ `-1.md`, refuso di "summary") ·
 `metodi-duplicati-analisi.md` (+ maiuscolo/underscore) · `modelli-factory-seeder-analisi.md` (+ `-1.md`, underscore) ·
 `phpstan-analysis-november.md`/`phpstan-analysis-november-2025.md` · `phpstan-fixes.md` (+ `-1.md`, stub underscore) ·
 `phpstan-fixes-activity.md` (+ `-1.md`, underscore) · `quality-status.md` (+ `-.md`, `-2025-11.md`; `-nov.md` e' stub) ·
-<<<<<<< .merge_file_b4rdbN
-<<<<<<< .merge_file_r2jtEs
-`roadmap-2025.md`/`roadmap-.md` (+ `roadmap-archive.md`, quasi identico con 2 righe di differenza) ·
-`event-sourcing-examples-duplicate.md`/`event_sourcing_examples.md` (+ stub `event-sourcing-examples.md`) ·
-`event-sourcing-introduction-duplicate.md`/`event_sourcing_introduction.md` (+ stub `event-sourcing-introduction.md`) ·
-=======
-<<<<<<< .merge_file_Vxxf5d
-<<<<<<< .merge_file_SNdWf9
-<<<<<<< .merge_file_uZk3xr
-<<<<<<< .merge_file_VFq3CJ
-`roadmap-2025.md`/`roadmap-3.md` (+ `roadmap-archive.md`, quasi identico con 2 righe di differenza) ·
-=======
-=======
->>>>>>> .merge_file_CthHor
-=======
->>>>>>> .merge_file_o1eFoZ
-=======
->>>>>>> .merge_file_2TfMdv
-<<<<<<< HEAD
-<<<<<<< HEAD
-`roadmap-2025.md`/`roadmap-3.md` (+ `roadmap-archive.md`, quasi identico con 2 righe di differenza) ·
-=======
-=======
-=======
-<<<<<<< HEAD
-`roadmap-2025.md`/`roadmap-3.md` (+ `roadmap-archive.md`, quasi identico con 2 righe di differenza) ·
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_mp1pTI
-`roadmap.md`/`roadmap.md` (+ `roadmap-archive-1.md`, quasi identico con 2 righe di differenza) ·
-=======
-`roadmap-2025.md`/`roadmap-3.md` (+ `roadmap-archive.md`, quasi identico con 2 righe di differenza) ·
->>>>>>> .merge_file_e6wsvv
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Vxxf5d
-<<<<<<< .merge_file_SNdWf9
-<<<<<<< .merge_file_uZk3xr
->>>>>>> .merge_file_5JIQBX
-=======
->>>>>>> .merge_file_CthHor
-=======
->>>>>>> .merge_file_o1eFoZ
-=======
->>>>>>> .merge_file_2TfMdv
-`event-sourcing-examples-duplicate.md`/`event-sourcing-examples-3.md` (+ stub `event-sourcing-examples.md`) ·
-`event-sourcing-introduction-duplicate.md`/`event-sourcing-introduction-3.md` (+ stub `event-sourcing-introduction.md`) ·
->>>>>>> .merge_file_x0pvQv
-=======
 `roadmap-2025.md`/`development/roadmap.md` (+ `roadmap-archive.md`, quasi identico con 2 righe di differenza) ·
 `event-sourcing-examples-duplicate.md`/`event-sourcing-examples.md` (+ stub `event-sourcing-examples.md`) ·
 `event-sourcing-introduction-duplicate.md`/`event-sourcing-introduction.md` (+ stub `event-sourcing-introduction.md`) ·
->>>>>>> .merge_file_Iz6NJU
 `test-archive-1.md`/`test-archive-2.md` (entrambi vuoti).
 
 ### Collisione di naming con contenuto diverso (attenzione, non fondere alla cieca)
 
-<<<<<<< .merge_file_b4rdbN
-- `module-analysis.md` (87 righe, "Comprehensive Analysis") vs `module-analysis-3.md` (319 righe, "Modulo Activity - Logging e Event Sourcing"): nomi quasi identici, contenuto diverso. `module-analysis-3.md` e' invece un quasi-duplicato di `module.md` (320 righe, stesso titolo).
-- `structure.md` (root, 414 righe) vs `architecture/structure.md` (413 righe): stesso titolo "Modulo Activity", da verificare a mano se sono la stessa cosa copiata in due posti o se sono divergenti.
-- `testing-structure-login-analysis.md` (root, 186 righe) vs `architecture/testing-structure-login-analysis.md` (174 righe): stesso titolo "Struttura Corretta dei Test di Login - Analisi Completa".
-- `mcp-server-recommended.md`/`mcp-server-recommended-2.md` (contenuto reale, 23 righe) vs `mcp-server-recommended-3.md`/`mcp-server-recommended.md` (stub puntatore Themes, 7 righe): quattro file quasi omonimi, due ruoli diversi.
-- `bad-practices.md`/`best-practices.md` (trattino, stub puntatore Themes) vs `bad-practices-3.md`/`best-practices-3.md` (underscore, contenuto reale locale): stesso schema del punto precedente.
-=======
 - `module-analysis.md` (87 righe, "Comprehensive Analysis") vs `module-analysis.md` (319 righe, "Modulo Activity - Logging e Event Sourcing"): nomi quasi identici, contenuto diverso. `module-analysis.md` e' invece un quasi-duplicato di `module.md` (320 righe, stesso titolo).
 - `structure.md` (root, 414 righe) vs `architecture/structure.md` (413 righe): stesso titolo "Modulo Activity", da verificare a mano se sono la stessa cosa copiata in due posti o se sono divergenti.
 - `testing-structure-login-analysis.md` (root, 186 righe) vs `architecture/testing-structure-login-analysis.md` (174 righe): stesso titolo "Struttura Corretta dei Test di Login - Analisi Completa".
 - `mcp-server-recommended.md`/`MCP-SERVER-RECOMMENDED.md` (contenuto reale, 23 righe) vs `mcp-server-recommended.md`/`mcp-server-recommended.md` (stub puntatore Themes, 7 righe): quattro file quasi omonimi, due ruoli diversi.
 - `bad-practices.md`/`best-practices.md` (trattino, stub puntatore Themes) vs `bad-practices.md`/`best-practices.md` (underscore, contenuto reale locale): stesso schema del punto precedente.
->>>>>>> .merge_file_Iz6NJU
 - `git-conflicts-resolution-summary.md` (contenuto reale) vs `git-conflicts-resolution-sumy.md` (stub puntatore Themes, refuso "sumy" per "summary").
 - `merge-conflicts-list.md` (contenuto reale) vs `merge-conflict-files-list.md` (stub puntatore Themes, nome simile ma non identico).
 
@@ -827,71 +462,6 @@ The module can be configured through the `config/activity.php` file:
 63 file sotto `docs/` sono stub minimi (6-7 righe) con frontmatter `module: theme` +
 `canonical: ../../../Themes/docs/shared-components/...` (pattern architetturale
 intenzionale di "on-demand", non un incidente di duplicazione): `ai-methodologies.md`,
-<<<<<<< .merge_file_b4rdbN
-`aws-test-vs-database-connection-3.md`, `bad-practices.md`, `best-practices.md`,
-`boost-skill-fix-summary-3.md`, `business-logic.md`, `code-quality.md`, `codex-error-fix.md`,
-`event-sourcing-examples.md`, `event-sourcing-introduction.md`, `event-sourcing.md`,
-`filament/filament-v4-upgrade.md`, `filaments.md`, `file-naming-rules.md`,
-<<<<<<< .merge_file_r2jtEs
-`git-conflicts-resolution-sumy.md`, `guides/event-sourcing.md`, `guides/event_sourcing.md`,
-`jpgraph.md`, `logging_optimization.md`, `login-test-implementation.md`,
-`mcp_server_recommended.md`, `mcp-server-recommended.md`, `merge-conflict-files-list.md`,
-=======
-`git-conflicts-resolution-sumy.md`, `guides/event-sourcing.md`, `guides/event-sourcing-2.md`,
-`jpgraph.md`, `logging-optimization-3.md`, `login-test-implementation.md`,
-<<<<<<< .merge_file_Vxxf5d
-<<<<<<< .merge_file_SNdWf9
-<<<<<<< .merge_file_uZk3xr
-<<<<<<< .merge_file_VFq3CJ
-`mcp-server-recommended-3.md`, `mcp-server-recommended.md`, `merge-conflict-files-list.md`,
-=======
-=======
->>>>>>> .merge_file_CthHor
-=======
->>>>>>> .merge_file_o1eFoZ
-=======
->>>>>>> .merge_file_2TfMdv
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-`mcp-server-recommended-3.md`, `mcp-server-recommended.md`, `merge-conflict-files-list.md`,
-=======
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_rbZ8Fn
-`mcp-server-recommended-3.md`, `mcp-server-recommended-2.md`, `merge-conflict-files-list.md`,
-`metodiuplicati-analisi.md`, `migration-filament.md`, `migration-filament-4.md`,
-`migrazione-filament.md`, `migrazione-filament-4.md`, `outputs/README.md`,
-=======
-`mcp-server-recommended-3.md`, `mcp-server-recommended.md`, `merge-conflict-files-list.md`,
->>>>>>> .merge_file_zeRy6x
-=======
-`mcp-server-recommended-3.md`, `mcp-server-recommended.md`, `merge-conflict-files-list.md`,
->>>>>>> laraxot/dev
-<<<<<<< HEAD
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Vxxf5d
-<<<<<<< .merge_file_SNdWf9
-<<<<<<< .merge_file_uZk3xr
->>>>>>> .merge_file_5JIQBX
-=======
->>>>>>> .merge_file_CthHor
-=======
->>>>>>> .merge_file_o1eFoZ
-=======
->>>>>>> .merge_file_2TfMdv
->>>>>>> .merge_file_x0pvQv
-`metodiuplicati-analisi.md`, `migration-filament.md`, `migration-filament.md`,
-`migrazione-filament.md`, `migrazione-filament.md`, `outputs/README.md`,
-`performance/archive/activity_log_optimization-renamed.md`, `phpinsightss.md`,
-`phpmd.md`, `phpmd.md`, `phpmd-analysis-3.md`, `phpmd-analysis-2.md`, `phpmds.md`,
-`phpstan.md`, `phpstan_fixes.md`, `quality-status-nov.md`, `query-optimization.md`,
-`query-optimization-analysis.md`, `raw/README.md`, `redundancy-analysis-3.md`,
-`redundancy-analysis-3.md`, `simplechartwidget-quality-analysis.md`,
-`tecnico/laraxot/module-activity-2.md`, `wiki/bmad-method.md`, e le varianti "best-practice"/
-=======
 `aws-test-vs-database-connection.md`, `bad-practices.md`, `best-practices.md`,
 `boost-skill-fix-summary.md`, `business-logic.md`, `code-quality.md`, `codex-error-fix.md`,
 `event-sourcing-examples.md`, `event-sourcing-introduction.md`, `event-sourcing.md`,
@@ -907,7 +477,6 @@ intenzionale di "on-demand", non un incidente di duplicazione): `ai-methodologie
 `query-optimization-analysis.md`, `raw/README.md`, `redundancy-analysis.md`,
 `redundancy-analysis.md`, `simplechartwidget-quality-analysis.md`,
 `tecnico/laraxot/module-activity.md`, `wiki/bmad-method.md`, e le varianti "best-practice"/
->>>>>>> .merge_file_Iz6NJU
 "analysis"/"flusso-utente"/"console-commands" dentro `use_cases/bank/`,
 `use_cases/prediction_market/` e `use_cases/shop/` (incluso `use_cases/shop/archive/`).
 Non richiedono consolidamento: sono puntatori voluti, non copie accidentali.
@@ -917,84 +486,24 @@ Non richiedono consolidamento: sono puntatori voluti, non copie accidentali.
 - [Notify Module](../Notify/docs/index.md) - Notification system
 - [Xot Module](../Xot/docs/index.md) - Core base classes
 - [User Module](../user/docs/readme.md) - User authentication and management
-- [Notify Module](../../Notify/docs/index-2.md) - Notification system
-- [Xot Module](../../Xot/docs/index.md) - Core base classes
+- [Notify Module](../notify/docs/index.md) - Notification system
+- [Xot Module](../xot/docs/index.md) - Core base classes
 
 ## Related Modules
 - [User Module](../User/docs/README.md) - User authentication and management
 - [Notify Module](../Notify/docs/index.md) - Notification system
 - [Xot Module](../Xot/docs/index.md) - Core base classes
 - [User Module](../user/docs/README.md) - User authentication and management
-<<<<<<< .merge_file_r2jtEs
 - [Notify Module](../notify/docs/index.md) - Notification system
 - [Xot Module](../xot/docs/index.md) - Core base classes
-=======
-- [Notify Module](../../Notify/docs/index-2.md) - Notification system
-- [Xot Module](../../Xot/docs/index.md) - Core base classes
-<<<<<<< .merge_file_Vxxf5d
-<<<<<<< .merge_file_SNdWf9
-<<<<<<< .merge_file_uZk3xr
-<<<<<<< .merge_file_VFq3CJ
-=======
-=======
->>>>>>> .merge_file_CthHor
-=======
->>>>>>> .merge_file_o1eFoZ
-=======
->>>>>>> .merge_file_2TfMdv
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> .merge_file_zeRy6x
-=======
->>>>>>> laraxot/dev
-=======
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_zeRy6x
-=======
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_Vxxf5d
-<<<<<<< .merge_file_SNdWf9
-<<<<<<< .merge_file_uZk3xr
->>>>>>> .merge_file_5JIQBX
-=======
->>>>>>> .merge_file_CthHor
-=======
->>>>>>> .merge_file_o1eFoZ
-=======
->>>>>>> .merge_file_2TfMdv
->>>>>>> .merge_file_x0pvQv
 
 ## Related Modules
 - [User Module](../User/docs/README.md) - User authentication and management
 - [Notify Module](../Notify/docs/index.md) - Notification system
 - [Xot Module](../Xot/docs/index.md) - Core base classes
 - [User Module](../user/docs/README.md) - User authentication and management
-<<<<<<< .merge_file_r2jtEs
 - [Notify Module](../notify/docs/index.md) - Notification system
 - [Xot Module](../xot/docs/index.md) - Core base classes
-=======
-- [Notify Module](../../Notify/docs/index-2.md) - Notification system
-- [Xot Module](../../Xot/docs/index.md) - Core base classes
-<<<<<<< .merge_file_Vxxf5d
-<<<<<<< .merge_file_SNdWf9
-<<<<<<< .merge_file_uZk3xr
-<<<<<<< .merge_file_VFq3CJ
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_5JIQBX
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_CthHor
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_o1eFoZ
-=======
-<<<<<<< HEAD
->>>>>>> .merge_file_2TfMdv
->>>>>>> .merge_file_x0pvQv
 
 Quattro copie parallele dello stesso lotto di file di test/placeholder, quasi tutte a
 0-3 righe (`archived-note.md`, `documentation*.md`, `2024-03-27.md`, `test*.md`,

@@ -7,11 +7,7 @@ qmd: "digest ceiling 100 00-index"
 
 # Topic 00-index
 
-<<<<<<< .merge_file_5ZXsah
 Sintesi automatica di 5 documenti (chiave `00-index`).
-=======
-Sintesi automatica di 4 documenti (chiave `00-index`).
->>>>>>> .merge_file_3V04o8
 
 ## 📦 Pacchetti Composer
 
@@ -29,15 +25,9 @@ app(LogActivityAction::class)->execute(
 ```
 
 ## 📦 Pacchetti Composer
-<<<<<<< .merge_file_5ZXsah
 - [Riferimento composer packages](../../../../bashscripts/ai/wiki/memories/composer-packages-reference.md)
 ## 📦 Pacchetti Composer
 - [Riferimento composer packages](../../../../bashscripts/ai/wiki/memories/composer-packages-reference.md)
-=======
-- [Riferimento composer packages](../../../../bashscripts/ai/wiki/memories/migrations-composer-modules.md#composer-packages-reference)
-## 📦 Pacchetti Composer
-- [Riferimento composer packages](../../../../bashscripts/ai/wiki/memories/migrations-composer-modules.md#composer-packages-reference)
->>>>>>> .merge_file_3V04o8
 - `spatie/laravel-activitylog` - Audit trail
 - `spatie/laravel-event-sourcing` - Event sourcing, CQRS
 
@@ -71,11 +61,7 @@ Entry point del pack. Indice storico/legacy: [index.md](./index.md).
 | [audit.md](./audit.md) | sintesi + gate |
 | [audits/activity-audit.md](./audits/activity-audit.md) | **audit profondo** (SSoT dei finding) |
 | [piano-miglioramento.md](./piano-miglioramento.md) | piano P1/P2 |
-<<<<<<< .merge_file_5ZXsah
 | [stories/module-bmad-audit.story.md](./stories/module-bmad-audit.story.md) | story dell'audit |
-=======
-| [stories/module-bmad-audit.story.md](stories/0005-module-bmad-audit.story.md) | story dell'audit |
->>>>>>> .merge_file_3V04o8
 | [ECC](../ecc/00-index.md) | checklist e stato controlli |
 | [purpose.md (root docs)](../purpose.md) | scopo del modulo nella documentazione generale |
 | [purpose.md (root docs)](../purpose.md) | scopo del modulo nella documentazione generale |
@@ -103,15 +89,12 @@ Questo piano copre il module **Activity** e le sue integrazioni principali.
 - Tenere il piano aggiornato con cambiamenti architetturali.
 - Inserire date reali e owner quando disponibili.
 
-<<<<<<< .merge_file_5ZXsah
 ## Documentation Index
 
 _Fonte: `wiki/00-index-1.md`_
 
 # Documentation Index
 
-=======
->>>>>>> .merge_file_3V04o8
 ## 📚 **Indice Documentazione Modulo Activity**
 
 _Fonte: `wiki/00-index.md`_
@@ -132,11 +115,7 @@ updated: 2026-07-23
 1. [README.md](./README.md) - Panoramica completa e Quick Start.
 1. [README.md](./README.md) - Panoramica completa e Quick Start.
 2. [roadmap.md](./roadmap.md) - Visione evolutiva e task aperti.
-<<<<<<< .merge_file_5ZXsah
 3. [philosophy-3.md](../../../Lang/docs/philosophy-3.md) - I principi dell'Audit Trail e dell'Event Sourcing.
-=======
-3. [philosophy.md](./philosophy.md) - I principi dell'Audit Trail e dell'Event Sourcing.
->>>>>>> .merge_file_3V04o8
 
 ## 🏗️ **Architettura e Pattern**
 - 🧩 **[Core Structure](./structure.md)** - Organizzazione interna del modulo.
@@ -144,11 +123,7 @@ updated: 2026-07-23
 - 🔧 **[Actions Calling Actions](./actions-calling-actions-pattern.md)** - Pattern per la composizione delle azioni di logging.
 
 ## 📊 **Filament & UI**
-<<<<<<< .merge_file_5ZXsah
 - 📈 **[Filament Resources](../filament-resources-3.md)** - Gestione Log e Analytics nell'Admin Panel.
-=======
-- 📈 **[Filament Resources](./filament-resources.md)** - Gestione Log e Analytics nell'Admin Panel.
->>>>>>> .merge_file_3V04o8
 - 📉 **[Analytics Widgets](./dual-label-chart-widget-implementation.md)** - Implementazione dei grafici e delle statistiche.
 - 🧭 **[Nested Resources](./filament-5-nested-resources-complete-guide.md)** - Guida alle risorse nidificate in Filament v5.
 

@@ -3,11 +3,6 @@
 declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit;
-<<<<<<< .merge_file_By1WXh
-<<<<<<< .merge_file_0bHnLl
-=======
-=======
->>>>>>> .merge_file_hTDIqS
 
 use Filament\Tables\Enums\PaginationMode;
 use Modules\Activity\Tests\Fixtures\CanPaginateHarness;
@@ -54,7 +49,3 @@ test('CanPaginate espone pagination mode default', function (): void {
 
     Assert::assertSame(PaginationMode::Default, $harness->getPaginationMode());
 });
-<<<<<<< .merge_file_By1WXh
->>>>>>> .merge_file_7SvkDN
-=======
->>>>>>> .merge_file_hTDIqS

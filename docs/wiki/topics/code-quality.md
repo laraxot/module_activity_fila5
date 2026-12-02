@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 code-quality"
 
 # Topic code-quality
 
-<<<<<<< .merge_file_i91CbK
 Sintesi automatica di 5 documenti (chiave `code-quality`).
 
 ## Code Quality Analysis - Activity Module
@@ -43,9 +42,6 @@ public function getActivities($filters = [])
             'description',
             'subject_type',
             'subject_id',
-=======
-Sintesi automatica di 4 documenti (chiave `code-quality`).
->>>>>>> .merge_file_exN5Pr
 
 ## Code Quality Analysis - Activity Module
 

@@ -3,11 +3,6 @@
 declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Actions;
-<<<<<<< .merge_file_82qlF1
-<<<<<<< .merge_file_eGMWG5
-=======
-=======
->>>>>>> .merge_file_n8bZpn
 
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Model;
@@ -114,10 +109,6 @@ describe('ActivityRecorder Adapter', function (): void {
         app()->instance(RecordSubjectActivityAction::class, $mock);
 
         (new ActivityRecorder)->record(User::class, 42, 'updated', ['name' => 'x']);
-<<<<<<< .merge_file_82qlF1
-
-=======
->>>>>>> .merge_file_n8bZpn
     });
 
     test('getLog delega a GetSubjectActivityLogAction', function (): void {
@@ -145,7 +136,3 @@ describe('RestoreActivityAction validation', function (): void {
             ->toThrow(AssertInvalidArgumentException::class);
     });
 });
-<<<<<<< .merge_file_82qlF1
->>>>>>> .merge_file_CR5LtA
-=======
->>>>>>> .merge_file_n8bZpn

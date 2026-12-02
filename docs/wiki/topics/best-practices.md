@@ -39,16 +39,9 @@ updated: 2026-10-08
 tags: [docs, activity]
 qmd: "best practices   activity activity"
 ---
-<<<<<<< .merge_file_JIKSCv
-<<<<<<< .merge_file_9rCF2E
-See canonical documentation: ../../../Themes/docs/shared-components/best_practices.md
-=======
-<<<<<<< .merge_file_pBiOAx
-=======
 See canonical documentation: ../../../Themes/docs/shared-components/best_practices.md
 
 # Best Practices – Activity
->>>>>>> .merge_file_0p8Srq
 
 ## Best Practices per un <nome progetto>ion Market
 

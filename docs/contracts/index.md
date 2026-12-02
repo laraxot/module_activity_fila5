@@ -1,11 +1,4 @@
 ---
-<<<<<<< .merge_file_vRevuv
-<<<<<<< .merge_file_9NTU3U
-<<<<<<< .merge_file_Qrkq23
-<<<<<<< .merge_file_amyfs8
-<<<<<<< .merge_file_kocLtO
-=======
->>>>>>> .merge_file_phw49p
 title: "INDEX contratti — Activity"
 type: index
 module: Activity
@@ -22,11 +15,7 @@ Copertura = `coperto` solo se per ogni ID esiste `->group('<ID>')` nei test del 
 
 | Operazione | Contract | Classe | Invarianti | Copertura | Comando |
 |---|---|---|---|---|---|
-<<<<<<< .merge_file_vRevuv
 | Risolvere il file di log scelto dall'utente | [resolve-log-file-path-action](resolve-log-file-path-action.md) | `Modules\Activity\Actions\Log\ResolveLogFilePathAction` | ACT-LOGPATH-INV-1, ACT-LOGPATH-INV-2, ACT-LOGPATH-INV-3, ACT-LOGPATH-INV-4 | non coperto (test esistenti senza group) | `vendor/bin/pest --group=ACT-LOGPATH-INV-1` |
-=======
-| Risolvere il file di log scelto dall'utente | [resolve-log-file-path-action](get-log-file-path-action.md) | `Modules\Activity\Actions\Log\GetLogFilePathAction` | ACT-LOGPATH-INV-1, ACT-LOGPATH-INV-2, ACT-LOGPATH-INV-3, ACT-LOGPATH-INV-4 | non coperto (test esistenti senza group) | `vendor/bin/pest --group=ACT-LOGPATH-INV-1` |
->>>>>>> .merge_file_phw49p
 | Autorizzare l'accesso ai log | [authorize-log-access-action](authorize-log-access-action.md) | `Modules\Activity\Actions\Log\AuthorizeLogAccessAction` | ACT-LOGAUTH-INV-1, ACT-LOGAUTH-INV-2 | non coperto (test esistenti senza group) | `vendor/bin/pest --group=ACT-LOGAUTH-INV-1` |
 | Cancellare le attivita' vecchie | [activity-maintenance-action](activity-maintenance-action.md) | `Modules\Activity\Actions\ActivityMaintenanceAction` | ACT-CLEAN-INV-1, ACT-CLEAN-INV-2 | non coperto | `vendor/bin/pest --group=ACT-CLEAN-INV-1` |
 
@@ -40,22 +29,9 @@ Action ad alto rischio senza contract:
 - `laravel/Modules/Activity/app/Actions/RestoreActivityAction.php`: `update()` del record con le proprieta' vecchie; l'autorizzazione e' in `ListLogActivities::restoreActivity()` (`abort(403)` se `canRestoreActivity()` e' falso).
 - `laravel/Modules/Activity/app/Actions/RedactModelAttributesAction.php`: rimuove `password`, `remember_token`, `two_factor_secret`, `two_factor_recovery_codes`. Nel codice `app/` non risultano chiamanti (`rg RedactModelAttributesAction app`: solo la definizione): la redazione non e' applicata dalle Action di log; da verificare prima di scrivere il contract.
 - `laravel/Modules/Activity/app/Actions/LogActivityAction.php` e `ActivityLogger.php`: scrivono l'audit con `properties` libere.
-<<<<<<< .merge_file_vRevuv
 - `laravel/Modules/Activity/app/Actions/Log/DownloadLogFileAction.php`: restituisce il file scaricabile (usa `ResolveLogFilePathAction`).
 
 Totale Action nel modulo: 30 file in `app/Actions` (`find app/Actions -name '*.php' | wc -l`), di cui 3 con contract.
-=======
-=======
->>>>>>> .merge_file_Sta1he
-=======
->>>>>>> .merge_file_xN7gg1
-=======
->>>>>>> .merge_file_g0mnbt
-=======
-- `laravel/Modules/Activity/app/Actions/Log/DownloadLogFileAction.php`: restituisce il file scaricabile (usa `GetLogFilePathAction`).
-
-Totale Action nel modulo: 30 file in `app/Actions` (`find app/Actions -name '*.php' | wc -l`), di cui 3 con contract.
->>>>>>> .merge_file_phw49p
 title: "INDEX — Activity"
 type: index
 status: active
@@ -74,25 +50,8 @@ Indice dei contratti comportamentali del modulo Activity: ogni operazione pubbli
 |---|---|---|---|
 | *(nessuno)* | — | — | Nessun contratto audito per questo modulo |
 
-<<<<<<< .merge_file_vRevuv
-<<<<<<< .merge_file_9NTU3U
-<<<<<<< .merge_file_Qrkq23
-<<<<<<< .merge_file_amyfs8
-(End of file - total 20 lines)
->>>>>>> .merge_file_1AhMXJ
-=======
-(End of file - total 20 lines)
->>>>>>> .merge_file_Sta1he
-=======
-(End of file - total 20 lines)
->>>>>>> .merge_file_xN7gg1
-=======
-(End of file - total 20 lines)
->>>>>>> .merge_file_g0mnbt
-=======
 (End of file - total 20 lines)
 
 ## Contenuto fuso da `index.md`
 
 <!-- File: docs/contracts/INDEX.md · formato MADR breve. -->
->>>>>>> .merge_file_phw49p

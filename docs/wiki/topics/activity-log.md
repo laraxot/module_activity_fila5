@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 activity-log"
 
 # Topic activity-log
 
-<<<<<<< .merge_file_jAks7j
 Sintesi automatica di 9 documenti (chiave `activity-log`).
 
 ## Activity Log Optimization - Activity Module
@@ -44,9 +43,6 @@ public function getActivities($filters = [])
             'causer_type',
             'causer_id',
             'properties',
-=======
-Sintesi automatica di 7 documenti (chiave `activity-log`).
->>>>>>> .merge_file_T55PtG
 
 ## Activity Log Optimization - Activity Module
 
@@ -82,7 +78,6 @@ public function getActivities($filters = [])
             'causer_type',
             'causer_id',
 
-<<<<<<< .merge_file_jAks7j
 ## Activity Log Optimization - Activity Module
 
 _Fonte: `performance/archive/activity-log-optimization-2.md`_
@@ -118,17 +113,11 @@ public function getActivities($filters = [])
             'causer_id',
             'properties',
 
-=======
->>>>>>> .merge_file_T55PtG
 ## activity-log-optimization-renamed
 
 _Fonte: `performance/archive/activity-log-optimization-renamed.md`_
 
-<<<<<<< .merge_file_jAks7j
 See canonical documentation: activity-log-optimization-2.md
-=======
-See canonical documentation: ../../../../../Themes/docs/shared-components/ACTIVITY_LOG_OPTIMIZATION.md
->>>>>>> .merge_file_T55PtG
 
 ## Activity Log Optimization - Activity Module
 

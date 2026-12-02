@@ -1,21 +1,11 @@
 <?php
 
 declare(strict_types=1);
-<<<<<<< .merge_file_DHqGos
-<<<<<<< .merge_file_14rxpL
-=======
-use Illuminate\Support\Facades\File;
-use Modules\Activity\Actions\Log\ListLogFilesAction;
-use Modules\Activity\Datas\LogFileData;
-use Safe\Exceptions\FilesystemException;
-use Modules\Activity\Tests\TestCase;
-=======
 use Illuminate\Support\Facades\File;
 use Modules\Activity\Actions\Log\ListLogFilesAction;
 use Modules\Activity\Datas\LogFileData;
 use Modules\Activity\Tests\TestCase;
 use Safe\Exceptions\FilesystemException;
->>>>>>> .merge_file_ucfZuS
 
 use function Safe\symlink;
 use function Safe\touch;
@@ -113,7 +103,3 @@ it('does not list a symlink that points outside the log directory', function ():
 it('returns an empty list when the log directory does not exist', function (): void {
     expect((new ListLogFilesAction)->execute($this->root.'/non-esiste'))->toBe([]);
 });
-<<<<<<< .merge_file_DHqGos
->>>>>>> .merge_file_JRpd3f
-=======
->>>>>>> .merge_file_ucfZuS

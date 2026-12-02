@@ -7,11 +7,7 @@ qmd: "digest ceiling 100 event-sourcing"
 
 # Topic event-sourcing
 
-<<<<<<< .merge_file_6BuG3h
 Sintesi automatica di 13 documenti (chiave `event-sourcing`).
-=======
-Sintesi automatica di 10 documenti (chiave `event-sourcing`).
->>>>>>> .merge_file_Cqi0Lw
 
 ## Event Sourcing in Laravel
 
@@ -42,7 +38,6 @@ Il design orientato agli eventi si concentra sul
 
 ## Practical Event Sourcing Examples for Healthcare
 
-<<<<<<< .merge_file_6BuG3h
 _Fonte: `event-sourcing-examples-2.md`_
 
 # Practical Event Sourcing Examples for Healthcare
@@ -78,8 +73,6 @@ public function registerPatient(
 
 ## Practical Event Sourcing Examples for Healthcare
 
-=======
->>>>>>> .merge_file_Cqi0Lw
 _Fonte: `event-sourcing-examples-duplicate.md`_
 
 # Practical Event Sourcing Examples for Healthcare
@@ -147,7 +140,6 @@ class PatientRegistered implements ShouldBeStored
 public function registerPatient(
     string $patientId,
 
-<<<<<<< .merge_file_6BuG3h
 ## Event Sourcing in `saluteora`
 
 _Fonte: `event-sourcing-introduction-2.md`_
@@ -173,8 +165,6 @@ Event Sourcing is an architectural pattern where application state is derived fr
 ## Spatie Laravel Event Sourcing
 The `spatie/laravel-event-sourcing` package provides a robust implementation of 
 
-=======
->>>>>>> .merge_file_Cqi0Lw
 ## Event Sourcing in `<nome progetto>`
 
 _Fonte: `event-sourcing-introduction-duplicate.md`_
@@ -259,15 +249,12 @@ events represent something that happened in the system (e.g., `activity_logged`,
 ### 3. aggregate roots
 aggregate roots encapsulate business logic for a specific entity, ensuring state consistency. for example, an `activity_aggregate_root` could handl
 
-<<<<<<< .merge_file_6BuG3h
 ## event-sourcing-2
 
 _Fonte: `guides/event-sourcing-2.md`_
 
 See canonical documentation: ../../../../Themes/docs/shared-components/event-sourcing.md
 
-=======
->>>>>>> .merge_file_Cqi0Lw
 ## introduction to event sourcing
 
 _Fonte: `guides/event-sourcing.md`_

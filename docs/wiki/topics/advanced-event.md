@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 advanced-event"
 
 # Topic advanced-event
 
-<<<<<<< .merge_file_VB5P8K
 Sintesi automatica di 5 documenti (chiave `advanced-event`).
 
 ## Advanced Event Sourcing Patterns for Healthcare Applications
@@ -44,9 +43,6 @@ Event Sourcing is particularly valuable in healthcare applications like `saluteo
 - **Snapshots**: Performance optimization for large aggregates
 
 ## Implementation in Healthcare
-=======
-Sintesi automatica di 4 documenti (chiave `advanced-event`).
->>>>>>> .merge_file_FNi1yu
 
 ## Advanced Event Sourcing Patterns for Healthcare Applications
 
@@ -141,11 +137,7 @@ Event Sourcing is particularly valuable in healthcare applications like `<nome p
 
 ## Advanced Event Sourcing Patterns for Healthcare Applications
 
-<<<<<<< .merge_file_VB5P8K
 _Fonte: `bmad/advanced-event-sourcing-patterns-1.md`_
-=======
-_Fonte: `bmad/advanced-event-sourcing-patterns.md`_
->>>>>>> .merge_file_FNi1yu
 
 # Advanced Event Sourcing Patterns for Healthcare Applications
 
@@ -160,7 +152,6 @@ _Fonte: `bmad/advanced-event-sourcing-patterns.md`_
 
 ## Introduction
 
-<<<<<<< .merge_file_VB5P8K
 Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
 
 ## Core Concepts
@@ -176,10 +167,3 @@ Event Sourcing is particularly valuable in healthcare applications like `<nome p
 - **Sagas/Process Managers**: Complex workflows across aggregates
 - **Event Versioning**: Handling schema evolution
 - **Snapshots**: Performance optimization for large aggregates
-=======
-Event Sourcing is particularly valuable in healthcare applications like `saluteora` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `saluteora` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in heal
->>>>>>> .merge_file_FNi1yu

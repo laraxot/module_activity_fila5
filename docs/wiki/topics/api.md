@@ -38,11 +38,7 @@ $activity->properties;    // JSON metadata
 
 ---
 
-<<<<<<< .merge_file_GrXdBt
 <!-- merged from api-2.md -->
-=======
-<!-- merged from API.md -->
->>>>>>> .merge_file_TRdL34
 
 > Nota 2026-10-14 (docs-audit): La firma 'execute(array $data): Activity' non esiste: LogActivityAction prende type, user, subject, properties, description nel costruttore e ha execute(): Activity (app/Actions/LogActivityAction.php). Vedi README.md. Contenuto non riscritto, verificare prima di usarlo.
 

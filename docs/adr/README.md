@@ -36,23 +36,7 @@ Chi cambia una decisione scrive un nuovo ADR e segna il precedente `superseded b
 
 - [activity-audit-is-append-oriented](0001-activity-audit-is-append-oriented.md)
 
-<<<<<<< .merge_file_VLovpa
-<<<<<<< .merge_file_1p86Bl
-Elenco con stato: [INDEX.md](INDEX.md).
-=======
-Elenco con stato: [index-2.md](index-2.md).
-=======
-=======
->>>>>>> .merge_file_sdNCPs
-=======
->>>>>>> .merge_file_FdGNGw
-=======
->>>>>>> .merge_file_2t9laO
-<<<<<<< HEAD
->>>>>>> .merge_file_nNT21c
-=======
 Elenco con stato: [INDEX.md](index.md).
->>>>>>> .merge_file_jZiaU4
 Il **perché** delle scelte di questo pacchetto: una decisione per file, con le alternative scartate. Oggi spiegano due
 forme di Activity che sembrano eccessive: i modelli su una connessione dedicata (`activity`) invece della default, e il
 visualizzatore dei log che fa passare ogni percorso scelto dall'utente da un solo risolutore.

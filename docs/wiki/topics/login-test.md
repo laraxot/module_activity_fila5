@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 login-test"
 
 # Topic login-test
 
-<<<<<<< .merge_file_8xQsHR
 Sintesi automatica di 6 documenti (chiave `login-test`).
 
 ## Login Test Implementation Summary - <nome progetto> Project
@@ -79,9 +78,6 @@ L'implementazione dei **test completi per il login** è stata completata con suc
 **Features**:
 - ✅ **Page Rendering**: UI elements, logo, middleware
 - ✅ **Widget Testing**: Livewire component validation
-=======
-Sintesi automatica di 3 documenti (chiave `login-test`).
->>>>>>> .merge_file_l626R5
 
 ## Login Test Implementation Summary - <main module> Project
 
@@ -98,7 +94,6 @@ L'implementazione dei **test completi per il login** è stata completata con suc
 ### ✅ **Test Suite Statistics**
 - **31 test cases** implementati
 
-<<<<<<< .merge_file_8xQsHR
 ## Login Test Implementation Summary - <nome progetto> Project
 
 _Fonte: `login-test-implementation-sumy-1.md`_
@@ -111,14 +106,6 @@ L'implementazione dei **test completi per il login** è stata completata con suc
 
 ## 📈 Risultati Raggiunti
 
-=======
-## Contenuto fuso da `login-test-implementation-summary.md`
-
-# Login Test Implementation Summary - <nome progetto> Project
-
-L'implementazione dei **test completi per il login** è stata completata con successo, fornendo una copertura totale di tutti gli scenari di autenticazione nel progetto <nome progetto>.
-
->>>>>>> .merge_file_l626R5
 ### ✅ **Test Suite Statistics**
 - **31 test cases** implementati
 - **12 gruppi funzionali** coperti
@@ -131,7 +118,6 @@ L'implementazione dei **test completi per il login** è stata completata con suc
 - **LoginWidget** (Filament) component testing
 - **STI User Models** dal modulo <nome progetto>
 - **Factory avanzate** enterprise-grade integration
-<<<<<<< .merge_file_8xQsHR
 - **Cross-module authentication** flow validation
 
 ## 🏗️ Componenti Implementati
@@ -142,8 +128,6 @@ L'implementazione dei **test completi per il login** è stata completata con suc
 **Features**:
 - ✅ **Page Rendering**: UI elements, logo, middleware
 - ✅ **Widget Testing**: Livewire component validation
-=======
->>>>>>> .merge_file_l626R5
 
 ## Login Test Implementation Summary - <main module> Project
 

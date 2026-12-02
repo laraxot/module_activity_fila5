@@ -7,19 +7,11 @@ qmd: "digest ceiling 100 filament-v4"
 
 # Topic filament-v4
 
-<<<<<<< .merge_file_hbRBxk
 Sintesi automatica di 6 documenti (chiave `filament-v4`).
 
 ## Filament v4 Icon Size Attribute Fix
 
 _Fonte: `filament/archive/filament-v4-icon-size-fix-2.md`_
-=======
-Sintesi automatica di 4 documenti (chiave `filament-v4`).
-
-## Filament v4 Icon Size Attribute Fix
-
-_Fonte: `filament/archive/filament-v4-icon-size-fix.md`_
->>>>>>> .merge_file_JQWcvj
 
 # Filament v4 Icon Size Attribute Fix
 
@@ -52,7 +44,6 @@ In Filament v4, the `size` attribute for icons changed from accepting string val
 1. **Modules/UI/resources/views/filament/widgets/stat-with-icon.blade.php**
    - Removed `size="24"` from icon component
 
-<<<<<<< .merge_file_hbRBxk
 ## Filament v4 Icon Size Attribute Fix
 
 _Fonte: `filament/archive/filament-v4-icon-size-fix.md`_
@@ -95,42 +86,6 @@ _Fonte: `filament/archive/filament-v4-upgrade.md`_
 # Filament v4 Upgrade Documentation
 
 This archived copy points to the maintained module documentation: [filament-v4-upgrade.md](../filament-v4-upgrade.md).
-=======
-## Filament v4 Upgrade Documentation
-
-_Fonte: `filament/archive/filament-v4-upgrade.md`_
-
-# Filament v4 Upgrade Documentation
-
-This archived copy points to the maintained module documentation: [filament-v4-upgrade.md](../filament-v4-upgrade.md).
-
-## Contenuto fuso da `filament-v4-upgrade.md`
-
-# Documento unificato
-
-Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [filament_v4_upgrade.md](filament-v4-upgrade.md).
-# Filament v4 Upgrade Documentation
-
-## Overview
-This document outlines the key changes and upgrades implemented for Filament v4 in the Activity module.
-
-## Key Changes Made
-
-### 1. Schema-based Resource Definitions
-- **Updated**: `ActivityResource` now uses `getFormSchema()` method
-- **New Pattern**: Returns array of `Filament\Schemas\Components\Component`
-- **Migration**: Moved from v3 `form(Form $form)` to v4 schema approach
-
-```php
-// v4 Approach (Current)
-public static function getFormSchema(): array
-{
-    return [
-        'log_name' => TextInput::make('log_name')->required()->maxLength(255),
-        'description' => TextInput::make('description')->required()->maxLength(255),
-        // ...
-    ];
->>>>>>> .merge_file_JQWcvj
 
 ## Filament v4 Icon Size Attribute Fix
 
@@ -168,11 +123,7 @@ In Filament v4, the `size` attribute for icons changed from accepting string val
 
 ## Filament v4 Upgrade Documentation
 
-<<<<<<< .merge_file_hbRBxk
 _Fonte: `filament/filament-v4-upgrade-2.md`_
-=======
-_Fonte: `filament/filament-v4-upgrade.md`_
->>>>>>> .merge_file_JQWcvj
 
 # Filament v4 Upgrade Documentation
 
@@ -204,10 +155,7 @@ public static function getFormSchema(): array
 - **Base Class**: `XotBaseListRecords` properly implements v4 table patterns
 
 ### 3. Base Resource Updates
-<<<<<<< .merge_file_hbRBxk
 
 ## filament-v4-upgrade
 
 _Fonte: `filament/filament-v4-upgrade.md`_
-=======
->>>>>>> .merge_file_JQWcvj

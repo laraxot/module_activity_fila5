@@ -3,11 +3,6 @@
 declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Filament;
-<<<<<<< .merge_file_M1342q
-<<<<<<< .merge_file_kVmWcf
-=======
-=======
->>>>>>> .merge_file_rR688l
 
 use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Support\Collection;
@@ -117,7 +112,3 @@ test('ListLogActivities resolveActivity Invalid record non-Model', function (): 
     expect(fn (): Activity => $page->exposeResolveActivity(1))
         ->toThrow(\Exception::class, 'Invalid record');
 });
-<<<<<<< .merge_file_M1342q
->>>>>>> .merge_file_28wsM6
-=======
->>>>>>> .merge_file_rR688l

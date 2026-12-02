@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 business-logic"
 
 # Topic business-logic
 
-<<<<<<< .merge_file_aOY2Qm
 Sintesi automatica di 5 documenti (chiave `business-logic`).
 
 ## Activity Module - Business Logic Analysis
@@ -77,9 +76,6 @@ The Activity module provides comprehensive audit logging and event sourcing capa
 - System actions should be attributed to the system user
 - Sensitive data should be masked in activity logs
 - Activities must include sufficient context for reconstruction
-=======
-Sintesi automatica di 3 documenti (chiave `business-logic`).
->>>>>>> .merge_file_aiy73q
 
 ## Activity Module - Business Logic Analysis
 

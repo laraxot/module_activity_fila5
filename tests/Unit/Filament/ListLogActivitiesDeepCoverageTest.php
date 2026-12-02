@@ -3,11 +3,6 @@
 declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Filament;
-<<<<<<< .merge_file_kw6Nou
-<<<<<<< .merge_file_FCSFFC
-=======
-=======
->>>>>>> .merge_file_Ps4Fyu
 
 use Exception;
 use Illuminate\Pagination\LengthAwarePaginator;
@@ -169,7 +164,3 @@ test('ListLogActivities canRestore senza record o resource invalida', function (
     $stdPage->setRecordForTest(activitySubjectForPage('std'));
     Assert::assertFalse($stdPage->canRestoreActivity());
 });
-<<<<<<< .merge_file_kw6Nou
->>>>>>> .merge_file_IuLrYU
-=======
->>>>>>> .merge_file_Ps4Fyu
