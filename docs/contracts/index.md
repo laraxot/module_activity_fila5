@@ -4,54 +4,68 @@ type: index
 module: Activity
 status: active
 created: 2026-11-23
-updated: 2026-11-24
-qmd: "activity contracts index copertura invarianti backlog"
+updated: 2026-11-26
+qmd: "activity contracts index copertura invarianti log viewer audit"
 ---
 
 # Indice dei contratti — Activity
 
-Copertura = `coperto` solo se per ogni ID esiste `->group('<ID>')` nei test del modulo
-(`rg -n "group\('ACT-" laravel/Modules/Activity/tests`: nessun risultato). Esiste solo il gruppo `no-activity-db` (in `tests/Unit/Datas/ActivityConfigDataTest.php` e `tests/Unit/Actions/RedactModelAttributesActionTest.php`), che non e' un ID di invariante.
+Ogni file `type: contract` descrive una Action del modulo con le sei sezioni canoniche
+(`Input`, `Output`, `Invarianti`, `Effetti collaterali`, `Errori`, `Non fa`) e il marker
+`action: <FQCN>` nella frontmatter. La classe implementatrice rimanda al file con
+`@contract docs/contracts/<file>.md` nel docblock.
 
-| Operazione | Contract | Classe | Invarianti | Copertura | Comando |
-|---|---|---|---|---|---|
-| Risolvere il file di log scelto dall'utente | [resolve-log-file-path-action](resolve-log-file-path-action.md) | `Modules\Activity\Actions\Log\ResolveLogFilePathAction` | ACT-LOGPATH-INV-1, ACT-LOGPATH-INV-2, ACT-LOGPATH-INV-3, ACT-LOGPATH-INV-4 | non coperto (test esistenti senza group) | `vendor/bin/pest --group=ACT-LOGPATH-INV-1` |
-| Autorizzare l'accesso ai log | [authorize-log-access-action](authorize-log-access-action.md) | `Modules\Activity\Actions\Log\AuthorizeLogAccessAction` | ACT-LOGAUTH-INV-1, ACT-LOGAUTH-INV-2 | non coperto (test esistenti senza group) | `vendor/bin/pest --group=ACT-LOGAUTH-INV-1` |
-| Cancellare le attivita' vecchie | [activity-maintenance-action](activity-maintenance-action.md) | `Modules\Activity\Actions\ActivityMaintenanceAction` | ACT-CLEAN-INV-1, ACT-CLEAN-INV-2 | non coperto | `vendor/bin/pest --group=ACT-CLEAN-INV-1` |
+## Audit e registro delle attività
 
-I comandi `--group` darebbero zero test finche' i gruppi non sono aggiunti (fuori scope docs).
-Marker `@contract` mancante in tutte e tre le classi (fuori scope docs).
+| Contratto | Action | File |
+|---|---|---|
+| [LogActivityAction](log-activity-action.md) | `Modules\Activity\Actions\LogActivityAction` | [log-activity-action.md](log-activity-action.md) |
+| [ActivityLogger](activity-logger.md) | `Modules\Activity\Actions\ActivityLogger` | [activity-logger.md](activity-logger.md) |
+| [RecordSubjectActivityAction](record-subject-activity-action.md) | `Modules\Activity\Actions\RecordSubjectActivityAction` | [record-subject-activity-action.md](record-subject-activity-action.md) |
+| [RedactModelAttributesAction](redact-model-attributes-action.md) | `Modules\Activity\Actions\RedactModelAttributesAction` | [redact-model-attributes-action.md](redact-model-attributes-action.md) |
+| [LogModelCreatedAction](log-model-created-action.md) | `Modules\Activity\Actions\LogModelCreatedAction` | [log-model-created-action.md](log-model-created-action.md) |
+| [LogModelUpdatedAction](log-model-updated-action.md) | `Modules\Activity\Actions\LogModelUpdatedAction` | [log-model-updated-action.md](log-model-updated-action.md) |
+| [LogModelDeletedAction](log-model-deleted-action.md) | `Modules\Activity\Actions\LogModelDeletedAction` | [log-model-deleted-action.md](log-model-deleted-action.md) |
+| [LogUserLoginAction](log-user-login-action.md) | `Modules\Activity\Actions\LogUserLoginAction` | [log-user-login-action.md](log-user-login-action.md) |
+| [LogUserLogoutAction](log-user-logout-action.md) | `Modules\Activity\Actions\LogUserLogoutAction` | [log-user-logout-action.md](log-user-logout-action.md) |
+| [RestoreActivityAction](restore-activity-action.md) | `Modules\Activity\Actions\RestoreActivityAction` | [restore-activity-action.md](restore-activity-action.md) |
+| [ActivityMaintenanceAction](activity-maintenance-action.md) | `Modules\Activity\Actions\ActivityMaintenanceAction` | [activity-maintenance-action.md](activity-maintenance-action.md) |
+| [ApplyActivityConfigAction](apply-activity-config-action.md) | `Modules\Activity\Actions\Config\ApplyActivityConfigAction` | [apply-activity-config-action.md](apply-activity-config-action.md) |
 
-## Backlog contract
+## Query del registro
 
-Action ad alto rischio senza contract:
+| Contratto | Action | File |
+|---|---|---|
+| [GetUserActivitiesAction](get-user-activities-action.md) | `Modules\Activity\Actions\Query\GetUserActivitiesAction` | [get-user-activities-action.md](get-user-activities-action.md) |
+| [GetActivitiesByTypeAction](get-activities-by-type-action.md) | `Modules\Activity\Actions\Query\GetActivitiesByTypeAction` | [get-activities-by-type-action.md](get-activities-by-type-action.md) |
+| [GetRecentActivitiesAction](get-recent-activities-action.md) | `Modules\Activity\Actions\Query\GetRecentActivitiesAction` | [get-recent-activities-action.md](get-recent-activities-action.md) |
+| [GetActivityStatisticsAction](get-activity-statistics-action.md) | `Modules\Activity\Actions\Query\GetActivityStatisticsAction` | [get-activity-statistics-action.md](get-activity-statistics-action.md) |
+| [GetSubjectActivityLogAction](get-subject-activity-log-action.md) | `Modules\Activity\Actions\Query\GetSubjectActivityLogAction` | [get-subject-activity-log-action.md](get-subject-activity-log-action.md) |
+| [GetModelActivitiesAction](get-model-activities-action.md) | `Modules\Activity\Actions\Query\GetModelActivitiesAction` | [get-model-activities-action.md](get-model-activities-action.md) |
 
-- `laravel/Modules/Activity/app/Actions/RestoreActivityAction.php`: `update()` del record con le proprieta' vecchie; l'autorizzazione e' in `ListLogActivities::restoreActivity()` (`abort(403)` se `canRestoreActivity()` e' falso).
-- `laravel/Modules/Activity/app/Actions/RedactModelAttributesAction.php`: rimuove `password`, `remember_token`, `two_factor_secret`, `two_factor_recovery_codes`. Nel codice `app/` non risultano chiamanti (`rg RedactModelAttributesAction app`: solo la definizione): la redazione non e' applicata dalle Action di log; da verificare prima di scrivere il contract.
-- `laravel/Modules/Activity/app/Actions/LogActivityAction.php` e `ActivityLogger.php`: scrivono l'audit con `properties` libere.
-- `laravel/Modules/Activity/app/Actions/Log/DownloadLogFileAction.php`: restituisce il file scaricabile (usa `ResolveLogFilePathAction`).
+## Schema e pulizia
 
-Totale Action nel modulo: 30 file in `app/Actions` (`find app/Actions -name '*.php' | wc -l`), di cui 3 con contract.
-title: "INDEX — Activity"
-type: index
-status: active
-created: 2026-11-23
-updated: 2026-11-23
-decision-makers: []
----
+| Contratto | Action | File |
+|---|---|---|
+| [CheckActivityLogWritableAction](check-activity-log-writable-action.md) | `Modules\Activity\Actions\Schema\CheckActivityLogWritableAction` | [check-activity-log-writable-action.md](check-activity-log-writable-action.md) |
+| [IsActivityLogSchemaWritableAction](is-activity-log-schema-writable-action.md) | `Modules\Activity\Actions\Schema\IsActivityLogSchemaWritableAction` | [is-activity-log-schema-writable-action.md](is-activity-log-schema-writable-action.md) |
 
-<!-- File: docs/contracts/index.md · formato MADR breve. -->
+## Visualizzatore e download dei log
 
-# <!-- Titolo: indice operativo Activity -->
+| Contratto | Action | File |
+|---|---|---|
+| [AuthorizeLogAccessAction](authorize-log-access-action.md) | `Modules\Activity\Actions\Log\AuthorizeLogAccessAction` | [authorize-log-access-action.md](authorize-log-access-action.md) |
+| [GetLogDirectoryAction](get-log-directory-action.md) | `Modules\Activity\Actions\Log\GetLogDirectoryAction` | [get-log-directory-action.md](get-log-directory-action.md) |
+| [GetLogFilePathAction](get-log-file-path-action.md) | `Modules\Activity\Actions\Log\GetLogFilePathAction` | [get-log-file-path-action.md](get-log-file-path-action.md) |
+| [BuildLogViewerStateAction](build-log-viewer-state-action.md) | `Modules\Activity\Actions\Log\BuildLogViewerStateAction` | [build-log-viewer-state-action.md](build-log-viewer-state-action.md) |
+| [ListLogFilesAction](list-log-files-action.md) | `Modules\Activity\Actions\Log\ListLogFilesAction` | [list-log-files-action.md](list-log-files-action.md) |
+| [BuildLogFileTreeAction](build-log-file-tree-action.md) | `Modules\Activity\Actions\Log\BuildLogFileTreeAction` | [build-log-file-tree-action.md](build-log-file-tree-action.md) |
+| [ReadLogTailAction](read-log-tail-action.md) | `Modules\Activity\Actions\Log\ReadLogTailAction` | [read-log-tail-action.md](read-log-tail-action.md) |
+| [ParseLogEntriesAction](parse-log-entries-action.md) | `Modules\Activity\Actions\Log\ParseLogEntriesAction` | [parse-log-entries-action.md](parse-log-entries-action.md) |
+| [FilterLogEntriesAction](filter-log-entries-action.md) | `Modules\Activity\Actions\Log\FilterLogEntriesAction` | [filter-log-entries-action.md](filter-log-entries-action.md) |
+| [DownloadLogFileAction](download-log-file-action.md) | `Modules\Activity\Actions\Log\DownloadLogFileAction` | [download-log-file-action.md](download-log-file-action.md) |
 
-Indice dei contratti comportamentali del modulo Activity: ogni operazione pubblica con effetti collaterali o invarianti di dominio.
+## Note
 
-| Operazione | Contract | Classe | Invarianti |
-|---|---|---|---|
-| *(nessuno)* | — | — | Nessun contratto audito per questo modulo |
-
-(End of file - total 20 lines)
-
-## Contenuto fuso da `index.md`
-
-<!-- File: docs/contracts/INDEX.md · formato MADR breve. -->
+- Le decisioni dietro i contratti stanno in [../adr/](../adr/README.md).
+- Il template per un nuovo contratto e' [_template.md](_template.md); il formato e' descritto in [README.md](README.md).

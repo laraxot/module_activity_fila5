@@ -236,6 +236,33 @@ return [
             'confirmation' => 'ATTENZIONE: Vuoi eseguire il replay di tutti gli eventi selezionati? Questa è un\'operazione critica.',
             'requires_permission' => 'events.bulk_replay',
         ],
+        'logout' => [
+            'label' => 'logout',
+        ],
+        'profile' => [
+            'label' => 'profile',
+        ],
+        'create' => [
+            'label' => 'create',
+        ],
+        'createAnother' => [
+            'label' => 'createAnother',
+        ],
+        'cancel' => [
+            'label' => 'cancel',
+        ],
+        'add' => [
+            'label' => 'add',
+        ],
+        'delete' => [
+            'label' => 'delete',
+        ],
+        'reorder' => [
+            'label' => 'reorder',
+        ],
+        'resetColumnManager' => [
+            'label' => 'resetColumnManager',
+        ],
     ],
     'messages' => [
         'no_events' => 'Nessun evento trovato',

@@ -150,5 +150,5 @@ Related:
 ## Related Documentation
 
 - [Project Wiki Integration](../../docs/wiki/README.md)
-- [Project Wiki Agent Instructions](agents.md)
+- [Project Wiki Agent Instructions](../../../../../AGENTS.md)
 - [Module Documentation](../README.md)
