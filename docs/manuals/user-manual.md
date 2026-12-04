@@ -3,25 +3,28 @@ title: "Manuale utente Activity"
 type: user-manual
 status: active
 module: Activity
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # Manuale utente Activity
 
-Integra il [manuale actor-oriented](../manuale-uso-attori.md). Activity conserva audit, eventi e snapshot usati dai moduli autorizzati.
+Sintesi rapida. Il dettaglio con le fonti verificabili è nel
+[manuale utente](manuale-utente.md) e nel [manuale actor-oriented](../manuale-uso-attori.md).
+Activity conserva audit, eventi e snapshot usati dai moduli autorizzati.
 
 ## Attori e uso
 
 | Attore | Uso verificato |
 |---|---|
-| Utente normale/gruppo | Non gestisce direttamente l'audit; le proprie operazioni possono essere registrate. |
-| Operatore/admin/auditor | Consulta attività secondo policy e risorse esposte. |
-| Super-admin | Governa accesso globale all'audit. |
+| Ospite | Nessuno. |
+| Utente autenticato/gruppo | Non gestisce direttamente l'audit; le sue operazioni possono essere registrate. Con i permessi `activity.*`, `stored_event.*`, `snapshot.*` esegue le azioni corrispondenti. |
+| `activity::admin` | Supera tutte le policy Activity (bypass di `XotBasePolicy`). |
+| Super-admin | Supera tutte le policy e consulta i log. |
 
-La cronologia non va modificata per correggere una visualizzazione.
+La cronologia non va modificata per correggere una visualizzazione. L'elenco di eventi e snapshot richiede `stored_event.viewAny` o `snapshot.viewAny`; senza il permesso (o se non esiste nel database) è negato senza errore.
 
-## Evidenza visuale reale
+## Evidenza visuale
 
-![Schermata reale documentata del modulo Activity](../../screenshots/event-detail-page.png)
+![Pagina di dettaglio di un evento, dalla documentazione del modulo Activity](../screenshots/event-detail-page.png)
 
-Schermata reale presente nella documentazione del modulo.
+Pagina di dettaglio di un evento, dalla documentazione del modulo Activity.
