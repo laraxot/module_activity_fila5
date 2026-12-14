@@ -21,7 +21,7 @@ Activity, IndennitaCondizioniLavoro, Performance. Coordinatrice:
 
 ## Stato pregresso
 Activity era a 0 errori (commit `cda1698b2f`, story
-`quality-gates-phpstan-fix.story.md`). Nessuna modifica ad `app/`
+`0033-quality-gates-phpstan-fix.story.md`). Nessuna modifica ad `app/`
 successiva: `git log` mostra solo docs. Nessuna regressione attesa.
 
 ## Gate
@@ -55,8 +55,8 @@ chiudere il gate; output atteso 0 errori.
 
 ---
 
-## Contenuto unito da `phpstan-swarm-cluster5.story.md`
+## Contenuto unito da `0032-phpstan-swarm-cluster5.story.md`
 
 # phpstan swarm cluster5
 
-Stub alias post-strip data/timestamp. Canonico: [./phpstan-swarm-cluster5.story.md](./phpstan-swarm-cluster5.story.md).
+Stub alias post-strip data/timestamp. Canonico: [./0032-phpstan-swarm-cluster5.story.md](./0032-phpstan-swarm-cluster5.story.md).

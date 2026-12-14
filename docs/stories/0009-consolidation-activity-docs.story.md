@@ -97,7 +97,7 @@ Activity/docs/
 
 ### Created
 - `docs/TODO.md` — Consolidation tracking and next steps
-- `docs/stories/consolidation-activity-docs.story.md` — This story
+- `docs/stories/0009-consolidation-activity-docs.story.md` — This story
 - `docs/wiki/testing/` — New directory (11 files)
 - `docs/wiki/analysis/` — New directory (2 files)
 - `docs/wiki/features/` — New directory (2 files)
@@ -168,8 +168,8 @@ Activity/docs/
 
 ---
 
-## Contenuto unito da `consolidation-activity-docs.story.md`
+## Contenuto unito da `0009-consolidation-activity-docs.story.md`
 
 # consolidation activity docs
 
-Stub alias post-strip data/timestamp. Canonico: [./consolidation-activity-docs.story.md](./consolidation-activity-docs.story.md).
+Stub alias post-strip data/timestamp. Canonico: [./0009-consolidation-activity-docs.story.md](./0009-consolidation-activity-docs.story.md).

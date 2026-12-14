@@ -1,13 +1,14 @@
 ---
-qmd: "activity stories phpstan cleanup activity story md"
 title: "[STORY] PHPStan cleanup — Activity"
 type: story
 module: Activity
 status: done
 priority: medium
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-17
 tags: [phpstan, cleanup, bmad, activity]
+superseded_by: "./0007-phpstan-cleanup-activity.story.md"
+qmd: "phpstan cleanup activity wave story"
 ---
 
 # [STORY] PHPStan cleanup — Activity
@@ -48,4 +49,6 @@ La pagina resta sottile: passa la scelta dell'utente a `BuildLogViewerStateActio
 - Issue: TODO (gh non installato su questa macchina)
 - Discussion: TODO
 
-Dev story: [2026-10-06-phpstan-cleanup-activity.dev.md](./phpstan-cleanup-activity.dev.md)
+Dev story: [2026-10-06-phpstan-cleanup-activity.dev.md](./0006-phpstan-cleanup-activity-wave.dev.md)
+
+> Deprecated alias. Canonico: [./0007-phpstan-cleanup-activity.story.md](./0007-phpstan-cleanup-activity.story.md).

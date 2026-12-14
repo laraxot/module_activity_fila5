@@ -11,7 +11,7 @@ acceptance_criteria:
   - Diario swarm Xot aggiornato
 references:
   - ../../../../Xot/docs/bmad/stories/phpstan-modules-swarm-random.story.md
-  - ./phpstan-conflict-markers-bootstrap.story.md
+  - ./0025-phpstan-conflict-markers-bootstrap.story.md
   - ../../wiki/concepts/testing.md
 type: story
 tags: [activity, phpstan, pest, audit-log, bmad]
@@ -28,7 +28,7 @@ riflettere bug di produzione: TestCase FQCN corrotto, `use` dopo il codice,
 expectation Filament obsolete, helper Pest non caricati.
 
 Supersede parziale: residui test documentati in
-`phpstan-conflict-markers-bootstrap.story.md` (~112 typing Pest/harness).
+`0025-phpstan-conflict-markers-bootstrap.story.md` (~112 typing Pest/harness).
 Link da: diario `Xot/docs/bmad/stories/phpstan-modules-swarm-random.story.md`,
 indice BMAD Activity.
 

@@ -108,8 +108,8 @@ introspezionato in memoria, zero chiamanti in `Modules/`. Farle davvero droppare
 
 ---
 
-## Contenuto unito da `quality-gates-phpstan-fix.story.md`
+## Contenuto unito da `0033-quality-gates-phpstan-fix.story.md`
 
 # quality gates phpstan fix
 
-Stub alias post-strip data/timestamp. Canonico: [./quality-gates-phpstan-fix.story.md](./quality-gates-phpstan-fix.story.md).
+Stub alias post-strip data/timestamp. Canonico: [./0033-quality-gates-phpstan-fix.story.md](./0033-quality-gates-phpstan-fix.story.md).

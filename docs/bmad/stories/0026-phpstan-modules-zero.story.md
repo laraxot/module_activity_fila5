@@ -7,7 +7,7 @@ module: Activity
 priority: P0
 qmd: "Activity PHPStan zero errors Pest TestCase Assert audit log Actions Filament"
 references:
-  - ../stories/phpstan-conflict-markers-bootstrap.story.md
+  - ../stories/0025-phpstan-conflict-markers-bootstrap.story.md
   - ../../wiki/phpstan-l10-coverage.md
   - ../../../../../../docs/sprint-status.yaml
   - ../../../../../../bashscripts/ai/wiki/memories/php-array-one-key-per-line.md
@@ -25,7 +25,7 @@ Il gate PHPStan su `Modules/Activity` era a **151 file_errors** (inventario
 contratto, non silenziare PHPStan.
 
 Supersede il debito typing residuo di
-[phpstan-conflict-markers-bootstrap](phpstan-conflict-markers-bootstrap.story.md)
+[phpstan-conflict-markers-bootstrap](0025-phpstan-conflict-markers-bootstrap.story.md)
 (app già a 0).
 
 ## Acceptance criteria
