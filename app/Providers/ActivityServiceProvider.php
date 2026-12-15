@@ -20,7 +20,11 @@ use Override;
  * @phpstan-type ModuleConfig array{name: string, alias: string, description: string, keywords: array<int, string>, priority: int, providers: array<int, class-string>}
  * Il test `ActivityServiceProviderNoFolioMountTest` fallisce se nel sorgente compare un mount Folio.
  *
+<<<<<<< HEAD
  * @see docs/bmad/stories/0030-folio-routing-centralization.story.md
+=======
+ * @see docs/bmad/stories/folio-routing-centralization.story.md
+>>>>>>> laraxot/dev
  */
 class ActivityServiceProvider extends XotBaseServiceProvider
 {
@@ -45,7 +49,11 @@ class ActivityServiceProvider extends XotBaseServiceProvider
      * `parent::boot()` registra già traduzioni, config (via l'override `registerConfig()` qui sotto), viste,
      * migrazioni, componenti Blade, comandi e asset pubblici: qui si aggiunge solo ciò che è specifico di Activity.
      *
+<<<<<<< HEAD
      * @see docs/bmad/stories/0030-folio-routing-centralization.story.md
+=======
+     * @see docs/bmad/stories/folio-routing-centralization.story.md
+>>>>>>> laraxot/dev
      */
     #[Override]
     public function boot(): void
@@ -55,7 +63,11 @@ class ActivityServiceProvider extends XotBaseServiceProvider
         // ANTI-PATTERN: non registrare qui il mount Folio delle pagine del modulo.
         // Activity possiede i FILE pages/*; il mount Folio è cross-cutting (Cms/FolioVoltServiceProvider).
         // Nei progetti senza Cms non va inventato un mini-FolioVolt nel dominio.
+<<<<<<< HEAD
         // Vedi docs/bmad/stories/0030-folio-routing-centralization.story.md
+=======
+        // Vedi docs/bmad/stories/folio-routing-centralization.story.md
+>>>>>>> laraxot/dev
 
         // Le impostazioni salvate dal tenant (SettingPage) arrivano al pacchetto activitylog.
         app(ApplyActivityConfigAction::class)->execute();
@@ -64,7 +76,11 @@ class ActivityServiceProvider extends XotBaseServiceProvider
     /**
      * Registra le configurazioni del modulo.
      *
+<<<<<<< HEAD
      * @see docs/bmad/stories/0030-folio-routing-centralization.story.md
+=======
+     * @see docs/bmad/stories/folio-routing-centralization.story.md
+>>>>>>> laraxot/dev
      */
     #[Override]
     protected function registerConfig(): void

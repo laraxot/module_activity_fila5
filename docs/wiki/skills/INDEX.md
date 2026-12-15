@@ -1,4 +1,8 @@
 ---
+<<<<<<< HEAD
+=======
+qmd: "activity wiki skills index md"
+>>>>>>> laraxot/dev
 title: "Skills Index"
 type: "index"
 tags: [skills, activity, filament, xotbase, phpstan, pest]

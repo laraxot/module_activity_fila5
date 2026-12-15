@@ -1,7 +1,12 @@
 ---
+<<<<<<< HEAD
 title: "Activity — README BMAD"
 description: "Scopo, uso reale e workflow BMAD del modulo Activity"
 type: index
+=======
+title: "Activity — BMAD Method Integration"
+description: "BMAD workflow documentation per il modulo Activity"
+>>>>>>> laraxot/dev
 module: "Activity"
 alias: "activity"
 version: "1.0.0"
@@ -9,12 +14,18 @@ priority: 0
 active: true
 status: "core-foundation"
 author: "Team Laraxot"
+<<<<<<< HEAD
 license: "MIT"
 php_version: "^8.3"
+=======
+license: "Proprietary"
+php_version: "^8.1"
+>>>>>>> laraxot/dev
 core_version: "10.0"
 dependencies: ["Xot", "User"]
 extends: []
 extended_by: 40
+<<<<<<< HEAD
 bmad_version: "6.2.0"
 bmad_track: "core-foundation"
 tags: [docs, activity, bmad, audit, event-sourcing]
@@ -69,11 +80,36 @@ A questi si aggiunge un terzo sottosistema, indipendente dai primi due: il
 - **Pannello Filament** — tre Resource (`Activity`, `StoredEvent`, `Snapshot`), pagina di storico per record, pagina impostazioni.
 
 Per la mappa completa del codice: [architecture.md](./architecture.md).
+=======
+documentation_date: "2026-05-27"
+bmad_version: "6.2.0"
+bmad_track: "core-foundation"
+type: index
+updated: 2026-10-07
+tags: [docs, activity, bmad]
+qmd: "activity   bmad method integration activity"
+---
+
+# Activity — BMAD Method Integration
+
+## Kit BMAD owner (canonico)
+
+- [BMAD Planning](../bmad-planning.md)
+- [BMAD Brainstorming](../bmad-brainstorming.md)
+- [Filament blueprint](./filament-blueprint.md)
+- [Project context](./project-context.md)
+- [Decision log](./decision-log.md)
+
+## Scopo BMAD per Activity
+
+Activity è il **modulo di audit e tracciamento** dell'ecosistema. In BMAD, questo modulo rappresenta l'**osservabilità** del sistema: registra ogni azione significativa per debugging, compliance e analytics.
+>>>>>>> laraxot/dev
 
 ## Religione BMAD per Activity
 
 Activity segue i principi BMAD di:
 
+<<<<<<< HEAD
 1. **Il log permane** — anche quando il token scade, il log resta.
 2. **Ogni azione ha una traccia** — nessuna operazione significativa e' invisibile.
 3. **Actions, non Services** — la logica di logging passa per Actions (0 Services nel modulo).
@@ -280,19 +316,36 @@ final class UserRegisteredEvent
 
 ### Phase 1 — Analysis (fondamentale per l'osservabilita')
 
+=======
+1. **Il log permane** - anche quando il token scade, il log resta
+2. **Ogni azione ha una traccia** - nessuna operazione significativa è invisibile
+3. **Actions, non Services** - la logica di logging passa per Actions
+4. **PHPStan Level 10** - sicurezza tipografica non negoziabile
+5. **Mai estendere Filament direttamente** - tutte le risorse admin passano per XotBase
+6. **La docs è memoria** - ogni decisione di audit deve essere documentata
+
+## Workflow BMAD Consigliati per Activity
+
+### Phase 1: Analysis (Fondamentale per l'osservabilità)
+>>>>>>> laraxot/dev
 ```bash
 bmad-domain-research      # Studio dominio audit, logging, compliance
 bmad-technical-research   # Valutazione architettura event sourcing
 bmad-create-product-brief # Breve su cosa Activity deve tracciare
 ```
 
+<<<<<<< HEAD
 ### Phase 2 — Planning
 
+=======
+### Phase 2: Planning
+>>>>>>> laraxot/dev
 ```bash
 bmad-create-prd           # PRD modulo Activity: cosa loggare, come, per quanto tempo
 bmad-create-architecture  # Architettura di logging (tabelle, indici, retention)
 ```
 
+<<<<<<< HEAD
 ### Phase 3 — Solutioning
 
 ```bash
@@ -302,6 +355,15 @@ bmad-check-implementation-readiness  # Validate prima di implementare
 
 ### Phase 4 — Implementation
 
+=======
+### Phase 3: Solutioning
+```bash
+bmad-create-epics-and-stories  # Epic: user actions, system events, compliance reports
+bmad-check-implementation-readiness  # Validate prima di implementare
+```
+
+### Phase 4: Implementation
+>>>>>>> laraxot/dev
 ```bash
 bmad-sprint-planning      # Sprint iniziale per feature di logging
 bmad-create-story         # Story: model ActivityLog, migrazione
@@ -309,24 +371,57 @@ bmad-dev-story            # Implementazione azioni di logging
 bmad-code-review          # Review con focus su performance e privacy
 ```
 
+<<<<<<< HEAD
 ### Quick flow
 
+=======
+## Quick Flow per Activity
+
+Per task rapidi su Activity:
+>>>>>>> laraxot/dev
 ```bash
 bmad-quick-dev "Aggiungi logging per evento X"
 bmad-quick-spec "Specifica per retention log Y giorni"
 ```
 
+<<<<<<< HEAD
 ## Agenti specializzati
 
 | Agente | Ruolo | Quando usarlo |
 |--------|-------|---------------|
+=======
+## Agenti Specializzati per Activity
+
+| Agente | Ruolo | Quando Usare |
+|--------|-------|--------------|
+>>>>>>> laraxot/dev
 | Mary 📊 | Analyst | Studio dominio audit, ricerca best practice logging |
 | John 📋 | PM | PRD retention policy, compliance requirements |
 | Winston 🏗️ | Architect | Architettura tabelle log, indici, partitioning |
 | Amelia 💻 | Developer | Implementazione Actions logging, middleware |
 | Quinn 🧪 | QA | Test logging, performance, privacy, GDPR compliance |
 
+<<<<<<< HEAD
 ## Struttura output BMAD
+=======
+## Configurazione
+
+```bash
+# Verifica che Activity sia abilitato (module:status non esiste: usare module:list)
+php artisan module:list | grep Activity
+
+# Esegui migration
+php artisan migrate --path=modules/Activity/database/migrations
+
+# Verifica PHPStan
+./vendor/bin/phpstan analyse Modules/Activity --memory-limit=-1
+
+# Test logging
+php artisan test --testsuite=Activity
+```
+
+## Struttura Output BMAD
+>>>>>>> laraxot/dev
 
 ```
 _bmad-output/
@@ -342,6 +437,7 @@ _bmad-output/
     └── story-001-activitylog-model.md
 ```
 
+<<<<<<< HEAD
 ## Struttura del modulo
 
 ```
@@ -464,3 +560,14 @@ voci qui sotto sono state eliminate dopo verifica sul codice, non dimenticate.
 - [ ] Aprire issue e discussion per questo pack e metterle nel frontmatter (oggi `issues: []`).
 - [ ] Decidere se i cinque documenti BMAD mancanti vanno scritti o cancellati dai riferimenti.
 - [ ] Portare a termine i finding P1 dell'[audit](./audits/0008-activity-audit.md).
+=======
+## Vedi Anche
+
+- [quick-reference](quick-reference.md)
+- [setup-guide](setup-guide.md)
+- [BMAD Workflow Catalog](../bmad-workflow-catalog.md)
+
+---
+
+*Activity · BMAD Method · data 2026-05-27*
+>>>>>>> laraxot/dev
