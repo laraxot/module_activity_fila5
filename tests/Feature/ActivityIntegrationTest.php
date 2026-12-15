@@ -7,11 +7,7 @@ namespace Modules\Activity\Tests\Feature;
 use Closure;
 use Illuminate\Contracts\Support\Arrayable;
 use Illuminate\Database\Eloquent\Builder;
-<<<<<<< HEAD
 use Illuminate\Database\Eloquent\Collection as EloquentCollection;
-=======
-use Illuminate\Database\Eloquent\Collection;
->>>>>>> laraxot/dev
 use Illuminate\Support\Str;
 use Modules\Activity\Database\Factories\ActivityFactory;
 use Modules\Activity\Database\Factories\SnapshotFactory;
@@ -108,11 +104,7 @@ test('activity batch processing with multiple models', function () {
     $user = UserFactory::new()->createOne();
     Assert::assertNotNull($user);
 
-<<<<<<< HEAD
     /** @var EloquentCollection<int, Activity> $activities */
-=======
-    /** @var Collection<int, Activity> $activities */
->>>>>>> laraxot/dev
     $activities = ActivityFactory::new()->count(5)->create([
         'batch_uuid' => $batchUuid,
         'causer_type' => User::class,

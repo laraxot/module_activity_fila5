@@ -324,11 +324,7 @@ Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](wiki/concepts/queuea
 
 # Audit BMAD — Activity
 
-<<<<<<< HEAD
 SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/0008-activity-audit.md](./audits/0008-activity-audit.md).
-=======
-SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/activity-audit.md](./audits/activity-audit.md).
->>>>>>> laraxot/dev
 
 **Scopo in una frase:** Activity risponde a "chi ha cambiato cosa, quando e com'era prima" — in una PA è un obbligo ([purpose.md](./purpose.md)).
 
@@ -346,11 +342,7 @@ SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/activi
 
 | # | Sev | Finding |
 
-<<<<<<< HEAD
 ### `bmad/audits/0008-activity-audit.md` — Audit approfondito — Activity
-=======
-### `bmad/audits/activity-audit.md` — Audit approfondito — Activity
->>>>>>> laraxot/dev
 
 
 # Audit approfondito — Activity
@@ -467,11 +459,7 @@ Collegare ogni decisione a story BMAD, mantenere il second brain e chiudere i du
 
 # Epics — Activity
 
-<<<<<<< HEAD
 Derivate dai finding dell'[audit profondo](./audits/0008-activity-audit.md). Roadmap storica: [epics/module-roadmap.md](./epics/module-roadmap.md).
-=======
-Derivate dai finding dell'[audit profondo](./audits/activity-audit.md). Roadmap storica: [epics/module-roadmap.md](./epics/module-roadmap.md).
->>>>>>> laraxot/dev
 Ogni epic diventa una story BMAD prima di toccare il codice.
 
 ## E1 — Registro append-only (P1-2)
@@ -511,11 +499,7 @@ grep -rn "@livewire"
 
 # Piano di miglioramento — Activity
 
-<<<<<<< HEAD
 Derivato dall'[audit](./audits/0008-activity-audit.md).
-=======
-Derivato dall'[audit](./audits/activity-audit.md).
->>>>>>> laraxot/dev
 
 ## P0
 
@@ -578,11 +562,7 @@ In questo modulo, BMAD serve a:
 - **Abilitare il debug**: ricostruire sequenza di eventi
 - **Supportare il code review**: chi ha fatto cosa e quando
 
-<<<<<<< HEAD
 ### `bmad/stories/0020-continuazione-domani.md` — Activity — Continuazione Domani
-=======
-### `bmad/stories/continuazione-domani.md` — Activity — Continuazione Domani
->>>>>>> laraxot/dev
 
 
 # Activity — Continuazione Domani
@@ -605,22 +585,14 @@ qmd: "activity   continuazione domani activity"
   reintrodotto la versione remota stale — entrambi i commit verificati ora
   con `git show -s --fo
 
-<<<<<<< HEAD
 ### `bmad/stories/0022-continuazione-domani.story.md` — Continuazione domani
-=======
-### `bmad/stories/continuazione-domani.story.md` — Continuazione domani
->>>>>>> laraxot/dev
 
 
 # Continuazione domani
 
 TODO: story description
 
-<<<<<<< HEAD
 ### `bmad/stories/0023-docs-reorg-core.story.md` — Story — riorganizzazione docs core: Activity
-=======
-### `bmad/stories/docs-reorg-core.story.md` — Story — riorganizzazione docs core: Activity
->>>>>>> laraxot/dev
 
 
 # Story — riorganizzazione docs core: Activity
@@ -642,11 +614,7 @@ Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../br
 
 Legacy: [`docs/archive`](../../archive/), [`docs/archived`](../../archived/), [`docs/superseded`](../../superseded/), [`docs/raw`](../../raw/), [`docs/chat`](../..
 
-<<<<<<< HEAD
 ### `bmad/stories/0030-folio-routing-centralization.story.md` — Story: centralizzare il routing Folio dei moduli
-=======
-### `bmad/stories/folio-routing-centralization.story.md` — Story: centralizzare il routing Folio dei moduli
->>>>>>> laraxot/dev
 
 
 # Story: centralizzare il routing Folio dei moduli
@@ -669,11 +637,7 @@ Un modulo di dominio **non** è il router Folio, con o senza il modulo Cms.
 
 Motivi:
 
-<<<<<<< HEAD
 ### `bmad/stories/0024-phpstan-activity-tests-zero.story.md` — Story — PHPStan Activity tests a zero
-=======
-### `bmad/stories/phpstan-activity-tests-zero.story.md` — Story — PHPStan Activity tests a zero
->>>>>>> laraxot/dev
 
 
 # Story — PHPStan Activity tests a zero
@@ -686,11 +650,7 @@ riflettere bug di produzione: TestCase FQCN corrotto, `use` dopo il codice,
 expectation Filament obsolete, helper Pest non caricati.
 
 Supersede parziale: residui test documentati in
-<<<<<<< HEAD
 `0025-phpstan-conflict-markers-bootstrap.story.md` (~112 typing Pest/harness).
-=======
-`phpstan-conflict-markers-bootstrap.story.md` (~112 typing Pest/harness).
->>>>>>> laraxot/dev
 Link da: diario `Xot/docs/bmad/stories/phpstan-modules-swarm-random.story.md`,
 indice BMAD Activity.
 
@@ -700,11 +660,7 @@ se possibile; aggiornare docs bmad modulo + diario Xot swarm.
 ## Cosa è stato corretto
 
 
-<<<<<<< HEAD
 ### `bmad/stories/0025-phpstan-conflict-markers-bootstrap.story.md` — Story — Conflict markers Activity (PHP)
-=======
-### `bmad/stories/phpstan-conflict-markers-bootstrap.story.md` — Story — Conflict markers Activity (PHP)
->>>>>>> laraxot/dev
 
 
 # Story — Conflict markers Activity (PHP)
@@ -727,11 +683,7 @@ Filament XotBase).
 ## Lock
 
 
-<<<<<<< HEAD
 ### `bmad/stories/0026-phpstan-modules-zero.story.md` — Story — PHPStan Modules/Activity → 0
-=======
-### `bmad/stories/phpstan-modules-zero.story.md` — Story — PHPStan Modules/Activity → 0
->>>>>>> laraxot/dev
 
 
 # Story — PHPStan Modules/Activity → 0
@@ -746,11 +698,7 @@ Il gate PHPStan su `Modules/Activity` era a **151 file_errors** (inventario
 contratto, non silenziare PHPStan.
 
 Supersede il debito typing residuo di
-<<<<<<< HEAD
 [phpstan-conflict-markers-bootstrap](0025-phpstan-conflict-markers-bootstrap.story.md)
-=======
-[phpstan-conflict-markers-bootstrap](phpstan-conflict-markers-bootstrap.story.md)
->>>>>>> laraxot/dev
 (app già a 0).
 
 ## Acceptance criteria
@@ -758,11 +706,7 @@ Supersede il debito typing residuo di
 - [x] `php -d memory_limit=2G ./vendor/bin/phpstan analyse Modules/Activity --no-progress` → **0 errori**
 - [x] Nessun `@phpstan-ignore` / baseline
 
-<<<<<<< HEAD
 ### `bmad/stories/0021-quality-gates-phpstan-swarm.story.md` — Activity — PHPStan quality gate swarm (2026-09-29)
-=======
-### `bmad/stories/quality-gates-phpstan-swarm.story.md` — Activity — PHPStan quality gate swarm (2026-09-29)
->>>>>>> laraxot/dev
 
 
 # Activity — PHPStan quality gate swarm (2026-09-29)
@@ -5169,11 +5113,7 @@ Solo `laravel/Modules/Activity/tests/Unit/**/*.php` (10 file). Nessun file di `a
 |------|----------------|-------------|
 | `Actions/ActivityActionsUnitTest.php` | contratto costruttori di `ActivityMaintenan
 
-<<<<<<< HEAD
 ### `stories/0008-activity-audit.md` — Story Activity Audit Log Completo
-=======
-### `stories/activity-audit.md` — Story Activity Audit Log Completo
->>>>>>> laraxot/dev
 
 # Story Activity Audit Log Completo
 
@@ -5191,11 +5131,7 @@ Come cittadino o operatore comunale, voglio vedere la cronologia completa di una
 - **Palette**: Accento `forest #1E6B50`, neutri tintati `paper #F6F4EE`, `ink #22302A`
 - **Typography**: Testata `Spline Sans 700–800`, corpo `IBM P
 
-<<<<<<< HEAD
 ### `stories/0003-activity-mixed-type-reduction.story.md` — Story: Riduzione uso di `mixed`: Activity
-=======
-### `stories/activity-mixed-type-reduction.story.md` — Story: Riduzione uso di `mixed`: Activity
->>>>>>> laraxot/dev
 
 
 # Story: Riduzione uso di `mixed`: Activity
@@ -5218,11 +5154,7 @@ La maggior parte dei `mixed` del modulo e' gia' giustificata:
   rispecchiano le firme vendor di Eloquent (`whereDate(..., mixed $value)`, ecc.) -
   narrowing rompe la generazione automatica.
 
-<<<<<<< HEAD
 ### `stories/0011-audit-qualita.story.md` — Audit qualita' — modulo Activity
-=======
-### `stories/audit-qualita.story.md` — Audit qualita' — modulo Activity
->>>>>>> laraxot/dev
 
 
 # Audit qualita' — modulo Activity
@@ -5245,11 +5177,7 @@ Ambito: solo `Modules/Activity` (documentazione e `app/`).
   omonimo (contenuto unico conservato sotto "Contenuto unito da ..."), 7 rimossi perche' vuoti
   o gia' contenuti nel canonico. La data originale e' ora nel frontmatter `created:`.
 
-<<<<<<< HEAD
 ### `stories/0009-consolidation-activity-docs.story.md` — Story: Activity Module Documentation Consolidation (Phase 1)
-=======
-### `stories/consolidation-activity-docs.story.md` — Story: Activity Module Documentation Consolidation (Phase 1)
->>>>>>> laraxot/dev
 
 
 # Story: Activity Module Documentation Consolidation (Phase 1)
@@ -5272,11 +5200,7 @@ Organize 41 orphaned `.md` files in Activity module into structured BMAD hierarc
 
 Activity module `docs/` contained 155 .md files with:
 
-<<<<<<< HEAD
 ### `stories/0004-lang-files-pipe-corruption.story.md` — Story: file di lingua corrotti da una pipe prima di ogni carattere
-=======
-### `stories/lang-files-pipe-corruption.story.md` — Story: file di lingua corrotti da una pipe prima di ogni carattere
->>>>>>> laraxot/dev
 
 
 # Story: file di lingua corrotti da una pipe prima di ogni carattere
@@ -5299,11 +5223,7 @@ so that **l'interfaccia sia leggibile e le traduzioni del modulo servano a qualc
 E, dietro: come **agente che esegue i quality gate**, voglio che una corruzione
 **gia' committata** venga vista, perche' oggi il preflight guarda solo la dirty l
 
-<<<<<<< HEAD
 ### `stories/0006-phpstan-cleanup-activity-wave.dev.md` — [DEV] PHPStan cleanup — Activity
-=======
-### `stories/phpstan-cleanup-activity-wave.dev.md` — [DEV] PHPStan cleanup — Activity
->>>>>>> laraxot/dev
 
 
 # [DEV] PHPStan cleanup — Activity
@@ -5320,11 +5240,7 @@ E, dietro: come **agente che esegue i quality gate**, voglio che una corruzione
 - `tests/Unit/CanPaginateTest.php`, `tests/Unit/Actions/RestoreActivityActionExecuteTest.php`, `tests/Unit/Filament/ListLogActivitiesPureMethodsTest.php`
 - `tests/Fixtures/RestoreActivityRecordingModel.php`, `RestoreActivityFailingUpdateModel.php`, `RestoreActivityEmptyModel.php`, `ListLogActivitiesTransl
 
-<<<<<<< HEAD
 ### `stories/0006-phpstan-cleanup-activity-wave.story.md` — [STORY] PHPStan cleanup — Activity
-=======
-### `stories/phpstan-cleanup-activity-wave.story.md` — [STORY] PHPStan cleanup — Activity
->>>>>>> laraxot/dev
 
 
 # [STORY] PHPStan cleanup — Activity
@@ -5340,11 +5256,7 @@ Perimetro: segnalazioni PHPStan (level max) del modulo Activity. Errori di parte
 **Scopo del codice.** Il modulo registra e mostra l'activity log (Spatie ActivityLog) e include la pagina **Log Viewer**: elenco e albero di `storage/logs`,
 lettura della *coda* del file (finestra da 128 KB a 4 MB), parsing delle voci, filtro 
 
-<<<<<<< HEAD
 ### `stories/0007-phpstan-cleanup-activity.dev.md` — [DEV] PHPStan cleanup — Activity
-=======
-### `stories/phpstan-cleanup-activity.dev.md` — [DEV] PHPStan cleanup — Activity
->>>>>>> laraxot/dev
 
 
 # [DEV] PHPStan cleanup — Activity
@@ -5361,11 +5273,7 @@ lettura della *coda* del file (finestra da 128 KB a 4 MB), parsing delle voci, f
 - `tests/Unit/CanPaginateTest.php`, `tests/Unit/Actions/RestoreActivityActionExecuteTest.php`, `tests/Unit/Filament/ListLogActivitiesPureMethodsTest.php`
 - `tests/Fixtures/RestoreActivityRecordingModel.php`, `RestoreActivityFailingUpdateModel.php`, `RestoreActivityEmptyModel.php`, `ListLogActivitiesTransl
 
-<<<<<<< HEAD
 ### `stories/0007-phpstan-cleanup-activity.story.md` — [STORY] PHPStan cleanup — Activity
-=======
-### `stories/phpstan-cleanup-activity.story.md` — [STORY] PHPStan cleanup — Activity
->>>>>>> laraxot/dev
 
 
 # [STORY] PHPStan cleanup — Activity
@@ -5381,11 +5289,7 @@ Perimetro: segnalazioni PHPStan (level max) del modulo Activity. Errori di parte
 **Scopo del codice.** Il modulo registra e mostra l'activity log (Spatie ActivityLog) e include la pagina **Log Viewer**: elenco e albero di `storage/logs`,
 lettura della *coda* del file (finestra da 128 KB a 4 MB), parsing delle voci, filtro 
 
-<<<<<<< HEAD
 ### `stories/0013-phpstan-log-tests-false-positives.story.md` — 227.1 Activity — 183 segnalazioni PHPStan, zero difetti
-=======
-### `stories/phpstan-log-tests-false-positives.story.md` — 227.1 Activity — 183 segnalazioni PHPStan, zero difetti
->>>>>>> laraxot/dev
 
 
 # 227.1 Activity — 183 segnalazioni PHPStan, zero difetti
@@ -5408,11 +5312,7 @@ COMPOSER_ALLOW_SUPERUSER=1 ./vendor/bin/phpstan analyse Modules/Activity Modules
 
 Pest dichiara nelle proprie `Functions.php`:
 
-<<<<<<< HEAD
 ### `stories/0010-placeholder-translations-cleanup.story.md` — Via le traduzioni segnaposto dai file di lingua
-=======
-### `stories/placeholder-translations-cleanup.story.md` — Via le traduzioni segnaposto dai file di lingua
->>>>>>> laraxot/dev
 
 
 # Via le traduzioni segnaposto dai file di lingua
