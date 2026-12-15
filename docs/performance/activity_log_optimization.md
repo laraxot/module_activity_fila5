@@ -1,15 +1,11 @@
 ---
-module: theme
-topic: activity_log_optimization
-canonical: ../../../../Themes/docs/shared-components/ACTIVITY_LOG_OPTIMIZATION.md
+title: "Activity Log Optimization - Activity Module"
+type: note
+status: draft
+updated: 2026-10-23
+tags: [docs, activity, performance]
+qmd: "activity log optimization - activity module activity"
 ---
-
-See canonical documentation: ../../../../Themes/docs/shared-components/ACTIVITY_LOG_OPTIMIZATION.md
-
----
-
-<!-- Merged from ACTIVITY_LOG_OPTIMIZATION.md, which collided with this file on case-insensitive filesystems. -->
-
 # Activity Log Optimization - Activity Module
 
 ## 🚨 Critical Issues Identified

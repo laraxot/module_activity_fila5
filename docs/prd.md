@@ -1,3 +1,11 @@
+---
+title: "PRD - Activity Module"
+type: note
+status: draft
+updated: 2026-10-07
+tags: [docs, activity]
+qmd: "prd - activity module activity"
+---
 # PRD - Activity Module
 
 ## 1. Executive Summary
@@ -7,6 +15,22 @@ The Activity module is responsible for tracking and logging all system actions, 
 - **System Administrators:** Monitor system health and audit logs.
 - **Security Officers:** Review access logs for compliance and security investigations.
 - **Internal Developers:** Integrate activity logging into other modules.
+
+## 🎯 Goals & Success Metrics
+- **Goal 1:** 100% PHPStan L10 compliance.
+- **Goal 2:** Seamless integration with XotBase.
+
+
+# PRD - Activity Module (2025-2026 Lean Standard)
+
+## 1. Problem Statement
+System observability and audit trails are fragmented and lack a unified, type-safe implementation. There is a need for a centralized, agnostic module that handles logging and event sourcing across all platform modules without creating circular dependencies.
+
+## 2. KPIs (Key Performance Indicators)
+- **Compliance**: 100% PHPStan Level 10 across all module files.
+- **Performance**: < 5ms overhead for log generation (using asynchronous queues).
+- **Quality**: 0 issues reported by PHPMD and PHPInsights.
+- **Coverage**: > 80% test coverage for core logging actions.
 
 ## 3. Functional Requirements
 
@@ -27,37 +51,38 @@ The Activity module is responsible for tracking and logging all system actions, 
 - 100% PHPStan Level 10 compliance.
 - Test coverage > 80% for logging logic.
 - API documentation completed.
+## 4. Technical Specifications
 
----
+### Agnostic Design
+- The module must NOT depend on domain-specific modules (e.g., Ptv, Fixcity).
+- Use `UserContract` for causer identification to remain auth-provider agnostic.
 
-<!-- Merged from PRD.md, which collided with this file on case-insensitive filesystems. -->
+### Data Schema
+- **activities**: Standard Spatie Activity Log schema with `batch_uuid` and `event` columns.
+- **snapshots**: State capture for event sourcing.
+- **stored_events**: Immutable event log for domain state reconstruction.
 
----
-title: "Product Requirements Document (PRD) - Activity Module"
-module: "Activity"
-type: concept
-tags: [PRD, activity, audit, logging]
-created: 2026-08-04
-updated: 2026-08-04
----
-# Product Requirements Document (PRD) - Activity Module
+## 5. Success Criteria
+- All Filament resources are refactored into the `Schemas/Tables` structure.
+- Full quality pipeline (PHPStan, PHPMD, PHPInsights, Pest) passes without errors.
+- Documentation in `docs/wiki/` is updated and ingested.
+- Log user actions (create, update, delete).
+- Track system events (login, logout, errors).
+- Search and filter activity logs by module, user, and date.
+- Retention policy management for logs.
 
-**Module**: Activity
-**Version**: 1.0
-**Status**: Draft
-**Author**: Product Team
+## 4. Service Interface (The Contract)
+- **API Endpoints:**
+  - `POST /api/activity/log`: Submit a new activity entry.
+  - `GET /api/activity/search`: Retrieve filtered logs.
+- **Events:**
+  - `ActivityLogged`: Dispatched whenever a new activity is recorded.
 
-## Executive Summary
-Activity tracking and audit logging module for Laraxot platform.
+## 5. System Architecture & Dependencies
+- **Data Ownership:** Owns the `activities` table.
+- **Downstream Dependencies:** Depends on the `User` module for user identification.
 
-## Functional Requirements
-- Audit trail for all user actions
-- Activity logging with Spatie Laravel Activity Log
-- Filament resource for activity browsing
-- Integration with all modules
-
-## Technical Specifications
-- PHPStan Level 10 compliance
-- Pest test coverage >90%
-- Integration with Xot base models
-
+## 6. Non-Functional Requirements
+- **Performance:** Logging must be asynchronous to avoid blocking main requests.
+- **Observability:** Must expose metrics for logging rate and failure rate.
+- **Security:** Logs must be immutable and access-controlled.

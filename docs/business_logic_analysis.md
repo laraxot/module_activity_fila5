@@ -1,7 +1,14 @@
+---
+title: "Activity Module - Business Logic Analysis"
+qmd: "activity business logic analysis md"
+type: note
+tags: [documentation]
+---
+
 # Activity Module - Business Logic Analysis
 
 ## Overview
-The Activity module provides comprehensive audit logging and event sourcing capabilities for the Quaeris platform. It tracks user actions, system events, and data changes across all modules.
+The Activity module provides comprehensive audit logging and event sourcing capabilities for the <nome progetto> platform. It tracks user actions, system events, and data changes across all modules.
 
 ## Business Purpose
 - **Audit Trail**: Maintain complete audit trails for compliance and security

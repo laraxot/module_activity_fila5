@@ -1,6 +1,12 @@
+---
+title: "Activity Module: Philosophy, Purpose, and Design Principles"
+qmd: "activity philosophy md"
+type: note
+tags: [documentation]
+---
+
 # Activity Module: Philosophy, Purpose, and Design Principles
 
-**Date:** December 23, 2025
 
 ## 🎯 Purpose and Core Responsibilities
 

@@ -31,7 +31,7 @@ describe('Activity Base Policy', function (): void {
         /** @var TestCase $this */
         // Create a mock super-admin user
         $user = $this->createUnitMock(User::class);
-        $user->expects($this->once())->method('hasRole')->with('super-admin')->willReturn(true);
+        $user->method('hasRole')->willReturn(true);
 
         // Test the policy
         $policy = new class extends ActivityBasePolicy

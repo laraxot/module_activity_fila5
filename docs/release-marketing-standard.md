@@ -1,4 +1,5 @@
 ---
+qmd: "activity release marketing standard md"
 title: "Release e README marketing — Activity"
 type: reference
 status: approved
@@ -19,7 +20,7 @@ Ogni modulo/tema deve essere pubblicabile, comprensibile e desiderabile: workflo
 - `../README.md`
 - `../.github/workflows/semantic-release.yml`
 - `../.releaserc.json`
-- `../changelog.md`
+- `../CHANGELOG.md`
 
 ## Confidenza
 

@@ -7,6 +7,7 @@ namespace Modules\Activity\Tests\Unit\Actions;
 use Illuminate\Database\Eloquent\Model;
 use InvalidArgumentException;
 use Modules\Activity\Actions\LogActivityAction;
+use Modules\Activity\Models\Activity;
 use Modules\Activity\Tests\TestCase;
 
 uses(TestCase::class);
@@ -22,9 +23,9 @@ test('LogActivityAction execute rifiuta user non User', function (): void {
         user: $nonUser,
     );
 
-    expect(fn (): mixed => $action->execute())
-        ->toThrow(InvalidArgumentException::class, 'User must be an instance of User');
-});
+    expect(fn (): Activity => $action->execute())
+        ->toThrow(InvalidArgumentException::class, 'User must implement UserContract');
+})->group('ACTIVITY-LOG-INV-2');
 
 test('LogActivityAction execute accetta user null senza persistenza', function (): void {
     $action = new LogActivityAction(type: 'anonymous_event');

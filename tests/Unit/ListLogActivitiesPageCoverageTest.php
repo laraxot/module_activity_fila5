@@ -15,7 +15,7 @@ uses(TestCase::class);
 
 beforeEach(function (): void {
     /** @var TestCase $this */
-    $this->page = new class() extends ListLogActivities
+    $this->page = new class extends ListLogActivities
     {
         public static function getResource(): string
         {
@@ -43,7 +43,7 @@ describe('List Log Activities Page Coverage', function (): void {
     });
 
     test('get breadcrumb uses static breadcrumb when set', function (): void {
-        $page = new class() extends ListLogActivities
+        $page = new class extends ListLogActivities
         {
             protected static ?string $breadcrumb = 'Custom Breadcrumb';
 
@@ -62,7 +62,7 @@ describe('List Log Activities Page Coverage', function (): void {
     });
 
     test('can restore activity returns false when resource lacks can restore method', function (): void {
-        $page = new class() extends ListLogActivities
+        $page = new class extends ListLogActivities
         {
             public static function getResource(): string
             {
@@ -91,8 +91,7 @@ describe('List Log Activities Page Coverage', function (): void {
     });
 
     test('send restore success notification returns notification', function (): void {
-        /** @var TestCase $this */
-        $page = new class() extends ListLogActivities
+        $page = new class extends ListLogActivities
         {
             /** @return class-string */
             public static function getResource(): string
@@ -107,13 +106,11 @@ describe('List Log Activities Page Coverage', function (): void {
         };
 
         $notification = $page->exposeRestoreSuccess();
-
-        Assert::assertInstanceOf(Notification::class, $notification);
+        Assert::assertNotEmpty($notification->getTitle());
     });
 
     test('send restore failure notification without message returns notification', function (): void {
-        /** @var TestCase $this */
-        $page = new class() extends ListLogActivities
+        $page = new class extends ListLogActivities
         {
             /** @return class-string */
             public static function getResource(): string
@@ -128,13 +125,11 @@ describe('List Log Activities Page Coverage', function (): void {
         };
 
         $notification = $page->exposeRestoreFailure();
-
-        Assert::assertInstanceOf(Notification::class, $notification);
+        Assert::assertNotEmpty($notification->getTitle());
     });
 
     test('send restore failure notification with message includes body', function (): void {
-        /** @var TestCase $this */
-        $page = new class() extends ListLogActivities
+        $page = new class extends ListLogActivities
         {
             /** @return class-string */
             public static function getResource(): string
@@ -149,8 +144,7 @@ describe('List Log Activities Page Coverage', function (): void {
         };
 
         $notification = $page->exposeRestoreFailure('test message');
-
-        Assert::assertInstanceOf(Notification::class, $notification);
+        Assert::assertSame('test message', $notification->getBody());
     });
 
     test('can restore activity with record executes resource check', function (): void {

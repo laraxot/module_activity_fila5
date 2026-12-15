@@ -5,25 +5,31 @@ declare(strict_types=1);
 namespace Modules\Activity\Actions;
 
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Log;
 use InvalidArgumentException;
 use Modules\Activity\Models\Activity;
-use Modules\User\Models\User;
+use Modules\Xot\Contracts\UserContract;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Activity Logger Action.
  *
  * Logs user activities and system events using Queueable Actions
+ *
+ * @see docs/contracts/activity-logger.md
+ *
+ * @contract docs/contracts/activity-logger.md
  */
 class ActivityLogger
 {
     use QueueableAction;
 
     /**
+     * Log activity.
+     *
      * @param  array<string, mixed>|null  $properties
      */
     public function log(
@@ -36,19 +42,20 @@ class ActivityLogger
         $userId = null;
         if ($user !== null) {
             // Type checking for User model
-            if (! $user instanceof User) {
-                throw new InvalidArgumentException('User must be an instance of User');
+            if (! $user instanceof UserContract) {
+                throw new InvalidArgumentException('User must implement UserContract');
             }
 
             // Type narrowing for user ID - use getAttribute for Eloquent models
             $userId = $user->getAttribute('id');
         }
         if ($userId === null) {
-            $userId = Auth::id();
+            $authId = Auth::id();
+            // Auth::id() e' int|string|null; un mock o un driver buggato puo' restituire altro.
+            $userId = is_int($authId) || is_string($authId) ? $authId : null;
         }
 
-        /** @var Activity $activity */
-        $activity = Activity::create([
+        $activity = Activity::typedQuery()->create([
             'log_name' => 'default',
             'description' => $description ?? $type,
             'subject_type' => $subject ? $subject::class : null,
@@ -70,54 +77,46 @@ class ActivityLogger
     /**
      * Log created event.
      */
-    public function created(Model $model, ?User $user = null): Activity
+    public function created(Model $model, ?UserContract $user = null): Activity
     {
-        $action = new LogModelCreatedAction($model, $user);
-
-        return $action->execute();
+        return (new LogModelCreatedAction($model, $user instanceof Model ? $user : null))->execute();
     }
 
     /**
      * Log updated event.
      */
-    public function updated(Model $model, ?User $user = null): Activity
+    public function updated(Model $model, ?UserContract $user = null): Activity
     {
-        $action = new LogModelUpdatedAction($model, $user);
-
-        return $action->execute();
+        return (new LogModelUpdatedAction($model, $user instanceof Model ? $user : null))->execute();
     }
 
     /**
      * Log deleted event.
      */
-    public function deleted(Model $model, ?User $user = null): Activity
+    public function deleted(Model $model, ?UserContract $user = null): Activity
     {
-        $action = new LogModelDeletedAction($model, $user);
-
-        return $action->execute();
+        return (new LogModelDeletedAction($model, $user instanceof Model ? $user : null))->execute();
     }
 
     /**
      * Log login event.
      */
-    public function login(User $user): Activity
+    public function login(UserContract $user): Activity
     {
-        $action = new LogUserLoginAction($user);
-
-        return $action->execute();
+        return (new LogUserLoginAction($user))->execute();
     }
 
     /**
      * Log logout event.
      */
-    public function logout(User $user): Activity
+    public function logout(UserContract $user): Activity
     {
-        $action = new LogUserLogoutAction($user);
-
-        return $action->execute();
+        return (new LogUserLogoutAction($user))->execute();
     }
 
     /**
+     * Log custom event.
+     *
      * @param  array<string, mixed>|null  $properties
      */
     public function custom(
@@ -132,9 +131,9 @@ class ActivityLogger
     /**
      * Get activities for user.
      *
-     * @return Collection<int, Activity>
+     * @return EloquentCollection<int, Activity>
      */
-    public function getUserActivities(User $user, int $limit = 50): Collection
+    public function getUserActivities(UserContract $user, int $limit = 50): EloquentCollection
     {
         if ($limit <= 0) {
             throw new InvalidArgumentException('Limit must be positive');
@@ -146,37 +145,39 @@ class ActivityLogger
             $userKeyValues[] = $userKey;
         }
 
-        return Activity::query()
+        $query = Activity::typedQuery()
             ->with('subject')
             ->whereIn('causer_id', $userKeyValues)
             ->where('causer_type', $user::class)
             ->latest()
-            ->limit($limit)
-            ->get();
+            ->limit($limit);
+
+        return Activity::typedGet($query);
     }
 
     /**
      * Get activities for model.
      *
-     * @return Collection<int, Activity>
+     * @return EloquentCollection<int, Activity>
      */
-    public function getModelActivities(Model $model, int $limit = 50): Collection
+    public function getModelActivities(Model $model, int $limit = 50): EloquentCollection
     {
-        return Activity::query()
+        $query = Activity::typedQuery()
             ->with('causer')
             ->where('subject_type', $model::class)
             ->where('subject_id', $model->getKey())
             ->latest()
-            ->limit($limit)
-            ->get();
+            ->limit($limit);
+
+        return Activity::typedGet($query);
     }
 
     /**
      * Get activities by type.
      *
-     * @return Collection<int, Activity>
+     * @return EloquentCollection<int, Activity>
      */
-    public function getByType(string $type, int $limit = 50): Collection
+    public function getByType(string $type, int $limit = 50): EloquentCollection
     {
         if ($type === '') {
             throw new InvalidArgumentException('Type cannot be empty');
@@ -185,30 +186,32 @@ class ActivityLogger
             throw new InvalidArgumentException('Limit must be positive');
         }
 
-        return Activity::query()
+        $query = Activity::typedQuery()
             ->with(['causer', 'subject'])
             ->where('event', $type)
             ->latest()
-            ->limit($limit)
-            ->get();
+            ->limit($limit);
+
+        return Activity::typedGet($query);
     }
 
     /**
      * Get recent activities.
      *
-     * @return Collection<int, Activity>
+     * @return EloquentCollection<int, Activity>
      */
-    public function getRecent(int $limit = 50): Collection
+    public function getRecent(int $limit = 50): EloquentCollection
     {
         if ($limit <= 0) {
             throw new InvalidArgumentException('Limit must be positive');
         }
 
-        return Activity::query()
+        $query = Activity::typedQuery()
             ->with(['causer', 'subject'])
             ->latest()
-            ->limit($limit)
-            ->get();
+            ->limit($limit);
+
+        return Activity::typedGet($query);
     }
 
     /**
@@ -220,7 +223,7 @@ class ActivityLogger
             throw new InvalidArgumentException('Days must be positive');
         }
 
-        $deletedCount = Activity::where('created_at', '<', now()->subDays($days))
+        $deletedCount = Activity::typedQuery()->where('created_at', '<', now()->subDays($days))
             ->delete();
 
         $deleted = is_int($deletedCount) ? $deletedCount : 0;
@@ -238,9 +241,9 @@ class ActivityLogger
      *
      * @return array{total: int, by_type: array<string, int>, today: int, this_week: int, this_month: int}
      */
-    public function getStatistics(?User $user = null): array
+    public function getStatistics(?UserContract $user = null): array
     {
-        $query = Activity::query();
+        $query = Activity::typedQuery();
 
         if ($user) {
             $query->where('causer_id', $user->getKey())

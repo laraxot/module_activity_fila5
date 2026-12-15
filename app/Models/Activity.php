@@ -5,29 +5,90 @@ declare(strict_types=1);
 namespace Modules\Activity\Models;
 
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Query\Builder as QueryBuilder;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
-use Modules\Activity\Database\Factories\ActivityFactory;
+use Modules\Activity\Traits\ActivityScopes;
 use Modules\Xot\Models\Traits\HasXotFactory;
 use Spatie\Activitylog\Models\Activity as SpatieActivity;
 use Spatie\SchemalessAttributes\Casts\SchemalessAttributes;
 
 /**
- * @property Collection<string, mixed>|null $properties
- * @property Collection<int, mixed> $attribute_changes
- * @property string|null             $batch_uuid
+ * Class Activity.
+ *
+ * Modello audit log del modulo: estende Spatie Activitylog sulla connessione `activity`.
+ * Scopo: tracciare eventi (created/updated/deleted/login/…) con subject, causer e properties.
+ *
+ * @property int $id
+ * @property string|null $log_name
+ * @property string $description
+ * @property string|null $subject_type
+ * @property string|null $subject_id
+ * @property string|null $causer_type
+ * @property string|null $causer_id
+ * @property array<string, mixed>|Collection<array-key, mixed>|null $properties
+ * @property Collection<int, mixed>|null $attribute_changes
+ * @property string|null $batch_uuid
+ * @property string|null $event
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
+ * @property string|null $updated_by
+ * @property string|null $created_by
+ * @property string|null $deleted_at
+ * @property string|null $deleted_by
+ * @property-read Model|null $causer
+ * @property-read Collection<int, mixed> $changes
+ * @property-read Model|null $subject
+ * @see Modules/Activity/docs/adr/0002-activity-models-on-dedicated-connection.md
+ * @method static Activity create(array<string, mixed> $attributes = [])
+ * @method static Builder<static> where(string|array<string, mixed> $column, mixed $operator = null, mixed $value = null, string $boolean = 'and')
+ *
+ * @method static Builder<static> query()
+ * @method static Builder<static> newQuery()
+ * @method static Builder<static> inLog(string $logName)
+ * @method static Builder<static> forEvent(string $event)
+ *
+ * @mixin \Eloquent
+ *
+ * @see Modules/Activity/docs/contracts/activity-logger.md come si registra un evento
  */
 class Activity extends SpatieActivity
 {
-    /**
-     * @phpstan-use HasXotFactory<ActivityFactory>
-     */
+    use ActivityScopes;
     use HasXotFactory;
 
     /** @var string */
     protected $connection = 'activity';
 
     protected $table = 'activity_log';
+
+    /**
+     * Entry point tipizzato per le Action del modulo (evita builder troppo larghi di Spatie).
+     *
+     * @return Builder<Activity>
+     */
+    public static function typedQuery(): Builder
+    {
+        return (new self)->newQuery();
+    }
+
+    /**
+     * @param  Builder<Activity>|QueryBuilder  $query
+     * @return EloquentCollection<int, Activity>
+     */
+    public static function typedGet(Builder|QueryBuilder $query): EloquentCollection
+    {
+        $activities = [];
+        foreach ($query->get() as $activity) {
+            if ($activity instanceof self) {
+                $activities[] = $activity;
+            }
+        }
+
+        return new EloquentCollection($activities);
+    }
 
     /** @var list<string> */
     protected $fillable = [
@@ -44,6 +105,9 @@ class Activity extends SpatieActivity
         'batch_uuid',
     ];
 
+    /**
+     * @return array<string, string>
+     */
     protected function casts(): array
     {
         return [
@@ -51,32 +115,4 @@ class Activity extends SpatieActivity
             'attribute_changes' => 'collection',
         ];
     }
-
-    /**
-     * @param  Builder<self>  $query
-     * @return Builder<self>
-     */
-    public function scopeForBatch(Builder $query, string $batchUuid): Builder
-    {
-        return $query->where('batch_uuid', $batchUuid);
-    }
-
-    /**
-     * @param  Builder<self>  $query
-     * @return Builder<self>
-     */
-    public function scopeHasBatch(Builder $query): Builder
-    {
-        return $query->whereNotNull('batch_uuid');
-    }
-
-    // NOTE
-    // ----
-    // We intentionally do not override static query helper methods here
-    // (query, whereDate, whereMonth, whereYear, whereBetween, selectRaw,
-    // latest, limit, with, count, clone). The underlying
-    // Spatie\Activitylog\Models\Activity base model already exposes the
-    // appropriate fluent Eloquent API, and PHPStan understands these via
-    // the @method annotations declared in this PHPDoc. Keeping only the
-    // annotations avoids return.type conflicts while preserving behaviour.
 }

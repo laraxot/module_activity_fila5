@@ -1,17 +1,18 @@
 ---
 title: "Agent instructions"
 type: reference
-tags: [agents, coding-agent, llm-wiki]
+status: draft
+tags: [agents, coding-agent, llm-wiki, docs, activity]
 created: 2026-07-01
-updated: 2026-07-01
-qmd: "istruzioni agenti LLM wiki modulo"
+updated: 2026-10-08
+qmd: "istruzioni agenti LLM wiki modulo activity"
 issues: []
 discussions: []
 related:
   - ./coding-agent-manifests.md
 ---
 
-# Activity {{TYPE^}} LLM Wiki Agent Instructions
+# Activity Module LLM Wiki Agent Instructions
 
 > **Module/Theme:** Activity
 > **Scope:** Activity-specific knowledge only
@@ -149,5 +150,5 @@ Related:
 ## Related Documentation
 
 - [Project Wiki Integration](../../docs/wiki/README.md)
-- [Project Wiki Agent Instructions](../../docs/wiki/AGENTS.md)
+- [Project Wiki Agent Instructions](../../../../../AGENTS.md)
 - [Module Documentation](../README.md)

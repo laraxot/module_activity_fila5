@@ -1,3 +1,11 @@
+---
+title: "Errori Comuni Filament nel Modulo Activity"
+type: note
+status: draft
+updated: 2026-10-07
+tags: [docs, activity]
+qmd: "errori comuni filament nel modulo activity activity"
+---
 # Errori Comuni Filament nel Modulo Activity
 
 ## Errori di Metodi Statici
@@ -146,7 +154,7 @@ class ListSnapshots extends ListRecords
    - Commentare il codice complesso
    - Mantenere i metodi piccoli e focalizzati
    - Seguire il principio DRY (Don't Repeat Yourself)
-   - Documentare le modifiche nei file changelog.md
+   - Documentare le modifiche nei file CHANGELOG.md
 
 4. **Verifica del Codice**
    - Eseguire i test automatici dopo le modifiche

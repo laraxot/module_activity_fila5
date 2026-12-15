@@ -9,6 +9,10 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Record activity for a subject identified by class and id (no Model instance required).
+ *
+ * @see docs/contracts/record-subject-activity-action.md
+ *
+ * @contract docs/contracts/record-subject-activity-action.md
  */
 class RecordSubjectActivityAction
 {
@@ -26,7 +30,7 @@ class RecordSubjectActivityAction
         ?string $description = null,
     ): Activity {
         /** @var Activity */
-        return Activity::create([
+        return Activity::typedQuery()->create([
             'log_name' => 'default',
             'description' => $description ?? sprintf('%s %s', class_basename($subjectType), $event),
             'subject_type' => $subjectType,

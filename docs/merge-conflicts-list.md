@@ -1,3 +1,10 @@
+---
+title: "Merge conflict markers — file list"
+qmd: "activity merge conflicts list md"
+type: note
+tags: [documentation]
+---
+
 # Merge conflict markers — file list
 
 Elenco dei file trovati contenenti marker di merge (<<<<<<<, >>>>>>>, .merge_file). Seguire la lista per assegnare task agli agenti.
@@ -19,7 +26,7 @@ Elenco dei file trovati contenenti marker di merge (<<<<<<<, >>>>>>>, .merge_fil
 - laravel/Modules/Geo/resources/js/components/coordinate-picker-styles.js
 - laravel/Modules/Geo/docs/wiki/index.md
 - laravel/Modules/Geo/docs/wiki/log.md
-- laravel/Modules/Geo/docs/wiki/agents.md
+- laravel/Modules/Geo/docs/wiki/AGENTS.md
 - laravel/Modules/Fixcity/docs/wiki/index.md
 - laravel/Modules/Fixcity/docs/wiki/log.md
 - laravel/Modules/Fixcity/docs/wiki/README.md

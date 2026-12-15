@@ -1,3 +1,10 @@
+---
+title: "📊 analisi e ottimizzazioni - modulo activity"
+qmd: "activity analisi ottimizzazioni md"
+type: note
+tags: [documentation]
+---
+
 # 📊 analisi e ottimizzazioni - modulo activity
 
 ## 🎯 panoramica analisi
@@ -246,6 +253,10 @@ php artisan test
 
 ---
 
+**
+
 **ultimo aggiornamento**: 20 agosto 2025
+
+**=======
 **analista**: claude code
 **stato**: pronto per implementazione

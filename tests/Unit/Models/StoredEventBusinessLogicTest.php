@@ -2,50 +2,46 @@
 
 declare(strict_types=1);
 
+namespace Modules\Activity\Tests\Unit\Models;
+
 use Modules\Activity\Models\StoredEvent;
 use Modules\Activity\Tests\TestCase;
+use Modules\Xot\Models\Traits\HasXotFactory;
 use PHPUnit\Framework\Assert;
+use Spatie\EventSourcing\StoredEvents\Models\EloquentStoredEventQueryBuilder;
+
+use function Safe\class_uses;
 
 uses(TestCase::class);
 
-describe('StoredEvent Business Logic', function (): void {
-    test('stored event has correct connection configured', function (): void {
-        $storedEvent = new StoredEvent;
+test('stored event uses the default connection in testing and the stored_events table', function (): void {
+    $storedEvent = new StoredEvent;
 
-        Assert::assertSame('activity', $storedEvent->getConnectionName());
-    });
+    Assert::assertSame(config('database.default'), $storedEvent->getConnectionName());
+    Assert::assertSame('stored_events', $storedEvent->getTable());
+});
 
-    test('stored event has correct table configured', function (): void {
-        $storedEvent = new StoredEvent;
+test('stored event exposes the event sourcing fillable attributes', function (): void {
+    $expected = [
+        'id',
+        'aggregate_uuid',
+        'aggregate_version',
+        'event_version',
+        'event_class',
+        'event_properties',
+        'meta_data',
+        'created_at',
+        'updated_by',
+        'created_by',
+    ];
 
-        Assert::assertSame('stored_events', $storedEvent->getTable());
-    });
+    Assert::assertSame($expected, (new StoredEvent)->getFillable());
+});
 
-    test('stored event has expected fillable fields for event sourcing', function (): void {
-        $storedEvent = new StoredEvent;
-        $expectedFillable = [
-            'id',
-            'aggregate_uuid',
-            'aggregate_version',
-            'event_version',
-            'event_class',
-            'event_properties',
-            'meta_data',
-            'created_at',
-            'updated_by',
-            'created_by',
-        ];
+test('stored event uses the Xot factory trait', function (): void {
+    Assert::assertArrayHasKey(HasXotFactory::class, class_uses(StoredEvent::class));
+});
 
-        Assert::assertEquals($expectedFillable, $storedEvent->getFillable());
-    });
-
-    test('stored event has query builder methods documented', function (): void {
-        $reflection = new ReflectionClass(StoredEvent::class);
-        $docComment = $reflection->getDocComment();
-
-        Assert::assertStringContainsString('@method', (string) $docComment);
-        Assert::assertStringContainsString('afterVersion', (string) $docComment);
-        Assert::assertStringContainsString('whereAggregateRoot', (string) $docComment);
-        Assert::assertStringContainsString('whereEvent', (string) $docComment);
-    });
+test('stored event exposes the event sourcing query builder', function (): void {
+    Assert::assertInstanceOf(EloquentStoredEventQueryBuilder::class, StoredEvent::query());
 });

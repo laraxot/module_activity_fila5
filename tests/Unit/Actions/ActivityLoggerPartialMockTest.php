@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Actions;
 
-use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Mockery;
 use Modules\Activity\Actions\ActivityLogger as ActivityLoggerAction;
 use Modules\Activity\Adapters\ActivityLogger as ActivityLoggerAdapter;
@@ -24,7 +24,7 @@ test('ActivityLogger Action custom delega a log', function (): void {
 
     /** @var ActivityLoggerAction&Mockery\MockInterface $logger */
     $logger = Mockery::mock(ActivityLoggerAction::class)->makePartial();
-    $logger->shouldReceive('log')
+    TestCase::mockeryExpect($logger->shouldReceive('log'))
         ->once()
         ->with('evt', null, null, null, 'Descrizione')
         ->andReturn($activity);
@@ -33,7 +33,7 @@ test('ActivityLogger Action custom delega a log', function (): void {
 });
 
 test('ActivityLogger Action getByType rifiuta type vuoto', function (): void {
-    expect(fn (): mixed => (new ActivityLoggerAction)->getByType(''))
+    expect(fn (): EloquentCollection => (new ActivityLoggerAction)->getByType(''))
         ->toThrow(\InvalidArgumentException::class);
 });
 
@@ -43,8 +43,8 @@ test('ActivityLogger Adapter login e logout sono invocabili con partial mock', f
 
     /** @var ActivityLoggerAdapter&Mockery\MockInterface $logger */
     $logger = Mockery::mock(ActivityLoggerAdapter::class)->makePartial();
-    $logger->shouldReceive('login')->once()->with($user)->andReturn($activity);
-    $logger->shouldReceive('logout')->once()->with($user)->andReturn($activity);
+    TestCase::mockeryExpect($logger->shouldReceive('login'))->once()->with($user)->andReturn($activity);
+    TestCase::mockeryExpect($logger->shouldReceive('logout'))->once()->with($user)->andReturn($activity);
 
     Assert::assertSame($activity, $logger->login($user));
     Assert::assertSame($activity, $logger->logout($user));

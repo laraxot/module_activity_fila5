@@ -63,6 +63,9 @@ return [
             'label' => 'Visualizza',
             'tooltip' => 'Visualizza i dettagli dello snapshot',
         ],
+        'layout' => [
+            'label' => 'layout',
+        ],
     ],
     'messages' => [
         'success' => [
@@ -100,6 +103,6 @@ return [
         ],
         'label' => 'Snapshots',
         'sort' => 1,
-        'icon' => 'heroicon-o-rectangle-stack',
+        'icon' => 'heroicon-o-collection',
     ],
 ];

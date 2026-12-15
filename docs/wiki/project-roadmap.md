@@ -1,5 +1,5 @@
 ---
-title: "Activity — roadmap modulo"
+title: "Activity: roadmap modulo"
 type: overview
 tags: [activity, roadmap, audit-log, phpstan, pest]
 created: 2026-06-13
@@ -13,9 +13,10 @@ related:
   - overviews/completion-status.md
   - concepts/phpstan-pest-discipline.md
   - ../../../Xot/docs/wiki/overviews/platform-completion-roadmap.md
+status: draft
 ---
 
-# Activity — roadmap modulo
+# Activity: roadmap modulo
 
 > Roadmap **solo Activity**. Per la piattaforma intera: [platform-completion-roadmap](../../../Xot/docs/wiki/overviews/platform-completion-roadmap.md).
 
@@ -30,28 +31,13 @@ related:
 
 ## Milestone modulo
 
-1. **Pest green** — suite `tests/Unit/Actions` + feature con DB test
-2. **Coverage Actions** — `ActivityLogger`, `Log*Action` ≥80% linee critiche
-3. **Hook dominio Fixcity** — log automatico su ticket workflow
-4. **Filament** — resource Activity read-only per admin
+1. **Pest green**: suite `tests/Unit/Actions` + feature con DB test
+2. **Coverage Actions**: `ActivityLogger`, `Log*Action` ≥80% linee critiche
+3. **Hook dominio Fixcity**: log automatico su ticket workflow
+4. **Filament**: resource Activity read-only per admin
 
 ## Regole
 
 - Actions + `QueueableAction`, no Services
 - Test: Pest + `Assert::assert*()` per PHPStan
 - [completion-status](overviews/completion-status.md) aggiornato a ogni sprint
-
----
-
-<!-- Merged from PROJECT-ROADMAP.md, which collided with this file on case-insensitive filesystems. -->
-
----
-title: "Rimando a project-roadmap.md"
-description: "Documento unificato: il contenuto canonico vive in project-roadmap.md."
-status: merged
-tags: [merge, duplicato, case-only]
----
-
-# Documento unificato
-
-Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [project-roadmap.md](./project-roadmap.md).

@@ -1,3 +1,10 @@
+---
+title: "Filament Actions nel Modulo Activity"
+qmd: "activity filament actions usage md"
+type: note
+tags: [documentation]
+---
+
 # Filament Actions nel Modulo Activity
 
 ## Panoramica
@@ -344,7 +351,7 @@ class ListMyModelActivities extends ListLogActivities
 
 ### Documentazione Interna
 - [README Activity Module](../README.md)
-- [README Activity Module](../readme.md)
+- [README Activity Module](../README.md)
 - [ListLogActivitiesAction Details](./actions/list-log-activities-action.md)
 - [ListLogActivities Page](./pages/list-log-activities.md)
 
@@ -355,7 +362,7 @@ class ListMyModelActivities extends ListLogActivities
 
 ### Moduli Correlati
 - [IndennitaResponsabilita - Activity Log Integration](../../indennitaresponsabilita/docs/activity-log-integration.md)
-- [Xot - Filament Base Components](../../xot/docs/filament/readme.md)
+- [Xot - Filament Base Components](../../xot/docs/filament/README.md)
 - [Translation Best Practices](../../Xot/docs/translation-best-practices.md)
 - [Service Provider Architecture](../../Xot/docs/service-provider-architecture.md)
 
@@ -364,7 +371,3 @@ class ListMyModelActivities extends ListLogActivities
 - [Xot - Filament Base Components](../../Xot/docs/filament/README.md)
 
 ---
-
-**Ultimo aggiornamento**: 27 Ottobre 2025
-**Pattern**: DRY + KISS per Actions riutilizzabili
-**Conformità**: ✅ PHPStan livello 9+, ✅ Pint, ✅ Test Suite

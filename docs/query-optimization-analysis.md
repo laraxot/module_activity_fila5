@@ -1,7 +1,8 @@
 ---
-module: theme
-topic: query-optimization-analysis
-canonical: ../../../Themes/docs/shared-components/QUERY_OPTIMIZATION_ANALYSIS.md
+title: "Activity Module - Query Optimization Analysis"
+type: note
+status: draft
+updated: 2026-10-08
+tags: [docs, activity]
+qmd: "activity module - query optimization analysis activity"
 ---
-
-See canonical documentation: ../../../Themes/docs/shared-components/QUERY_OPTIMIZATION_ANALYSIS.md

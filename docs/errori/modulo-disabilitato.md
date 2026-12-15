@@ -1,3 +1,10 @@
+---
+title: "Errore: Modulo Activity Disabilitato"
+qmd: "activity errori modulo disabilitato md"
+type: note
+tags: [documentation]
+---
+
 # Errore: Modulo Activity Disabilitato
 
 ## Descrizione del Problema
@@ -313,7 +320,7 @@ Se `module:enable Activity` non funziona:
 
 ### Documentazione Correlata
 - [No Hint Path Defined - Guida Completa](./no-hint-path-defined.md)
-- [Activity Module - README](../readme.md)
+- [Activity Module - README](../README.md)
 - [Service Provider Architecture](../../xot/docs/service-provider-architecture.md)
 
 ### Issue Simili
@@ -328,7 +335,10 @@ Se `module:enable Activity` non funziona:
 
 ---
 
+**
+
 **Ultimo aggiornamento**: 27 Ottobre 2025
+
 **Caso Reale**: personale2022.prov.tv.local
 **Soluzione Verificata**: ✅ Testata e funzionante
 **Severità**: Critica (blocca completamente feature Activity Log)

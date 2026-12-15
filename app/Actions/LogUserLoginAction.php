@@ -4,30 +4,41 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Actions;
 
+use Illuminate\Database\Eloquent\Model;
+use InvalidArgumentException;
 use Modules\Activity\Models\Activity;
-use Modules\User\Models\User;
+use Modules\Xot\Contracts\UserContract;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Log User Login Action
  *
  * Logs when a user logs in using Queueable Actions
+ *
+ * @see docs/contracts/log-user-login-action.md
+ *
+ * @contract docs/contracts/log-user-login-action.md
  */
 class LogUserLoginAction
 {
     use QueueableAction;
 
     public function __construct(
-        public User $user
+        public ?UserContract $user = null,
     ) {}
 
-    public function execute(): Activity
+    public function execute(?UserContract $user = null): Activity
     {
+        $user = $user ?? $this->user;
+        if (! $user instanceof Model) {
+            throw new InvalidArgumentException('User must implement UserContract and extend Model');
+        }
+
         $action = new LogActivityAction(
             type: 'login',
-            user: $this->user,
-            subject: $this->user,
-            description: 'User logged in'
+            user: $user,
+            subject: $user,
+            description: 'User logged in',
         );
 
         return $action->execute();

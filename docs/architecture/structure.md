@@ -1,3 +1,10 @@
+---
+title: "Modulo Activity"
+qmd: "activity architecture structure md"
+type: note
+tags: [documentation]
+---
+
 # Modulo Activity
 
 Data: 2025-04-23 19:09:55
@@ -282,7 +289,7 @@ workbench/routes
 ## Collegamenti
 
 - [Torna a README](./README.md)
-- [Torna a README](./readme.md)
+- [Torna a README](./README.md)
 - [Vai a Roadmap](./roadmap.md)
 - [Vai a Bottlenecks](./bottlenecks.md)
 

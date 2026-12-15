@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Filament;
 
+use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Support\Collection;
 use Modules\Activity\Actions\ActivityLogger as ActivityLoggerAction;
 use Modules\Activity\Filament\Actions\ListLogActivitiesAction;
@@ -22,7 +23,7 @@ use Modules\Activity\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 use ReflectionProperty;
 
-uses(TestCase::class)->group('activity-db');
+uses(TestCase::class);
 
 test('ListLogActivitiesAction url closure genera log-activity', function (): void {
     $action = ListLogActivitiesAction::make();
@@ -61,7 +62,7 @@ test('ListLogActivities mount e branch record non Model', function (): void {
     $prop->setAccessible(true);
     $prop->setValue($bad, 'not-a-model');
 
-    expect(fn (): mixed => $bad->getActivities())
+    expect(fn (): LengthAwarePaginator => $bad->getActivities())
         ->toThrow(\InvalidArgumentException::class);
 });
 
@@ -77,10 +78,10 @@ test('ListLogActivities getFieldLabel con valore non stringa in map', function (
 test('ListLogActivities createFieldLabelMap nested e schema invalido', function (): void {
     $nested = new ListLogActivitiesNestedFormPage;
     $map = $nested->exposeCreateFieldLabelMap();
-    Assert::assertInstanceOf(Collection::class, $map);
+    Assert::assertFalse($map->isEmpty());
 
     $bad = new ListLogActivitiesNonSchemaFormPage;
-    expect(fn (): mixed => $bad->exposeCreateFieldLabelMap())
+    expect(fn (): Collection => $bad->exposeCreateFieldLabelMap())
         ->toThrow(\InvalidArgumentException::class);
 });
 
@@ -98,7 +99,7 @@ test('ListLogActivities rifiuta paginator non LengthAware', function (): void {
 
     $badPag = new ListLogActivitiesBadPaginatorPage;
     $badPag->setRecordForTest($okSubject);
-    expect(fn (): mixed => $badPag->getActivities())
+    expect(fn (): LengthAwarePaginator => $badPag->getActivities())
         ->toThrow(\InvalidArgumentException::class, 'paginateQuery()');
 });
 
@@ -108,6 +109,6 @@ test('ListLogActivities resolveActivity Invalid record non-Model', function (): 
     $prop->setAccessible(true);
     $prop->setValue($page, 'string-record');
 
-    expect(fn (): mixed => $page->exposeResolveActivity(1))
+    expect(fn (): Activity => $page->exposeResolveActivity(1))
         ->toThrow(\Exception::class, 'Invalid record');
 });

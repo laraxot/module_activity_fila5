@@ -280,7 +280,7 @@ return [
                 'label' => 'Excel',
                 'mime_type' => 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
                 'extension' => 'xlsx',
-                'icon' => 'heroicon-o-table-cells',
+                'icon' => 'xot-files.xlsx',
             ],
         ],
         'columns' => [
@@ -289,7 +289,7 @@ return [
                 'sortable' => '1',
             ],
             'created_at' => [
-                'label' => 'Data',
+                'label' => 'Date',
                 'format' => 'd/m/Y H:i:s',
                 'sortable' => '1',
             ],

@@ -26,14 +26,8 @@ use Modules\Activity\Models\BaseModel;
  */
 class TestActivityModel extends BaseModel
 {
-    /** @var string */
-    protected $table = 'test_models';
-
-    /** @var list<string> */
-    protected $fillable = ['name', 'value', 'uuid', 'published_at', 'created_by', 'updated_by', 'deleted_by'];
-
     /**
-     * Get the attributes that should be cast.
+     * @use HasFactory<Factory<self>>
      *
      * @return array<string, string>
      */

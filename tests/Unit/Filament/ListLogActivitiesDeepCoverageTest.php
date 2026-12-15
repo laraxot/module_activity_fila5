@@ -20,8 +20,9 @@ use Modules\Activity\Tests\Fixtures\RestoreActivityActionFails;
 use Modules\Activity\Tests\Fixtures\RestoreActivityActionNoOp;
 use Modules\Activity\Tests\TestCase;
 use PHPUnit\Framework\Assert;
+use Symfony\Component\HttpKernel\Exception\HttpException;
 
-uses(TestCase::class)->group('activity-db');
+uses(TestCase::class);
 
 function activitySubjectForPage(string $id = 'page-subj'): ActivitySubjectHarness
 {
@@ -63,17 +64,17 @@ test('ListLogActivities getActivities paginate e errori record', function (): vo
     Assert::assertGreaterThanOrEqual(1, $paginator->total());
 
     $pageNoRecord = new ListLogActivitiesPageHarness;
-    expect(fn (): mixed => $pageNoRecord->getActivities())
+    expect(fn (): \Illuminate\Contracts\Pagination\LengthAwarePaginator => $pageNoRecord->getActivities())
         ->toThrow(\Error::class);
 
     $pageNoMethod = new ListLogActivitiesPageHarness;
     $pageNoMethod->setRecordForTest(new ActivitySubjectNoActivitiesMethodHarness);
-    expect(fn (): mixed => $pageNoMethod->getActivities())
+    expect(fn (): \Illuminate\Contracts\Pagination\LengthAwarePaginator => $pageNoMethod->getActivities())
         ->toThrow(LogicException::class);
 
     $pageBadRel = new ListLogActivitiesPageHarness;
     $pageBadRel->setRecordForTest(new ActivitySubjectWithoutRelationHarness);
-    expect(fn (): mixed => $pageBadRel->getActivities())
+    expect(fn (): \Illuminate\Contracts\Pagination\LengthAwarePaginator => $pageBadRel->getActivities())
         ->toThrow(\InvalidArgumentException::class);
 });
 
@@ -93,7 +94,7 @@ test('ListLogActivities canRestore e restoreActivity percorsi', function (): voi
     ListLogActivitiesRestorableResource::$restoreAllowed = true;
     Assert::assertTrue($page->canRestoreActivity());
 
-    $this->app->instance(RestoreActivityAction::class, new RestoreActivityActionNoOp);
+    app()->instance(RestoreActivityAction::class, new RestoreActivityActionNoOp);
     $page->restoreActivity((int) $activity->id);
 
     ListLogActivitiesRestorableResource::$restoreAllowed = false;
@@ -102,12 +103,12 @@ test('ListLogActivities canRestore e restoreActivity percorsi', function (): voi
     try {
         $page->restoreActivity((int) $activity->id);
         Assert::fail('Expected 403 abort');
-    } catch (\Symfony\Component\HttpKernel\Exception\HttpException $e) {
+    } catch (HttpException $e) {
         Assert::assertSame(403, $e->getStatusCode());
     }
 
     ListLogActivitiesRestorableResource::$restoreAllowed = true;
-    $this->app->instance(RestoreActivityAction::class, new RestoreActivityActionFails);
+    app()->instance(RestoreActivityAction::class, new RestoreActivityActionFails);
     $page->restoreActivity((int) $activity->id);
 });
 
@@ -131,29 +132,28 @@ test('ListLogActivities resolveActivity getOldProperties e field label map', fun
 
     $badProps = new Activity;
     $badProps->forceFill(['properties' => ['old' => 'not-array']]);
-    expect(fn (): mixed => $page->exposeGetOldProperties($badProps))
+    expect(fn (): array => $page->exposeGetOldProperties($badProps))
         ->toThrow(Exception::class);
 
-    expect(fn (): mixed => $page->exposeResolveActivity(999999))
+    expect(fn (): Activity => $page->exposeResolveActivity(999999))
         ->toThrow(Exception::class, 'Activity not found');
 
     $pageNoRec = new ListLogActivitiesPageHarness;
-    expect(fn (): mixed => $pageNoRec->exposeResolveActivity(1))
+    expect(fn (): Activity => $pageNoRec->exposeResolveActivity(1))
         ->toThrow(\Error::class);
 
     $pageNoMethod = new ListLogActivitiesPageHarness;
     $pageNoMethod->setRecordForTest(new ActivitySubjectNoActivitiesMethodHarness);
-    expect(fn (): mixed => $pageNoMethod->exposeResolveActivity(1))
+    expect(fn (): Activity => $pageNoMethod->exposeResolveActivity(1))
         ->toThrow(LogicException::class);
 
     $pageBadRel = new ListLogActivitiesPageHarness;
     $pageBadRel->setRecordForTest(new ActivitySubjectWithoutRelationHarness);
-    expect(fn (): mixed => $pageBadRel->exposeResolveActivity(1))
+    expect(fn (): Activity => $pageBadRel->exposeResolveActivity(1))
         ->toThrow(Exception::class, 'Invalid activities relation');
 
     Assert::assertSame('campo', $page->getFieldLabel('campo'));
-    $map = $page->exposeCreateFieldLabelMap();
-    Assert::assertInstanceOf(\Illuminate\Support\Collection::class, $map);
+    Assert::assertTrue($page->exposeCreateFieldLabelMap()->isNotEmpty());
 });
 
 test('ListLogActivities canRestore senza record o resource invalida', function (): void {

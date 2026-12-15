@@ -38,8 +38,11 @@ trait CanPaginate
     public function getTablePage(): int
     {
         $page = $this->getPage($this->getPaginationPageName());
+        if (is_numeric($page)) {
+            return (int) $page;
+        }
 
-        return is_numeric($page) ? (int) $page : 1;
+        return 1;
     }
 
     public function getDefaultRecordsPerPageSelectOption(): int|string
@@ -58,6 +61,7 @@ trait CanPaginate
         session()->remove($this->getPerPageSessionKey());
 
         $firstOption = $pageOptions[0] ?? 10;
+
         return is_numeric($firstOption) ? (int) $firstOption : 10;
     }
 
@@ -112,7 +116,7 @@ trait CanPaginate
     }
 
     /**
-     * @return array<int|string>
+     * @return list<int|string>
      */
     protected function getRecordsPerPageSelectOptions(): array
     {

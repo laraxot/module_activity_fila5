@@ -12,6 +12,7 @@ namespace Modules\Activity\Tests\Security;
  */
 
 use Modules\Activity\Database\Factories\ActivityFactory;
+use Modules\Activity\Models\Activity;
 use Modules\Activity\Models\Policies\ActivityPolicy;
 use Modules\Activity\Tests\TestCase;
 use Modules\User\Database\Factories\UserFactory;
@@ -20,38 +21,38 @@ use PHPUnit\Framework\Assert;
 uses(TestCase::class);
 
 it('denies activity viewAny to users without permission', function (): void {
-    $user = (new UserFactory())->createOne();
-    $policy = new ActivityPolicy();
+    $user = TestCase::activityCreateUser();
+    $policy = new ActivityPolicy;
 
     Assert::assertFalse($policy->viewAny($user));
 });
 
 it('allows activity viewAny to users with the correct permission', function (): void {
-    $user = (new UserFactory())->createOne();
+    $user = UserFactory::new()->createOne();
     $user->givePermissionTo('activity.viewAny');
-    $policy = new ActivityPolicy();
+    $policy = new ActivityPolicy;
 
     Assert::assertTrue($policy->viewAny($user));
 });
 
 it('denies activity view to users without permission', function (): void {
-    $user = (new UserFactory())->createOne();
-    $policy = new ActivityPolicy();
+    $user = TestCase::activityCreateUser();
+    $policy = new ActivityPolicy;
 
     Assert::assertFalse($policy->view($user));
 });
 
 it('super-admin bypasses activity policy checks via before()', function (): void {
-    $superAdmin = (new UserFactory())->createOne();
+    $superAdmin = UserFactory::new()->createOne();
     $superAdmin->assignRole('super-admin');
-    $policy = new ActivityPolicy();
+    $policy = new ActivityPolicy;
 
     Assert::assertTrue($policy->viewAny($superAdmin));
     Assert::assertTrue($policy->view($superAdmin));
 });
 
 it('validates activity log data integrity', function (): void {
-    $activity = (new ActivityFactory())->createOne([
+    $activity = ActivityFactory::new()->createOne([
         'description' => 'Valid description',
     ]);
 

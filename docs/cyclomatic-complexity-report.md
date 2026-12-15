@@ -1,6 +1,12 @@
+---
+title: "Cyclomatic Complexity Report - Module: Activity"
+qmd: "activity cyclomatic complexity report md"
+type: note
+tags: [documentation]
+---
+
 # Cyclomatic Complexity Report - Module: Activity
 
-**Generated:** 2025-10-01 19:44:11
 **Analyzer:** Super Mucca 🐮
 
 ---

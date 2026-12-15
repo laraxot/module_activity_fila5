@@ -1,9 +1,8 @@
 ---
 title: "Product Strategy: Activity Module"
-type: product
-tags: [product]
-created: 2026-08-24
-updated: 2026-08-24
+qmd: "activity strategy md"
+type: note
+tags: [documentation]
 ---
 
 # Product Strategy: Activity Module

@@ -1,3 +1,10 @@
+---
+title: "🛠️ Guida allo Sviluppo del Modulo <nome progetto>ion Market"
+qmd: "activity use cases prediction market development md"
+type: note
+tags: [documentation]
+---
+
 # 🛠️ Guida allo Sviluppo del Modulo <nome progetto>ion Market
 
 ## 📋 Prerequisiti
@@ -330,7 +337,7 @@ Configura strumenti di monitoraggio come:
 - Segui lo [PSR-12](https://www.php-fig.org/psr/psr-12/)
 - Scrivi test per il nuovo codice
 - Documenta le nuove funzionalità
-- Aggiorna il changelog.md
+- Aggiorna il CHANGELOG.md
 
 ## 📚 Risorse Aggiuntive
 

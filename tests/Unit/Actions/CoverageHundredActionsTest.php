@@ -4,8 +4,11 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Actions;
 
+use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Schema;
 use Modules\Activity\Actions\ActivityLogger as ActivityLoggerAction;
 use Modules\Activity\Actions\ActivityMaintenanceAction;
 use Modules\Activity\Actions\LogActivityAction;
@@ -29,7 +32,7 @@ use Modules\Activity\Tests\TestCase;
 use Modules\User\Models\User;
 use PHPUnit\Framework\Assert;
 
-uses(TestCase::class)->group('activity-db');
+uses(TestCase::class);
 
 beforeEach(function (): void {
     config(['cache.default' => 'array']);
@@ -72,7 +75,6 @@ test('LogActivityAction execute persiste con user Auth e subject', function (): 
         description: 'Desc',
     ))->execute();
 
-    Assert::assertInstanceOf(Activity::class, $activity);
     Assert::assertSame('custom_evt', $activity->event);
     Assert::assertSame($user->id, $activity->causer_id);
 });
@@ -102,6 +104,19 @@ test('LogModel lifecycle actions e login logout eseguiti', function (): void {
 test('RecordSubjectActivityAction e query actions coprono execute', function (): void {
     $subject = activityUnitSubject('subj-q');
     $user = activityUnitUser('causer-q');
+
+    // La tabella harness non esiste nel DB di sviluppo da cui parte lo scratch:
+    // `with('subject')` farebbe una query su `activity_subject_harness`.
+    if (! Schema::hasTable('activity_subject_harness')) {
+        Schema::create('activity_subject_harness', function (Blueprint $table): void {
+            $table->string('id')->primary();
+            $table->string('name')->nullable();
+        });
+    }
+    DB::table('activity_subject_harness')->updateOrInsert(
+        ['id' => $subject->id],
+        ['name' => 'Subject'],
+    );
 
     $recorded = (new RecordSubjectActivityAction)->execute(
         ActivitySubjectHarness::class,
@@ -157,7 +172,7 @@ test('ActivityMaintenanceAction cleanOld e ActivityLogger Action percorsi comple
     $logger = new ActivityLoggerAction;
 
     $logged = $logger->log('evt_log', activityUnitUser('evt-user'), $model, ['p' => 1], 'D');
-    Assert::assertInstanceOf(Activity::class, $logged);
+    Assert::assertSame('evt_log', $logged->event);
 
     Assert::assertSame('created', $logger->created($model, $user)->event);
     Assert::assertSame('updated', $logger->updated($model, $user)->event);
@@ -202,7 +217,6 @@ test('ActivityLogger Action log ignora Auth::id non scalare', function (): void 
 
     $activity = (new ActivityLoggerAction)->log('weird_auth', null, null, null, 'W');
 
-    Assert::assertInstanceOf(Activity::class, $activity);
     Assert::assertNull($activity->causer_id);
 });
 
@@ -214,7 +228,6 @@ test('ActivityLogger Adapter delega log created updated deleted login logout que
 
     $adapter = new ActivityLoggerAdapter;
 
-    Assert::assertInstanceOf(Activity::class, $adapter->log('ad_log', $user, $model, ['z' => 1], 'AD'));
     Assert::assertSame('created', $adapter->created($model, $user)->event);
     Assert::assertSame('updated', $adapter->updated($model, $user)->event);
     Assert::assertSame('deleted', $adapter->deleted($model, $user)->event);
@@ -233,6 +246,6 @@ test('ActivityLogger Adapter delega log created updated deleted login logout que
 test('ActivityLogger Adapter rifiuta user non User', function (): void {
     $invalid = new LogActivityActionTestModel(['name' => 'bad']);
 
-    expect(fn (): mixed => (new ActivityLoggerAdapter)->log('x', $invalid))
-        ->toThrow(\InvalidArgumentException::class, 'User must be an instance of User');
+    expect(fn (): Activity => (new ActivityLoggerAdapter)->log('x', $invalid))
+        ->toThrow(\InvalidArgumentException::class, 'User must implement UserContract');
 });

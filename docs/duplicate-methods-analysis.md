@@ -1,6 +1,12 @@
+---
+title: "Analisi Metodi Duplicati - Modulo Activity"
+qmd: "activity duplicate methods analysis md"
+type: note
+tags: [documentation]
+---
+
 # Analisi Metodi Duplicati - Modulo Activity
 
-**Data Generazione**: 2025-10-15 06:41:17
 **Totale Gruppi di Duplicati**:
 
 ## Sommario Esecutivo

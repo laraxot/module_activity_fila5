@@ -1,3 +1,10 @@
+---
+title: "Activity Activity Log"
+qmd: "activity llm wiki log md"
+type: note
+tags: [documentation]
+---
+
 # Activity Activity Log
 
 > **Module**: Activity
@@ -8,7 +15,7 @@
 
 ## [2026-04-15] maintenance | Initial wiki setup
 - Created: llm-wiki/ directory structure
-- Created: agents.md (agent instructions)
+- Created: AGENTS.md (agent instructions)
 - Created: index.md (content catalog)
 - Created: log.md (this file)
 - Directories initialized:

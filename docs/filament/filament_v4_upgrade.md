@@ -1,15 +1,11 @@
 ---
-module: theme
-topic: filament_v4_upgrade
-canonical: ../../../../Themes/docs/shared-components/filament-v4-upgrade.md
+title: "Filament v4 Upgrade Documentation"
+type: note
+status: draft
+updated: 2026-10-07
+tags: [docs, activity, filament]
+qmd: "filament v4 upgrade documentation activity"
 ---
-
-See canonical documentation: ../../../../Themes/docs/shared-components/filament-v4-upgrade.md
-
----
-
-<!-- Merged from FILAMENT_V4_UPGRADE.md, which collided with this file on case-insensitive filesystems. -->
-
 # Filament v4 Upgrade Documentation
 
 ## Overview

@@ -9,13 +9,17 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Rimuove attributi sensibili prima della persistenza nel log attività.
+ *
+ * @see docs/contracts/redact-model-attributes-action.md
+ *
+ * @contract docs/contracts/redact-model-attributes-action.md
  */
 final class RedactModelAttributesAction
 {
     use QueueableAction;
 
     /** @var list<string> */
-    private const SENSITIVE_KEYS = [
+    private const array SENSITIVE_KEYS = [
         'password',
         'remember_token',
         'two_factor_secret',

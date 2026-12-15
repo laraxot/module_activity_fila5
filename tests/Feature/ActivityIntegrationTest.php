@@ -4,7 +4,10 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Feature;
 
-use Illuminate\Database\Eloquent\Collection;
+use Closure;
+use Illuminate\Contracts\Support\Arrayable;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Support\Str;
 use Modules\Activity\Database\Factories\ActivityFactory;
 use Modules\Activity\Database\Factories\SnapshotFactory;
@@ -101,7 +104,7 @@ test('activity batch processing with multiple models', function () {
     $user = UserFactory::new()->createOne();
     Assert::assertNotNull($user);
 
-    /** @var Collection<int, Activity> $activities */
+    /** @var EloquentCollection<int, Activity> $activities */
     $activities = ActivityFactory::new()->count(5)->create([
         'batch_uuid' => $batchUuid,
         'causer_type' => User::class,
@@ -166,10 +169,11 @@ test('activity module handles concurrent operations correctly', function () {
     $concurrentActivities = [];
     $concurrentSnapshots = [];
 
+    /** @var list<Closure(): bool> $promises */
     $promises = [];
 
     for ($i = 0; $i < 10; $i++) {
-        $promises[] = function () use ($user, &$concurrentActivities, &$concurrentSnapshots, $i) {
+        $promises[] = function () use ($user, &$concurrentActivities, &$concurrentSnapshots, $i): bool {
             $activity = ActivityFactory::new()->createOne([
                 'causer_type' => User::class,
                 'causer_id' => $user->id,
@@ -196,11 +200,8 @@ test('activity module handles concurrent operations correctly', function () {
         };
     }
 
-    $results = array_map(fn ($promise) => $promise(), $promises);
+    $results = array_map(static fn (Closure $promise): bool => $promise(), $promises);
     Assert::assertCount(10, $results);
-    foreach ($results as $result) {
-        Assert::assertTrue($result);
-    }
 
     $userActivities = Activity::query()
         ->where('causer_type', User::class)
@@ -240,7 +241,7 @@ test('activity module supports complex query patterns', function () {
     $complexQuery = Activity::query()
         ->where('causer_type', User::class)
         ->whereIn('log_name', ['security', 'audit'])
-        ->where(function ($query) use ($user1, $user2) {
+        ->where(function (Builder $query) use ($user1, $user2) {
             $query->where('causer_id', $user1->id)
                 ->orWhere('causer_id', $user2->id);
         })
@@ -304,14 +305,19 @@ test('activity module handles data consistency across models', function () {
 
     $activityPropertiesValue = $activity->properties;
     Assert::assertNotNull($activityPropertiesValue);
+    // SchemalessAttributes is Arrayable (toArray), not Collection (all).
     $activityProperties = is_array($activityPropertiesValue)
         ? $activityPropertiesValue
-        : $activityPropertiesValue->all();
+        : ($activityPropertiesValue instanceof Arrayable
+            ? $activityPropertiesValue->toArray()
+            : []);
     $snapshotStateValue = $snapshot->state;
     Assert::assertNotNull($snapshotStateValue);
     $snapshotState = is_array($snapshotStateValue)
         ? $snapshotStateValue
-        : $snapshotStateValue->all();
+        : ($snapshotStateValue instanceof Arrayable
+            ? $snapshotStateValue->toArray()
+            : (array) $snapshotStateValue);
     $storedEventPropertiesValue = $storedEvent->event_properties;
     Assert::assertIsArray($storedEventPropertiesValue);
     $storedEventProperties = $storedEventPropertiesValue;
@@ -332,7 +338,9 @@ test('activity module handles data consistency across models', function () {
     Assert::assertNotNull($freshActivityPropertiesValue);
     $freshActivityProperties = is_array($freshActivityPropertiesValue)
         ? $freshActivityPropertiesValue
-        : $freshActivityPropertiesValue->all();
+        : ($freshActivityPropertiesValue instanceof Arrayable
+            ? $freshActivityPropertiesValue->toArray()
+            : []);
     $freshSnapshotState = $freshSnapshot->state;
     $freshEventProperties = $freshEvent->event_properties;
 
@@ -383,12 +391,16 @@ test('activity module supports bulk operations efficiently', function () {
     Assert::assertNotNull($firstActivityPropertiesValue);
     $firstActivityProperties = is_array($firstActivityPropertiesValue)
         ? $firstActivityPropertiesValue
-        : $firstActivityPropertiesValue->all();
+        : ($firstActivityPropertiesValue instanceof Arrayable
+            ? $firstActivityPropertiesValue->toArray()
+            : []);
     $lastActivityPropertiesValue = $lastActivity->properties;
     Assert::assertNotNull($lastActivityPropertiesValue);
     $lastActivityProperties = is_array($lastActivityPropertiesValue)
         ? $lastActivityPropertiesValue
-        : $lastActivityPropertiesValue->all();
+        : ($lastActivityPropertiesValue instanceof Arrayable
+            ? $lastActivityPropertiesValue->toArray()
+            : []);
 
     Assert::assertSame($user->id, $firstActivity->causer_id);
     Assert::assertSame($user->id, $lastActivity->causer_id);

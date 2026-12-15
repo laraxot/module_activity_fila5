@@ -5,21 +5,18 @@ declare(strict_types=1);
 namespace Modules\Activity\Tests\Feature;
 
 use Illuminate\Database\ConnectionInterface;
-use Illuminate\Database\Eloquent\Factories\HasFactory;
-use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Str;
-use Modules\Activity\Models\BaseModel;
 use Modules\Activity\Tests\TestCase;
+use Modules\Xot\Models\Traits\HasXotFactory;
 use Modules\Xot\Traits\Updater;
 use PHPUnit\Framework\Assert;
 
-uses(\Modules\Activity\Tests\TestCase::class);
+uses(TestCase::class);
 
 test('it can create base model instance', function (): void {
     $model = new TestActivityModel;
 
-    Assert::assertInstanceOf(BaseModel::class, $model);
-    Assert::assertInstanceOf(Model::class, $model);
+    Assert::assertSame('test_models', $model->getTable());
 });
 
 test('it has correct connection setting', function (): void {
@@ -84,12 +81,12 @@ test('it has updater trait when configured', function (): void {
     Assert::assertNotContains(Updater::class, $traits);
 });
 
-test('it has has factory trait', function (): void {
+test('it has xot factory trait', function (): void {
     $model = new TestActivityModel;
     /** @var array<class-string, class-string> $traits */
     $traits = class_uses_recursive($model::class);
 
-    Assert::assertContains(HasFactory::class, $traits);
+    Assert::assertContains(HasXotFactory::class, $traits);
 });
 
 test('it can handle uuid generation', function (): void {

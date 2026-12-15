@@ -4,47 +4,23 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Filament;
 
-use Modules\Activity\Filament\Pages\ListLogActivities;
-use Modules\Activity\Filament\Resources\ActivityResource;
+use Modules\Activity\Tests\Fixtures\ListLogActivitiesTranslationHarness;
 use Modules\Activity\Tests\TestCase;
 use PHPUnit\Framework\Assert;
-use ReflectionMethod;
 
 uses(TestCase::class);
 
-test('ListLogActivities toTranslationString normalizza stringhe e array', function (): void {
-    $page = new class() extends ListLogActivities
-    {
-        public static function getResource(): string
-        {
-            return ActivityResource::class;
-        }
+test('ListLogActivities stringifyTranslationValue normalizza stringhe e array', function (): void {
+    $page = new ListLogActivitiesTranslationHarness;
 
-        public function exposeToTranslationString(mixed $value): string
-        {
-            $method = new ReflectionMethod(ListLogActivities::class, 'toTranslationString');
-            $method->setAccessible(true);
-
-            /** @var string $result */
-            $result = $method->invoke($this, $value);
-
-            return $result;
-        }
-    };
-
-    Assert::assertSame('Titolo semplice', $page->exposeToTranslationString('Titolo semplice'));
-    Assert::assertSame('parte uno parte due', $page->exposeToTranslationString(['parte uno', 'parte due']));
-    Assert::assertSame('', $page->exposeToTranslationString(123));
+    Assert::assertSame('Titolo semplice', $page->exposeStringifyTranslationValue('Titolo semplice'));
+    Assert::assertSame('parte uno parte due', $page->exposeStringifyTranslationValue(['parte uno', 'parte due']));
+    // Gli scalari diventano stringa: le label di traduzione possono essere numeri (es. 'sort').
+    Assert::assertSame('123', $page->exposeStringifyTranslationValue(123));
 });
 
 test('ListLogActivities getFieldLabel usa fallback per chiavi sconosciute', function (): void {
-    $page = new class() extends ListLogActivities
-    {
-        public static function getResource(): string
-        {
-            return ActivityResource::class;
-        }
-    };
+    $page = new ListLogActivitiesTranslationHarness;
 
     Assert::assertSame('campo_custom', $page->getFieldLabel('campo_custom'));
 });
