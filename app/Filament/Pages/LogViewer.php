@@ -10,6 +10,14 @@ use Filament\Facades\Filament;
 use Illuminate\Support\Facades\URL;
 use Modules\Activity\Actions\Log\AuthorizeLogAccessAction;
 use Modules\Activity\Actions\Log\BuildLogViewerStateAction;
+<<<<<<< .merge_file_RZn9yD
+use Modules\Activity\Actions\Log\DownloadLogFileAction;
+<<<<<<< .merge_file_cWaC64
+<<<<<<< HEAD
+=======
+>>>>>>> .merge_file_ycjMwR
+=======
+>>>>>>> .merge_file_CgLggR
 use Modules\Activity\Actions\Log\GetLogFilePathAction;
 use Modules\Activity\Actions\Log\ListLogFilesAction;
 use Modules\Activity\Datas\LogFileData;
@@ -37,6 +45,7 @@ use Modules\Xot\Filament\Pages\XotBasePage;
  *
  * La logica sta nelle Action (`app/Actions/Log`): la pagina tiene solo lo stato della scelta dell'utente.
  * Tutti i percorsi passano da {@see GetLogFilePathAction}, che impedisce di uscire da storage/logs.
+<<<<<<< .merge_file_lqTN5A
 <<<<<<< HEAD
  * Il file intero esce da GET `/api/log-download?file=` (pagina Folio `pages/api/log-download`).
  * Cms monta `pages/api` su `/api`; Activity non chiama `Folio::path`. Il bottone è quel link.
@@ -46,6 +55,23 @@ use Modules\Xot\Filament\Pages\XotBasePage;
  * Nei progetti FO con Cms resta anche la pagina Folio `pages/api/log-download` (FolioVolt);
  * in PTVX Cms e' assente: non si monta Folio da Activity ne' da App FolioServiceProvider.
 >>>>>>> laraxot/dev
+=======
+<<<<<<< .merge_file_cWaC64
+<<<<<<< .merge_file_RZn9yD
+=======
+ * Tutti i percorsi passano da {@see ResolveLogFilePathAction}, che impedisce di uscire da storage/logs.
+>>>>>>> laraxot/dev
+=======
+>>>>>>> .merge_file_CgLggR
+ * Download: Action Filament + {@see DownloadLogFileAction} (BinaryFileResponse).
+ * Nei progetti FO con Cms resta anche la pagina Folio `pages/api/log-download` (FolioVolt);
+ * in PTVX Cms e' assente: non si monta Folio da Activity ne' da App FolioServiceProvider.
+=======
+ * Il file intero esce da GET `/api/log-download?file=` (pagina Folio `pages/api/log-download`).
+ * Cms monta `pages/api` su `/api`; Activity non chiama `Folio::path`. Il bottone è quel link.
+ * L'autorizzazione del file intero è {@see AuthorizeLogAccessAction} sulla pagina Folio.
+>>>>>>> .merge_file_ycjMwR
+>>>>>>> .merge_file_6YjLRV
  */
 class LogViewer extends XotBasePage
 {
