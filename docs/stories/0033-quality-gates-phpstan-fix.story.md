@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 id: Activity/quality-gates-phpstan-fix-20260928
 title: "PHPStan Modules — remediation BMAD 2026-09-28"
 status: review

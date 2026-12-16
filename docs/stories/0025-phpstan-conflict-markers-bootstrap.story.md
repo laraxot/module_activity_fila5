@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 id: Activity/phpstan-conflict-markers-bootstrap
 title: "Risoluzione marker conflitto Git PHP — sblocco PHPStan bootstrap Activity"
 status: done

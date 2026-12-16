@@ -1,4 +1,6 @@
 ---
+status: active
+updated: 2026-12-16
 qmd: "activity stories activity audit md"
 type: story
 title: "STORY-Activity: Audit Log Completo"

@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "PHPStan swarm cluster 5 — Activity"
 status: review
 epic: code-quality

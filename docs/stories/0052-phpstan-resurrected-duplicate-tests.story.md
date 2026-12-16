@@ -5,6 +5,7 @@ epic: tooling-quality
 module: Activity
 status: review
 created: 2026-11-25
+updated: 2026-12-16
 qmd: "phpstan activity test resuscitati sync one-empty logoutlistener snapshot duplicati reflectionnamedtype"
 related:
   - ../../../../Xot/docs/bmad/stories/merge-conflict-markers-committed-bonifica.story.md

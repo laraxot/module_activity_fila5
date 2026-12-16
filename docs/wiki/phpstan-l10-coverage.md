@@ -1,4 +1,7 @@
 ---
+document_type: note
+status: active
+updated: 2026-12-16
 qmd: "activity wiki phpstan l10 coverage md"
 title: Phpstan l10 coverage
 module: Activity

@@ -1,4 +1,7 @@
 ---
+document_type: story
+status: active
+updated: 2026-12-16
 title: Consolidation activity docs 2026 10 06.story
 module: Activity
 ---

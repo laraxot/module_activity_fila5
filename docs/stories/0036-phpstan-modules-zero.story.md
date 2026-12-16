@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 id: Activity/phpstan-modules-zero
 title: "Azzerare PHPStan Modules/Activity"
 status: done

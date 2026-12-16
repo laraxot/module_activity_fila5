@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 title: "Conflict resolution — Activity PHP markers"
 type: troubleshooting
 module: Activity

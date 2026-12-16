@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 title: "PHPStan Modules/Activity → 0 errori (test audit log)"
 status: done
 epic: code-quality

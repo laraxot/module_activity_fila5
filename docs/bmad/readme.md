@@ -1,4 +1,7 @@
 ---
+document_type: story
+status: active
+updated: 2026-12-16
 qmd: "activity bmad readme md"
 title: Readme
 module: Activity

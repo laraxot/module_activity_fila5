@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Centralizzare il routing Folio dei moduli: Activity non monta Folio"
 status: done
 module: Activity

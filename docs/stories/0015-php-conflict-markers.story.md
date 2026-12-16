@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 id: Activity/php-conflict-markers
 title: "Risoluzione marker di conflitto PHP in Activity"
 status: review

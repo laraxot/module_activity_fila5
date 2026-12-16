@@ -1,4 +1,5 @@
 ---
+document_type: story
 qmd: "activity bmad architecture md"
 title: ARCHITECTURE
 module: Activity

@@ -1,4 +1,6 @@
 ---
+status: active
+updated: 2026-12-16
 title: "Story: file di lingua corrotti da una pipe prima di ogni carattere"
 qmd: "activity stories lang files pipe corruption story md"
 type: note
