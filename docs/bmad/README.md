@@ -326,9 +326,6 @@ bmad-quick-spec "Specifica per retention log Y giorni"
 | Amelia 💻 | Developer | Implementazione Actions logging, middleware |
 | Quinn 🧪 | QA | Test logging, performance, privacy, GDPR compliance |
 
-<<<<<<< HEAD
-## Struttura output BMAD
-=======
 ## Configurazione
 
 ```bash
@@ -346,7 +343,6 @@ php artisan test --testsuite=Activity
 ```
 
 ## Struttura Output BMAD
->>>>>>> laraxot/dev
 
 ```
 _bmad-output/
