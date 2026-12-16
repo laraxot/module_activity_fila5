@@ -59,4 +59,4 @@ chiudere il gate; output atteso 0 errori.
 
 # phpstan swarm cluster5
 
-Stub alias post-strip data/timestamp. Canonico: [./phpstan-swarm-cluster5.story.md](./phpstan-swarm-cluster5.story.md).
+Stub alias post-strip data/timestamp. Canonico: [./0061-phpstan-swarm-cluster5.story.md](./0061-phpstan-swarm-cluster5.story.md).

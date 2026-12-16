@@ -7,7 +7,7 @@ module: Activity
 priority: P1
 references:
   - ../../../Xot/docs/bmad/stories/5.227-phpstan-modules-verify-coordinated.story.md
-  - ../../../../../../docs/sprint-status.yaml
+  - ../../../../../docs/sprint-status.yaml
   - ../../../../../../bashscripts/ai/wiki/memories/feedback-scan-committed-conflict-markers-first-on-bootstrap-crash.md
 ---
 
@@ -112,4 +112,4 @@ introspezionato in memoria, zero chiamanti in `Modules/`. Farle davvero droppare
 
 # quality gates phpstan fix
 
-Stub alias post-strip data/timestamp. Canonico: [./quality-gates-phpstan-fix.story.md](./quality-gates-phpstan-fix.story.md).
+Stub alias post-strip data/timestamp. Canonico: [./0063-quality-gates-phpstan-fix.story.md](./0063-quality-gates-phpstan-fix.story.md).

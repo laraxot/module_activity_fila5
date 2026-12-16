@@ -9,8 +9,8 @@ updated: 2026-09-29
 epic: quality-gates-phpstan-fleet-2026-09-29
 assignee: ai-agent
 related:
-  - ./quality-gates-phpstan-swarm.story.md
-  - ./phpstan-conflict-markers-bootstrap.story.md
+  - ./0065-quality-gates-phpstan-swarm.story.md
+  - ./0058-phpstan-conflict-markers-bootstrap.story.md
 references:
   - sprint-status: "Activity — swarm phpstan Activity+Progressioni+Sigma, 2026-09-29"
 qmd: "quality gates phpstan swarm story gate"
@@ -96,7 +96,7 @@ Ambiente non su `10.100.200.15` (host `NOLWA004`), quindi Pest consentito.
     solo in `Modules/User/tests/Helpers.php`, non autoloaded globalmente
     (nessuna sezione `autoload-dev.files` in `composer.json`). Stesso
     identico difetto già documentato in
-    `Modules/User/docs/stories/10.3.retire-auth-livewire-twins.story.md`
+    `Modules/User/docs/stories/0184-retire-auth-livewire-twins.story.md`
     (confermato lì con `git stash`, preesistente, fuori scope di quella
     story). Non ri-verificato qui via `git stash` per evitare contese su
     `.git/index.lock` con altre sessioni concorrenti attive in questo
@@ -182,4 +182,4 @@ e da `pest4-bootstrap-composer.md`/`pest5-configuring-tests.md`.
 
 # quality gates phpstan swarm
 
-Stub alias post-strip data/timestamp. Canonico: [./quality-gates-phpstan-swarm.story.md](./quality-gates-phpstan-swarm.story.md).
+Stub alias post-strip data/timestamp. Canonico: [./0065-quality-gates-phpstan-swarm.story.md](./0065-quality-gates-phpstan-swarm.story.md).
