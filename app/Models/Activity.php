@@ -41,18 +41,11 @@ use Spatie\SchemalessAttributes\Casts\SchemalessAttributes;
  * @property-read Model|null $causer
  * @property-read Collection<int, mixed> $changes
  * @property-read Model|null $subject
-<<<<<<< HEAD
- * @see Modules/Activity/docs/adr/0002-activity-models-on-dedicated-connection.md
- * @method static Activity create(array<string, mixed> $attributes = [])
- * @method static Builder<static> where(string|array<string, mixed> $column, mixed $operator = null, mixed $value = null, string $boolean = 'and')
- *
-=======
  *
  * @see Modules/Activity/docs/adr/0002-activity-models-on-dedicated-connection.md
  *
  * @method static Activity create(array<string, mixed> $attributes = [])
  * @method static Builder<static> where(string|array<string, mixed> $column, mixed $operator = null, mixed $value = null, string $boolean = 'and')
->>>>>>> laraxot/dev
  * @method static Builder<static> query()
  * @method static Builder<static> newQuery()
  * @method static Builder<static> inLog(string $logName)

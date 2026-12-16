@@ -20,10 +20,6 @@ final class LogEntryData extends Data
         public readonly ?string $level,
         public readonly string $message,
         public readonly string $body,
-<<<<<<< HEAD
-    ) {}
-=======
     ) {
     }
->>>>>>> laraxot/dev
 }

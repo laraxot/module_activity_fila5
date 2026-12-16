@@ -445,11 +445,6 @@ yarn.lock
 ruvector.db
 node_modules/
 vendor/
-<<<<<<< .merge_file_zlA49K
-<<<<<<< HEAD
-=======
-=======
->>>>>>> .merge_file_5i1506
 
 # Lock delle dipendenze e degli agenti: li tiene la app root, mai il pacchetto (ADR Xot 0057)
 pnpm-lock.yaml
@@ -457,7 +452,3 @@ bun.lockb
 
 # Grafo di graphify: output generato e rigenerabile (graphify update .), mai versionato (ADR Xot 0058)
 docs/graphify/
-<<<<<<< .merge_file_zlA49K
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_5i1506

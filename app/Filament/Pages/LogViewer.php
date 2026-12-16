@@ -6,31 +6,13 @@ namespace Modules\Activity\Filament\Pages;
 
 use Filament\Actions\Action;
 use Filament\Facades\Filament;
-<<<<<<< HEAD
 use Illuminate\Support\Facades\URL;
 use Modules\Activity\Actions\Log\AuthorizeLogAccessAction;
 use Modules\Activity\Actions\Log\BuildLogViewerStateAction;
-<<<<<<< .merge_file_RZn9yD
-use Modules\Activity\Actions\Log\DownloadLogFileAction;
-<<<<<<< .merge_file_cWaC64
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_ycjMwR
-=======
->>>>>>> .merge_file_CgLggR
 use Modules\Activity\Actions\Log\GetLogFilePathAction;
 use Modules\Activity\Actions\Log\ListLogFilesAction;
 use Modules\Activity\Datas\LogFileData;
 use Modules\Activity\Datas\LogViewerStateData;
-=======
-use Modules\Activity\Actions\Log\AuthorizeLogAccessAction;
-use Modules\Activity\Actions\Log\BuildLogViewerStateAction;
-use Modules\Activity\Actions\Log\DownloadLogFileAction;
-use Modules\Activity\Actions\Log\ListLogFilesAction;
-use Modules\Activity\Datas\LogFileData;
-use Modules\Activity\Datas\LogViewerStateData;
-use Modules\Activity\Exceptions\InvalidLogFileException;
->>>>>>> laraxot/dev
 use Modules\Xot\Filament\Pages\XotBasePage;
 
 /**
@@ -45,33 +27,9 @@ use Modules\Xot\Filament\Pages\XotBasePage;
  *
  * La logica sta nelle Action (`app/Actions/Log`): la pagina tiene solo lo stato della scelta dell'utente.
  * Tutti i percorsi passano da {@see GetLogFilePathAction}, che impedisce di uscire da storage/logs.
-<<<<<<< .merge_file_lqTN5A
-<<<<<<< HEAD
  * Il file intero esce da GET `/api/log-download?file=` (pagina Folio `pages/api/log-download`).
  * Cms monta `pages/api` su `/api`; Activity non chiama `Folio::path`. Il bottone è quel link.
  * L'autorizzazione del file intero è {@see AuthorizeLogAccessAction} sulla pagina Folio.
-=======
- * Download: Action Filament + {@see DownloadLogFileAction} (BinaryFileResponse).
- * Nei progetti FO con Cms resta anche la pagina Folio `pages/api/log-download` (FolioVolt);
- * in PTVX Cms e' assente: non si monta Folio da Activity ne' da App FolioServiceProvider.
->>>>>>> laraxot/dev
-=======
-<<<<<<< .merge_file_cWaC64
-<<<<<<< .merge_file_RZn9yD
-=======
- * Tutti i percorsi passano da {@see ResolveLogFilePathAction}, che impedisce di uscire da storage/logs.
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_CgLggR
- * Download: Action Filament + {@see DownloadLogFileAction} (BinaryFileResponse).
- * Nei progetti FO con Cms resta anche la pagina Folio `pages/api/log-download` (FolioVolt);
- * in PTVX Cms e' assente: non si monta Folio da Activity ne' da App FolioServiceProvider.
-=======
- * Il file intero esce da GET `/api/log-download?file=` (pagina Folio `pages/api/log-download`).
- * Cms monta `pages/api` su `/api`; Activity non chiama `Folio::path`. Il bottone è quel link.
- * L'autorizzazione del file intero è {@see AuthorizeLogAccessAction} sulla pagina Folio.
->>>>>>> .merge_file_ycjMwR
->>>>>>> .merge_file_6YjLRV
  */
 class LogViewer extends XotBasePage
 {
@@ -161,24 +119,9 @@ class LogViewer extends XotBasePage
                 ->label($this->translation('activity::log_viewer.actions.download.label'))
                 ->icon('heroicon-o-arrow-down-tray')
                 ->disabled(fn (): bool => $this->file === '')
-<<<<<<< HEAD
                 ->url(fn (): string => URL::query('/api/log-download', [
                     'file' => $this->file,
                 ])),
-=======
-                ->action(function () {
-                    abort_unless(
-                        app(AuthorizeLogAccessAction::class)->execute(Filament::auth()->user()),
-                        403,
-                    );
-
-                    try {
-                        return app(DownloadLogFileAction::class)->execute($this->file);
-                    } catch (InvalidLogFileException) {
-                        abort(404);
-                    }
-                }),
->>>>>>> laraxot/dev
         ];
     }
 

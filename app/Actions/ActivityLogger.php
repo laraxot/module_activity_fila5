@@ -7,10 +7,7 @@ namespace Modules\Activity\Actions;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Model;
-<<<<<<< HEAD
-=======
 use Illuminate\Support\Collection;
->>>>>>> laraxot/dev
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Log;
 use InvalidArgumentException;
@@ -260,11 +257,7 @@ class ActivityLogger
                 /** @var Builder<Activity> $clonedQuery */
                 $clonedQuery = $query->clone();
 
-<<<<<<< HEAD
-                /** @var \Illuminate\Support\Collection<int, object{event: string, count: int}> $results */
-=======
                 /** @var Collection<int, object{event: string, count: int}> $results */
->>>>>>> laraxot/dev
                 $results = $clonedQuery
                     ->selectRaw('event, COUNT(*) as count')
                     ->groupBy('event')

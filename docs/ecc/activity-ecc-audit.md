@@ -64,8 +64,4 @@ Test svuotati per silenziare: **8 file** (vedi P1-4).
 
 Activity **non** chiama `Folio::path`. File `pages/` sì, mount no.
 Owner mount: `Cms/FolioVolt` (FO); progetti senza Cms → niente surrogato in Activity/App.
-<<<<<<< HEAD
-Story: [folio-routing-centralization](../bmad/stories/0030-folio-routing-centralization.story.md).
-=======
 Story: [folio-routing-centralization](../stories/0030-folio-routing-centralization.story.md).
->>>>>>> laraxot/dev
