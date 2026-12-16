@@ -5,7 +5,7 @@ status: accepted
 module: Activity
 tags: [adr, activity, log-viewer, security, filesystem, filament]
 created: 2026-11-24
-updated: 2026-11-26
+updated: 2026-12-15
 related:
   - ../../app/Filament/Pages/LogViewer.php
   - ../contracts/get-log-file-path-action.md
@@ -48,7 +48,7 @@ di memoria?
   e link simbolici, file obbligatoriamente dentro la cartella base. Lettura (`BuildLogViewerStateAction`) e download
   (`DownloadLogFileAction`) lo chiamano; la pagina tiene solo lo stato della scelta.
 - Una sola regola di accesso, `AuthorizeLogAccessAction` (`super-admin` o `log.viewAny`), usata da `canAccess()` e
-  ripetuta nel corpo dell'azione di download.
+  dalla pagina Folio di download (`GET /api/log-download`). Il bottone della pagina è il link a quella GET.
 - La pagina legge solo la coda del file (`ReadLogTailAction`, con limite rigido); il download restituisce il file intero
   come `BinaryFileResponse`, letto a blocchi.
 - Sola lettura: nessuna cancellazione o modifica dei file dal pannello.

@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 use Illuminate\Contracts\Auth\Authenticatable;
 use Illuminate\Support\Facades\File;
+use Laravel\Folio\FolioManager;
+use Laravel\Folio\MountPath;
 use Mockery\MockInterface;
 use Modules\Activity\Tests\TestCase;
 use Modules\Xot\Contracts\UserContract;
@@ -15,7 +17,7 @@ uses(TestCase::class);
 
 /*
  * Prova la pagina Folio del download (resources/views/pages/api/log-download.blade.php) attraverso lo stack HTTP
- * completo: routing di Folio su /api, middleware `web`, autorizzazione, risposta.
+ * completo: mount Cms di pages/api su /api, middleware `web`, autorizzazione, risposta in streaming.
  *
  * Nessun database: gli utenti sono mock. storage_path() e' puntato a una cartella temporanea con useStoragePath()
  * e ripristinato in afterEach, cosi' non si tocca mai il vero storage/logs.
@@ -25,13 +27,22 @@ uses(TestCase::class);
  * nel database, cosa che questi test non devono fare.
  */
 beforeEach(function (): void {
-    // Skip se Folio non ha montato /api/log-download (ambiente senza Cms/FolioVolt).
-    $uris = [];
-    foreach (app('router')->getRoutes()->getRoutes() as $route) {
-        $uris[] = $route->uri();
+    // Folio non mette il nome del file nel router: una sola fallback, e la vista si risolve
+    // dal mount. Cms monta pages/api su /api. Senza quel mount (PTVX) il test non ha la GET.
+    $mounts = (new ReflectionProperty(app(FolioManager::class), 'mountPaths'))->getValue(app(FolioManager::class));
+    $mounted = false;
+    if (is_array($mounts)) {
+        foreach ($mounts as $mount) {
+            if (! $mount instanceof MountPath || $mount->baseUri !== '/api') {
+                continue;
+            }
+            if (is_file($mount->path.DIRECTORY_SEPARATOR.'log-download.blade.php')) {
+                $mounted = true;
+                break;
+            }
+        }
     }
-    $joined = implode(' ', $uris);
-    if (! str_contains($joined, 'log-download')) {
+    if (! $mounted) {
         Assert::markTestSkipped('Folio /api/log-download non montato (Cms/FolioVolt assente in PTVX)');
     }
 
@@ -65,6 +76,9 @@ beforeEach(function (): void {
         TestCase::mockeryExpect($user->shouldReceive('hasPermissionTo'))
             ->with('log.viewAny')
             ->andReturn($hasPermission);
+        // Il middleware web chiama auth()->id() dopo una risposta riuscita.
+        TestCase::mockeryExpect($user->shouldReceive('getAuthIdentifier'))
+            ->andReturn(1);
 
         return $user;
     };

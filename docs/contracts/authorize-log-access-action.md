@@ -4,7 +4,7 @@ type: contract
 module: Activity
 owner: Activity
 status: accepted
-updated: 2026-11-26
+updated: 2026-12-15
 action: "Modules\\Activity\\Actions\\Log\\AuthorizeLogAccessAction"
 qmd: "contract AuthorizeLogAccessAction activity log viewer permesso log.viewAny super-admin"
 related:
@@ -16,7 +16,7 @@ related:
 
 # AuthorizeLogAccessAction
 
-Chi puo' consultare e scaricare i file di log. Regola unica usata da `LogViewer::canAccess()`, dall'azione di download della pagina e dalla pagina Folio `pages/api/log-download`.
+Chi puo' consultare e scaricare i file di log. Regola unica usata da `LogViewer::canAccess()` e dalla pagina Folio `pages/api/log-download` (`GET /api/log-download`), che è l'ingresso del file intero. Il bottone download della pagina è il link a quella GET.
 
 ## Input
 

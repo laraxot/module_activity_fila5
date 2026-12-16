@@ -6,7 +6,7 @@ module: Activity
 status: active
 language: it-IT
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 tags: [activity, log, sicurezza, path-traversal, filament, folio]
 related:
   - ../../stories/0013-phpstan-log-tests-false-positives.story.md
@@ -33,11 +33,9 @@ E' **sola lettura**: nessuna Action scrive, rinomina o cancella un file.
 | `ReadLogTailAction` | legge la **coda** del file, mai il file intero |
 | `ParseLogEntriesAction` / `FilterLogEntriesAction` | righe → voci, filtro per livello e testo |
 | `BuildLogViewerStateAction` | mette insieme lo stato di un render |
-| `DownloadLogFileAction` | risposta di download in streaming (`BinaryFileResponse`) |
+| `DownloadLogFileAction` | risposta di download in streaming (`BinaryFileResponse`) sulla GET Folio |
 
-Due ingressi, stessa catena: l'azione di intestazione della pagina Filament, e — dove c'e'
-il modulo Cms — la pagina Folio `pages/api/log-download` montata su `/api` col middleware
-`web`.
+Due ingressi, stessa catena di percorso. La pagina Filament legge la coda. Il file intero esce dalla GET Folio `pages/api/log-download` (`/api/log-download?file=`), montata da Cms su `/api` con il middleware `web`. Il bottone download di `LogViewer` è il link a quella GET (`file` = percorso relativo della pagina) e resta disabilitato se il percorso è vuoto.
 
 ## Garanzia 1 — chi
 
@@ -45,10 +43,7 @@ il modulo Cms — la pagina Folio `pages/api/log-download` montata su `/api` col
 `super-admin` oppure il permesso `log.viewAny`. Se il permesso non esiste ancora nel
 database, `PermissionDoesNotExist` viene catturata e l'accesso e' **negato**, non concesso.
 
-Il controllo non sta solo in `canAccess()` della pagina: e' ripetuto **dentro** la closure
-dell'azione di download e all'inizio della pagina Folio. E' voluto. `canAccess()` nasconde
-la voce di menu, ma un metodo pubblico di un componente Livewire resta richiamabile dal
-client anche quando il pulsante non e' sullo schermo.
+Il controllo non sta solo in `canAccess()` della pagina: la pagina Folio lo ripete prima di chiamare `DownloadLogFileAction`. `canAccess()` nasconde la voce di menu. Il download è una GET: chi conosce l'URL passa comunque da `AuthorizeLogAccessAction` (403 se non autorizzato).
 
 La pagina Folio risponde 403 a un utente non autenticato invece di reindirizzare a una
 rotta di login che in questo progetto potrebbe non esistere.
@@ -91,8 +86,7 @@ lascia disponibile l'elenco dei file, cosi' l'utente puo' sceglierne un altro.
 parziale; i byte non validi UTF-8 vengono ripuliti, cosi' un log sporco non rompe la
 pagina. Un `laravel.log` da gigabyte non viene mai caricato in memoria.
 
-Il download usa `BinaryFileResponse`, che legge dal disco a blocchi: a differenza di un
-download Livewire, che leggerebbe il file intero e lo codificherebbe in base64.
+Il download usa `BinaryFileResponse` sulla GET Folio, che legge dal disco a blocchi. Livewire `SupportFileDownloads` farebbe `sendContent` e `base64_encode` dell'intero file: per questo il bottone è un URL e non un'azione del componente.
 
 Nell'albero il nome del file e' testo, mai HTML, e il percorso passato a `wire:click` e'
 codificato: `<u>x.log` e `it's.log` hanno un test dedicato.

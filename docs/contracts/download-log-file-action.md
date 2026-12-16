@@ -5,22 +5,29 @@ module: Activity
 owner: Activity
 status: accepted
 created: 2026-11-24
-updated: 2026-11-26
+updated: 2026-12-15
 action: "Modules\Activity\Actions\Log\DownloadLogFileAction"
 tags: [contract, action, log-viewer, download, filesystem]
-qmd: "contract DownloadLogFileAction activity log download file BinaryFileResponse streaming storage logs"
+qmd: "contract DownloadLogFileAction activity log download file BinaryFileResponse streaming storage logs folio /api/log-download"
 related:
   - ../adr/0003-log-viewer-single-path-resolver.md
   - get-log-file-path-action.md
+  - authorize-log-access-action.md
   - ../../app/Actions/Log/DownloadLogFileAction.php
+  - ../../app/Filament/Pages/LogViewer.php
+  - ../../resources/views/pages/api/log-download.blade.php
   - ../../tests/Unit/Actions/Log/DownloadLogFileActionTest.php
+  - ../../tests/Feature/Filament/LogViewerPageTest.php
+  - ../../tests/Feature/Filament/LogDownloadPageTest.php
 ---
 
 # DownloadLogFileAction
 
-Risposta HTTP di download per un file di log scelto dall'utente (azione Filament di download della pagina `LogViewer`). Il percorso passa da `GetLogFilePathAction` (`app/Actions/Log/DownloadLogFileAction.php`, riga 31).
+Risposta HTTP del file di log intero. La chiama solo la pagina Folio [log-download.blade.php](../../resources/views/pages/api/log-download.blade.php): `GET /api/log-download?file=` con `file` percorso relativo a `storage/logs`. Il bottone download di [LogViewer](../../app/Filament/Pages/LogViewer.php) è il link a quella GET (`file` = percorso tenuto dalla pagina) e resta disabilitato se il percorso è vuoto. Il percorso passa da `GetLogFilePathAction`.
 
-Test: `cd laravel && vendor/bin/pest Modules/Activity/tests/Unit/Actions/Log/DownloadLogFileActionTest.php`.
+Il mount è quello già usato dalle pagine `pages/api` dei moduli: Cms `FolioVoltServiceProvider` monta la cartella su `/api` con il middleware `web`. `ActivityServiceProvider` non chiama `Folio::path`.
+
+Test: `cd laravel && vendor/bin/pest Modules/Activity/tests/Unit/Actions/Log/DownloadLogFileActionTest.php Modules/Activity/tests/Feature/Filament/LogViewerPageTest.php Modules/Activity/tests/Feature/Filament/LogDownloadPageTest.php`.
 
 ## Input
 
@@ -43,12 +50,12 @@ Test: `cd laravel && vendor/bin/pest Modules/Activity/tests/Unit/Actions/Log/Dow
 
 ## Errori
 
-- `InvalidLogFileException`, propagata da `GetLogFilePathAction` e non catturata: la pagina e la pagina Folio rispondono 404.
+- `InvalidLogFileException`, propagata da `GetLogFilePathAction` e non catturata: la pagina Folio risponde 404.
 
 ## Non fa
 
-- Non verifica l'autorizzazione: la verificano i chiamanti con `AuthorizeLogAccessAction` (la pagina chiama `AuthorizeLogAccessAction` in `canAccess()` e la ripete anche dentro l'azione di download).
-- Non usa il download di Livewire (`response()->streamDownload` dentro un componente): quello legge tutto il file in memoria e lo codifica in base64.
+- Non verifica l'autorizzazione: la verifica la pagina Folio con [AuthorizeLogAccessAction](authorize-log-access-action.md) (403). `LogViewer::canAccess()` usa la stessa Action per mostrare la pagina.
+- Non passa da Livewire `SupportFileDownloads`: quel tratto fa `sendContent` e `base64_encode` dell'intero file. Il bottone della pagina è un URL, e il file esce da questa Action come `BinaryFileResponse` sulla GET Folio.
 - Non comprime e non taglia il file: il download e' sempre il file intero (la pagina ne mostra solo la coda).
 - Se il file sparisce tra la risoluzione e l'invio vale il comportamento di Symfony (non verificato).
 
