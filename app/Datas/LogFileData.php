@@ -19,7 +19,12 @@ final class LogFileData extends Data
         public readonly string $directory,
         public readonly int $size,
         public readonly int $modifiedAt,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 
     /**
      * Percorsi delle cartelle che contengono il file, dalla piu' esterna: `a/b/c.log` => `['a', 'a/b']`.

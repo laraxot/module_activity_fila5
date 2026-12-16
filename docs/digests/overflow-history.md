@@ -324,7 +324,11 @@ Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](wiki/concepts/queuea
 
 # Audit BMAD — Activity
 
+<<<<<<< HEAD
 SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/0008-activity-audit.md](./audits/0008-activity-audit.md).
+=======
+SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/activity-audit.md](./audits/activity-audit.md).
+>>>>>>> laraxot/dev
 
 **Scopo in una frase:** Activity risponde a "chi ha cambiato cosa, quando e com'era prima" — in una PA è un obbligo ([purpose.md](./purpose.md)).
 
@@ -342,7 +346,11 @@ SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/0008-a
 
 | # | Sev | Finding |
 
+<<<<<<< HEAD
 ### `bmad/audits/0008-activity-audit.md` — Audit approfondito — Activity
+=======
+### `bmad/audits/activity-audit.md` — Audit approfondito — Activity
+>>>>>>> laraxot/dev
 
 
 # Audit approfondito — Activity
@@ -459,7 +467,11 @@ Collegare ogni decisione a story BMAD, mantenere il second brain e chiudere i du
 
 # Epics — Activity
 
+<<<<<<< HEAD
 Derivate dai finding dell'[audit profondo](./audits/0008-activity-audit.md). Roadmap storica: [epics/module-roadmap.md](./epics/module-roadmap.md).
+=======
+Derivate dai finding dell'[audit profondo](./audits/activity-audit.md). Roadmap storica: [epics/module-roadmap.md](./epics/module-roadmap.md).
+>>>>>>> laraxot/dev
 Ogni epic diventa una story BMAD prima di toccare il codice.
 
 ## E1 — Registro append-only (P1-2)
@@ -499,7 +511,11 @@ grep -rn "@livewire"
 
 # Piano di miglioramento — Activity
 
+<<<<<<< HEAD
 Derivato dall'[audit](./audits/0008-activity-audit.md).
+=======
+Derivato dall'[audit](./audits/activity-audit.md).
+>>>>>>> laraxot/dev
 
 ## P0
 

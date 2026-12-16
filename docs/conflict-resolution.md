@@ -5,7 +5,11 @@ module: Activity
 status: active
 qmd: "Activity git conflict markers resolution PHPStan bootstrap QueueableAction Filament"
 related:
+<<<<<<< HEAD
   - ./bmad/stories/0025-phpstan-conflict-markers-bootstrap.story.md
+=======
+  - ./stories/0025-phpstan-conflict-markers-bootstrap.story.md
+>>>>>>> laraxot/dev
   - ./wiki/concepts/queueable-action-execute-entrypoint.md
   - ./wiki/concepts/schemas-tables-pattern.md
 ---
@@ -39,4 +43,8 @@ Actions Spatie Queueable e Filament XotBase.
 
 ## Backlink
 
+<<<<<<< HEAD
 - Story: [phpstan-conflict-markers-bootstrap](./bmad/stories/0025-phpstan-conflict-markers-bootstrap.story.md)
+=======
+- Story: [phpstan-conflict-markers-bootstrap](./stories/0025-phpstan-conflict-markers-bootstrap.story.md)
+>>>>>>> laraxot/dev

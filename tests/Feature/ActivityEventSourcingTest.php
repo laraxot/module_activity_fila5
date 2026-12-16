@@ -98,7 +98,11 @@ test('activity can be queried with complex scopes', function () {
     Assert::assertCount(2, $securityActivities);
     Assert::assertCount(2, $user1Activities);
 
+<<<<<<< HEAD
     // causer_id può essere uuid/string o int a seconda dello schema (vedi migration fix_causer_id_to_uuid)
+=======
+    // causer_id può essere uuid/string o int a seconda dello schema (vedi migration 2026_12_16_140200_create_activities_table)
+>>>>>>> laraxot/dev
     // quindi validiamo solo quando comparabile.
     foreach ($user1Activities as $activity) {
         \assert($activity instanceof Activity);

@@ -24,5 +24,10 @@ final class LogTreeData extends Data
         public readonly int $count,
         public readonly array $folders,
         public readonly array $files,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 }

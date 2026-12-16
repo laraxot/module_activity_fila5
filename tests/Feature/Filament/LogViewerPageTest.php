@@ -157,6 +157,7 @@ it('registers the header actions with string keys', function (): void {
     expect(array_keys($actions))->toBe(['refresh', 'download']);
 });
 
+<<<<<<< HEAD
 it('points the download header action at the folio get and not a livewire download closure', function (): void {
     $file = 'reports/252/daily_2026-09-17.log';
     $page = new LogViewer;
@@ -174,6 +175,19 @@ it('points the download header action at the folio get and not a livewire downlo
         ->and($download->getUrl())->toBe($expected)
         ->and($expected)->toContain('/api/log-download?')
         ->and($expected)->toContain('file='.rawurlencode($file));
+=======
+it('download header action streams via DownloadLogFileAction not Folio URL', function (): void {
+    $page = new LogViewer;
+    $page->file = 'reports/252/daily_2026-09-17.log';
+
+    $actions = (fn (): array => $this->getHeaderActions())->call($page);
+    $download = $actions['download'];
+
+    // Action is wired with a closure action (no ->url Folio mount required in PTVX).
+    expect($download->getName())->toBe('download')
+        ->and($download->hasAction())->toBeTrue()
+        ->and($download->isDisabled())->toBeFalse();
+>>>>>>> laraxot/dev
 
     $empty = new LogViewer;
     $empty->file = '';

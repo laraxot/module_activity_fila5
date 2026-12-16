@@ -31,5 +31,10 @@ final class LogViewerStateData extends Data
         public readonly ?LogTailData $tail,
         public readonly ?int $modifiedAt,
         public readonly ?string $error,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 }

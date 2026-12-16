@@ -326,7 +326,27 @@ bmad-quick-spec "Specifica per retention log Y giorni"
 | Amelia 💻 | Developer | Implementazione Actions logging, middleware |
 | Quinn 🧪 | QA | Test logging, performance, privacy, GDPR compliance |
 
+<<<<<<< HEAD
 ## Struttura output BMAD
+=======
+## Configurazione
+
+```bash
+# Verifica che Activity sia abilitato (module:status non esiste: usare module:list)
+php artisan module:list | grep Activity
+
+# Esegui migration
+php artisan migrate --path=modules/Activity/database/migrations
+
+# Verifica PHPStan
+./vendor/bin/phpstan analyse Modules/Activity --memory-limit=-1
+
+# Test logging
+php artisan test --testsuite=Activity
+```
+
+## Struttura Output BMAD
+>>>>>>> laraxot/dev
 
 ```
 _bmad-output/

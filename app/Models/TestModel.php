@@ -12,6 +12,10 @@ use Modules\Activity\Traits\HasEvents;
  * Test model for Activity module tests.
  *
  * @property string|null $name
+<<<<<<< HEAD
+=======
+ *
+>>>>>>> laraxot/dev
  * @see Modules/Activity/Traits/HasEvents
  *
  * @method static \Illuminate\Database\Eloquent\Builder<static>|TestModel newModelQuery()

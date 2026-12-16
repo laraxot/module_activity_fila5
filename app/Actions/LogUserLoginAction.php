@@ -25,7 +25,12 @@ class LogUserLoginAction
 
     public function __construct(
         public ?UserContract $user = null,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 
     public function execute(?UserContract $user = null): Activity
     {

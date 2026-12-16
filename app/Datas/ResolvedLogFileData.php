@@ -14,5 +14,10 @@ final class ResolvedLogFileData extends Data
     public function __construct(
         public readonly string $absolutePath,
         public readonly string $relativePath,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 }

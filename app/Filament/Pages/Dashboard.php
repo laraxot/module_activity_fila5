@@ -8,5 +8,9 @@ use Modules\Xot\Filament\Pages\XotBaseDashboard;
 
 class Dashboard extends XotBaseDashboard
 {
+<<<<<<< HEAD
 
+=======
+    // ...
+>>>>>>> laraxot/dev
 }

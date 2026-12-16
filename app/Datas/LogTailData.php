@@ -19,5 +19,10 @@ final class LogTailData extends Data
         public readonly int $size,
         public readonly int $bytesRead,
         public readonly bool $truncated,
+<<<<<<< HEAD
     ) {}
+=======
+    ) {
+    }
+>>>>>>> laraxot/dev
 }
