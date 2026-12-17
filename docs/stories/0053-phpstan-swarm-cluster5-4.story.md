@@ -1,4 +1,5 @@
 ---
+created: 2026-12-16
 document_type: story
 updated: 2026-12-16
 title: "PHPStan swarm cluster 5 — Activity"
@@ -75,11 +76,11 @@ chiudere il gate; output atteso 0 errori.
 
 ---
 
-## Contenuto unito da `0015-phpstan-swarm-cluster5-4.story.md`
+## Contenuto unito da `0017-phpstan-swarm-cluster5-4.story.md`
 
 # phpstan swarm cluster5
 
-Stub alias post-strip data/timestamp. Canonico: [./phpstan-swarm-cluster5.story.md](0015-phpstan-swarm-cluster5-4.story.md).
+Stub alias post-strip data/timestamp. Canonico: [./phpstan-swarm-cluster5.story.md](0017-phpstan-swarm-cluster5-4.story.md).
 
 
 ### Consequences

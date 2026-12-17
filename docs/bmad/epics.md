@@ -1,4 +1,5 @@
 ---
+created: 2026-12-01
 title: "Epics — Activity"
 type: epics
 status: review
@@ -9,7 +10,7 @@ related:
   - ./audits/0008-activity-audit.md
   - ./piano-miglioramento.md
   - ./epics/module-roadmap.md
-  - ./stories/0031-module-bmad-audit.story.md
+  - ../stories/0031-module-bmad-audit.story.md
 ---
 
 # Epics — Activity

@@ -5,7 +5,7 @@ module: Activity
 owner: Activity
 status: accepted
 created: 2026-11-24
-updated: 2026-12-15
+updated: 2026-12-16
 action: "Modules\Activity\Actions\Log\DownloadLogFileAction"
 tags: [contract, action, log-viewer, download, filesystem]
 qmd: "contract DownloadLogFileAction activity log download file BinaryFileResponse streaming storage logs folio /api/log-download"
@@ -35,13 +35,15 @@ Test: `cd laravel && vendor/bin/pest Modules/Activity/tests/Unit/Actions/Log/Dow
 
 ## Output
 
-- `BinaryFileResponse`: nome file = percorso relativo con `/` sostituito da `_` (`reports/252/daily.log` diventa `reports_252_daily.log`), `Content-Type: text/plain; charset=UTF-8`.
+- Nome file = percorso relativo con `/` sostituito da `_` (`reports/252/daily.log` diventa `reports_252_daily.log`), `Content-Type: text/plain; charset=UTF-8`.
+- Con mascheramento PII attivo (difetto fail-closed, `activity.log_viewer.mask_pii`, vedi [mask-log-pii-action.md](mask-log-pii-action.md)): `StreamedResponse` con contenuto mascherato riga per riga, mai il file grezzo.
+- Solo con mascheramento esplicitamente disattivato: `BinaryFileResponse` grezza.
 
 ## Invarianti
 
 | ID | Regola | Group Pest |
 |---|---|---|
-| ACTIVITY-LOGDOWNLOAD-INV-1 | Il file completo arriva come `BinaryFileResponse` (letto a blocchi dal disco, non in memoria ne' in base64), `text/plain`, con nome senza barre. | ACTIVITY-LOGDOWNLOAD-INV-1 |
+| ACTIVITY-LOGDOWNLOAD-INV-1 | Di difetto il download e' mascherato PII in streaming (`StreamedResponse`, riga per riga), `text/plain`, nome senza barre; il grezzo `BinaryFileResponse` esce solo con mascheramento esplicitamente disattivato. | ACTIVITY-LOGDOWNLOAD-INV-1 |
 | ACTIVITY-LOGDOWNLOAD-INV-2 | Il percorso passa da `GetLogFilePathAction`: file fuori dalla cartella dei log, inesistenti, non `.log`, vuoti o assoluti sono rifiutati con `InvalidLogFileException`. | ACTIVITY-LOGDOWNLOAD-INV-2 |
 
 ## Effetti collaterali
@@ -56,9 +58,16 @@ Test: `cd laravel && vendor/bin/pest Modules/Activity/tests/Unit/Actions/Log/Dow
 
 - Non verifica l'autorizzazione: la verifica la pagina Folio con [AuthorizeLogAccessAction](authorize-log-access-action.md) (403). `LogViewer::canAccess()` usa la stessa Action per mostrare la pagina.
 - Non passa da Livewire `SupportFileDownloads`: quel tratto fa `sendContent` e `base64_encode` dell'intero file. Il bottone della pagina è un URL, e il file esce da questa Action come `BinaryFileResponse` sulla GET Folio.
-- Non comprime e non taglia il file: il download e' sempre il file intero (la pagina ne mostra solo la coda).
+- Non comprime e non taglia il file: il download e' sempre il file intero (la pagina ne mostra solo la coda), mascherato salvo disattivazione esplicita.
 - Se il file sparisce tra la risoluzione e l'invio vale il comportamento di Symfony (non verificato).
 
 ## Riconciliazione documentale (2026-11-27)
 
 Questo file aveva un conflitto Git irrisolto. La base è la variante più recente del contratto, con il riferimento a `app/Actions/Log/DownloadLogFileAction.php` **esistente su `dev`**; la sua semantica, i group Pest citati e gli eventuali effetti non sono stati rieseguiti in questa sessione. Il confronto con il codice e i test resta il gate ECC della story owner. [Tracciamento root #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
+
+
+Terzo giro (#49): anche il nome del file scaricato e' mascherato (un percorso
+con email o token non finisce nell'header `Content-Disposition`), i blocchi
+PEM sono mascherati a stato riga per riga e una riga oltre 256 KiB esce come
+`[masked-long-line]` scartando il resto fino al newline: memoria limitata e
+mai grezzo, anche con una singola riga enorme.

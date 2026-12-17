@@ -23,7 +23,8 @@ use Modules\Xot\Filament\Pages\XotBasePage;
  * - albero di cartelle a sinistra, voci del file scelto a destra;
  * - legge solo la CODA del file scelto (finestra selezionabile), mai il file intero;
  * - ricerca e filtro per livello valgono sulla parte letta; il download restituisce il file completo;
- * - accesso limitato ai super-admin o a chi ha il permesso `log.viewAny` ({@see AuthorizeLogAccessAction}).
+ * - accesso di default al solo super-admin nominativo (decisione D12, #49);
+ *   il permesso `log.viewAny` basta solo in modo esplicito ({@see AuthorizeLogAccessAction}).
  *
  * La logica sta nelle Action (`app/Actions/Log`): la pagina tiene solo lo stato della scelta dell'utente.
  * Tutti i percorsi passano da {@see GetLogFilePathAction}, che impedisce di uscire da storage/logs.

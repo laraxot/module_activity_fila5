@@ -405,7 +405,7 @@ Activity/
 | [quick-reference.md](./quick-reference.md) | riferimento rapido |
 | [setup-guide.md](./setup-guide.md) | setup |
 | [bmad-dossier.md](./bmad-dossier.md) | dossier sintetico |
-| [stories/](./stories/) | story del modulo |
+| [stories/](../stories/) | story del modulo |
 | [ECC](../ecc/00-index.md) | checklist e stato controlli |
 
 ## Documentazione tecnica del modulo
