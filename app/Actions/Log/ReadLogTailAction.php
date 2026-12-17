@@ -66,9 +66,11 @@ class ReadLogTailAction
         $truncated = $start > 0;
         if ($truncated) {
             $newline = strpos($chunk, "\n");
-            if ($newline !== false) {
-                $chunk = substr($chunk, $newline + 1);
-            }
+            // Nessun newline nella finestra: e' il frammento di una riga
+            // unica piu' grande della finestra. La chiave di un segreto puo'
+            // stare prima del taglio e il valore dopo: il frammento non
+            // esce, fail-closed (module_quaeris_fila5#49, quarto giro).
+            $chunk = $newline === false ? '' : substr($chunk, $newline + 1);
         }
 
         return new LogTailData(

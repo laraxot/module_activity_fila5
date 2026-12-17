@@ -24,13 +24,13 @@ Chi puo' consultare e scaricare i file di log. Regola unica usata da `LogViewer:
 
 ## Output
 
-- `bool`: `true` se l'utente ha il ruolo `super-admin` o il permesso `log.viewAny`.
+- `bool`: `true` se l'utente ha il ruolo `super-admin`; il permesso `log.viewAny` basta solo con `activity.log_viewer.access = super_admin_or_permission` (decisione D12, #49; default `super_admin_only`, valore ignoto = default stretto).
 
 ## Invarianti
 
 | ID | Regola | Group Pest |
 |---|---|---|
-| ACTIVITY-LOGACCESS-INV-1 | Accesso solo al ruolo `super-admin` o a chi ha il permesso `log.viewAny`. | ACTIVITY-LOGACCESS-INV-1 |
+| ACTIVITY-LOGACCESS-INV-1 | Accesso al ruolo `super-admin`; `log.viewAny` solo in modo esplicito `super_admin_or_permission` (D12). | ACTIVITY-LOGACCESS-INV-1 |
 | ACTIVITY-LOGACCESS-INV-2 | Ospiti (`null`), utenti senza ruolo ne' permesso e utenti che non implementano `UserContract` sono respinti. | ACTIVITY-LOGACCESS-INV-2 |
 | ACTIVITY-LOGACCESS-INV-3 | Se il permesso `log.viewAny` non esiste nel database l'accesso e' negato senza errore (`PermissionDoesNotExist` catturata). | ACTIVITY-LOGACCESS-INV-3 |
 

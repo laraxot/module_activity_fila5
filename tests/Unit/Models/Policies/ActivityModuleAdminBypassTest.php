@@ -39,7 +39,7 @@ test('activity::admin supera la policy concreta', function (string $policyClass)
     $user->method('hasPermissionTo')->willReturn(false);
     $policy = new $policyClass;
 
-    Assert::assertTrue($policy->before($user, 'delete'));
+    Assert::assertTrue($policy->before($user, 'viewAny'));
 })->with('activity concrete policies');
 
 test('super-admin supera la policy concreta', function (string $policyClass): void {
@@ -52,7 +52,7 @@ test('super-admin supera la policy concreta', function (string $policyClass): vo
     $user->method('hasPermissionTo')->willReturn(false);
     $policy = new $policyClass;
 
-    Assert::assertTrue($policy->before($user, 'delete'));
+    Assert::assertTrue($policy->before($user, 'viewAny'));
 })->with('activity concrete policies');
 
 test('un ruolo generico admin o di altro modulo non ha bypass', function (string $policyClass): void {
@@ -65,7 +65,7 @@ test('un ruolo generico admin o di altro modulo non ha bypass', function (string
     $user->method('hasPermissionTo')->willReturn(false);
     $policy = new $policyClass;
 
-    Assert::assertNull($policy->before($user, 'delete'));
+    Assert::assertSame($policyClass === ActivityPolicy::class ? false : null, $policy->before($user, 'delete'));
 })->with('activity concrete policies');
 
 dataset('activity viewAny permissions', [

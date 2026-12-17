@@ -1,4 +1,5 @@
 ---
+created: 2026-11-30
 updated: 2026-12-16
 title: "Overflow history (ceiling 100)"
 type: digest
@@ -563,7 +564,7 @@ In questo modulo, BMAD serve a:
 - **Abilitare il debug**: ricostruire sequenza di eventi
 - **Supportare il code review**: chi ha fatto cosa e quando
 
-### `bmad/stories/0020-continuazione-domani.md` — Activity — Continuazione Domani
+### `stories/0020-continuazione-domani.md` — Activity — Continuazione Domani
 
 
 # Activity — Continuazione Domani
@@ -586,14 +587,14 @@ qmd: "activity   continuazione domani activity"
   reintrodotto la versione remota stale — entrambi i commit verificati ora
   con `git show -s --fo
 
-### `bmad/stories/0022-continuazione-domani.story.md` — Continuazione domani
+### `stories/0022-continuazione-domani.story.md` — Continuazione domani
 
 
 # Continuazione domani
 
 TODO: story description
 
-### `bmad/stories/0023-docs-reorg-core.story.md` — Story — riorganizzazione docs core: Activity
+### `stories/0023-docs-reorg-core.story.md` — Story — riorganizzazione docs core: Activity
 
 
 # Story — riorganizzazione docs core: Activity
@@ -615,7 +616,7 @@ Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../br
 
 Legacy: [`docs/archive`](../../archive/), [`docs/archived`](../../archived/), [`docs/superseded`](../../superseded/), [`docs/raw`](../../raw/), [`docs/chat`](../..
 
-### `bmad/stories/0030-folio-routing-centralization.story.md` — Story: centralizzare il routing Folio dei moduli
+### `stories/0030-folio-routing-centralization.story.md` — Story: centralizzare il routing Folio dei moduli
 
 
 # Story: centralizzare il routing Folio dei moduli
@@ -638,7 +639,7 @@ Un modulo di dominio **non** è il router Folio, con o senza il modulo Cms.
 
 Motivi:
 
-### `bmad/stories/0024-phpstan-activity-tests-zero.story.md` — Story — PHPStan Activity tests a zero
+### `stories/0024-phpstan-activity-tests-zero.story.md` — Story — PHPStan Activity tests a zero
 
 
 # Story — PHPStan Activity tests a zero
@@ -661,7 +662,7 @@ se possibile; aggiornare docs bmad modulo + diario Xot swarm.
 ## Cosa è stato corretto
 
 
-### `bmad/stories/0025-phpstan-conflict-markers-bootstrap.story.md` — Story — Conflict markers Activity (PHP)
+### `stories/0025-phpstan-conflict-markers-bootstrap.story.md` — Story — Conflict markers Activity (PHP)
 
 
 # Story — Conflict markers Activity (PHP)
@@ -684,7 +685,7 @@ Filament XotBase).
 ## Lock
 
 
-### `bmad/stories/0026-phpstan-modules-zero.story.md` — Story — PHPStan Modules/Activity → 0
+### `stories/0026-phpstan-modules-zero.story.md` — Story — PHPStan Modules/Activity → 0
 
 
 # Story — PHPStan Modules/Activity → 0
@@ -707,7 +708,7 @@ Supersede il debito typing residuo di
 - [x] `php -d memory_limit=2G ./vendor/bin/phpstan analyse Modules/Activity --no-progress` → **0 errori**
 - [x] Nessun `@phpstan-ignore` / baseline
 
-### `bmad/stories/0021-quality-gates-phpstan-swarm.story.md` — Activity — PHPStan quality gate swarm (2026-09-29)
+### `stories/0021-quality-gates-phpstan-swarm.story.md` — Activity — PHPStan quality gate swarm (2026-09-29)
 
 
 # Activity — PHPStan quality gate swarm (2026-09-29)

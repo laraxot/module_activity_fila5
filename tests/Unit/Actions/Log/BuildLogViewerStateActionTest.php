@@ -87,3 +87,35 @@ it('returns a generic error and no entries for paths that try to leave the log d
         expect($state->files)->not->toBe([]);
     }
 })->group('ACT-LOGSTATE-INV-2');
+
+it('masks PII in entries and search cannot probe the raw values', function (): void {
+    File::put($this->tempStorage.'/logs/laravel.log', implode("\n", [
+        '[2026-09-20 10:00:00] production.INFO: invio a mario.rossi@example.com tel 333 123 4567 token=abc123secret',
+        '',
+    ]));
+    $action = new BuildLogViewerStateAction;
+
+    $state = $action->execute('laravel.log');
+    expect($state->piiMasked)->toBeTrue()
+        ->and($state->entries[0]->message)->not->toContain('mario.rossi@example.com')
+        ->and($state->entries[0]->body)->not->toContain('333 123 4567')
+        ->and($state->entries[0]->body)->not->toContain('abc123secret')
+        ->and($state->entries[0]->body)->toContain('[masked-email]');
+
+    // Oracolo chiuso: cercare il valore grezzo non conferma la sua presenza.
+    expect($action->execute('laravel.log', '', 'mario.rossi@example.com')->total)->toBe(0);
+    expect($action->execute('laravel.log', '', 'masked-email')->total)->toBe(1);
+});
+
+it('never carries the raw tail content in the page state', function (): void {
+    File::put(
+        $this->tempStorage.'/logs/laravel.log',
+        "[2026-09-20 10:00:00] production.INFO: contatto mario.rossi@example.com\n",
+    );
+
+    $state = (new BuildLogViewerStateAction)->execute('laravel.log');
+
+    expect($state->tail?->content)->toBe('')
+        ->and($state->tail?->size)->toBeGreaterThan(0)
+        ->and($state->entries[0]->message)->not->toContain('mario.rossi@example.com');
+});

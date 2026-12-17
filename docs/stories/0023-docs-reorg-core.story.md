@@ -1,4 +1,5 @@
 ---
+created: 2026-12-16
 status: active
 updated: 2026-12-16
 title: "Riorganizzazione docs core Activity"
@@ -22,7 +23,7 @@ qmd: "riorganizzazione docs core Activity"
 
 ## Inventario
 
-Canoniche: [`docs/bmad/architecture`](../bmad/architecture), [`brainstorming`](../bmad/brainstorming), [`epics`](../bmad/epics), [`stories`](../bmad/stories), [`docs/wiki`](../wiki).
+Canoniche: [`docs/bmad/architecture`](../bmad/architecture), [`brainstorming`](../bmad/brainstorming), [`epics`](../bmad/epics), [`stories`](.), [`docs/wiki`](../wiki).
 
 Legacy: [`docs/archive`](../archive), [`docs/archived`](../../archived/), [`docs/superseded`](../../superseded/), [`docs/raw`](../raw), [`docs/chat`](../../chat/), [`docs/use_cases`](../use_cases).
 

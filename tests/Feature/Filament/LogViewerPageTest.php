@@ -59,11 +59,15 @@ afterEach(function (): void {
     Mockery::close();
 });
 
-it('allows access to super-admins and to users with the log.viewAny permission', function (): void {
+it('allows access to super-admins and, in explicit permission mode, to log.viewAny (D12)', function (): void {
     ($this->actingAsUser)(true);
     expect(LogViewer::canAccess())->toBeTrue();
 
+    // Default D12: il solo permesso non basta.
     ($this->actingAsUser)(false, true);
+    expect(LogViewer::canAccess())->toBeFalse();
+
+    config(['activity.log_viewer.access' => 'super_admin_or_permission']);
     expect(LogViewer::canAccess())->toBeTrue();
 });
 

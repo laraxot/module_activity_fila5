@@ -1,4 +1,6 @@
 ---
+created: 2026-12-01
+updated: 2026-12-16
 title: Activity — indice BMAD
 type: index
 tags: [docs, bmad, activity]
@@ -15,7 +17,7 @@ qmd: "Activity indice BMAD documentazione"
 - [Architettura](./architecture/)
 - [Brainstorming](./brainstorming/)
 - [Epiche](./epics/)
-- [Stories](./stories/)
+- [Stories](../stories/)
 - [Wiki del modulo](../wiki/)
 
 ## Legacy da consultare, non da estendere

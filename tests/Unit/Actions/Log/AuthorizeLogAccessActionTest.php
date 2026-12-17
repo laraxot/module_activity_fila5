@@ -37,7 +37,9 @@ it('allows super-admins', function (): void {
     expect((new AuthorizeLogAccessAction)->execute(mockLogUser(true)))->toBeTrue();
 })->group('ACTIVITY-LOGACCESS-INV-1');
 
-it('allows users with the log.viewAny permission', function (): void {
+it('allows users with the log.viewAny permission only in explicit permission mode (D12)', function (): void {
+    config(['activity.log_viewer.access' => 'super_admin_or_permission']);
+
     expect((new AuthorizeLogAccessAction)->execute(mockLogUser(false, true)))->toBeTrue();
 })->group('ACTIVITY-LOGACCESS-INV-1');
 
@@ -46,6 +48,8 @@ it('denies users without the role and without the permission', function (): void
 })->group('ACTIVITY-LOGACCESS-INV-2');
 
 it('denies access, without crashing, when the permission does not exist yet', function (): void {
+    config(['activity.log_viewer.access' => 'super_admin_or_permission']);
+
     expect((new AuthorizeLogAccessAction)->execute(mockLogUser(false, new PermissionDoesNotExist)))->toBeFalse();
 })->group('ACTIVITY-LOGACCESS-INV-3');
 

@@ -22,7 +22,8 @@ Compone lo stato completo della pagina Log per un render: elenco e albero dei fi
 
 ## Output
 
-- `LogViewerStateData`: `files`, `tree`, `levels`, `windows`, `entries` (massimo 200), `total`, `tail` (`LogTailData|null`), `modifiedAt` (int|null), `error` (string|null).
+- `LogViewerStateData`: `files`, `tree`, `levels`, `windows`, `entries` (massimo 200), `total`, `tail` (`LogTailData|null`), `modifiedAt` (int|null), `error` (string|null), `piiMasked` (bool).
+- Le `entries` sono mascherate PII/segreti ([mask-log-pii-action.md](mask-log-pii-action.md)) prima di filtro e ricerca, salvo disattivazione esplicita: la ricerca sul valore grezzo non conferma la sua presenza.
 
 ## Invarianti
 

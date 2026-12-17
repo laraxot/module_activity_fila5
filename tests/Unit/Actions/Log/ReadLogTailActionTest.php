@@ -78,3 +78,14 @@ it('throws a clear error when the file cannot be read', function (): void {
     expect(fn () => (new ReadLogTailAction)->execute($this->dir.'/non-esiste.log'))
         ->toThrow(RuntimeException::class);
 })->group('ACT-LOGTAIL-INV-5');
+
+it('riga unica enorme senza newline: la coda parziale non esce, fail-closed', function (): void {
+    // La chiave del segreto sta prima del taglio, il frammento del valore dopo:
+    // mostrare la coda parziale lo farebbe uscire senza chiave da mascherare (#49).
+    File::put($this->dir.'/unica.log', 'password='.str_repeat('A', 5000).'FRAGMENTO'.str_repeat('B', 5000));
+
+    $tail = (new ReadLogTailAction)->execute($this->dir.'/unica.log', 1024);
+
+    expect($tail->truncated)->toBeTrue()
+        ->and($tail->content)->toBe('');
+});
