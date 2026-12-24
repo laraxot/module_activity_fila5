@@ -412,16 +412,16 @@ Activity/
 
 | Tema | Documento |
 |---|---|
-| Event sourcing | [../event-sourcing.md](../event-sourcing.md), [../event-sourcing-examples.md](../event-sourcing-examples.md), [advanced_event_sourcing_patterns.md](./advanced_event_sourcing_patterns.md) |
+| Event sourcing | [../event-sourcing.md](../wiki/reference/raccolta-funzionalita-parte-a.md#event-sourcing-af5d5c03b3), [../event-sourcing-examples.md](../event-sourcing-examples.md), [advanced_event_sourcing_patterns.md](../wiki/reference/raccolta-storie-e-requisiti.md#advanced-event-sourcing-patterns-94f81b14ce) |
 | Struttura del logging | [../structure.md](../structure.md) |
-| Filament | [../filament.md](../filament.md), [../filament-resources.md](../filament-resources.md) |
+| Filament | [../filament.md](../wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd), [../filament-resources.md](../filament-resources.md) |
 | Performance | [../bottlenecks.md](../bottlenecks.md) |
 | Traduzioni | [../translations.md](../translations.md) |
-| Testing | [../testing.md](../testing.md), [../testing-structure-login-analysis.md](../testing-structure-login-analysis.md) |
+| Testing | [../testing.md](../testing.md), [../testing-structure-login-analysis.md](../wiki/reference/raccolta-verifiche-parte-d.md#testing-structure-login-analysis-6c5f1c85a9) |
 | API interna | [api.md](./api.md) |
 | Wiki tecnica | [../wiki/](../wiki/) |
 | Business card EN | [../readme-en.md](../readme-en.md) |
-| Report PDF | [activity-pdf-reports.md](./activity-pdf-reports.md) |
+| Report PDF | [activity-pdf-reports.md](../wiki/reference/raccolta-storie-e-requisiti.md#activity-pdf-reports-9713d6754c) |
 
 ## Roadmap (temi aperti)
 

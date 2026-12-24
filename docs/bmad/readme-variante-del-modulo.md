@@ -239,7 +239,7 @@ php artisan activity:test-events
 - [Event Sourcing](event-sourcing.md) - Sistema event sourcing completo
 - [Activity Logging](structure.md) - Architettura logging attività
 - [Filament Integration](filament.md) - Integrazione dashboard Filament
-- [Advanced Patterns](advanced_event_sourcing_patterns.md) - Pattern avanzati
+- [Advanced Patterns](../wiki/reference/raccolta-storie-e-requisiti.md#advanced-event-sourcing-patterns-94f81b14ce) - Pattern avanzati
 
 ### 📊 **Analytics & Monitoring**
 - [Activity Dashboard](../filament-resources.md) - Dashboard analytics attività
@@ -249,7 +249,7 @@ php artisan activity:test-events
 
 ### 🔧 **Development**
 - [PHPStan Fixes](phpstan/README.md) - Log completo correzioni PHPStan
-- [Event Sourcing Examples](../event_sourcing_examples.md) - Esempi event sourcing
+- [Event Sourcing Examples](../wiki/reference/raccolta-funzionalita-parte-a.md#event-sourcing-examples-21613d9513) - Esempi event sourcing
 - [Testing Structure](testing-structure-login-analysis.md) - Struttura testing
 
 ## 🎨 **Componenti Filament**

@@ -175,4 +175,4 @@ Activity/docs/
 
 # consolidation activity docs
 
-Stub alias post-strip data/timestamp. Canonico: [./consolidation-activity-docs.story.md](./consolidation-activity-docs.story.md).
+Stub alias post-strip data/timestamp. Canonico: [./consolidation-activity-docs.story.md](../wiki/reference/raccolta-storie-e-requisiti-parte-c.md#consolidation-activity-docs-story-206f66c8f5).

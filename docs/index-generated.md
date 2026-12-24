@@ -13,7 +13,7 @@ qmd: "activity module documentation index activity"
 ## Quick Navigation
 
 - [Root Documentation](.) | [Wiki](wiki/) | [Architecture](architecture/) | [Use Cases](use_cases/) | [Tasks](tasks/)
-- [Roadmap](roadmap/) | [Development](development/) | [Schema](schema/) | [Testing](testing/)
+- [Roadmap](roadmap/) | [Development](development/) | [Schema](schema/) | [Testing](wiki/reference/raccolta-verifiche-parte-c.md)
 
 ## Documentation by Category
 
@@ -23,7 +23,7 @@ Strategic, foundational, and consolidated documentation at module level:
 
 **Core Documentation** (Key files)
   - [architecture.md](architecture.md): System architecture and design patterns
-  - [API.md](api.md): API reference and endpoints
+  - [API.md](wiki/reference/raccolta-funzionalita.md#api-923f2a1adb): API reference and endpoints
   - [database-schema.md](database-schema.md): Database schema definitions
   - [quick-start.md](quick-start.md): Quick start guide
   - [PATTERNS.md](patterns.md): Design patterns and implementation guides
@@ -54,8 +54,8 @@ Real-world implementation scenarios and workflow documentation:
 Knowledge base with concepts, troubleshooting guides, and architectural decisions:
 
 **Concepts** (24 files)
-  - [xotbase-resource-zen-pattern.md](wiki/concepts/xotbase-resource-zen-pattern.md)
-  - [phpstan-pest-discipline.md](wiki/concepts/phpstan-pest-discipline.md)
+  - [xotbase-resource-zen-pattern.md](wiki/reference/raccolta-architettura.md#xotbase-resource-zen-pattern-a36b3b0bb7)
+  - [phpstan-pest-discipline.md](wiki/reference/raccolta-verifiche-parte-d.md#phpstan-pest-discipline-6fe2823c5f)
   - and 22 more concept guides
 
 **Troubleshooting** (8 files)
@@ -237,23 +237,23 @@ Testing strategies and guidelines:
 | 2026-07-28 | [PATTERNS.md](patterns.md) | root |
 | 2026-07-28 | [testing.md](testing.md) | root |
 | 2026-07-28 | [database-schema.md](database-schema.md) | root |
-| 2026-07-28 | [API.md](api.md) | root |
+| 2026-07-28 | [API.md](wiki/reference/raccolta-funzionalita.md#api-923f2a1adb) | root |
 | 2026-07-28 | [quick-start.md](quick-start.md) | root |
 | 2026-07-28 | [architecture.md](architecture.md) | root |
 | 2026-07-28 | [archive/index.md](archive/index.md) | archive |
 | 2026-07-28 | [wiki/troubleshooting/git-push-dual-remote.md](wiki/troubleshooting/git-push-dual-remote.md) | wiki |
-| 2026-07-28 | [wiki/concepts/xotbase-resource-zen-pattern.md](wiki/concepts/xotbase-resource-zen-pattern.md) | wiki |
-| 2026-07-28 | [wiki/concepts/phpstan-pest-discipline.md](wiki/concepts/phpstan-pest-discipline.md) | wiki |
+| 2026-07-28 | [wiki/concepts/xotbase-resource-zen-pattern.md](wiki/reference/raccolta-architettura.md#xotbase-resource-zen-pattern-a36b3b0bb7) | wiki |
+| 2026-07-28 | [wiki/concepts/phpstan-pest-discipline.md](wiki/reference/raccolta-verifiche-parte-d.md#phpstan-pest-discipline-6fe2823c5f) | wiki |
 | 2026-07-28 | [testing-guidelines.md](testing-guidelines.md) | root |
-| 2026-07-28 | [test444.md](test444.md) | root |
-| 2026-07-28 | [test2222.md](test2222.md) | root |
+| 2026-07-28 | [test444.md](wiki/reference/raccolta-verifiche-parte-c.md#test444-19d631fab6) | root |
+| 2026-07-28 | [test2222.md](wiki/reference/raccolta-verifiche-parte-c.md#test2222-47a838ce24) | root |
 | 2026-07-28 | [test2024-12-04.md](raw/root-import/test2024-12-04.md) | root |
-| 2026-07-28 | [test04.md](test04.md) | root |
-| 2026-07-28 | [test03.md](test03.md) | root |
-| 2026-07-28 | [test02.md](test02.md) | root |
+| 2026-07-28 | [test04.md](wiki/reference/raccolta-verifiche-parte-c.md#test04-8233e23085) | root |
+| 2026-07-28 | [test03.md](wiki/reference/raccolta-verifiche-parte-c.md#test03-0fe61ed499) | root |
+| 2026-07-28 | [test02.md](wiki/reference/raccolta-verifiche-parte-c.md#test02-dc8ef03104) | root |
 | 2026-07-28 | [test.md](test.md) | root |
 | 2026-07-28 | [test-14-02-2024.md](raw/root-import/test-14-02-2024.md) | root |
-| 2026-07-28 | [raw/root-import/changelog.md](raw/root-import/changelog.md) | raw |
+| 2026-07-28 | [raw/root-import/changelog.md](wiki/reference/raccolta-funzionalita-parte-b.md#changelog-55ef441086) | raw |
 
 ---
 

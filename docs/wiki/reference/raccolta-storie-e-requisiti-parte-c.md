@@ -3092,20 +3092,20 @@ Falsi trovati negli ingressi, confrontati con il codice:
 | File | Affermazione falsa | Prova |
 |---|---|---|
 | `docs/README.md` | tre versioni concatenate, nessun frontmatter, segnaposto "[DESCRIZIONE SPECIFICA DA COMPLETARE]" | lettura del file |
-| `docs/ARCHITECTURE.md` | Repositories, Services, Commands, Projections | `app/` ha Actions, Adapters, Console, Contracts, Datas, Enums, Events, Exceptions, Filament, Http, Listeners, Models, Providers, Support, Traits, View |
+| `docs/architecture.md` | Repositories, Services, Commands, Projections | `app/` ha Actions, Adapters, Console, Contracts, Datas, Enums, Events, Exceptions, Filament, Http, Listeners, Models, Providers, Support, Traits, View |
 | `docs/API.md` | `execute(array $data): Activity` | `LogActivityAction` prende i dati nel costruttore, `execute(): Activity` |
 | `docs/readme.md` | `ActivityStatsWidget`, `EventStore`, tempo reale, punteggio qualita' 85% | `app/Filament` non ha `Widgets`; `routes/*.php` sono solo commenti |
 | `docs/00-INDEX.md` | link a `actions-calling-actions-pattern.md` e a 5 file di `docs/` radice del repo inesistenti; "Module Version 2.3.0" | `module.json` non ha versione |
 | `docs/index.md` | 40 link a `tasks/` e `roadmap/tasks/`, piu' `docs-archive-policy.md` | file rimossi nei commit `7e00cedf` e `a871d44e` (2026-10-08) |
-| `docs/INDEX.md` | "698 file, Root 292, Tasks 36" | conteggio reale 890, 377, 0 |
+| `docs/index.md` | "698 file, Root 292, Tasks 36" | conteggio reale 890, 377, 0 |
 | `docs/wiki/INDEX.md` | "Total Pages: 5"; 3 link rotti | `wiki/` ha 118 `.md` |
 | `docs/wiki/README.md` | badge e testo "Core module for the FixCity Platform" copiati dal README del modulo | lettura |
 
 ## Modifiche
 
-Riscritti (sostituzione dell'intero contenuto guardata da sha1 e mtime; versione precedente in `git show HEAD:<percorso>`): `docs/README.md` (identita', cosa contiene davvero con percorsi, quick start, limiti), `docs/00-INDEX.md` (misure, lettura essenziale, stato delle cartelle, famiglie della radice con conteggi, documenti non attendibili), `docs/INDEX.md` (solo inventario numerico), `docs/wiki/README.md`.
+Riscritti (sostituzione dell'intero contenuto guardata da sha1 e mtime; versione precedente in `git show HEAD:<percorso>`): `docs/README.md` (identita', cosa contiene davvero con percorsi, quick start, limiti), `docs/00-INDEX.md` (misure, lettura essenziale, stato delle cartelle, famiglie della radice con conteggi, documenti non attendibili), `docs/index.md` (solo inventario numerico), `docs/wiki/README.md`.
 
-Modificati con sostituzioni mirate: `docs/index.md` (le voci `tasks/` e `roadmap/tasks/` e `docs-archive-policy.md` sono una nota con commit e comando `git show` per recuperarle; conteggio file aggiornato), `docs/wiki/INDEX.md` (3 link, piede di pagina), `docs/readme.md` (3 link annotati), `docs/wiki/log.md` (4 link annotati, nuova voce del 2026-10-14), `docs/ARCHITECTURE.md` (aggiunto frontmatter, un link annotato).
+Modificati con sostituzioni mirate: `docs/index.md` (le voci `tasks/` e `roadmap/tasks/` e `docs-archive-policy.md` sono una nota con commit e comando `git show` per recuperarle; conteggio file aggiornato), `docs/wiki/INDEX.md` (3 link, piede di pagina), `docs/readme.md` (3 link annotati), `docs/wiki/log.md` (4 link annotati, nuova voce del 2026-10-14), `docs/architecture.md` (aggiunto frontmatter, un link annotato).
 
 Marcati `stale` con `docs-organizer.py stale --fix` (contenuto non riscritto): `API.md`, `readme.md`, `ARCHITECTURE.md` (a mano, mancava il frontmatter), `00-index.md`, `wiki/00-INDEX.md`, `wiki/00-index.md`, `wiki/index.md`; come `stub`: `00-index.md`, `wiki/00-index-documentation.md`.
 

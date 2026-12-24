@@ -13,7 +13,7 @@ discussions:
 related:
   - ../../../../docs/QUEUEABLE-ACTION-RULE.md
   - ../../../Xot/docs/queueable-actions.md
-  - ./activity-domain-focus.md
+  - ../reference/raccolta-conoscenza.md#activity-domain-focus-38490dd38b
   - ../../../../../../docs/wiki/rules/no-services-rule.md
 ---
 

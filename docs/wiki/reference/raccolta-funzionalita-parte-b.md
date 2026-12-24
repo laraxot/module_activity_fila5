@@ -5655,7 +5655,7 @@ Lista dei task del modulo con link ai file .md separati. Ogni task è un file ne
 ## Collegamenti
 
 - [Roadmap Activity](raccolta-storie-e-requisiti-parte-b.md#roadmap-51abe96bc4)
-- [Scopo moduli progetto](../../../../../docs/moduli-scopo.md)
+- [Scopo moduli progetto](../../../../../../docs/moduli-scopo.md)
 
 
 <a id="tech-spec-f13ef1e743"></a>

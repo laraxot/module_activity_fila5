@@ -620,7 +620,7 @@ qmd: "activity module documentation index activity"
 ## Quick Navigation
 
 - [Root Documentation](../..) | [Wiki](..) | [Architecture](../../architecture) | [Use Cases](../../use_cases) | [Tasks](../../tasks)
-- [Roadmap](../../roadmap) | [Development](../../development) | [Schema](../../schema) | [Testing](../../testing)
+- [Roadmap](../../roadmap) | [Development](../../development) | [Schema](../../schema) | [Testing](raccolta-verifiche-parte-c.md)
 
 ## Documentation by Category
 
@@ -4027,7 +4027,7 @@ Fonte `best_practices.md`
 - Copri casi limite come transizioni di stato non valide.
 
 ## Documentazione
-- Aggiorna `docs/INDEX.md` con nuovi modelli e relazioni.
+- Aggiorna `docs/index.md` con nuovi modelli e relazioni.
 - Collega a `Projects` e `Tasks` per contesto operativo.
 
 
@@ -4471,7 +4471,7 @@ class ListActivities extends XotBasePage
 * [bottlenecks.md](../../patient/docs/roadmap/bottlenecks.md)
 * [bottlenecks.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#bottlenecks-162feaeb51)
 * [bottlenecks.md](../../Chart/docs/bottlenecks.md)
-* [bottlenecks.md](../../Chart/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../Chart/docs/performance/bottlenecks.md)
 * [bottlenecks.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-a.md#bottlenecks-162feaeb51)
 * [bottlenecks.md](../../Gdpr/docs/performance/bottlenecks.md)
 * [bottlenecks.md](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)

@@ -82,7 +82,7 @@ Questo piano copre il module **Activity** e le sue integrazioni principali.
 - [Goals](02-goals.md)
 - [Workstreams](03-workstreams.md)
 - [Milestones](04-milestones.md)
-- [Risks](../../roadmap/05-risks.md)
+- [Risks](../reference/raccolta-storie-e-requisiti-parte-b.md#05-risks-a3c00940d0)
 
 ## Note operative
 
@@ -119,12 +119,12 @@ updated: 2026-07-23
 
 ## 🏗️ **Architettura e Pattern**
 - 🧩 **[Core Structure](./structure.md)** - Organizzazione interna del modulo.
-- 🎯 **[Event Sourcing](./event-sourcing.md)** - Dettagli sull'implementazione degli eventi di dominio.
+- 🎯 **[Event Sourcing](../reference/raccolta-conoscenza-parte-a.md#event-sourcing-2b586fa871)** - Dettagli sull'implementazione degli eventi di dominio.
 - 🔧 **[Actions Calling Actions](./actions-calling-actions-pattern.md)** - Pattern per la composizione delle azioni di logging.
 
 ## 📊 **Filament & UI**
 - 📈 **[Filament Resources](../filament-resources-3.md)** - Gestione Log e Analytics nell'Admin Panel.
-- 📉 **[Analytics Widgets](../../dual-label-chart-widget-implementation.md)** - Implementazione dei grafici e delle statistiche.
-- 🧭 **[Nested Resources](../../filament-5-nested-resources-complete-guide.md)** - Guida alle risorse nidificate in Filament v5.
+- 📉 **[Analytics Widgets](../reference/raccolta-interfaccia.md#dual-label-chart-widget-implementation-bb57a3d079)** - Implementazione dei grafici e delle statistiche.
+- 🧭 **[Nested Resources](../reference/raccolta-interfaccia.md#filament-5-nested-resources-complete-guide-48dfa34323)** - Guida alle risorse nidificate in Filament v5.
 
 ## 🧪 **Qualità e Testing**

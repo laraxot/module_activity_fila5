@@ -126,7 +126,7 @@ Roadmap operativo del module **Activity**, suddiviso in file tematici.
 - [02-goals](roadmap/02-goals.md)
 - [03-workstreams](roadmap/03-workstreams.md)
 - [04-milestones](roadmap/04-milestones.md)
-- [05-risks](../../roadmap/05-risks.md)
+- [05-risks](../reference/raccolta-storie-e-requisiti-parte-b.md#05-risks-a3c00940d0)
 
 ## Regola
 

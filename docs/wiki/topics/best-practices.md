@@ -29,7 +29,7 @@ _Fonte: `best-practices.md`_
 - Copri casi limite come transizioni di stato non valide.
 
 ## Documentazione
-- Aggiorna `docs/INDEX.md` con nuovi modelli e relazioni.
+- Aggiorna `docs/index.md` con nuovi modelli e relazioni.
 - Collega a `Projects` e `Tasks` per contesto operativo.
 ---
 title: "Best Practices – Activity"

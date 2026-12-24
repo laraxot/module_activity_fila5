@@ -319,7 +319,7 @@ Se `module:enable Activity` non funziona:
 ## Collegamenti
 
 ### Documentazione Correlata
-- [No Hint Path Defined - Guida Completa](./no-hint-path-defined.md)
+- [No Hint Path Defined - Guida Completa](../wiki/reference/raccolta-diagnostica.md#no-hint-path-defined-52f4bfed30)
 - [Activity Module - README](../README.md)
 - [Service Provider Architecture](../../xot/docs/service-provider-architecture.md)
 

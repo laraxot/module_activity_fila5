@@ -4,7 +4,7 @@ type: index
 module: Activity
 status: active
 created: 2026-11-23
-updated: 2026-11-26
+updated: 2026-12-24
 qmd: "activity contracts index copertura invarianti log viewer audit"
 ---
 

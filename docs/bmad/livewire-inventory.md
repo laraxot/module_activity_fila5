@@ -5,10 +5,10 @@ module: Activity
 status: approved
 track: campaign
 related:
-  - ./livewire-widget-project-context.md
-  - ./livewire-widget-decision-log.md
-  - ./livewire-widget-epics.md
-  - ./livewire-widget-prd.md
+  - ../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-project-context-17f32edc3e
+  - ../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-decision-log-ffde0d1b90
+  - ../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-epics-84ca95e082
+  - ../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-prd-33d155a459
   - ../../Xot/docs/bmad/livewire-widget-project-context.md
   - ../../../Cms/docs/bmad/livewire-inventory.md
 updated: 2026-10-15
@@ -81,15 +81,15 @@ Conclusione verificata: Activity non monta nessun componente Livewire, proprio o
 
 ## Riferimenti correlati (non SSoT, coerenti col verdetto)
 
-- [livewire-widget-architecture.md](./livewire-widget-architecture.md)
-- [livewire-widget-brainstorming.md](./livewire-widget-brainstorming.md)
-- [livewire-widget-decision-log.md](./livewire-widget-decision-log.md)
-- [livewire-widget-epics.md](./livewire-widget-epics.md)
-- [livewire-widget-prd.md](./livewire-widget-prd.md)
-- [livewire-widget-product-brief.md](./livewire-widget-product-brief.md)
-- [livewire-widget-project-context.md](./livewire-widget-project-context.md)
-- [livewire-widget-tech-spec.md](./livewire-widget-tech-spec.md)
-- [livewire-widget-ux.md](./livewire-widget-ux.md)
+- [livewire-widget-architecture.md](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-architecture-e6c9bc4da1)
+- [livewire-widget-brainstorming.md](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-brainstorming-c8b308bfea)
+- [livewire-widget-decision-log.md](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-decision-log-ffde0d1b90)
+- [livewire-widget-epics.md](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-epics-84ca95e082)
+- [livewire-widget-prd.md](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-prd-33d155a459)
+- [livewire-widget-product-brief.md](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-product-brief-c720f95d37)
+- [livewire-widget-project-context.md](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-project-context-17f32edc3e)
+- [livewire-widget-tech-spec.md](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-tech-spec-ad798516f2)
+- [livewire-widget-ux.md](../wiki/reference/raccolta-storie-e-requisiti.md#livewire-widget-ux-66994ff207)
 
 ## Successo
 

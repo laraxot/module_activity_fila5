@@ -2246,7 +2246,7 @@ qmd: "activity module documentation index activity"
 ## Quick Navigation
 
 - [Root Documentation](../..) | [Wiki](..) | [Architecture](../../architecture) | [Use Cases](../../use_cases) | [Tasks](../../tasks)
-- [Roadmap](../../roadmap) | [Development](../../development) | [Schema](../../schema) | [Testing](../../testing)
+- [Roadmap](../../roadmap) | [Development](../../development) | [Schema](../../schema) | [Testing](raccolta-verifiche-parte-c.md)
 
 ## Documentation by Category
 

@@ -612,7 +612,7 @@ TODO: story description
 
 ## Inventario
 
-Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../brainstorming/), [`epics`](../epics/), [`stories`](../stories/), [`docs/wiki`](../../wiki/).
+Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../brainstorming/), [`epics`](../wiki/reference/raccolta-storie-e-requisiti-parte-b.md), [`stories`](../stories/), [`docs/wiki`](../../wiki/).
 
 Legacy: [`docs/archive`](../../archive/), [`docs/archived`](../../archived/), [`docs/superseded`](../../superseded/), [`docs/raw`](../../raw/), [`docs/chat`](../..
 
@@ -2771,7 +2771,7 @@ composer show spatie/laravel-activitylog
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [advanced.md](../../../Media/docs/html2pdf/advanced.md)
+→ [advanced.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#advanced-6832084d7e)
 
 ### `html2pdf/laravel.md` — Html2Pdf — laravel
 
@@ -2780,7 +2780,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [laravel.md](../../../Media/docs/html2pdf/laravel.md)
+→ [laravel.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#laravel-fcf9868e36)
 
 ### `html2pdf/security.md` — Html2Pdf — security
 
@@ -2798,7 +2798,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [styling.md](../../../Media/docs/html2pdf/styling.md)
+→ [styling.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#styling-b6f1fd2379)
 
 ### `html2pdf/usage.md` — Html2Pdf — usage
 
@@ -2807,7 +2807,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [usage.md](../../../Media/docs/html2pdf/usage.md)
+→ [usage.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#usage-d586d31a41)
 
 ### `index-generated-2.md` — Activity Module Documentation Index
 

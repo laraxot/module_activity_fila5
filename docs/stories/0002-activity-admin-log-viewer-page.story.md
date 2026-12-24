@@ -65,7 +65,7 @@ Pagina **Log** del pannello Activity, `/activity/admin/log-viewer`, voce «Log»
   `ResolvedLogFileData`, `LogTreeData`, `LogViewerStateData`. Eccezione: `app/Exceptions/InvalidLogFileException.php`.
 - Traduzioni `lang/it/log_viewer.php` e `lang/en/log_viewer.php`.
 - Test: `tests/Unit/Actions/Log/` e `tests/Feature/Filament/` (`LogViewerPageTest`, `LogDownloadPageTest`).
-- Concept: [log-viewer-page-no-ssh.md](../wiki/concepts/log-viewer-page-no-ssh.md).
+- Concept: [log-viewer-page-no-ssh.md](../wiki/reference/raccolta-interfaccia.md#log-viewer-page-no-ssh-619c0fad3e).
 
 ## Verifiche (2026-09-20)
 

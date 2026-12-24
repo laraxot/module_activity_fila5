@@ -28,7 +28,7 @@ app(LogActivityAction::class)->execute(
 ## 🔗 **Moduli Correlati**
 - [Xot](../../Xot/docs/README.md) - Core framework.
 - [Tenant](../../Tenant/docs/README.md) - Isolamento dati per tenant.
-- [User](../../User/docs/readme.md) - Autenticazione e causer activity.
+- [User](../../User/docs/README.md) - Autenticazione e causer activity.
 
 ---
 *Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*

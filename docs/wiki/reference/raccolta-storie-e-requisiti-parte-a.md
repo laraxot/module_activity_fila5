@@ -636,7 +636,7 @@ TODO: story description
 
 ## Inventario
 
-Canoniche: [`docs/bmad/architecture`](../../architecture), [`brainstorming`](../brainstorming/), [`epics`](../../epics), [`stories`](../../stories), [`docs/wiki`](../../wiki/).
+Canoniche: [`docs/bmad/architecture`](../../architecture), [`brainstorming`](../brainstorming/), [`epics`](raccolta-storie-e-requisiti-parte-b.md), [`stories`](../../stories), [`docs/wiki`](../../wiki/).
 
 Legacy: [`docs/archive`](../../archive/), [`docs/archived`](../../archived/), [`docs/superseded`](../../superseded/), [`docs/raw`](../../raw/), [`docs/chat`](../../..
 

@@ -60,7 +60,7 @@ Pagine brevi e riusabili (concetti, regole, memorie) che completano le story. Mi
 | `testing/` | 11 | nessuno |
 | `rules/` | 4 | [rules/index.md](./rules/index.md) |
 | `memories/` | 4 | [memories/index.md](./memories/index.md) |
-| `skills/` | 2 | [skills/index.md](./skills/index.md) |
+| `skills/` | 2 | [skills/index.md](reference/raccolta-conoscenza-parte-a.md#index-2816e1273d) |
 | `howto/`, `_templates/` | 3 ciascuna | nessuno |
 | `troubleshooting/`, `integrations/`, `features/`, `commands/`, `analysis/` | 2 ciascuna | nessuno |
 | `sources/`, `product/`, `patterns/`, `overviews/`, `how-to/` | 1 ciascuna | nessuno |

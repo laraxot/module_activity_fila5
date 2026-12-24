@@ -28,13 +28,13 @@ updated: 2026-07-23
 
 ## 📊 **Filament & UI**
 - 📈 **[Filament Resources](../filament-resources.md)** - Gestione Log e Analytics nell'Admin Panel.
-- 📉 **[Analytics Widgets](../dual-label-chart-widget-implementation.md)** - Implementazione dei grafici e delle statistiche.
-- 🧭 **[Nested Resources](../filament-5-nested-resources-complete-guide.md)** - Guida alle risorse nidificate in Filament v5.
+- 📉 **[Analytics Widgets](reference/raccolta-interfaccia.md#dual-label-chart-widget-implementation-bb57a3d079)** - Implementazione dei grafici e delle statistiche.
+- 🧭 **[Nested Resources](reference/raccolta-interfaccia.md#filament-5-nested-resources-complete-guide-48dfa34323)** - Guida alle risorse nidificate in Filament v5.
 
 ## 🧪 **Qualità e Testing**
 - ✅ **[PHPStan Compliance](./phpstan-analysis.md)** - Report sulla stabilità Level 10.
-- 🔬 **[Testing Strategy](../testing-strategy-implementation.md)** - Approccio Pest/PHPUnit per il modulo.
-- 🧹 **[PHPMD Fixes](../phpmd-fixes.md)** - Risoluzione dei problemi di complessità cicromatica.
+- 🔬 **[Testing Strategy](reference/raccolta-verifiche-parte-d.md#testing-strategy-implementation-ccb60761db)** - Approccio Pest/PHPUnit per il modulo.
+- 🧹 **[PHPMD Fixes](reference/raccolta-verifiche-parte-b.md#phpmd-fixes-9f4c35e87d)** - Risoluzione dei problemi di complessità cicromatica.
 - 🧪 **PSR-4 Test Helpers** - Preferire Pest e classi anonime nei test; evitare classi helper top-level non allineate al filepath.
 
 ## 📋 **Documenti Prodotto & Sviluppo**
@@ -77,13 +77,13 @@ updated: 2026-07-23
 
 ## 📊 **Filament & UI**
 - 📈 **[Filament Resources](../filament-resources.md)** - Gestione Log e Analytics nell'Admin Panel.
-- 📉 **[Analytics Widgets](../dual-label-chart-widget-implementation.md)** - Implementazione dei grafici e delle statistiche.
-- 🧭 **[Nested Resources](../filament-5-nested-resources-complete-guide.md)** - Guida alle risorse nidificate in Filament v5.
+- 📉 **[Analytics Widgets](reference/raccolta-interfaccia.md#dual-label-chart-widget-implementation-bb57a3d079)** - Implementazione dei grafici e delle statistiche.
+- 🧭 **[Nested Resources](reference/raccolta-interfaccia.md#filament-5-nested-resources-complete-guide-48dfa34323)** - Guida alle risorse nidificate in Filament v5.
 
 ## 🧪 **Qualità e Testing**
 - ✅ **[PHPStan Compliance](./phpstan-analysis.md)** - Report sulla stabilità Level 10.
-- 🔬 **[Testing Strategy](../testing-strategy-implementation.md)** - Approccio Pest/PHPUnit per il modulo.
-- 🧹 **[PHPMD Fixes](../phpmd-fixes.md)** - Risoluzione dei problemi di complessità cicromatica.
+- 🔬 **[Testing Strategy](reference/raccolta-verifiche-parte-d.md#testing-strategy-implementation-ccb60761db)** - Approccio Pest/PHPUnit per il modulo.
+- 🧹 **[PHPMD Fixes](reference/raccolta-verifiche-parte-b.md#phpmd-fixes-9f4c35e87d)** - Risoluzione dei problemi di complessità cicromatica.
 - 🧪 **PSR-4 Test Helpers** - Preferire Pest e classi anonime nei test; evitare classi helper top-level non allineate al filepath.
 
 ## 📋 **Documenti Prodotto & Sviluppo**
@@ -119,13 +119,13 @@ updated: 2026-07-23
 
 ## 📊 **Filament & UI**
 - 📈 **[Filament Resources](../filament-resources.md)** - Gestione Log e Analytics nell'Admin Panel.
-- 📉 **[Analytics Widgets](../dual-label-chart-widget-implementation.md)** - Implementazione dei grafici e delle statistiche.
-- 🧭 **[Nested Resources](../filament-5-nested-resources-complete-guide.md)** - Guida alle risorse nidificate in Filament v5.
+- 📉 **[Analytics Widgets](reference/raccolta-interfaccia.md#dual-label-chart-widget-implementation-bb57a3d079)** - Implementazione dei grafici e delle statistiche.
+- 🧭 **[Nested Resources](reference/raccolta-interfaccia.md#filament-5-nested-resources-complete-guide-48dfa34323)** - Guida alle risorse nidificate in Filament v5.
 
 ## 🧪 **Qualità e Testing**
 - ✅ **[PHPStan Compliance](./phpstan-analysis.md)** - Report sulla stabilità Level 10.
-- 🔬 **[Testing Strategy](../testing-strategy-implementation.md)** - Approccio Pest/PHPUnit per il modulo.
-- 🧹 **[PHPMD Fixes](../phpmd-fixes.md)** - Risoluzione dei problemi di complessità cicromatica.
+- 🔬 **[Testing Strategy](reference/raccolta-verifiche-parte-d.md#testing-strategy-implementation-ccb60761db)** - Approccio Pest/PHPUnit per il modulo.
+- 🧹 **[PHPMD Fixes](reference/raccolta-verifiche-parte-b.md#phpmd-fixes-9f4c35e87d)** - Risoluzione dei problemi di complessità cicromatica.
 - 🧪 **PSR-4 Test Helpers** - Preferire Pest e classi anonime nei test; evitare classi helper top-level non allineate al filepath.
 
 ## 📋 **Documenti Prodotto & Sviluppo**
@@ -315,7 +315,7 @@ Il modulo Activity serve da **riferimento** per compliance nativa:
 
 ## Dependency Intelligence
 
-- [Dependency intelligence](../dependency-intelligence.md)
+- [Dependency intelligence](reference/raccolta-funzionalita.md#dependency-intelligence-535a24e29f)
 
 ## Regola Operativa Obbligatoria
 

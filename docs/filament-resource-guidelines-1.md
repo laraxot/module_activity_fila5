@@ -103,8 +103,8 @@ All resources must be tested to ensure:
 
 ### Related Documentation
 
-- [XotBaseResource Documentation](../../Xot/docs/filament/resources/xot-base-resource.md)
-- [Filament Best Practices](../../Xot/docs/filament-best-practices.md)
+- [XotBaseResource Documentation](../../Xot/docs/wiki/reference/raccolta-interfaccia.md#xot-base-resource-bc423e552e)
+- [Filament Best Practices](../../Xot/docs/wiki/reference/raccolta-interfaccia.md#filament-best-practices-390db8a19d)
 - [Laraxot Extension Patterns](../../Xot/docs/base-classes.md)
 ---
 module: theme

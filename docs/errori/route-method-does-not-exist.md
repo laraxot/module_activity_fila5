@@ -326,7 +326,7 @@ foreach (glob('Modules/*/app/Filament/Resources/*/Pages/*.php') as $file) {
 
 ### Fix Correlati
 - [Modulo Disabilitato](./modulo-disabilitato.md)
-- [No Hint Path Defined](./no-hint-path-defined.md)
+- [No Hint Path Defined](../wiki/reference/raccolta-diagnostica.md#no-hint-path-defined-52f4bfed30)
 
 ---
 

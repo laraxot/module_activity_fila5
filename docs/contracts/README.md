@@ -34,7 +34,7 @@ Gli invarianti hanno ID stabili `<SCOPE>-INV-<N>` (oggi con due sigle, `ACT-…`
 ## Quali Action hanno un file
 
 Ogni Action del modulo che scrive il registro, legge i file di log o ha invarianti di dominio ha un file proprio:
-l'inventario completo è in index.md (indice machine-readable in INDEX.md). Se una Action
+l'inventario completo è in [index.md](index.md). Se una Action
 acquisisce effetti collaterali rilevanti (dati personali, servizi esterni), si estrae in un file qui e si aggiorna
 il docblock con `@contract docs/contracts/<file>.md`. Template minimo, `type: contract` con `action: <FQCN>` e le
 sei sezioni: [_template.md](_template.md). Le decisioni dietro i contratti stanno negli [ADR](../adr/README.md).
