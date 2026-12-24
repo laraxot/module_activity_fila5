@@ -1,0 +1,33 @@
+{
+    "name": "Activity",
+    "alias": "activity",
+    "description": "Modulo Activity Laraxot: audit trail unico di azioni utente e cambiamenti ai modelli, eventi memorizzati e snapshot. Laravel 13, Filament 5.",
+    "keywords": [
+        "activity-log",
+        "audit-trail",
+        "event-sourcing",
+        "user-tracking",
+        "laravel",
+        "laravel-module",
+        "filament",
+        "filament-5",
+        "laraxot",
+        "php",
+        "spatie"
+    ],
+    "priority": 0,
+    "active": 1,
+    "order": 5,
+    "providers": [
+        "Modules\\Activity\\Providers\\ActivityServiceProvider",
+        "Modules\\Activity\\Providers\\Filament\\AdminPanelProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": [
+        "Xot",
+        "User"
+    ],
+    "minimumCoreVersion": "10.0",
+    "phpVersion": "^8.3"
+}
