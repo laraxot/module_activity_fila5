@@ -1,48 +1,33 @@
 # Activity — audit trail e log attività — manuale utente normale
 
-## Scopo
+## Il tuo ruolo: non interagisci con questo modulo
 
-Registrare chi ha fatto cosa: azioni utente, cambiamenti ai modelli, eventi memorizzati e snapshot, per audit e diagnosi.
+Activity è il registro «chi ha fatto cosa» della ditta. Tu non hai un
+pannello Activity, non devi aprire nulla e non devi compilare nulla:
+le tue azioni nell'app (accesso, uscita, creazione, modifica e
+cancellazione di record) vengono registrate automaticamente.
 
-## Il tuo ruolo
+Non cercare voci «Attività», «Snapshot» o «Log» nel tuo menu: se non
+le vedi è corretto, non è un guasto e non ti manca un permesso da
+chiedere.
 
-L'utente normale non ha un pannello Activity: le sue azioni vengono registrate automaticamente (login, logout, creazione/modifica/cancellazione modelli). Non vede il log e non deve fare nulla. Se gli serve una prova di un'azione, la chiede a un admin.
+## Cosa puoi chiedere
 
-## Accesso
-
-Accedi con il tuo account dell'app. Se non vedi le voci di questo
-modulo è normale quando il tuo ruolo non le prevede: chiedi a un
-admin invece di cercare scorciatoie.
+- Una prova di un'azione («chi ha modificato questo record e
+  quando?»): chiedila a un admin, che consulta il registro per te.
+- Se un dato risulta cambiato senza che tu l'abbia toccato,
+  segnalalo subito a un admin indicando record e orario approssimativo:
+  il registro serve proprio a ricostruirlo.
 
 ## Cosa non puoi fare
 
-Non puoi modificare dati di altri, cambiare permessi o vedere
-informazioni riservate alla gestione. Le azioni non permesse non
-compaiono o vengono rifiutate dalla policy.
-
-## Errori frequenti
-
-- Cercare nel modulo dati che stanno altrove: chiedi all'admin dove
-  vive l'informazione.
-- Dati mancanti o sbagliati: segnalali subito, non crearne copie.
+- Vedere, modificare o cancellare il registro: è riservato ad admin e
+  superadmin, perché contiene dati personali di tutti.
+- Chiedere la cancellazione di una registrazione per «correggere» la
+  storia: l'audit deve restare fedele.
 
 ## Screenshot
 
-Screenshot reali già presenti in repo (catturati dall'app, vedi `docs/manuals/screenshots.json`):
-- `docs/manuals/assets/activity-admin-login.webp`
-- `docs/manuals/assets/activity-admin-dashboard.webp`
-- `docs/manuals/assets/activity-admin-activities.webp`
-- `docs/manuals/assets/activity-admin-activities-create.webp`
-- `docs/manuals/assets/activity-admin-log-viewer.webp`
-- `docs/manuals/assets/activity-admin-setting.webp`
-- `docs/manuals/assets/activity-admin-snapshots.webp`
-- `docs/manuals/assets/activity-admin-snapshots-create.webp`
-- `docs/manuals/assets/activity-admin-stored-events.webp`
-- `docs/manuals/assets/activity-admin-stored-events-create.webp`
-- `docs/screenshots/event-detail-page.png`
-
-### Screenshot da catturare
-
-Da catturare quando l'app gira con dati di esempio, nessun mockup:
-- [ ] Dettaglio attività con cambiamenti prima/dopo (admin, attività di modifica modello)
-- [ ] LogViewer con filtro per livello (admin)
+Nessuno screenshot per questo ruolo: non esiste una schermata utente
+normale di Activity da mostrare. Gli screenshot del pannello admin
+sono nel [manuale admin](admin.md).

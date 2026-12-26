@@ -2,34 +2,58 @@
 
 ## Scopo
 
-Registrare chi ha fatto cosa: azioni utente, cambiamenti ai modelli, eventi memorizzati e snapshot, per audit e diagnosi.
+Registrare chi ha fatto cosa: azioni utente, cambiamenti ai modelli,
+eventi memorizzati e snapshot, per audit e diagnosi.
 
 ## Accesso
 
 Pannello admin Filament, con i permessi assegnati al tuo ruolo.
-Superfici: Attività (ActivityResource), Snapshot (SnapshotResource), Eventi memorizzati (StoredEventResource); pagine Dashboard, ListLogActivities, LogViewer, SettingPage; gruppo di navigazione «Monitoraggio».
+Superfici: Attività (`ActivityResource`), Snapshot
+(`SnapshotResource`), Eventi memorizzati (`StoredEventResource`);
+pagine Dashboard, `ListLogActivities`, `LogViewer`, `SettingPage`;
+gruppo di navigazione «Monitoraggio». Se una superficie non compare,
+il tuo ruolo non ha il permesso: chiedi al superadmin, non cercare
+scorciatoie.
 
 ## Operazioni
 
 1. Accedi al pannello admin e apri il gruppo «Monitoraggio».
-2. In «Attività» cerca per Nome Log, Descrizione, Tipo Soggetto o Tipo Causatore per ricostruire chi ha fatto cosa.
-3. Apri il dettaglio di un'attività per vedere soggetto, causatore e cambiamenti.
-4. Usa LogViewer e ListLogActivities per i log applicativi.
-5. Consulta Snapshot ed Eventi memorizzati per lo stato salvato e gli eventi di dominio.
+2. In «Attività» cerca per Nome Log, Descrizione, Tipo Soggetto o
+   Tipo Causatore per ricostruire chi ha fatto cosa.
+3. Apri il dettaglio di un'attività per vedere soggetto, causatore e
+   cambiamenti prima/dopo.
+4. Usa `LogViewer` e `ListLogActivities` per i log applicativi —
+   attenzione: sono log tecnici, diversi dall'audit di dominio di
+   «Attività».
+5. Consulta Snapshot ed Eventi memorizzati per lo stato salvato e gli
+   eventi di dominio.
 
-## Limiti
+## Stato reale e limiti
 
-Non modificare o cancellare attività per «correggere» la storia: l'audit deve restare fedele. Redazione attributi sensibili e ripristino sono azioni delicate, da usare solo con motivo documentato.
+- La registrazione è automatica (login/logout e cambiamenti ai
+  modelli tramite le Action del modulo): non si inseriscono attività
+  a mano per «sistemare» la storia.
+- Non modificare o cancellare attività: l'audit deve restare fedele.
+- Oscuramento attributi sensibili (`RedactModelAttributesAction`) e
+  ripristino (`RestoreActivityAction`) sono azioni delicate: solo con
+  motivo documentato e permesso esplicito. Chi può eseguirle va
+  verificato in policy prima del go-live.
+- Copertura event sourcing oltre `StoredEvent`/`Snapshot`: da
+  verificare, non prometterla a chi chiede.
 
 ## Errori frequenti
 
-- Creare doppioni invece di cercare prima.
-- Usare il modulo per dati che appartengono a un altro mattoncino:
-  rispetta i confini indicati nel README dei manuali.
+- Confondere `LogViewer` (log tecnico) con «Attività» (audit di
+  dominio).
+- Cercare qui documenti o file: stanno in **Media**; qui c'è solo la
+  registrazione dell'azione.
+- Cercare qui utenti e permessi: stanno in **User**.
 
 ## Screenshot
 
-Screenshot reali già presenti in repo (catturati dall'app, vedi `docs/manuals/screenshots.json`):
+Screenshot reali già presenti in repo (catturati dall'app, vedi
+`docs/manuals/screenshots.json`):
+
 - `docs/manuals/assets/activity-admin-login.webp`
 - `docs/manuals/assets/activity-admin-dashboard.webp`
 - `docs/manuals/assets/activity-admin-activities.webp`
@@ -45,5 +69,9 @@ Screenshot reali già presenti in repo (catturati dall'app, vedi `docs/manuals/s
 ### Screenshot da catturare
 
 Da catturare quando l'app gira con dati di esempio, nessun mockup:
-- [ ] Dettaglio attività con cambiamenti prima/dopo (admin, attività di modifica modello)
-- [ ] LogViewer con filtro per livello (admin)
+
+- [ ] `activity-admin-activity-detail.webp` — dettaglio attività di
+  modifica modello con cambiamenti prima/dopo (admin, gruppo
+  «Monitoraggio» → Attività → dettaglio, dati demo)
+- [ ] `activity-admin-log-viewer-filter.webp` — `LogViewer` con
+  filtro per livello applicato (admin)
