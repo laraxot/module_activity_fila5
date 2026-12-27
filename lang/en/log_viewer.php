@@ -35,6 +35,9 @@ return [
             'tooltip' => '',
             'icon' => 'logout',
         ],
+        'show_more' => [
+            'label' => 'Show :count more entries',
+        ],
     ],
     'messages' => [
         'no_files' => 'No log files found in storage/logs.',
@@ -47,5 +50,6 @@ return [
         'entry_omitted' => '... :count characters omitted in the middle: use "Download file" for the full text ...',
         'sensitive' => 'Warning: masking is disabled, logs may contain personal data (emails, phone numbers) and other confidential information.',
         'masked' => 'Personal data and secrets (emails, phone numbers, tokens) are masked on this page and in the download. Masking is pattern-based: still treat logs as confidential.',
+        'levels_summary' => 'In the part read:',
     ],
 ];

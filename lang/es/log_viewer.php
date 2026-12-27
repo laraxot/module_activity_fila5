@@ -31,6 +31,9 @@ return [
         'download' => [
             'label' => 'Descargar el archivo',
         ],
+        'show_more' => [
+            'label' => 'Mostrar :count entradas más',
+        ],
     ],
     'messages' => [
         'no_files' => 'No se encontraron archivos de registro en storage/logs.',
@@ -43,5 +46,6 @@ return [
         'entry_omitted' => '... :count caracteres omitidos en el centro: usa «Descargar el archivo» para el texto completo ...',
         'sensitive' => 'Atención: enmascaramiento desactivado, los registros pueden contener datos personales (correos electrónicos, teléfonos) y otra información confidencial.',
         'masked' => 'Los datos personales y secretos (correos, teléfonos, tokens) se enmascaran en esta página y en la descarga. El enmascaramiento es por patrones: trata igualmente los registros como confidenciales.',
+        'levels_summary' => 'En la parte leída:',
     ],
 ];

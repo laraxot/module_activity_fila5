@@ -31,6 +31,9 @@ return [
         'download' => [
             'label' => 'Datei herunterladen',
         ],
+        'show_more' => [
+            'label' => ':count weitere Einträge anzeigen',
+        ],
     ],
     'messages' => [
         'no_files' => 'Keine Logdateien in storage/logs gefunden.',
@@ -43,5 +46,6 @@ return [
         'entry_omitted' => '... :count Zeichen in der Mitte ausgelassen: Verwenden Sie „Datei herunterladen“ für den vollständigen Text ...',
         'sensitive' => 'Achtung: Maskierung deaktiviert, Logs können personenbezogene Daten (E-Mails, Telefonnummern) und andere vertrauliche Informationen enthalten.',
         'masked' => 'Personenbezogene Daten und Geheimnisse (E-Mails, Telefonnummern, Token) werden auf dieser Seite und im Download maskiert. Die Maskierung basiert auf Mustern: Behandeln Sie Logs trotzdem als vertraulich.',
+        'levels_summary' => 'Im gelesenen Teil:',
     ],
 ];

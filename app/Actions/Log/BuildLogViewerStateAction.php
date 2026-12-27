@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Actions\Log;
 
+use Modules\Activity\Datas\LogEntryData;
 use Modules\Activity\Datas\LogTailData;
 use Modules\Activity\Datas\LogViewerStateData;
 use Modules\Activity\Enums\LogLevelEnum;
@@ -54,6 +55,7 @@ class BuildLogViewerStateAction
         $tail = null;
         $modifiedAt = null;
         $error = null;
+        $levelCounts = [];
 
         if ($file !== '') {
             try {
@@ -64,6 +66,7 @@ class BuildLogViewerStateAction
                     static fn ($entry) => $mask->maskEntry($entry),
                     app(ParseLogEntriesAction::class)->execute($tail->content),
                 );
+                $levelCounts = $this->countLevels($parsed);
                 // Lo stato porta solo i metadati della coda, mai il contenuto
                 // grezzo: la vista usa size/bytesRead/truncated e le voci
                 // mascherate; un Data serializzato non deve diventare una
@@ -89,6 +92,7 @@ class BuildLogViewerStateAction
                 $entries = [];
                 $total = 0;
                 $tail = null;
+                $levelCounts = [];
                 // $modifiedAt resta null: filemtime() e' l'ultima istruzione del try e lancia prima di assegnare.
                 $message = __('activity::log_viewer.messages.file_unavailable');
                 $error = is_string($message) ? $message : null;
@@ -106,7 +110,29 @@ class BuildLogViewerStateAction
             modifiedAt: $modifiedAt,
             error: $error,
             piiMasked: app(MaskLogPiiAction::class)->isEnabled(),
+            levelCounts: $levelCounts,
         );
+    }
+
+    /**
+     * Voci per livello (dal piu' grave, come LogLevelEnum), solo i livelli presenti: il riepilogo in cima alla pagina.
+     *
+     * @param  list<LogEntryData>  $entries
+     * @return array<string, int>
+     *
+     * @see Modules/Activity/docs/admin-panel-pages.md
+     */
+    private function countLevels(array $entries): array
+    {
+        $counts = array_count_values(array_filter(array_map(static fn (LogEntryData $entry): ?string => $entry->level, $entries), is_string(...)));
+        $ordered = [];
+        foreach (LogLevelEnum::cases() as $case) {
+            if (isset($counts[$case->value])) {
+                $ordered[$case->value] = $counts[$case->value];
+            }
+        }
+
+        return $ordered;
     }
 
     private function windowBytes(string $window): int
