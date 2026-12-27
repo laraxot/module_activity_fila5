@@ -44,12 +44,11 @@ class Snapshot extends SpatieSnapshot
      */
     public function getConnectionName()
     {
-        if (app()->environment('testing')) {
-            $default = config('database.default');
-
-            return is_string($default) ? $default : 'mysql';
-        }
-
+        // Sempre activity: TenantServiceProvider la aliasa alla
+        // default quando punta allo stesso database. Leggere
+        // config('database.default') in testing rompeva le
+        // migrazioni: il Migrator lo azzera tra una migrazione e
+        // l'altra e il fallback diventava mysql.
         return $this->connection instanceof \UnitEnum ? $this->connection->name : $this->connection;
     }
 
