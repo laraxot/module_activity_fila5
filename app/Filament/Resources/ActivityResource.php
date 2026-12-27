@@ -36,4 +36,26 @@ class ActivityResource extends XotBaseResource
     {
         return app(ScopeActivitiesToViewerAction::class)->execute(parent::getEloquentQuery(), Filament::auth()->user());
     }
+
+    /**
+     * Registro in sola lettura (registro delle attività): niente creazione, i record nascono dall'applicazione.
+     *
+     * @see Modules/Activity/docs/admin-panel-pages.md
+     */
+    #[\Override]
+    public static function canCreate(): bool
+    {
+        return false;
+    }
+
+    /**
+     * Niente modifica, neanche in finestra: un registro modificabile non è più una prova di cosa è successo.
+     *
+     * @see Modules/Activity/docs/admin-panel-pages.md
+     */
+    #[\Override]
+    public static function canEdit(Model $record): bool
+    {
+        return false;
+    }
 }

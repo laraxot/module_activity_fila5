@@ -18,6 +18,8 @@ use function Safe\json_encode;
  * Snapshot table configuration.
  *
  * @see Modules/Activity/Models/Snapshot
+ *
+ * @see Modules/Activity/docs/admin-panel-pages.md
  */
 class SnapshotsTable extends XotBaseResourceTable
 {
@@ -28,6 +30,8 @@ class SnapshotsTable extends XotBaseResourceTable
 
     /**
      * @return array<string, Column>
+     *
+     * @see Modules/Activity/docs/admin-panel-pages.md
      */
     public function getTableColumns(): array
     {
@@ -39,7 +43,7 @@ class SnapshotsTable extends XotBaseResourceTable
                 ->limit(100)
                 ->wrap()
                 ->toggleable(isToggledHiddenByDefault: true),
-            'created_at' => TextColumn::make('created_at')->dateTime()->sortable(),
+            'created_at' => TextColumn::make('created_at')->toggleable()->dateTime()->sortable(),
             'updated_at' => TextColumn::make('updated_at')->dateTime()->sortable()->toggleable(isToggledHiddenByDefault: true),
             'id' => IDColumn::make('id')->searchable()->sortable()->toggleable(isToggledHiddenByDefault: true),
         ];

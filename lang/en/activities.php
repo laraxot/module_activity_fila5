@@ -64,7 +64,7 @@ return [
             'description' => '',
         ],
         'log_name' => [
-            'label' => 'Log name',
+            'label' => 'Log',
         ],
         'description' => [
             'label' => 'Description',
@@ -73,22 +73,28 @@ return [
             'label' => 'Event',
         ],
         'subject_type' => [
-            'label' => 'Subject type',
+            'label' => 'Record type',
         ],
         'subject_id' => [
-            'label' => 'Subject id',
+            'label' => 'Record ID',
         ],
         'causer_type' => [
-            'label' => 'Causer type',
+            'label' => 'Done by (type)',
         ],
         'causer_id' => [
-            'label' => 'Causer id',
+            'label' => 'Done by (ID)',
         ],
         'batch_uuid' => [
-            'label' => 'Batch uuid',
+            'label' => 'Batch',
         ],
         'properties' => [
-            'label' => 'Properties',
+            'label' => 'Logged values',
+        ],
+        'causer' => [
+            'label' => 'Done by',
+        ],
+        'subject' => [
+            'label' => 'Record',
         ],
     ],
     'actions' => [

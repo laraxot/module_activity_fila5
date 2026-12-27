@@ -68,31 +68,37 @@ return [
             'description' => '',
         ],
         'log_name' => [
-            'label' => 'Log name',
+            'label' => 'Registro',
         ],
         'description' => [
             'label' => 'Descrizione',
         ],
         'event' => [
-            'label' => 'Event',
+            'label' => 'Evento',
         ],
         'subject_type' => [
-            'label' => 'Subject type',
+            'label' => 'Tipo di record',
         ],
         'subject_id' => [
-            'label' => 'Subject id',
+            'label' => 'ID record',
         ],
         'causer_type' => [
-            'label' => 'Causer type',
+            'label' => 'Tipo di autore',
         ],
         'causer_id' => [
-            'label' => 'Causer id',
+            'label' => 'ID autore',
         ],
         'batch_uuid' => [
-            'label' => 'Batch uuid',
+            'label' => 'Lotto',
         ],
         'properties' => [
-            'label' => 'Properties',
+            'label' => 'Valori registrati',
+        ],
+        'subject' => [
+            'label' => 'Record',
+        ],
+        'causer' => [
+            'label' => 'Autore',
         ],
     ],
     'actions' => [
