@@ -12,12 +12,11 @@ use Spatie\SchemalessAttributes\Casts\SchemalessAttributes;
 
 uses(TestCase::class);
 
-test('snapshot getConnectionName resolves the default connection in testing', function (): void {
+test('snapshot getConnectionName resolves the activity connection', function (): void {
     $snapshot = new Snapshot;
 
-    // In testing i modelli event-sourcing usano la connessione di default
-    // (la 'activity' non esiste in config/database.php di test).
-    Assert::assertSame(config('database.default'), $snapshot->getConnectionName());
+    // Anche nei test: TenantServiceProvider fa di `activity` un alias della connessione predefinita.
+    Assert::assertSame('activity', $snapshot->getConnectionName());
 });
 
 test('snapshot has expected table and fillable fields', function (): void {
@@ -29,10 +28,10 @@ test('snapshot has expected table and fillable fields', function (): void {
     Assert::assertContains('state', $fillable);
 });
 
-test('stored event constructor aligns the default connection in testing', function (): void {
+test('stored event constructor keeps the activity connection', function (): void {
     $storedEvent = new StoredEvent;
 
-    Assert::assertSame(config('database.default'), $storedEvent->getConnectionName());
+    Assert::assertSame('activity', $storedEvent->getConnectionName());
 });
 
 test('stored event has expected casts and metadata behavior', function (): void {

@@ -37,8 +37,8 @@ test('ActivitiesTable espone colonne complete', function (): void {
 
     Assert::assertSame(
         [
-            'id', 'description', 'event', 'subject', 'causer', 'log_name', 'created_at',
-            'subject_type', 'subject_id', 'causer_type', 'causer_id', 'properties', 'batch_uuid',
+            'description', 'event', 'log_name', 'subject_type', 'subject_id',
+            'causer_type', 'causer_id', 'properties', 'batch_uuid', 'created_at', 'updated_at', 'id',
         ],
         array_keys($tabella->getTableColumns()),
     );
@@ -50,7 +50,10 @@ test('ActivityInfolist espone schema infolist', function (): void {
     $schema = $instance->getInfolistSchema();
 
     Assert::assertSame(
-        ['event_section', 'subject_section', 'properties'],
+        [
+            'log_name', 'description', 'event', 'subject_type', 'subject_id',
+            'causer_type', 'causer_id', 'batch_uuid', 'created_at', 'id',
+        ],
         array_keys($schema),
     );
 });
@@ -77,13 +80,14 @@ test('StoredEventsTable StoredEventForm StoredEventInfolist espongono schema', f
     $tabella = new StoredEventsTable;
     Assert::assertSame(
         [
-            'id',
             'event_class',
+            'event_properties',
+            'created_at',
             'aggregate_uuid',
             'aggregate_version',
             'event_version',
-            'event_properties',
-            'created_at',
+            'updated_at',
+            'id',
         ],
         array_keys($tabella->getTableColumns()),
     );

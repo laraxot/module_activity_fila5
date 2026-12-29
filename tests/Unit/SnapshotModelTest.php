@@ -10,8 +10,8 @@ use PHPUnit\Framework\Assert;
 
 uses(TestCase::class);
 
-test('snapshot uses the default connection in testing', function (): void {
+test('snapshot uses the activity connection', function (): void {
     $model = new Snapshot;
 
-    Assert::assertSame(config('database.default'), $model->getConnectionName());
+    Assert::assertSame('activity', $model->getConnectionName());
 });

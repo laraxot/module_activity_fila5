@@ -38,10 +38,9 @@ describe('coverage senza database activity_log', function (): void {
         Assert::assertStringContainsString('not null', strtolower($hasBatchSql));
     });
 
-    test('modelli event-sourcing usano la connessione di default in testing', function (): void {
+    test('modelli event-sourcing usano la connessione activity', function (): void {
         Assert::assertSame('activity', (new Activity)->getConnectionName());
-        // Snapshot/StoredEvent forzano `database.default` quando APP_ENV=testing.
-        Assert::assertSame(config('database.default'), (new Snapshot)->getConnectionName());
-        Assert::assertSame(config('database.default'), (new StoredEvent)->getConnectionName());
+        Assert::assertSame('activity', (new Snapshot)->getConnectionName());
+        Assert::assertSame('activity', (new StoredEvent)->getConnectionName());
     });
 });
