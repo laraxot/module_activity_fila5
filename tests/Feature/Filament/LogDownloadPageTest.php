@@ -2,13 +2,18 @@
 
 declare(strict_types=1);
 
+use Filament\Auth\MultiFactor\App\Contracts\HasAppAuthentication;
+use Filament\Facades\Filament;
 use Illuminate\Contracts\Auth\Authenticatable;
 use Illuminate\Support\Facades\File;
 use Laravel\Folio\FolioManager;
 use Laravel\Folio\MountPath;
 use Mockery\MockInterface;
 use Modules\Activity\Tests\TestCase;
+use Modules\Xot\Actions\Panel\ApplyMultiFactorAuthenticationToPanelAction;
 use Modules\Xot\Contracts\UserContract;
+use Modules\Xot\Enums\MultiFactorAuthenticationModeEnum;
+use Modules\Xot\Http\Middleware\EnsureMultiFactorChallengePassedMiddleware;
 use PHPUnit\Framework\Assert;
 use Symfony\Component\HttpFoundation\StreamedResponse;
 use Symfony\Component\HttpKernel\Exception\HttpException;
@@ -133,6 +138,30 @@ it('streams the requested file to a user with the log.viewAny permission in expl
     $this->actingAs(($this->user)(false, true))
         ->get('/api/log-download?file=laravel.log')
         ->assertOk();
+});
+
+it('serves no log in a session that skipped the second factor, not even to a super-admin (#1310)', function (): void {
+    app(ApplyMultiFactorAuthenticationToPanelAction::class)->execute(Filament::getDefaultPanel(), MultiFactorAuthenticationModeEnum::Required);
+    /** @var MockInterface&UserContract&Authenticatable&HasAppAuthentication $user */
+    $user = Mockery::mock(UserContract::class, Authenticatable::class, HasAppAuthentication::class);
+    TestCase::mockeryExpect($user->shouldReceive('hasRole'))->with('super-admin')->andReturn(true);
+    TestCase::mockeryExpect($user->shouldReceive('getAuthIdentifier'))->andReturn(1);
+    TestCase::mockeryExpect($user->shouldReceive('getAppAuthenticationSecret'))->andReturn('JBSWY3DPEHPK3PXP');
+    $user->shouldIgnoreMissing();
+
+    /** @var TestCase $this */
+    // Con il codice inserito la stessa persona scarica: a fermarla dopo e' solo il secondo fattore.
+    $this->actingAs($user)
+        ->withSession([EnsureMultiFactorChallengePassedMiddleware::SESSION_KEY => Filament::getUserScopedAuthIdentifier($user)])
+        ->get('/api/log-download?file=laravel.log')
+        ->assertOk();
+
+    EnsureMultiFactorChallengePassedMiddleware::forgetSessionVerification();
+    $response = $this->actingAs($user)->get('/api/log-download?file=laravel.log');
+
+    $response->assertRedirect();
+    expect($response->headers->get('Location'))->toContain('login')
+        ->and($response->baseResponse)->not->toBeInstanceOf(StreamedResponse::class);
 });
 
 it('answers 404 to a file outside the log directory, missing, or a request without a file', function (): void {
