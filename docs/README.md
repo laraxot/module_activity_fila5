@@ -1,54 +1,54 @@
-# Documentazione — indice canonico
+---
+title: "Documentazione Activity"
+type: index
+module: Activity
+updated: 2026-12-29
+qmd: "activity documentazione indice manuali adr contratti raccolte"
+---
 
-Regola: `docs/` ha al massimo 100 file `.md` ricorsivi e 10 sottocartelle ricorsive; `docs/manuals/` ha un manuale per ogni tipo di utente reale piu' l'ospite non loggato (`guest.md`). Guard in `scripts/` (check-docs-cap / guard-docs-count). Mappa sorgente->destinazione e cancellazioni: `consolidation-manifest.json`.
+# Documentazione Activity
 
-## Manuali per utente reale e guest
+Modulo per registro di chi ha fatto cosa. Limite: 100 file `.md` in tutta la cartella.
 
-- [manuals/README.md](manuals/README.md)
-- [manuals/admin.md](manuals/admin.md)
-- [manuals/guest.md](manuals/guest.md)
-- [manuals/superadmin.md](manuals/superadmin.md)
-- [manuals/user.md](manuals/user.md)
+## Da dove partire
 
-## Wiki consolidata (lossless, con provenienza)
+- [Manuale: pannello, ruoli, problemi](manuals/index.md)
+- [Manuale completo con schermate](manuals/manuale-utente.md)
+- [Indice storico](00-index.md)
+- [Indice per argomento](index.md)
+- [Pagine interne del pannello](admin-panel-pages.md)
+- [Decisioni (ADR)](adr/README.md)
+- [Contratti](contracts/README.md)
 
-- [wiki/architecture-01.md](wiki/architecture-01.md) (24 fonti)
-- [wiki/contracts-01.md](wiki/contracts-01.md) (34 fonti)
-- [wiki/decisions-01.md](wiki/decisions-01.md) (10 fonti)
-- [wiki/domain-01.md](wiki/domain-01.md) (33 fonti)
-- [wiki/domain-02.md](wiki/domain-02.md) (1 fonti)
-- [wiki/domain-03.md](wiki/domain-03.md) (26 fonti)
-- [wiki/domain-04.md](wiki/domain-04.md) (37 fonti)
-- [wiki/domain-05.md](wiki/domain-05.md) (49 fonti)
-- [wiki/domain-06.md](wiki/domain-06.md) (58 fonti)
-- [wiki/domain-07.md](wiki/domain-07.md) (31 fonti)
-- [wiki/domain-08.md](wiki/domain-08.md) (1 fonti)
-- [wiki/domain-09.md](wiki/domain-09.md) (1 fonti)
-- [wiki/domain-10.md](wiki/domain-10.md) (1 fonti)
-- [wiki/domain-11.md](wiki/domain-11.md) (1 fonti)
-- [wiki/domain-12.md](wiki/domain-12.md) (1 fonti)
-- [wiki/domain-13.md](wiki/domain-13.md) (1 fonti)
-- [wiki/domain-14.md](wiki/domain-14.md) (1 fonti)
-- [wiki/domain-15.md](wiki/domain-15.md) (1 fonti)
-- [wiki/domain-16.md](wiki/domain-16.md) (1 fonti)
-- [wiki/domain-17.md](wiki/domain-17.md) (1 fonti)
-- [wiki/domain-18.md](wiki/domain-18.md) (1 fonti)
-- [wiki/domain-19.md](wiki/domain-19.md) (1 fonti)
-- [wiki/domain-20.md](wiki/domain-20.md) (1 fonti)
-- [wiki/domain-21.md](wiki/domain-21.md) (1 fonti)
-- [wiki/domain-22.md](wiki/domain-22.md) (1 fonti)
-- [wiki/domain-23.md](wiki/domain-23.md) (1 fonti)
-- [wiki/domain-24.md](wiki/domain-24.md) (1 fonti)
-- [wiki/domain-25.md](wiki/domain-25.md) (1 fonti)
-- [wiki/domain-26.md](wiki/domain-26.md) (1 fonti)
-- [wiki/domain-27.md](wiki/domain-27.md) (1 fonti)
-- [wiki/domain-28.md](wiki/domain-28.md) (1 fonti)
-- [wiki/domain-29.md](wiki/domain-29.md) (14 fonti)
-- [wiki/domain-30.md](wiki/domain-30.md) (10 fonti)
-- [wiki/integrations-01.md](wiki/integrations-01.md) (3 fonti)
-- [wiki/manuals-extended-01.md](wiki/manuals-extended-01.md) (2 fonti)
-- [wiki/operations-01.md](wiki/operations-01.md) (6 fonti)
-- [wiki/product-stories-01.md](wiki/product-stories-01.md) (31 fonti)
-- [wiki/product-stories-02.md](wiki/product-stories-02.md) (46 fonti)
-- [wiki/product-stories-03.md](wiki/product-stories-03.md) (30 fonti)
-- [wiki/testing-quality-01.md](wiki/testing-quality-01.md) (24 fonti)
+## Raccolte
+
+- [Altri argomenti](wiki/argomenti/altri-argomenti.md)
+- [Architettura e principi](wiki/argomenti/architettura.md)
+- [Dati, modelli e migrazioni](wiki/argomenti/dati.md)
+- [Documentazione, wiki e strumenti per agenti](wiki/argomenti/documentazione-e-agenti.md)
+- [Errori risolti](wiki/argomenti/errori-risolti.md)
+- [Event sourcing](wiki/argomenti/event-sourcing.md)
+- [Filament](wiki/argomenti/filament.md)
+- [Git, sincronizzazione e conflitti](wiki/argomenti/git-e-conflitti.md)
+- [Livewire, Volt e Folio](wiki/argomenti/livewire-volt-folio.md)
+- [Prodotto e roadmap](wiki/argomenti/prodotto-e-roadmap.md)
+- [Qualità del codice](wiki/argomenti/qualita-del-codice.md)
+- [Sicurezza e privacy](wiki/argomenti/sicurezza-e-privacy.md)
+- [Story aperte](wiki/argomenti/storie-aperte.md)
+- [Story concluse](wiki/argomenti/storie-concluse.md)
+- [Test](wiki/argomenti/test.md)
+- [Traduzioni e lingue](wiki/argomenti/traduzioni.md)
+- [Architettura](wiki/reference/raccolta-architettura.md)
+- [Conoscenza parte a](wiki/reference/raccolta-conoscenza-parte-a.md)
+- [Diagnostica](wiki/reference/raccolta-diagnostica.md)
+- [Funzionalita parte a](wiki/reference/raccolta-funzionalita-parte-a.md)
+- [Funzionalita](wiki/reference/raccolta-funzionalita.md)
+- [Interfaccia](wiki/reference/raccolta-interfaccia.md)
+- [Sicurezza](wiki/reference/raccolta-sicurezza.md)
+- [Storie e requisiti parte a](wiki/reference/raccolta-storie-e-requisiti-parte-a.md)
+- [Storie e requisiti](wiki/reference/raccolta-storie-e-requisiti.md)
+- [Strumenti](wiki/reference/raccolta-strumenti.md)
+- [Verifiche parte a](wiki/reference/raccolta-verifiche-parte-a.md)
+- [Verifiche parte b](wiki/reference/raccolta-verifiche-parte-b.md)
+- [Verifiche parte c](wiki/reference/raccolta-verifiche-parte-c.md)
+- [Verifiche parte d](wiki/reference/raccolta-verifiche-parte-d.md)
