@@ -42,6 +42,9 @@ return [
         'updated_at' => [
             'label' => 'Aggiornato il',
         ],
+        'id' => [
+            'label' => 'ID',
+        ],
     ],
     'table' => [
         'empty_heading' => 'Nessun evento registrato',
@@ -50,6 +53,9 @@ return [
     'filters' => [
         'event_class' => [
             'label' => 'Tipo di evento',
+        ],
+        'id' => [
+            'label' => 'ID',
         ],
     ],
 ];

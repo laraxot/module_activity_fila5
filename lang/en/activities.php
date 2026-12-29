@@ -75,13 +75,13 @@ return [
             'label' => 'Event',
         ],
         'subject_type' => [
-            'label' => 'Subject type',
+            'label' => 'Record type',
         ],
         'subject_id' => [
             'label' => 'Subject ID',
         ],
         'causer_type' => [
-            'label' => 'Causer type',
+            'label' => 'Done by (type)',
         ],
         'causer_id' => [
             'label' => 'Causer ID',
@@ -90,7 +90,13 @@ return [
             'label' => 'Batch UUID',
         ],
         'properties' => [
-            'label' => 'Properties',
+            'label' => 'Logged values',
+        ],
+        'causer' => [
+            'label' => 'Done by',
+        ],
+        'subject' => [
+            'label' => 'Record',
         ],
     ],
     'actions' => [

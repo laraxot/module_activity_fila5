@@ -15,5 +15,16 @@ return [
         'causer_id' => ['label' => 'Causer ID'],
         'batch_uuid' => ['label' => 'Batch UUID'],
         'created_at' => ['label' => 'Created on'],
+        'properties' => [
+            'label' => 'Logged values',
+        ],
+    ],
+    'sections' => [
+        'event_section' => [
+            'heading' => 'Event',
+        ],
+        'subject_section' => [
+            'heading' => 'Record and author',
+        ],
     ],
 ];

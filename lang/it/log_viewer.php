@@ -31,6 +31,9 @@ return [
         'download' => [
             'label' => 'Scarica il file',
         ],
+        'show_more' => [
+            'label' => 'Mostra altre :count voci',
+        ],
     ],
     'messages' => [
         'no_files' => 'Nessun file di log trovato in storage/logs.',
@@ -43,5 +46,6 @@ return [
         'entry_omitted' => '... :count caratteri omessi al centro: usa «Scarica il file» per il testo completo ...',
         'sensitive' => 'Attenzione: mascheramento disattivato, i log possono contenere dati personali (email, telefoni) e altre informazioni riservate.',
         'masked' => 'Dati personali e segreti (email, telefoni, token) sono mascherati in pagina e nel download. Il mascheramento è su pattern: tratta comunque i log come riservati.',
+        'levels_summary' => 'Nella parte letta:',
     ],
 ];

@@ -96,6 +96,12 @@ return [
         'properties' => [
             'label' => 'Proprietà',
         ],
+        'subject' => [
+            'label' => 'Record',
+        ],
+        'causer' => [
+            'label' => 'Autore',
+        ],
     ],
     'actions' => [
         'create' => [

@@ -106,4 +106,8 @@ return [
             'tooltip' => 'Delete this snapshot',
         ],
     ],
+    'model' => [
+        'label' => 'snapshot',
+        'plural' => 'Snapshots',
+    ],
 ];

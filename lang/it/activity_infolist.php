@@ -15,5 +15,16 @@ return [
         'causer_id' => ['label' => 'ID dell\'autore'],
         'batch_uuid' => ['label' => 'UUID del gruppo'],
         'created_at' => ['label' => 'Data creazione'],
+        'properties' => [
+            'label' => 'Valori registrati',
+        ],
+    ],
+    'sections' => [
+        'event_section' => [
+            'heading' => 'Evento',
+        ],
+        'subject_section' => [
+            'heading' => 'Record e autore',
+        ],
     ],
 ];

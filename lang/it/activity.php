@@ -118,4 +118,8 @@ return [
     ],
     'label' => 'Attività',
     'plural_label' => 'Attività',
+    'model' => [
+        'label' => 'attività',
+        'plural' => 'Registro attività',
+    ],
 ];

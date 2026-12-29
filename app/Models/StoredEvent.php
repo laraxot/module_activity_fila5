@@ -72,10 +72,8 @@ class StoredEvent extends SpatieStoredEvent
     public function __construct(array $attributes = [])
     {
         parent::__construct($attributes);
-        if (app()->environment('testing')) {
-            $default = config('database.default');
-            $this->connection = is_string($default) ? $default : 'mysql';
-        }
+        // Niente fallback testing su config('database.default'):
+        // il Migrator lo azzera tra migrazioni (vedi Snapshot).
     }
 
     protected $fillable = [

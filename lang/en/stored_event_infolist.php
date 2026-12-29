@@ -10,5 +10,19 @@ return [
         'aggregate_uuid' => ['label' => 'Aggregate UUID'],
         'aggregate_version' => ['label' => 'Aggregate version'],
         'created_at' => ['label' => 'Created on'],
+        'event_version' => [
+            'label' => 'Event version',
+        ],
+        'event_properties' => [
+            'label' => 'Event data',
+        ],
+        'meta_data' => [
+            'label' => 'Metadata',
+        ],
+    ],
+    'sections' => [
+        'event_section' => [
+            'heading' => 'Event',
+        ],
     ],
 ];
