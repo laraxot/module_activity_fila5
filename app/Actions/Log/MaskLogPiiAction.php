@@ -21,9 +21,9 @@ use Modules\Xot\Actions\Log\MaskLogPiiAction as XotMaskLogPiiAction;
  * BuildLogViewerStateAction): cercare un'email esatta non deve diventare un
  * oracolo che conferma la sua presenza nel file.
  *
- * @see docs/contracts/mask-log-pii-action.md
+ * @see docs/contracts/log.md
  *
- * @contract docs/contracts/mask-log-pii-action.md
+ * @contract docs/contracts/log.md
  */
 class MaskLogPiiAction extends XotMaskLogPiiAction
 {

@@ -5,28 +5,29 @@ declare(strict_types=1);
 return [
     'fields' => [
         'batch_uuid' => [
-            'label' => 'UUID batch',
+            'label' => 'UUID del gruppo',
         ],
         'log_name' => [
-            'label' => 'Nome log',
+            'label' => 'Registro',
         ],
         'description' => [
             'label' => 'Descrizione',
         ],
         'subject_type' => [
-            'label' => 'Tipo soggetto',
+            'label' => 'Tipo di oggetto',
         ],
         'subject_id' => [
-            'label' => 'ID soggetto',
+            'label' => 'ID dell\'oggetto',
         ],
         'causer_type' => [
-            'label' => 'Tipo autore',
+            'label' => 'Tipo di autore',
         ],
         'causer_id' => [
-            'label' => 'ID autore',
+            'label' => 'ID dell\'autore',
         ],
         'properties' => [
             'label' => 'Proprietà',
         ],
+        'event' => ['label' => 'Evento'],
     ],
 ];

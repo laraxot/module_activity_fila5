@@ -17,7 +17,7 @@ return [
     'widgets' => [
         'recent_activities' => 'Attività Recenti',
         'activity_summary' => 'Riepilogo Attività',
-        'top_users' => 'Utenti Più Attivi',
+        'top_users' => 'Utenti più attivi',
         'activity_by_type' => 'Attività per Tipo',
         'system_health' => 'Stato del Sistema',
         'error_logs' => 'Log di Errore',
@@ -29,13 +29,13 @@ return [
         'error_distribution' => 'Distribuzione Errori',
     ],
     'metrics' => [
-        'total_activities' => 'Totale Attività',
-        'unique_users' => 'Utenti Unici',
+        'total_activities' => 'Totale attività',
+        'unique_users' => 'Utenti unici',
         'average_actions' => 'Azioni Medie',
         'error_rate' => 'Tasso di Errore',
     ],
     'periods' => [
-        'last_hour' => 'Ultima Ora',
+        'last_hour' => 'Ultima ora',
         'today' => 'Oggi',
         'yesterday' => 'Ieri',
         'last_7_days' => 'Ultimi 7 giorni',
@@ -59,13 +59,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -73,13 +73,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Dashboard',
+            'label' => 'Crea dashboard',
         ],
         'edit' => [
-            'label' => 'Modifica Dashboard',
+            'label' => 'Modifica dashboard',
         ],
         'delete' => [
-            'label' => 'Elimina Dashboard',
+            'label' => 'Elimina dashboard',
         ],
     ],
 ];

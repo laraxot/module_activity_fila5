@@ -56,7 +56,7 @@ return [
             'description' => '',
         ],
         'datetime' => [
-            'label' => 'Data e Ora',
+            'label' => 'Data e ora',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -76,7 +76,7 @@ return [
         'search' => 'Cerca nel messaggio',
     ],
     'actions' => [
-        'view_details' => 'Visualizza Dettagli',
+        'view_details' => 'Visualizza dettagli',
         'download' => 'Scarica',
         'clear' => 'Pulisci',
         'archive' => 'Archivia',

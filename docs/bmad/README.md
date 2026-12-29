@@ -45,7 +45,7 @@ discussions: []
 
 **Activity risponde alla domanda "chi ha cambiato cosa, quando e com'era prima"** —
 che in una pubblica amministrazione non e' curiosita', e' un obbligo
-([purpose.md](./purpose.md)).
+([purpose.md](../wiki/reference/raccolta-storie-e-requisiti.md#purpose-700e645eb4)).
 
 Il modulo tiene insieme due meccanismi che e' importante non confondere:
 
@@ -68,7 +68,7 @@ A questi si aggiunge un terzo sottosistema, indipendente dai primi due: il
 - **Retention** — cancellazione delle attivita' oltre N giorni (default 90), a blocchi di 1000.
 - **Pannello Filament** — tre Resource (`Activity`, `StoredEvent`, `Snapshot`), pagina di storico per record, pagina impostazioni.
 
-Per la mappa completa del codice: [architecture.md](./architecture.md).
+Per la mappa completa del codice: [architecture.md](../wiki/reference/raccolta-storie-e-requisiti.md#architecture-93fb08bfac).
 
 ## Religione BMAD per Activity
 
@@ -107,7 +107,7 @@ vendor/bin/pest --test-directory=Modules/Activity/tests Modules/Activity/tests
 I due argomenti di Pest servono entrambi e fanno cose diverse:
 `--test-directory=` dice a Pest dove fare il bootstrap, il percorso come
 argomento limita la raccolta al modulo. Regola completa in
-`docs/rules/eseguire-i-test-rule.md`.
+`docs/agenti-e-operazioni/rules/eseguire-i-test-rule.md`.
 
 ## Configurazione
 
@@ -242,7 +242,7 @@ activity()
 
 Per i campi da nascondere c'e' `RedactModelAttributesAction`: i segreti non
 redatti prima del log sono un finding aperto
-([P1-3](../stories/0008-activity-audit.md#p1-3--i-segreti-non-vengono-redatti-prima-del-log)).
+([P1-3](../wiki/argomenti/storie-aperte.md#0008-activity-audit-09fb3b24ca)).
 
 ### Eventi immutabili
 
@@ -270,7 +270,7 @@ final class UserRegisteredEvent
 | Sintomo | Dove guardare |
 |---|---|
 | Attivita' che non compaiono | la tabella e' scrivibile? `CheckActivityLogWritableAction` / `IsActivityLogSchemaWritableAction`. Poi la config applicata da `ApplyActivityConfigAction`. |
-| Login non tracciato | atteso: `LoginListener::handle()` e' vuoto, il login lo traccia il modulo User ([P1-1](../stories/0008-activity-audit.md#p1-1--loginlistener-è-un-segnaposto-registrato)) |
+| Login non tracciato | atteso: `LoginListener::handle()` e' vuoto, il login lo traccia il modulo User ([P1-1](../wiki/argomenti/storie-aperte.md#0008-activity-audit-09fb3b24ca)) |
 | Storico lento su tabelle grandi | `CanPaginate` supporta `PaginationMode::Cursor`; verificare gli indici su `subject_*`/`causer_*` |
 | Statistiche "ferme" | sono in cache 5 minuti (`activity.statistics.*`) |
 | Tabella che cresce | `ActivityMaintenanceAction::execute($days)`; non esiste un comando artisan, va schedulata |
@@ -393,47 +393,47 @@ Activity/
 
 | Documento | Ruolo |
 |---|---|
-| [00-index.md](./00-index.md) | entry point del pack |
-| [purpose.md](./purpose.md) | perche' esiste il modulo |
-| [architecture.md](./architecture.md) | mappa reale del codice |
-| [decision-log.md](./decision-log.md) | decisioni (D-0…D-4) |
-| [epics.md](./epics.md) | epic E1–E5 dai finding |
-| [brainstorming.md](./brainstorming.md) | opzioni aperte |
-| [audit.md](./audit.md) | sintesi + gate |
-| [audits/0008-activity-audit.md](../stories/0008-activity-audit.md) | **audit profondo** (SSoT dei finding) |
-| [piano-miglioramento.md](./piano-miglioramento.md) | piano P1/P2 |
-| [quick-reference.md](./quick-reference.md) | riferimento rapido |
-| [setup-guide.md](./setup-guide.md) | setup |
-| [bmad-dossier.md](./bmad-dossier.md) | dossier sintetico |
+| [00-index.md](../wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f) | entry point del pack |
+| [purpose.md](../wiki/reference/raccolta-storie-e-requisiti.md#purpose-700e645eb4) | perche' esiste il modulo |
+| [architecture.md](../wiki/reference/raccolta-storie-e-requisiti.md#architecture-93fb08bfac) | mappa reale del codice |
+| [decision-log.md](../wiki/reference/raccolta-storie-e-requisiti.md#decision-log-844831935a) | decisioni (D-0…D-4) |
+| [epics.md](../wiki/reference/raccolta-storie-e-requisiti.md#epics-b7fd8ae987) | epic E1–E5 dai finding |
+| [brainstorming.md](../wiki/reference/raccolta-storie-e-requisiti.md#brainstorming-7630b6d385) | opzioni aperte |
+| [audit.md](../wiki/argomenti/documentazione-e-agenti.md#audit-47e20ca7c9) | sintesi + gate |
+| [audits/0008-activity-audit.md](../wiki/argomenti/storie-aperte.md#0008-activity-audit-09fb3b24ca) | **audit profondo** (SSoT dei finding) |
+| [piano-miglioramento.md](../wiki/argomenti/prodotto-e-roadmap.md#piano-miglioramento-de30e1ee26) | piano P1/P2 |
+| [quick-reference.md](../wiki/reference/raccolta-storie-e-requisiti.md#quick-reference-82a7904bc7) | riferimento rapido |
+| [setup-guide.md](../wiki/reference/raccolta-storie-e-requisiti.md#setup-guide-44acebc671) | setup |
+| [bmad-dossier.md](../wiki/reference/raccolta-storie-e-requisiti.md#bmad-dossier-155dd63c2b) | dossier sintetico |
 | [stories/](../stories/) | story del modulo |
-| [ECC](../ecc/00-index.md) | checklist e stato controlli |
+| [ECC](../wiki/argomenti/documentazione-e-agenti.md#00-index-f2ea291f2e) | checklist e stato controlli |
 
 ## Documentazione tecnica del modulo
 
 | Tema | Documento |
 |---|---|
-| Event sourcing | [../event-sourcing.md](../wiki/reference/raccolta-funzionalita-parte-a.md#event-sourcing-af5d5c03b3), [../event-sourcing-examples.md](../event-sourcing-examples.md), [advanced_event_sourcing_patterns.md](../wiki/reference/raccolta-storie-e-requisiti.md#advanced-event-sourcing-patterns-94f81b14ce) |
-| Struttura del logging | [../structure.md](../structure.md) |
-| Filament | [../filament.md](../wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd), [../filament-resources.md](../filament-resources.md) |
-| Performance | [../bottlenecks.md](../bottlenecks.md) |
-| Traduzioni | [../translations.md](../translations.md) |
-| Testing | [../testing.md](../testing.md), [../testing-structure-login-analysis.md](../wiki/reference/raccolta-verifiche-parte-d.md#testing-structure-login-analysis-6c5f1c85a9) |
-| API interna | [api.md](./api.md) |
+| Event sourcing | [../event-sourcing.md](../wiki/reference/raccolta-funzionalita.md#event-sourcing-af5d5c03b3), [../event-sourcing-examples.md](../wiki/reference/raccolta-funzionalita.md#event-sourcing-examples-91ecf4c2a8), [advanced_event_sourcing_patterns.md](../wiki/reference/raccolta-storie-e-requisiti.md#advanced-event-sourcing-patterns-94f81b14ce) |
+| Struttura del logging | [../structure.md](../wiki/reference/raccolta-funzionalita-parte-a.md#structure-762facfb81) |
+| Filament | [../filament.md](../wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd), [../filament-resources.md](../wiki/reference/raccolta-interfaccia.md#filament-resources-6175c283df) |
+| Performance | [../bottlenecks.md](../wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51) |
+| Traduzioni | [../translations.md](../wiki/reference/raccolta-funzionalita-parte-a.md#translations-103e91a802) |
+| Testing | [../testing.md](../wiki/reference/raccolta-verifiche-parte-b.md#testing-c7f6993de0), [../testing-structure-login-analysis.md](../wiki/reference/raccolta-verifiche-parte-b.md#testing-structure-login-analysis-6c5f1c85a9) |
+| API interna | [api.md](../wiki/reference/raccolta-storie-e-requisiti.md#api-eedc57efc0) |
 | Wiki tecnica | [../wiki/](../wiki/) |
-| Business card EN | [../readme-en.md](../readme-en.md) |
+| Business card EN | [../readme-en.md](../wiki/reference/raccolta-funzionalita-parte-a.md#readme-en-38825943c4) |
 | Report PDF | [activity-pdf-reports.md](../wiki/reference/raccolta-storie-e-requisiti.md#activity-pdf-reports-9713d6754c) |
 
 ## Roadmap (temi aperti)
 
 Non sono funzioni presenti: sono le direzioni registrate negli
-[epic](./epics.md) e nel [piano di miglioramento](./piano-miglioramento.md).
+[epic](../wiki/reference/raccolta-storie-e-requisiti.md#epics-b7fd8ae987) e nel [piano di miglioramento](../wiki/argomenti/prodotto-e-roadmap.md#piano-miglioramento-de30e1ee26).
 
 - **Analytics e dashboard** — widget di statistiche, aggiornamento in tempo reale.
 - **Event replay** — ricostruzione dello stato da `stored_events`.
 - **Retention e archivio** — oggi la manutenzione cancella; conservare a lungo termine richiede una tabella o uno storage di archivio.
-- **Immutabilita' del registro** — oggi le attivita' sono modificabili e cancellabili da UI ([P1-2](../stories/0008-activity-audit.md#p1-2--il-registro-si-può-modificare-e-cancellare-da-ui)).
-- **Redazione dei segreti** — applicare `RedactModelAttributesAction` sul percorso di scrittura ([P1-3](../stories/0008-activity-audit.md#p1-3--i-segreti-non-vengono-redatti-prima-del-log)).
-- **Test end-to-end di autorizzazione e UI** — 0 `Livewire::test` oggi ([P1-5](../stories/0008-activity-audit.md#p1-5--autorizzazione-e-ui-senza-test-end-to-end)).
+- **Immutabilita' del registro** — oggi le attivita' sono modificabili e cancellabili da UI ([P1-2](../wiki/argomenti/storie-aperte.md#0008-activity-audit-09fb3b24ca)).
+- **Redazione dei segreti** — applicare `RedactModelAttributesAction` sul percorso di scrittura ([P1-3](../wiki/argomenti/storie-aperte.md#0008-activity-audit-09fb3b24ca)).
+- **Test end-to-end di autorizzazione e UI** — 0 `Livewire::test` oggi ([P1-5](../wiki/argomenti/storie-aperte.md#0008-activity-audit-09fb3b24ca)).
 - **Consolidamento migrazioni** — cinque migrazioni creano la stessa tabella.
 - **Compliance GDPR** — cosa si logga, per quanto, con quale base giuridica.
 
@@ -479,4 +479,4 @@ voci qui sotto sono state eliminate dopo verifica sul codice, non dimenticate.
 
 - [ ] Aprire issue e discussion per questo pack e metterle nel frontmatter (oggi `issues: []`).
 - [ ] Decidere se i cinque documenti BMAD mancanti vanno scritti o cancellati dai riferimenti.
-- [ ] Portare a termine i finding P1 dell'[audit](../stories/0008-activity-audit.md).
+- [ ] Portare a termine i finding P1 dell'[audit](../wiki/argomenti/storie-aperte.md#0008-activity-audit-09fb3b24ca).

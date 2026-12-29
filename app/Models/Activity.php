@@ -53,7 +53,7 @@ use Spatie\SchemalessAttributes\Casts\SchemalessAttributes;
  *
  * @mixin \Eloquent
  *
- * @see Modules/Activity/docs/contracts/activity-logger.md come si registra un evento
+ * @see Modules/Activity/docs/contracts/operazioni-generali.md come si registra un evento
  */
 class Activity extends SpatieActivity
 {

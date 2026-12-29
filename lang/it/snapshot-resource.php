@@ -29,7 +29,7 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => 'Data e ora di creazione dello snapshot',
             'helper_text' => '',
             'description' => '',

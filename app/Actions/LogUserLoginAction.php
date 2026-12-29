@@ -15,9 +15,9 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * Logs when a user logs in using Queueable Actions
  *
- * @see docs/contracts/log-user-login-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/log-user-login-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class LogUserLoginAction
 {

@@ -11,12 +11,12 @@ qmd: "Activity indice BMAD documentazione"
 
 ## Canonico
 
-- [Indice del pack audit (00-index)](./00-index.md)
-- [Audit profondo](../stories/0008-activity-audit.md)
+- [Indice del pack audit (00-index)](../wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f)
+- [Audit profondo](../wiki/argomenti/storie-aperte.md#0008-activity-audit-09fb3b24ca)
 - [README BMAD](./README.md)
-- [Architettura](./architecture/)
-- [Brainstorming](./brainstorming/)
-- [Epiche](./epics/)
+- [Architettura](../wiki/reference/raccolta-storie-e-requisiti.md)
+- [Brainstorming](../wiki/reference/raccolta-storie-e-requisiti.md)
+- [Epiche](../wiki/reference/raccolta-storie-e-requisiti.md)
 - [Stories](../stories/)
 - [Wiki del modulo](../wiki/)
 
@@ -27,6 +27,6 @@ qmd: "Activity indice BMAD documentazione"
 - [Superseded](../superseded/)
 - [Raw/import](../raw/)
 - [Chat](../chat/)
-- [Use cases storici](../use_cases/)
+- [Use cases storici](../wiki/reference/raccolta-funzionalita-parte-a.md)
 
 La documentazione nuova va in `docs/bmad/`; i duplicati e i contenuti storici restano referenziati finché una story dedicata non ne decide la migrazione.

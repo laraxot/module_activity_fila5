@@ -10,9 +10,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * CheckActivityLogWritableAction.
  *
- * @see docs/contracts/check-activity-log-writable-action.md
+ * @see docs/contracts/schema.md
  *
- * @contract docs/contracts/check-activity-log-writable-action.md
+ * @contract docs/contracts/schema.md
  */
 final class CheckActivityLogWritableAction
 {

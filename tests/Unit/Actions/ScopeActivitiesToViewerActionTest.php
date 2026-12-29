@@ -4,15 +4,15 @@ declare(strict_types=1);
 
 namespace Modules\Activity\Tests\Unit\Actions;
 
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Modules\Activity\Actions\Query\ScopeActivitiesToViewerAction;
 use Modules\Activity\Models\Activity;
+use Modules\Activity\Tests\TestCase;
 use Modules\User\Models\Tenant;
 use Modules\Xot\Contracts\UserContract;
 use Modules\Xot\Datas\XotData;
 use PHPUnit\Framework\Assert;
-use Modules\Activity\Tests\TestCase;
 
 uses(TestCase::class);
 
@@ -41,7 +41,7 @@ test('audit records remain restricted to the viewer and members of shared tenant
     $tenant = (new Tenant)->setRelation('users', [$member]);
     $relation = \Mockery::mock(BelongsToMany::class);
     mockeryExpect($relation->shouldReceive('with'))->with('users')->andReturnSelf();
-    mockeryExpect($relation->shouldReceive('get'))->andReturn(new Collection([$tenant]));
+    mockeryExpect($relation->shouldReceive('get'))->andReturn(new EloquentCollection([$tenant]));
     $viewer = $this->createMock(UserContract::class);
     $viewer->method('getAuthIdentifier')->willReturn('owner');
     $viewer->method('hasRole')->willReturn(false);

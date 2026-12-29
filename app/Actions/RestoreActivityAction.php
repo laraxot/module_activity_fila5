@@ -12,9 +12,9 @@ use Webmozart\Assert\Assert;
 /**
  * RestoreActivityAction: riporta un record ai valori precedenti registrati in un'attivita' (properties.old).
  *
- * @see docs/contracts/restore-activity-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/restore-activity-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class RestoreActivityAction
 {

@@ -23,7 +23,7 @@ return [
             'description' => '',
         ],
         'log_name' => [
-            'label' => 'Nome Log',
+            'label' => 'Registro',
             'help' => 'Nome del log di attività',
             'tooltip' => '',
         ],
@@ -33,22 +33,22 @@ return [
             'tooltip' => '',
         ],
         'subject_type' => [
-            'label' => 'Tipo Soggetto',
+            'label' => 'Tipo di oggetto',
             'help' => 'Tipo di entità coinvolta',
             'tooltip' => '',
         ],
         'subject_id' => [
-            'label' => 'ID Soggetto',
+            'label' => 'ID dell\'oggetto',
             'help' => 'Identificativo dell\'entità coinvolta',
             'tooltip' => '',
         ],
         'causer_type' => [
-            'label' => 'Tipo Causatore',
+            'label' => 'Tipo di autore',
             'help' => 'Tipo di entità che ha causato l\'attività',
             'tooltip' => '',
         ],
         'causer_id' => [
-            'label' => 'ID Causatore',
+            'label' => 'ID dell\'autore',
             'help' => 'Identificativo dell\'entità che ha causato l\'attività',
             'tooltip' => '',
         ],
@@ -58,24 +58,25 @@ return [
             'tooltip' => '',
         ],
         'batch_uuid' => [
-            'label' => 'Batch UUID',
+            'label' => 'UUID del gruppo',
             'help' => 'Identificativo del batch di attività',
             'tooltip' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'help' => 'Data e ora di creazione dell\'attività',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Data Aggiornamento',
+            'label' => 'Data aggiornamento',
             'help' => 'Data e ora di aggiornamento dell\'attività',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
+        'event' => ['label' => 'Evento'],
     ],
     'actions' => [
         'view' => [
@@ -87,34 +88,34 @@ return [
             'tooltip' => 'Ripristina stato precedente',
         ],
         'resetColumnManager' => [
-            'label' => 'resetColumnManager',
+            'label' => 'Ripristina colonne',
         ],
         'create' => [
             'label' => 'create',
         ],
         'createAnother' => [
-            'label' => 'createAnother',
+            'label' => 'Crea e aggiungi un altro',
         ],
         'cancel' => [
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
         'add' => [
             'label' => 'add',
         ],
         'delete' => [
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'reorder' => [
             'label' => 'reorder',
         ],
         'applyTableColumnManager' => [
-            'label' => 'applyTableColumnManager',
+            'label' => 'Applica colonne',
         ],
     ],
     'messages' => [
         'no_activities' => 'Nessuna attività trovata',
         'activity_restored' => 'Attività ripristinata con successo',
     ],
-    'label' => 'Activity',
-    'plural_label' => 'Activity (Plurale)',
+    'label' => 'Attività',
+    'plural_label' => 'Attività',
 ];

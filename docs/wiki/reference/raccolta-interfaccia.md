@@ -3,7 +3,8 @@ title: "Activity · Interfaccia"
 type: reference
 qmd: "Activity Interfaccia indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Activity · Interfaccia
@@ -15,56 +16,52 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [filament](#filament-01dfcca7d5) · `_integration/filament.md`
 - [Bugfix: Filament Facade Namespace Error](#bugfix-filament-facade-namespace-a3b8c38b12) · `bugfix-filament-facade-namespace.md`
 - [Activity Module - Business Logic Overview](#business-logic-overview-08162978a7) · `business-logic-overview.md`
-- [Activity Charts - Filament Widget Integration](#readme-eb42cbabeb) · `charts/README.md`
+- [📊 Activity Charts - Filament Widget Integration](#readme-eb42cbabeb) · `charts/README.md` · stato draft
 - [Activity — mai Filament\*, sempre XotBase*](#xotbase-never-extend-filament-3208a4e383) · `concepts/xotbase-never-extend-filament.md`
 - [dry kiss analysis 1](#dry-kiss-analysis-documentation-themes-9657176c51) · `dry-kiss-analysis-documentation-themes.md`
 - [SimpleChartWidget - Analisi Qualità del Codice e Best Practices](#dual-label-chart-widget-implementation-bb57a3d079) · `dual-label-chart-widget-implementation.md`
 - [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-3563728676) · `filament/FILAMENT_V4_ICON_SIZE_FIX.md`
 - [Filament v4 Upgrade Documentation](#filament-v4-upgrade-ab844b38ab) · `filament/FILAMENT_V4_UPGRADE.md`
-- [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-dd361fe6e9) · `filament/archive/filament-v4-icon-size-fix.md`
-- [Filament v4 Upgrade Documentation](#filament-v4-upgrade-29bdcb052c) · `filament/archive/filament-v4-upgrade.md`
-- [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-1b91813801) · `filament/archive/filament_v4_icon_size_fix.md`
-- [Filament v4 Upgrade Documentation](#filament-v4-upgrade-ddb81a2317) · `filament/archive/filament_v4_upgrade.md`
-- [Non utilizzare `- label()` nei componenti Filament](#label-usage-error-7c898b6f6b) · `filament/errors/label-usage-error.md`
+- [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-dd361fe6e9) · `filament/archive/filament-v4-icon-size-fix.md` · archivio
+- [Filament v4 Upgrade Documentation](#filament-v4-upgrade-29bdcb052c) · `filament/archive/filament-v4-upgrade.md` · archivio
+- [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-1b91813801) · `filament/archive/filament_v4_icon_size_fix.md` · archivio
+- [Filament v4 Upgrade Documentation](#filament-v4-upgrade-ddb81a2317) · `filament/archive/filament_v4_upgrade.md` · archivio
+- [Non utilizzare - label() nei componenti Filament](#label-usage-error-7c898b6f6b) · `filament/errors/label-usage-error.md`
 - [Incompatibilità tra metodi statici e di istanza in Filament](#static-instance-method-incompatibility-a1f0f3bdcf) · `filament/errors/static-instance-method-incompatibility.md`
-- [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-3563728676) · `filament/filament-v4-icon-size-fix-2.md`
 - [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-attribute-0437e982d2) · `filament/filament-v4-icon-size-fix-attribute.md`
-- [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-aca2c21e98) · `filament/filament-v4-icon-size-fix.md`
+- [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-aca2c21e98) · `filament/filament-v4-icon-size-fix.md` · stato draft
 - [Filament v4 Upgrade Documentation](#filament-v4-upgrade-2-6e021e8598) · `filament/filament-v4-upgrade-2.md`
 - [Filament v4 Upgrade Documentation](#filament-v4-upgrade-documentation-1dc1b3d8ad) · `filament/filament-v4-upgrade-documentation.md`
 - [Filament v4 Upgrade Documentation](#filament-v4-upgrade-7cbe068361) · `filament/filament-v4-upgrade.md`
-- [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-3563728676) · `filament/filament_v4_icon_size_fix.md`
-- [Filament v4 Upgrade Documentation](#filament-v4-upgrade-ab844b38ab) · `filament/filament_v4_upgrade.md`
 - [Filament 5.x Nested Resources - Guida Completa 2024](#filament-5-nested-resources-complete-guide-48dfa34323) · `filament-5-nested-resources-complete-guide.md`
 - [Filament 5.x Nested Resources Guide](#filament-5-nested-resources-3e7a5637b0) · `filament-5-nested-resources.md`
 - [Filament Actions nel Modulo Activity](#filament-actions-usage-aa6ebdd4db) · `filament-actions-usage.md`
-- [Errori Comuni Filament nel Modulo Activity](#filament-errors-duplicate-89f87bd3c0) · `filament-errors-duplicate.md`
-- [Errori Comuni Filament nel Modulo Activity](#filament-errors-43c87feda9) · `filament-errors.md`
-- [filament resource guidelines 1](#filament-resource-guidelines-1-8f9766e179) · `filament-resource-guidelines-1.md`
+- [Errori Comuni Filament nel Modulo Activity](#filament-errors-duplicate-89f87bd3c0) · `filament-errors-duplicate.md` · stato draft
+- [Errori Comuni Filament nel Modulo Activity](#filament-errors-43c87feda9) · `filament-errors.md` · stato draft
+- [Activity Module Filament Resource Guidelines](#filament-resource-guidelines-1-8f9766e179) · `filament-resource-guidelines-1.md`
 - [Activity Module Filament Resource Guidelines](#filament-resource-guidelines-activity-module-8f76f56afd) · `filament-resource-guidelines-activity-module.md`
-- [Activity Module Filament Resource Guidelines](#filament-resource-guidelines-cacbc45fe3) · `filament-resource-guidelines.md`
-- [Filament Resources nel Modulo Activity](#filament-resources-6175c283df) · `filament-resources.md`
-- [Dove si configura la tabella di una Resource Filament](#filament-table-architecture-6fd8db3506) · `filament-table-architecture.md`
-- [Filament Version Declaration: Activity](#filament-version-da0eaa2acc) · `filament-version.md`
+- [Activity Module Filament Resource Guidelines](#filament-resource-guidelines-cacbc45fe3) · `filament-resource-guidelines.md` · stato draft
+- [Filament Resources nel Modulo Activity](#filament-resources-6175c283df) · `filament-resources.md` · stato draft
+- [La tabella si configura nella Table class, non nella pagina](#filament-table-architecture-6fd8db3506) · `filament-table-architecture.md` · stato draft
+- [Filament Version Declaration — Activity](#filament-version-da0eaa2acc) · `filament-version.md` · stato draft
 - [filament](#filament-d8de7d19cd) · `filament.md`
 - [Filament 5 Pattern Migration - Activity Module](#filament5-pattern-migration-898bc69744) · `filament5-pattern-migration.md`
 - [Errori Comuni Filament nel Modulo Activity](#filament-errors-e897e180d3) · `filament_errors.md`
-- [Activity Module Filament Resource Guidelines](#filament-resource-guidelines-0e249376cb) · `filament_resource_guidelines.md`
 - [Filament Resources nel Modulo Activity](#filament-resources-0ed1a2ce53) · `filament_resources.md`
 - [filaments](#filaments-7f71836a14) · `filaments.md`
 - [migration filament 4](#migration-filament-4-b5aba0d3bf) · `migration-filament-4.md`
-- [migration filament](#migration-filament-c0862b262b) · `migration-filament.md`
+- [migration-filament](#migration-filament-c0862b262b) · `migration-filament.md` · stato stub
 - [migrazione filament 4](#migrazione-filament-4-4689005a5e) · `migrazione-filament-4.md`
-- [migrazione filament](#migrazione-filament-73d39e7ad7) · `migrazione-filament.md`
+- [migrazione-filament](#migrazione-filament-73d39e7ad7) · `migrazione-filament.md` · stato stub
 - [Activity Log Optimization - Activity Module](#activity-log-optimization-a5ed9502da) · `performance/ACTIVITY_LOG_OPTIMIZATION.md`
 - [Activity Log Optimization - Activity Module](#activity-log-optimization-2-e687c2bbd4) · `performance/activity-log-optimization-2.md`
 - [Activity Log Optimization - Activity Module](#activity-log-optimization-module-113a98e635) · `performance/activity-log-optimization-module.md`
-- [Activity Log Optimization - Activity Module](#activity-log-optimization-e123532053) · `performance/activity-log-optimization.md`
+- [Activity Log Optimization - Activity Module](#activity-log-optimization-e123532053) · `performance/activity-log-optimization.md` · stato draft
 - [Activity Log Optimization - Activity Module](#activity-log-optimization-088e0e3fa0) · `performance/activity_log_optimization.md`
-- [Activity Log Optimization - Activity Module](#activity-log-optimization-6ba7a7191b) · `performance/archive/activity-log-optimization.md`
-- [activity_log_optimization renamed](#activity-log-optimization-renamed-81b37b178a) · `performance/archive/activity_log_optimization-renamed.md`
-- [Activity Log Optimization - Activity Module](#activity-log-optimization-793ef8bb81) · `performance/archive/activity_log_optimization.md`
-- [Performance Optimization — Module Activity](#performance-optimization-8c37e64ed5) · `performance-optimization.md`
+- [Activity Log Optimization - Activity Module](#activity-log-optimization-6ba7a7191b) · `performance/archive/activity-log-optimization.md` · archivio
+- [activity_log_optimization renamed](#activity-log-optimization-renamed-81b37b178a) · `performance/archive/activity_log_optimization-renamed.md` · archivio
+- [Activity Log Optimization - Activity Module](#activity-log-optimization-793ef8bb81) · `performance/archive/activity_log_optimization.md` · archivio
+- [Performance Optimization — Module **Activity**](#performance-optimization-8c37e64ed5) · `performance-optimization.md` · stato draft
 - [filament](#filament-a90897d7f5) · `raw/root-import/filament.md`
 - [filament](#filament-dde658a822) · `root-md-files/filament.md`
 - [Filament 1 — risorse esterne](#filament-1-8c795a4957) · `root-txt-files/filament-1.md`
@@ -75,7 +72,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Performance Optimization - Activity](#performance-optimization-f6e0fb5f4d) · `tasks/refactoring/performance-optimization.md`
 - [Pagina Log — consultare i file di storage/logs dal pannello, senza SSH/FTP](#log-viewer-page-no-ssh-619c0fad3e) · `wiki/concepts/log-viewer-page-no-ssh.md`
 - [Wiki Overview](#overview-a7c4ded483) · `wiki/overview.md`
-- [Activity: stato completamento modulo](#completion-status-3b20579c65) · `wiki/overviews/completion-status.md`
+- [Activity — stato completamento](#completion-status-3b20579c65) · `wiki/overviews/completion-status.md` · stato draft
 - [Topic filament-v4](#filament-v4-01be093f06) · `wiki/topics/filament-v4.md`
 
 <a id="filament-resource-guidelines-0e249376cb"></a>
@@ -84,114 +81,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 Fonte `FILAMENT_RESOURCE_GUIDELINES.md`
 
-# Activity Module Filament Resource Guidelines
-
-## Extension Patterns
-
-All Filament resources in the Activity module MUST extend `XotBaseResource` and follow the Laraxot extension patterns.
-
-### ✅ Correct Pattern
-
-```php
-use Modules\Activity\Models\Activity;
-use Modules\Xot\Filament\Resources\XotBaseResource;
-
-class ActivityResource extends XotBaseResource
-{
-    protected static ?string $model = Activity::class;
-
-    public static function getFormSchema(): array
-    {
-        return [
-            // Form schema components only
-        ];
-    }
-}
-```
-
-### ❌ Forbidden Patterns
-
-**DO NOT implement these methods if they return standard/default values:**
-
-```php
-// ❌ WRONG - Don't implement getPages() for standard pages
-public static function getPages(): array
-{
-    return [
-        'index' => Pages\ListActivities::route('/'),
-        'create' => Pages\CreateActivity::route('/create'),
-        'edit' => Pages\EditActivity::route('/{record}/edit'),
-    ];
-}
-
-// ❌ WRONG - Don't implement getRelations() for empty relations
-public static function getRelations(): array
-{
-    return [];
-}
-
-// ❌ WRONG - Don't implement form() or table() directly
-public static function form(Form $form): Form { ... }
-public static function table(Table $table): Table { ... }
-```
-
-### Current Resource Status
-
-#### ✅ ActivityResource - CORRECT
-- Extends XotBaseResource ✓
-- Only implements getFormSchema() ✓
-- No unnecessary method overrides ✓
-
-#### ❌ SnapshotResource - NEEDS REFACTORING
-- Extends XotBaseResource ✓
-- Implements unnecessary getPages() and getRelations() methods ✗
-- These methods return standard/default values and should be removed
-
-#### ❌ StoredEventResource - NEEDS REFACTORING
-- Extends XotBaseResource ✓
-- Implements unnecessary getPages() and getRelations() methods ✗
-- These methods return standard/default values and should be removed
-
-### Refactoring Instructions
-
-For SnapshotResource and StoredEventResource, remove these methods:
-
-```php
-// REMOVE THESE METHODS:
-public static function getPages(): array
-{
-    return [
-        'index' => Pages\ListSnapshots::route('/'),
-        'create' => Pages\CreateSnapshot::route('/create'),
-        'edit' => Pages\EditSnapshot::route('/{record}/edit'),
-    ];
-}
-
-public static function getRelations(): array
-{
-    return [];
-}
-```
-
-The XotBaseResource automatically provides these standard implementations:
-- `getPages()` - Auto-generates standard pages based on naming conventions
-- `getRelations()` - Auto-discovers relation managers from RelationManagers directory
-- `form()` - Uses `getFormSchema()` method
-- `table()` - Uses `getListTableColumns()` method if implemented
-
-### Testing Requirements
-
-All resources must be tested to ensure:
-1. They extend XotBaseResource
-2. They don't implement unnecessary methods
-3. They provide the required getFormSchema() method
-4. They work correctly with the auto-generated functionality
-
-### Related Documentation
-
-- [XotBaseResource Documentation](../../Xot/project_docs/filament/resources/xot-base-resource.md)
-- [Filament Best Practices](../../Xot/project_docs/filament-best-practices.md)
-- [Laraxot Extension Patterns](../../Xot/project_docs/base-classes.md)
+Testo uguale o quasi a [Activity Module Filament Resource Guidelines](#filament-resource-guidelines-cacbc45fe3). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="performance-optimization-b51caf660a"></a>
@@ -200,131 +90,12 @@ All resources must be tested to ensure:
 
 Fonte `PERFORMANCE-OPTIMIZATION.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Performance Optimization — Module **Activity**](#performance-optimization-8c37e64ed5). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
-~~~yaml
-title: "Performance Optimization — Module Activity"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [performance, optimization, tokens, context]
-related:
-  - ../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Performance Optimization — Module **Activity**
-
-## Ottimizzazioni Applicate
-
-### 1. On-Demand Loading (principale)
-
-**Prima**: Bootstrap caricava tutte le rules (50K+ token)
-**Dopo**: Carico solo what's needed (~2K startup)
-
-```diff
-- 150+ rules embeddate in agents.md
-+ 0 rules embeddate — tutte on-demand
-```
-
-### 2. Cache Esterna al Repo
-
-```diff
-- .cache/ (8KB nel repo)
-+ ~/.cache/qmd-cache/ (fuori da git)
-```
-
-**Risultato**:
-- Clone più veloce (nessuna cache da scaricare)
-- Git history pulito
-- Nessun rischio di commit cache
-
-### 3. Node Modules Puliti
-
-```diff
-- bashscripts/ai/.agents/node_modules/ (58MB)
-+ laravel/node_modules/ (singola installazione)
-```
-
-### 4. Wiki Indici Locali
-
-Ogni modulo ha i propri :
-- Ricerca più rapida (scope limitato)
-- Context rilevante per il modulo
-- Non mischia contenuti eterogenei
-
-## Metriche Attuali
-
-| Metric | Before | After |
-|--------|--------|-------|
-| **Token startup** | ~50,000 | ~2,000 |
-| **Context usage** | 90% | 60-70% |
-| **Ricerca regole** | 500ms (grep) | 30ms (qmd) |
-| **Repo size** | +58MB | -58MB |
-| **Cache in git** | 8KB tracked | 0KB |
-
-## Best Practice per Sviluppatori
-
-### Caricamento Efficiente
-
-```python
-# ❌ MAI fare così
-Read all_rules = Read docs/wiki/rules/*.md  # TOO MANY TOKENS
-
-# ✅ SEMPRE fare così
-trigger = detect_task_trigger()
-if trigger in trigger_map:
-    Read specific_rule = Read docs/wiki/rules/$trigger.md
-```
-
-### Query QMD Efficienti
-
-```bash
-# ❌ Troppo generico — risultati enormi
-qmd search "form"
-
-# ✅ Specifico — risultati precisi
-qmd search "filament form schema conventions"
-```
-
-### Limitare lo Scope
-
-```bash
-# Cerca solo nel modulo corrente
-qmd search "validation" -c Activity
-
-# Cerca globalmente (solo se necessario)
-qmd search "global validation rules"
-```
-
-## Prossimi Miglioramenti (TODO)
-
-1. **Auto-index rebuild** — Dopo 500 file changes, `qmd index rebuild`
-2. **Hooks pre-task** — Auto-memory sync
-3. **Context-mode batch** — Convertire script in batch exec
-4. **Permissions allowlist** — .claude/settings.json
-
-## Monitoring
-
-Controlla performance attuali:
-
-```bash
-# Dimensione cache
-du -sh ~/.cache/qmd-cache/
-
-# Token usage (se disponibile)
-context-mode ctx-stats
-```
-
-## Riferimenti
-
-- [Global Performance Guide](../../docs/wiki/concepts/performance-optimization.md)
-- [On-Demand Pattern](raccolta-architettura.md#on-demand-pattern-f9bad3ffd7)
-- [QMD Setup](raccolta-strumenti.md#qmd-setup-b64aa36846)
-
----
-*Status: Ottimizzato | Token risparmiati: ~48K per session*
+**Performance Optimization — Module Activity**
 
 
 <a id="filament-01dfcca7d5"></a>
@@ -332,19 +103,6 @@ context-mode ctx-stats
 ## filament
 
 Fonte `_integration/filament.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, _integration]
-qmd: "filament activity"
-~~~
-
-</details>
 
 # filament
 
@@ -358,19 +116,6 @@ https://laraveldaily.com/post/filament-activity-logs-three-packages-comparison-r
 ## Bugfix: Filament Facade Namespace Error
 
 Fonte `bugfix-filament-facade-namespace.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Bugfix: Filament Facade Namespace Error"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "bugfix: filament facade namespace error activity"
-~~~
-
-</details>
 
 # Bugfix: Filament Facade Namespace Error
 
@@ -652,19 +397,6 @@ Usare sempre file esistenti del progetto come riferimento per i namespace.
 
 Fonte `business-logic-overview.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Module - Business Logic Overview"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "activity module - business logic overview activity"
-~~~
-
-</details>
-
 # Activity Module - Business Logic Overview
 
 ## Core Business Logic Components
@@ -780,24 +512,9 @@ Activity::create([
 
 <a id="readme-eb42cbabeb"></a>
 
-## Activity Charts - Filament Widget Integration
+## 📊 Activity Charts - Filament Widget Integration
 
-Fonte `charts/README.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Charts - Filament Widget Integration"
-type: index
-status: draft
-updated: 2026-10-23
-tags: [docs, activity, charts]
-qmd: "activity charts - filament widget integration activity"
-~~~
-
-</details>
-
-# 📊 Activity Charts - Filament Widget Integration
+Fonte `charts/README.md` · stato draft
 
 [![Module](https://img.shields.io/badge/Module-📊 Activity Charts - Filament Widget Integration-8B0000.svg)]()
 [![Laravel](https://img.shields.io/badge/Laravel-13-red?style=for-the-badge)](https://laravel.com/)](https://laravel.com/)
@@ -810,27 +527,813 @@ qmd: "activity charts - filament widget integration activity"
 
 > **Core module for the FixCity Platform.**
 
-## Perché esiste
+#### Perché esiste
 
 Core module for the FixCity Platform.
 
-## Superpoteri
+#### Superpoteri
 
 - Modular component with XotBase patterns
 - Professional-grade implementation
 - Integrated with FixCity Platform
 
-## Documentazione
+#### Documentazione
 
 | Lingua | Link |
 |--------|------|
 | 🇮🇹 Presentazione | Questo file (`README.md`) |
-| 🇬🇧 Business card | [docs/readme-en.md](raccolta-funzionalita-parte-b.md#readme-en-38825943c4) |
+| 🇬🇧 Business card | [docs/readme-en.md](raccolta-funzionalita-parte-a.md#readme-en-38825943c4) |
+| 📚 Wiki tecnica | [./docs/wiki/](../..) |
+
+> **Core module for the FixCity Platform.**
+
+#### Perché esiste
+
+Core module for the FixCity Platform.
+
+#### Superpoteri
+
+- Modular component with XotBase patterns
+- Professional-grade implementation
+- Integrated with FixCity Platform
+
+#### Documentazione
+
+| Lingua | Link |
+|--------|------|
+| 🇮🇹 Presentazione | Questo file (`README.md`) |
+| 🇬🇧 Business card | [docs/readme-en.md](raccolta-funzionalita-parte-a.md#readme-en-38825943c4) |
 | 📚 Wiki tecnica | [./docs/wiki/](../..) |
 
 ---
 
-**Modulo** `Activity` · **Laraxot** · **FixCity Platform** · PHPStan 10 · Filament 5
+#### 📋 Overview
+
+Documentazione per implementare **chart widgets** nel modulo Activity con **export PNG/SVG** tramite **Spatie QueueableActions**.
+
+##### Use Cases
+
+- 📊 **Activity Timeline** - Grafici temporali delle attività
+- 👥 **User Activity** - Distribuzione attività per utente
+- 📈 **Event Types** - Tipologie di eventi loggati
+- 🔥 **Heatmap** - Mappa di calore attività giornaliere
+
+---
+
+#### 🏗️ Struttura
+
+```
+Modules/Activity/
+├── app/
+│   ├── Filament/
+│   │   ├── Widgets/
+│   │   │   ├── ActivityTimelineChart.php
+│   │   │   ├── UserActivityChart.php
+│   │   │   └── EventTypesPieChart.php
+│   │   └── Actions/
+│   │       ├── ExportChartPngAction.php
+│   │       └── ExportChartSvgAction.php
+│   └── Actions/
+│       ├── ExportChartPngQueueableAction.php
+│       └── ExportChartSvgQueueableAction.php
+```
+
+---
+
+#### 📊 Chart Widgets
+
+##### 1. Activity Timeline Chart
+
+```php
+<?php
+
+namespace Modules\Activity\Filament\Widgets;
+
+use Filament\Widgets\ChartWidget;
+use Flowframe\Trend\Trend;
+use Spatie\Activitylog\Models\Activity;
+
+class ActivityTimelineChart extends ChartWidget
+{
+    protected static ?string $heading = 'Activity Timeline';
+    protected static ?int $sort = 1;
+    protected int | string | array $columnSpan = 'full';
+    protected static ?string $maxHeight = '300px';
+
+    protected function getType(): string
+    {
+        return 'line';
+    }
+
+    protected function getData(): array
+    {
+        $data = Trend::model(Activity::class)
+            ->between(
+                start: now()->subDays(30),
+                end: now(),
+            )
+            ->perDay()
+            ->count();
+
+        return [
+            'datasets' => [
+                [
+                    'label' => 'Activity Count',
+                    'data' => $data->map(fn ($value) => $value->aggregate),
+                    'borderColor' => 'rgb(59, 130, 246)',
+                    'backgroundColor' => 'rgba(59, 130, 246, 0.1)',
+                    'fill' => 'start',
+                    'tension' => 0.4,
+                ],
+            ],
+            'labels' => $data->map(fn ($value) => $value->date),
+        ];
+    }
+
+    protected function getFilters(): ?array
+    {
+        return [
+            'week' => 'Last 7 days',
+            'month' => 'Last 30 days',
+            'quarter' => 'Last 90 days',
+            'year' => 'Last year',
+        ];
+    }
+}
+```
+
+##### 2. Event Types Pie Chart
+
+```php
+<?php
+
+namespace Modules\Activity\Filament\Widgets;
+
+use Filament\Widgets\ChartWidget;
+use Spatie\Activitylog\Models\Activity;
+
+class EventTypesPieChart extends ChartWidget
+{
+    protected static ?string $heading = 'Events Distribution';
+    protected static ?int $sort = 2;
+
+    protected function getType(): string
+    {
+        return 'doughnut';
+    }
+
+    protected function getData(): array
+    {
+        $events = Activity::query()
+            ->selectRaw('event, COUNT(*) as count')
+            ->groupBy('event')
+            ->pluck('count', 'event');
+
+        return [
+            'datasets' => [
+                [
+                    'data' => $events->values(),
+                    'backgroundColor' => [
+                        'rgb(255, 99, 132)',
+                        'rgb(54, 162, 235)',
+                        'rgb(255, 205, 86)',
+                        'rgb(75, 192, 192)',
+                        'rgb(153, 102, 255)',
+                    ],
+                ],
+            ],
+            'labels' => $events->keys(),
+        ];
+    }
+}
+```
+
+---
+
+#### 💾 Export Charts - PNG (QueueableAction)
+
+##### Step 1: Installa Dipendenze
+
+```bash
+# Spatie Browsershot per rendering server-side
+composer require spatie/browsershot
+
+# Puppeteer per headless browser
+npm install puppeteer
+```
+
+##### Step 2: QueueableAction per PNG
+
+```php
+<?php
+
+namespace Modules\Activity\Actions;
+
+use Illuminate\Support\Facades\Storage;
+use Spatie\Browsershot\Browsershot;
+use Spatie\QueueableAction\QueueableAction;
+
+class ExportChartPngQueueableAction
+{
+    use QueueableAction;
+
+    /**
+     * Export chart to PNG format
+     *
+     * @param array $chartData Chart.js data array
+     * @param string $chartType Chart type (line, bar, pie, etc.)
+     * @param array $options Chart.js options
+     * @param string|null $filename Custom filename (optional)
+     * @return string Path to saved PNG file
+     */
+    public function execute(
+        array $chartData,
+        string $chartType,
+        array $options = [],
+        ?string $filename = null
+    ): string {
+        // Generate filename
+        $filename = $filename ?? 'chart_' . now()->format('Y-m-d_His') . '.png';
+        $path = storage_path('app/public/charts/' . $filename);
+
+        // Ensure directory exists
+        if (!is_dir(storage_path('app/public/charts'))) {
+            mkdir(storage_path('app/public/charts'), 0755, true);
+        }
+
+        // Generate HTML with Chart.js
+        $html = $this->generateChartHtml($chartData, $chartType, $options);
+
+        // Render to PNG using Browsershot
+        Browsershot::html($html)
+            ->setScreenshotType('png')
+            ->windowSize(1200, 800)
+            ->setDelay(1000) // Wait for chart rendering
+            ->dismissDialogs()
+            ->save($path);
+
+        return $path;
+    }
+
+    /**
+     * Generate HTML template with Chart.js
+     */
+    protected function generateChartHtml(array $chartData, string $chartType, array $options): string
+    {
+        $chartDataJson = json_encode($chartData);
+        $optionsJson = json_encode($options);
+
+        return <<<HTML
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: white;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        #chartContainer {
+            width: 1160px;
+            height: 760px;
+        }
+    </style>
+</head>
+<body>
+    <div id="chartContainer">
+        <canvas id="chart"></canvas>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('chart').getContext('2d');
+
+        new Chart(ctx, {
+            type: '{$chartType}',
+            data: {$chartDataJson},
+            options: {
+                responsive: true,
+                maintainAspectRatio: true,
+                ...{$optionsJson}
+            }
+        });
+    </script>
+</body>
+</html>
+HTML;
+    }
+}
+```
+
+##### Step 3: Filament Action Integration
+
+```php
+<?php
+
+namespace Modules\Activity\Filament\Actions;
+
+use Filament\Actions\Action;
+use Filament\Notifications\Notification;
+use Illuminate\Support\Facades\Storage;
+use Modules\Activity\Actions\ExportChartPngQueueableAction;
+
+class ExportChartPngAction
+{
+    public static function make(?string $name = 'exportPng'): Action
+    {
+        return Action::make($name)
+            ->label('Export PNG')
+            ->icon('heroicon-o-photo')
+            ->color('success')
+            ->requiresConfirmation()
+            ->modalHeading('Export Chart as PNG')
+            ->modalDescription('Generate PNG image from chart data')
+            ->action(function (array $data, $livewire) {
+                try {
+                    // Get chart data from widget
+                    $chartData = $livewire->getCachedData();
+                    $chartType = $livewire->getType();
+                    $options = $livewire->getOptions();
+
+                    // Execute action (can be queued)
+                    $path = app(ExportChartPngQueueableAction::class)
+                        ->onQueue()
+                        ->execute($chartData, $chartType, $options);
+
+                    // Success notification
+                    Notification::make()
+                        ->title('PNG Export Completed')
+                        ->body('Chart exported successfully to: ' . basename($path))
+                        ->success()
+                        ->send();
+
+                    // Return download URL
+                    return Storage::disk('public')->url('charts/' . basename($path));
+
+                } catch (\Exception $e) {
+                    Notification::make()
+                        ->title('Export Failed')
+                        ->body($e->getMessage())
+                        ->danger()
+                        ->send();
+                }
+            });
+    }
+}
+```
+
+##### Step 4: Usage in Widget
+
+```php
+use Modules\Activity\Filament\Actions\ExportChartPngAction;
+
+class ActivityTimelineChart extends ChartWidget
+{
+    // ... existing code ...
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            ExportChartPngAction::make(),
+        ];
+    }
+
+    // Helper method to cache data for export
+    public function getCachedData(): array
+    {
+        return $this->getData();
+    }
+
+    public function getType(): string
+    {
+        return 'line';
+    }
+
+    public function getOptions(): array
+    {
+        return [
+            'responsive' => true,
+            'plugins' => [
+                'legend' => ['display' => true],
+            ],
+        ];
+    }
+}
+```
+
+---
+
+#### 🎨 Export Charts - SVG (QueueableAction)
+
+##### Step 1: Installa Dipendenze
+
+```bash
+# Chart.js to SVG converter
+npm install chartjs-node-canvas
+```
+
+##### Step 2: QueueableAction per SVG
+
+```php
+<?php
+
+namespace Modules\Activity\Actions;
+
+use Illuminate\Support\Facades\Storage;
+use Spatie\Browsershot\Browsershot;
+use Spatie\QueueableAction\QueueableAction;
+
+class ExportChartSvgQueueableAction
+{
+    use QueueableAction;
+
+    /**
+     * Export chart to SVG format
+     *
+     * @param array $chartData Chart.js data array
+     * @param string $chartType Chart type (line, bar, pie, etc.)
+     * @param array $options Chart.js options
+     * @param string|null $filename Custom filename (optional)
+     * @return string Path to saved SVG file
+     */
+    public function execute(
+        array $chartData,
+        string $chartType,
+        array $options = [],
+        ?string $filename = null
+    ): string {
+        // Generate filename
+        $filename = $filename ?? 'chart_' . now()->format('Y-m-d_His') . '.svg';
+        $path = storage_path('app/public/charts/' . $filename);
+
+        // Ensure directory exists
+        if (!is_dir(storage_path('app/public/charts'))) {
+            mkdir(storage_path('app/public/charts'), 0755, true);
+        }
+
+        // Method 1: Using Browsershot with SVG conversion
+        $this->exportViaBrowsershot($chartData, $chartType, $options, $path);
+
+        // Alternative Method 2: Direct SVG generation (requires chartjs-node-canvas)
+        // $this->exportViaNodeCanvas($chartData, $chartType, $options, $path);
+
+        return $path;
+    }
+
+    /**
+     * Export via Browsershot (captures HTML and converts to SVG)
+     */
+    protected function exportViaBrowsershot(
+        array $chartData,
+        string $chartType,
+        array $options,
+        string $path
+    ): void {
+        $html = $this->generateChartHtml($chartData, $chartType, $options);
+
+        // First save as PNG, then convert to SVG
+        $tempPng = storage_path('app/temp_chart.png');
+
+        Browsershot::html($html)
+            ->setScreenshotType('png')
+            ->windowSize(1200, 800)
+            ->setDelay(1000)
+            ->save($tempPng);
+
+        // Convert PNG to SVG using ImageMagick
+        $this->convertPngToSvg($tempPng, $path);
+
+        // Cleanup
+        @unlink($tempPng);
+    }
+
+    /**
+     * Convert PNG to SVG using ImageMagick
+     */
+    protected function convertPngToSvg(string $pngPath, string $svgPath): void
+    {
+        // Requires ImageMagick installed
+        exec("convert {$pngPath} {$svgPath}");
+
+        // Alternative: Use PHP SVG library
+        // $this->convertPngToSvgViaLibrary($pngPath, $svgPath);
+    }
+
+    /**
+     * Alternative: Generate SVG directly from chart data
+     */
+    protected function exportViaNodeCanvas(
+        array $chartData,
+        string $chartType,
+        array $options,
+        string $path
+    ): void {
+        // This requires Node.js script execution
+        $nodeScript = $this->generateNodeScript($chartData, $chartType, $options, $path);
+
+        $scriptPath = storage_path('app/temp_export_script.js');
+        file_put_contents($scriptPath, $nodeScript);
+
+        // Execute Node.js script
+        exec("node {$scriptPath}");
+
+        // Cleanup
+        @unlink($scriptPath);
+    }
+
+    /**
+     * Generate Node.js script for SVG export
+     */
+    protected function generateNodeScript(
+        array $chartData,
+        string $chartType,
+        array $options,
+        string $outputPath
+    ): string {
+        $chartDataJson = json_encode($chartData);
+        $optionsJson = json_encode($options);
+
+        return <<<JS
+const { ChartJSNodeCanvas } = require('chartjs-node-canvas');
+const fs = require('fs');
+
+const width = 1200;
+const height = 800;
+
+const chartJSNodeCanvas = new ChartJSNodeCanvas({
+    width,
+    height,
+    backgroundColour: 'white'
+});
+
+const configuration = {
+    type: '{$chartType}',
+    data: {$chartDataJson},
+    options: {
+        responsive: false,
+        ...{$optionsJson}
+    }
+};
+
+(async () => {
+    const buffer = await chartJSNodeCanvas.renderToBuffer(configuration);
+
+    // Convert to SVG (requires additional processing)
+    // For now, save as PNG
+    fs.writeFileSync('{$outputPath}', buffer);
+})();
+JS;
+    }
+
+    /**
+     * Generate HTML template with Chart.js
+     */
+    protected function generateChartHtml(array $chartData, string $chartType, array $options): string
+    {
+        $chartDataJson = json_encode($chartData);
+        $optionsJson = json_encode($options);
+
+        return <<<HTML
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: white;
+        }
+        #chartContainer {
+            width: 1160px;
+            height: 760px;
+        }
+    </style>
+</head>
+<body>
+    <div id="chartContainer">
+        <canvas id="chart"></canvas>
+    </div>
+
+    <script>
+        const ctx = document.getElementById('chart').getContext('2d');
+
+        new Chart(ctx, {
+            type: '{$chartType}',
+            data: {$chartDataJson},
+            options: {
+                responsive: true,
+                maintainAspectRatio: true,
+                ...{$optionsJson}
+            }
+        });
+    </script>
+</body>
+</html>
+HTML;
+    }
+}
+```
+
+##### Step 3: Filament Action Integration
+
+```php
+<?php
+
+namespace Modules\Activity\Filament\Actions;
+
+use Filament\Actions\Action;
+use Filament\Notifications\Notification;
+use Illuminate\Support\Facades\Storage;
+use Modules\Activity\Actions\ExportChartSvgQueueableAction;
+
+class ExportChartSvgAction
+{
+    public static function make(?string $name = 'exportSvg'): Action
+    {
+        return Action::make($name)
+            ->label('Export SVG')
+            ->icon('heroicon-o-document-chart-bar')
+            ->color('info')
+            ->requiresConfirmation()
+            ->modalHeading('Export Chart as SVG')
+            ->modalDescription('Generate scalable vector graphic from chart data')
+            ->action(function (array $data, $livewire) {
+                try {
+                    // Get chart data from widget
+                    $chartData = $livewire->getCachedData();
+                    $chartType = $livewire->getType();
+                    $options = $livewire->getOptions();
+
+                    // Execute action (can be queued)
+                    $path = app(ExportChartSvgQueueableAction::class)
+                        ->onQueue()
+                        ->execute($chartData, $chartType, $options);
+
+                    // Success notification
+                    Notification::make()
+                        ->title('SVG Export Completed')
+                        ->body('Chart exported successfully to: ' . basename($path))
+                        ->success()
+                        ->send();
+
+                    // Return download URL
+                    return Storage::disk('public')->url('charts/' . basename($path));
+
+                } catch (\Exception $e) {
+                    Notification::make()
+                        ->title('Export Failed')
+                        ->body($e->getMessage())
+                        ->danger()
+                        ->send();
+                }
+            });
+    }
+}
+```
+
+##### Step 4: Usage in Widget (Both Actions)
+
+```php
+use Modules\Activity\Filament\Actions\ExportChartPngAction;
+use Modules\Activity\Filament\Actions\ExportChartSvgAction;
+
+class ActivityTimelineChart extends ChartWidget
+{
+    // ... existing code ...
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            ExportChartPngAction::make(),
+            ExportChartSvgAction::make(),
+        ];
+    }
+}
+```
+
+---
+
+#### ⚙️ Configurazione
+
+##### 1. Queue Configuration
+
+```php
+// config/queue.php
+'connections' => [
+    'redis' => [
+        'driver' => 'redis',
+        'connection' => 'default',
+        'queue' => env('REDIS_QUEUE', 'default'),
+        'retry_after' => 90,
+        'block_for' => null,
+    ],
+],
+```
+
+##### 2. Filesystem Configuration
+
+```php
+// config/filesystems.php
+'disks' => [
+    'public' => [
+        'driver' => 'local',
+        'root' => storage_path('app/public'),
+        'url' => env('APP_URL').'/storage',
+        'visibility' => 'public',
+    ],
+],
+```
+
+##### 3. Puppeteer Configuration
+
+```bash
+# .env
+PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium-browser
+```
+
+---
+
+#### 🚀 Testing
+
+##### Test Export PNG
+
+```php
+use Modules\Activity\Actions\ExportChartPngQueueableAction;
+
+it('exports chart to PNG', function () {
+    $chartData = [
+        'datasets' => [
+            [
+                'label' => 'Test',
+                'data' => [10, 20, 30],
+            ],
+        ],
+        'labels' => ['A', 'B', 'C'],
+    ];
+
+    $path = app(ExportChartPngQueueableAction::class)
+        ->execute($chartData, 'bar', []);
+
+    expect($path)->toBeFile();
+    expect(file_exists($path))->toBeTrue();
+
+    // Cleanup
+    unlink($path);
+});
+```
+
+##### Test Export SVG
+
+```php
+use Modules\Activity\Actions\ExportChartSvgQueueableAction;
+
+it('exports chart to SVG', function () {
+    $chartData = [
+        'datasets' => [
+            [
+                'label' => 'Test',
+                'data' => [10, 20, 30],
+            ],
+        ],
+        'labels' => ['A', 'B', 'C'],
+    ];
+
+    $path = app(ExportChartSvgQueueableAction::class)
+        ->execute($chartData, 'line', []);
+
+    expect($path)->toBeFile();
+    expect(pathinfo($path, PATHINFO_EXTENSION))->toBe('svg');
+
+    // Cleanup
+    unlink($path);
+});
+```
+
+---
+
+#### 📚 Risorse
+
+- [Spatie QueueableActions](https://github.com/spatie/laravel-queueable-action)
+- [Spatie Browsershot](https://github.com/spatie/browsershot)
+- [Chart.js Documentation](https://www.chartjs.org/)
+- [Filament Charts](https://filamentphp.com/docs/4.x/widgets/charts)
+
+---
+
+**Autore**: PTVX Development Team
+**Ultimo Aggiornamento**: 2025-12-09
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# 📊 Activity Charts - Filament Widget Integration
+~~~~~~
+
+</details>
 
 
 <a id="xotbase-never-extend-filament-3208a4e383"></a>
@@ -838,24 +1341,6 @@ Core module for the FixCity Platform.
 ## Activity — mai Filament\*, sempre XotBase*
 
 Fonte `concepts/xotbase-never-extend-filament.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity — mai Filament\*, sempre XotBase*"
-type: concept
-module: Activity
-tags: [activity, filament, xotbase, architecture]
-created: 2026-07-16
-updated: 2026-07-16
-qmd: "Activity filament never extend Filament class XotBase mirror path"
-related:
-  - ../../../../docs/wiki/rules/xotbase-critical-rules.md
-  - ../../../../docs/wiki/rules/xot-base-filament-widgets.md
-  - ../../../../docs/wiki/memories/xotbase-never-extend-filament.md
-~~~
-
-</details>
 
 # Mai `Filament\*` — sempre `Modules\Xot\Filament\...\XotBase*`
 
@@ -876,23 +1361,7 @@ Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo ric
 
 ## dry kiss analysis 1
 
-Fonte `dry-kiss-analysis-documentation-themes.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: dry-kiss-analysis-1
-canonical: ../../../Themes/docs/shared-components/dry-kiss-analysis-modulo-user.md
-title: "dry kiss analysis 1"
-type: note
-status: stub
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "dry kiss analysis 1 activity"
-~~~
-
-</details>
+Fonte `dry-kiss-analysis-documentation-themes.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/dry-kiss-analysis-modulo-user.md=======
 See canonical documentation: ../../../Themes/docs/shared-components/dry-kiss-analysis-modulo-user.md
@@ -903,19 +1372,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/dry-kiss-ana
 ## SimpleChartWidget - Analisi Qualità del Codice e Best Practices
 
 Fonte `dual-label-chart-widget-implementation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "SimpleChartWidget - Analisi Qualità del Codice e Best Practices"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "simplechartwidget - analisi qualità del codice e best practices activity"
-~~~
-
-</details>
 
 # SimpleChartWidget - Analisi Qualità del Codice e Best Practices
 
@@ -1724,74 +2180,7 @@ Questo approccio DRY+KISS permette di mantenere un codice di alta qualità, faci
 
 Fonte `filament/FILAMENT_V4_ICON_SIZE_FIX.md`
 
-# Filament v4 Icon Size Attribute Fix
-
-## Issue Description
-After upgrading to Filament v4, the application was throwing `TypeError` when using `x-filament::icon` components with string `size` attributes.
-
-**Error Message:**
-```
-TypeError - Internal Server Error
-Filament\Support\generate_icon_html(): Argument #4 ($size) must be of type ?Filament\Support\Enums\IconSize, string given
-```
-
-## Root Cause
-In Filament v4, the `size` attribute for icons changed from accepting string values to requiring the `IconSize` enum type.
-
-**Before (Filament v3):**
-```blade
-<x-filament::icon icon="fas-futbol" size="24" />
-<x-filament::icon :icon="$icon" :size="24" />
-```
-
-**After (Filament v4):**
-```blade
-<x-filament::icon icon="fas-futbol" class="w-6 h-6" />
-<x-filament::icon :icon="$icon" class="size-6" />
-```
-
-## Files Fixed
-
-1. **Modules/UI/resources/views/filament/widgets/stat-with-icon.blade.php**
-   - Removed `size="24"` from icon component
-   - Kept `class="w-auto h-12"` for size control
-
-2. **Modules/UI/resources/views/filament/widgets/overlook.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-36`
-
-3. **Modules/Quaeris/resources/views/filament/widgets/overlook-stats.blade.php**
-   - Removed `:size="24"` from two icon instances
-   - Size controlled via CSS classes `size-4` and `h-36`
-
-4. **Modules/Chart/resources/views/filament/widgets/samples/overlook.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-24`
-
-5. **Modules/Chart/resources/views/filament/widgets/samples/overlook-v2.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-36`
-
-## Solution Applied
-- **Removed all `size` attributes** from `x-filament::icon` components
-- **Maintained sizing** using Tailwind CSS classes in the `class` attribute
-- **Cleared view cache** to ensure changes are reflected
-
-## Best Practices for Filament v4 Icons
-1. Use CSS classes for icon sizing instead of the `size` attribute
-2. Use Tailwind utilities like `size-4`, `w-6 h-6`, etc.
-3. If enum is required, use `IconSize::ExtraLarge` etc.
-
-## Verification
-After applying these fixes:
-- ✅ Server starts without errors on port 8002
-- ✅ No more `TypeError` related to icon size
-- ✅ Icons maintain their visual appearance through CSS classes
-- ✅ All Blade templates compile successfully
-
-## Related Documentation
-- [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
-- [Filament v4 Icon Component](https://filamentphp.com/docs/4.x/support/icons)
+Testo uguale o quasi a [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-aca2c21e98). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="filament-v4-upgrade-ab844b38ab"></a>
@@ -1800,330 +2189,50 @@ After applying these fixes:
 
 Fonte `filament/FILAMENT_V4_UPGRADE.md`
 
-# Filament v4 Upgrade Documentation
-
-## Overview
-This document outlines the key changes and upgrades implemented for Filament v4 in the Activity module.
-
-## Key Changes Made
-
-### 1. Schema-based Resource Definitions
-- **Updated**: `ActivityResource` now uses `getFormSchema()` method
-- **New Pattern**: Returns array of `Filament\Schemas\Components\Component`
-- **Migration**: Moved from v3 `form(Form $form)` to v4 schema approach
-
-```php
-// v4 Approach (Current)
-public static function getFormSchema(): array
-{
-    return [
-        'log_name' => TextInput::make('log_name')->required()->maxLength(255),
-        'description' => TextInput::make('description')->required()->maxLength(255),
-        // ...
-    ];
-}
-```
-
-### 2. Table Method Updates
-- **Updated**: Table actions now use `recordActions()` instead of `actions()`
-- **Updated**: Bulk actions now use `toolbarActions()`
-- **Base Class**: `XotBaseListRecords` properly implements v4 table patterns
-
-### 3. Base Resource Updates
-- **XotBaseResource**: Updated to use `Filament\Schemas\Schema`
-- **Form Method**: Uses `$schema->components(static::getFormSchema())`
-- **Component Types**: Properly typed with `Filament\Schemas\Components\Component`
-
-## Verification Steps Completed
-
-1. ✅ Composer dependencies updated to Filament 4.0.18
-2. ✅ Resource classes using new schema patterns
-3. ✅ Table methods updated to v4 API
-4. ✅ Base classes properly configured
-
-## Next Steps
-
-- Run PHPStan analysis to ensure type safety
-- Test all Filament resources in browser
-- Verify all module integrations work correctly
-
-## References
-
-- [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
-- [Filament v4 Schema Documentation](https://filamentphp.com/docs/4.x/forms/fields)
+Testo uguale o quasi a [Filament v4 Upgrade Documentation](#filament-v4-upgrade-7cbe068361), [Activity](../argomenti/documentazione-e-agenti.md#readme-variante-del-modulo-ded11826a9). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="filament-v4-icon-size-fix-dd361fe6e9"></a>
 
 ## Filament v4 Icon Size Attribute Fix
 
-Fonte `filament/archive/filament-v4-icon-size-fix.md`
+Fonte `filament/archive/filament-v4-icon-size-fix.md` · archivio
 
-# Filament v4 Icon Size Attribute Fix
+Testo uguale o quasi a [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-aca2c21e98). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
-## Issue Description
-After upgrading to Filament v4, the application was throwing `TypeError` when using `x-filament::icon` components with string `size` attributes.
+Righe presenti solo qui:
 
-**Error Message:**
-```
-TypeError - Internal Server Error
-Filament\Support\generate_icon_html(): Argument #4 ($size) must be of type ?Filament\Support\Enums\IconSize, string given
-```
 
-## Root Cause
-In Filament v4, the `size` attribute for icons changed from accepting string values to requiring the `IconSize` enum type.
+**Files Fixed**
 
-**Before (Filament v3):**
-```blade
-<x-filament::icon icon="fas-futbol" size="24" />
-<x-filament::icon :icon="$icon" :size="24" />
-```
-
-**After (Filament v4):**
-```blade
-<x-filament::icon icon="fas-futbol" class="w-6 h-6" />
-<x-filament::icon :icon="$icon" class="size-6" />
-```
-
-## Files Fixed
-
-1. **Modules/UI/resources/views/filament/widgets/stat-with-icon.blade.php**
-   - Removed `size="24"` from icon component
-   - Kept `class="w-auto h-12"` for size control
-
-2. **Modules/UI/resources/views/filament/widgets/overlook.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-36`
-
-3. **Modules/healthcare_app/resources/views/filament/widgets/overlook-stats.blade.php**
 3. **Modules/ModuloEsempio/resources/views/filament/widgets/overlook-stats.blade.php**
-3. **Modules/Quaeris/resources/views/filament/widgets/overlook-stats.blade.php**
-3. **Modules/healthcare_app/resources/views/filament/widgets/overlook-stats.blade.php**
-   - Removed `:size="24"` from two icon instances
-   - Size controlled via CSS classes `size-4` and `h-36`
-
-4. **Modules/Chart/resources/views/filament/widgets/samples/overlook.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-24`
-
-5. **Modules/Chart/resources/views/filament/widgets/samples/overlook-v2.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-36`
-
-## Solution Applied
-- **Removed all `size` attributes** from `x-filament::icon` components
-- **Maintained sizing** using Tailwind CSS classes in the `class` attribute
-- **Cleared view cache** to ensure changes are reflected
-
-## Best Practices for Filament v4 Icons
-1. Use CSS classes for icon sizing instead of the `size` attribute
-2. Use Tailwind utilities like `size-4`, `w-6 h-6`, etc.
-3. If enum is required, use `IconSize::ExtraLarge` etc.
-
-## Verification
-After applying these fixes:
-- ✅ Server starts without errors on port 8002
-- ✅ No more `TypeError` related to icon size
-- ✅ Icons maintain their visual appearance through CSS classes
-- ✅ All Blade templates compile successfully
-
-## Related Documentation
-- [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
-- [Filament v4 Icon Component](https://filamentphp.com/docs/4.x/support/icons)
 
 
 <a id="filament-v4-upgrade-29bdcb052c"></a>
 
 ## Filament v4 Upgrade Documentation
 
-Fonte `filament/archive/filament-v4-upgrade.md`
+Fonte `filament/archive/filament-v4-upgrade.md` · archivio
 
-# Filament v4 Upgrade Documentation
-
-## Overview
-This document outlines the key changes and upgrades implemented for Filament v4 in the Activity module.
-
-## Key Changes Made
-
-### 1. Schema-based Resource Definitions
-- **Updated**: `ActivityResource` now uses `getFormSchema()` method
-- **New Pattern**: Returns array of `Filament\Schemas\Components\Component`
-- **Migration**: Moved from v3 `form(Form $form)` to v4 schema approach
-
-```php
-// v4 Approach (Current)
-public function getFormSchema(): array
-{
-    return [
-        'log_name' => TextInput::make('log_name')->required()->maxLength(255),
-        'description' => TextInput::make('description')->required()->maxLength(255),
-        // ...
-    ];
-}
-```
-
-### 2. Table Method Updates
-- **Updated**: Table actions now use `recordActions()` instead of `actions()`
-- **Updated**: Bulk actions now use `toolbarActions()`
-- **Base Class**: `XotBaseListRecords` properly implements v4 table patterns
-
-### 3. Base Resource Updates
-- **XotBaseResource**: Updated to use `Filament\Schemas\Schema`
-- **Form Method**: Uses `$schema->components(static::getFormSchema())`
-- **Component Types**: Properly typed with `Filament\Schemas\Components\Component`
-
-## Verification Steps Completed
-
-1. ✅ Composer dependencies updated to Filament 4.0.18
-2. ✅ Resource classes using new schema patterns
-3. ✅ Table methods updated to v4 API
-4. ✅ Base classes properly configured
-
-## Next Steps
-
-- Run PHPStan analysis to ensure type safety
-- Test all Filament resources in browser
-- Verify all module integrations work correctly
-
-## References
-
-- [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
-- [Filament v4 Schema Documentation](https://filamentphp.com/docs/4.x/forms/fields)
+Testo uguale o quasi a [Filament v4 Upgrade Documentation](#filament-v4-upgrade-7cbe068361). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="filament-v4-icon-size-fix-1b91813801"></a>
 
 ## Filament v4 Icon Size Attribute Fix
 
-Fonte `filament/archive/filament_v4_icon_size_fix.md`
+Fonte `filament/archive/filament_v4_icon_size_fix.md` · archivio
 
-# Filament v4 Icon Size Attribute Fix
-
-## Issue Description
-After upgrading to Filament v4, the application was throwing `TypeError` when using `x-filament::icon` components with string `size` attributes.
-
-**Error Message:**
-```
-TypeError - Internal Server Error
-Filament\Support\generate_icon_html(): Argument #4 ($size) must be of type ?Filament\Support\Enums\IconSize, string given
-```
-
-## Root Cause
-In Filament v4, the `size` attribute for icons changed from accepting string values to requiring the `IconSize` enum type.
-
-**Before (Filament v3):**
-```blade
-<x-filament::icon icon="fas-futbol" size="24" />
-<x-filament::icon :icon="$icon" :size="24" />
-```
-
-**After (Filament v4):**
-```blade
-<x-filament::icon icon="fas-futbol" class="w-6 h-6" />
-<x-filament::icon :icon="$icon" class="size-6" />
-```
-
-## Files Fixed
-
-1. **Modules/UI/resources/views/filament/widgets/stat-with-icon.blade.php**
-   - Removed `size="24"` from icon component
-   - Kept `class="w-auto h-12"` for size control
-
-2. **Modules/UI/resources/views/filament/widgets/overlook.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-36`
-
-3. **Modules/<nome progetto>/resources/views/filament/widgets/overlook-stats.blade.php**
-   - Removed `:size="24"` from two icon instances
-   - Size controlled via CSS classes `size-4` and `h-36`
-
-4. **Modules/Chart/resources/views/filament/widgets/samples/overlook.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-24`
-
-5. **Modules/Chart/resources/views/filament/widgets/samples/overlook-v2.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-36`
-
-## Solution Applied
-- **Removed all `size` attributes** from `x-filament::icon` components
-- **Maintained sizing** using Tailwind CSS classes in the `class` attribute
-- **Cleared view cache** to ensure changes are reflected
-
-## Best Practices for Filament v4 Icons
-1. Use CSS classes for icon sizing instead of the `size` attribute
-2. Use Tailwind utilities like `size-4`, `w-6 h-6`, etc.
-3. If enum is required, use `IconSize::ExtraLarge` etc.
-
-## Verification
-After applying these fixes:
-- ✅ Server starts without errors on port 8002
-- ✅ No more `TypeError` related to icon size
-- ✅ Icons maintain their visual appearance through CSS classes
-- ✅ All Blade templates compile successfully
-
-## Related Documentation
-- [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
-- [Filament v4 Icon Component](https://filamentphp.com/docs/4.x/support/icons)
+Testo uguale o quasi a [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-aca2c21e98). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="filament-v4-upgrade-ddb81a2317"></a>
 
 ## Filament v4 Upgrade Documentation
 
-Fonte `filament/archive/filament_v4_upgrade.md`
+Fonte `filament/archive/filament_v4_upgrade.md` · archivio
 
-# Filament v4 Upgrade Documentation
-
-## Overview
-This document outlines the key changes and upgrades implemented for Filament v4 in the Activity module.
-
-## Key Changes Made
-
-### 1. Schema-based Resource Definitions
-- **Updated**: `ActivityResource` now uses `getFormSchema()` method
-- **New Pattern**: Returns array of `Filament\Schemas\Components\Component`
-- **Migration**: Moved from v3 `form(Form $form)` to v4 schema approach
-
-```php
-// v4 Approach (Current)
-public static function getFormSchema(): array
-{
-    return [
-        'log_name' => TextInput::make('log_name')->required()->maxLength(255),
-        'description' => TextInput::make('description')->required()->maxLength(255),
-        // ...
-    ];
-}
-```
-
-### 2. Table Method Updates
-- **Updated**: Table actions now use `recordActions()` instead of `actions()`
-- **Updated**: Bulk actions now use `toolbarActions()`
-- **Base Class**: `XotBaseListRecords` properly implements v4 table patterns
-
-### 3. Base Resource Updates
-- **XotBaseResource**: Updated to use `Filament\Schemas\Schema`
-- **Form Method**: Uses `$schema->components(static::getFormSchema())`
-- **Component Types**: Properly typed with `Filament\Schemas\Components\Component`
-
-## Verification Steps Completed
-
-1. ✅ Composer dependencies updated to Filament 4.0.18
-2. ✅ Resource classes using new schema patterns
-3. ✅ Table methods updated to v4 API
-4. ✅ Base classes properly configured
-
-## Next Steps
-
-- Run PHPStan analysis to ensure type safety
-- Test all Filament resources in browser
-- Verify all module integrations work correctly
-
-## References
-
-- [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
-- [Filament v4 Schema Documentation](https://filamentphp.com/docs/4.x/forms/fields)
+Testo uguale o quasi a [Filament v4 Upgrade Documentation](#filament-v4-upgrade-7cbe068361), [Activity](../argomenti/documentazione-e-agenti.md#readme-variante-del-modulo-ded11826a9). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="label-usage-error-7c898b6f6b"></a>
@@ -2132,24 +2241,11 @@ public static function getFormSchema(): array
 
 Fonte `filament/errors/label-usage-error.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Non utilizzare `->label()` nei componenti Filament"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, filament]
-qmd: "non utilizzare `->label()` nei componenti filament activity"
-~~~
-
-</details>
-
 # Non utilizzare `->label()` nei componenti Filament
 
 > **NOTA IMPORTANTE**: Questo documento è un riferimento specifico per il modulo Activity.
-> La documentazione principale e completa si trova nel [modulo UI](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-c.md#label-translation-system-61919fb3df).
-> La documentazione principale e completa si trova nel [modulo UI](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-c.md#label-translation-system-61919fb3df).
+> La documentazione principale e completa si trova nel [modulo UI](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-f.md#label-translation-system-61919fb3df).
+> La documentazione principale e completa si trova nel [modulo UI](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-f.md#label-translation-system-61919fb3df).
 
 ## Regola fondamentale
 
@@ -2214,9 +2310,9 @@ Cercare e rimuovere tutte le chiamate a `->label()` nei seguenti file:
 
 ## Riferimenti
 
-- [Documentazione principale sul sistema di traduzione](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-c.md#label-translation-system-61919fb3df)
+- [Documentazione principale sul sistema di traduzione](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-f.md#label-translation-system-61919fb3df)
 - [LangServiceProvider e AutoLabelAction](../../../Lang/docs/filament/autolabel-system.md)
-- [Documentazione principale sul sistema di traduzione](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-c.md#label-translation-system-61919fb3df)
+- [Documentazione principale sul sistema di traduzione](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-f.md#label-translation-system-61919fb3df)
 - [LangServiceProvider e AutoLabelAction](../../../lang/docs/filament/autolabel-system.md)
 
 
@@ -2226,24 +2322,11 @@ Cercare e rimuovere tutte le chiamate a `->label()` nei seguenti file:
 
 Fonte `filament/errors/static-instance-method-incompatibility.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Incompatibilità tra metodi statici e di istanza in Filament"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, filament]
-qmd: "incompatibilità tra metodi statici e di istanza in filament activity"
-~~~
-
-</details>
-
 # Incompatibilità tra metodi statici e di istanza in Filament
 
 > **NOTA IMPORTANTE**: Questo documento è un riferimento specifico per il modulo Activity.
-> La documentazione principale e completa si trova nel [modulo UI](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-b.md#static-instance-method-incompatibility-a1f0f3bdcf).
-> La documentazione principale e completa si trova nel [modulo UI](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-b.md#static-instance-method-incompatibility-a1f0f3bdcf).
+> La documentazione principale e completa si trova nel [modulo UI](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-f.md#static-instance-method-incompatibility-a1f0f3bdcf).
+> La documentazione principale e completa si trova nel [modulo UI](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-f.md#static-instance-method-incompatibility-a1f0f3bdcf).
 
 ## Errore incontrato
 
@@ -2298,8 +2381,8 @@ Questi devono tutti essere metodi di istanza, non statici.
 
 ## Riferimenti
 
-- [Principio di sostituzione di Liskov](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-b.md#static-instance-method-incompatibility-a1f0f3bdcf)
-- [Principio di sostituzione di Liskov](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-b.md#static-instance-method-incompatibility-a1f0f3bdcf)
+- [Principio di sostituzione di Liskov](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-f.md#static-instance-method-incompatibility-a1f0f3bdcf)
+- [Principio di sostituzione di Liskov](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-f.md#static-instance-method-incompatibility-a1f0f3bdcf)
 - [Documentazione ufficiale Filament](https://filamentphp.com/docs/3.x/tables/columns)
 
 
@@ -2309,22 +2392,16 @@ Questi devono tutti essere metodi di istanza, non statici.
 
 Fonte `filament/filament-v4-icon-size-fix-attribute.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Filament v4 Icon Size Attribute Fix](#filament-v4-icon-size-fix-aca2c21e98). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
-~~~yaml
-title: "Filament v4 Icon Size Attribute Fix"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, filament]
-qmd: "filament v4 icon size attribute fix activity"
-~~~
 
-</details>
+<a id="filament-v4-icon-size-fix-aca2c21e98"></a>
 
-# Filament v4 Icon Size Attribute Fix
+## Filament v4 Icon Size Attribute Fix
 
-## Issue Description
+Fonte `filament/filament-v4-icon-size-fix.md` · stato draft
+
+#### Issue Description
 After upgrading to Filament v4, the application was throwing `TypeError` when using `x-filament::icon` components with string `size` attributes.
 
 **Error Message:**
@@ -2333,7 +2410,7 @@ TypeError - Internal Server Error
 Filament\Support\generate_icon_html(): Argument #4 ($size) must be of type ?Filament\Support\Enums\IconSize, string given
 ```
 
-## Root Cause
+#### Root Cause
 In Filament v4, the `size` attribute for icons changed from accepting string values to requiring the `IconSize` enum type.
 
 **Before (Filament v3):**
@@ -2348,7 +2425,7 @@ In Filament v4, the `size` attribute for icons changed from accepting string val
 <x-filament::icon :icon="$icon" class="size-6" />
 ```
 
-## Files Fixed
+#### Files Fixed
 
 1. **Modules/UI/resources/views/filament/widgets/stat-with-icon.blade.php**
    - Removed `size="24"` from icon component
@@ -2359,94 +2436,7 @@ In Filament v4, the `size` attribute for icons changed from accepting string val
    - Size controlled via CSS classes `h-36`
 
 3. **Modules/Quaeris/resources/views/filament/widgets/overlook-stats.blade.php**
-   - Removed `:size="24"` from two icon instances
-   - Size controlled via CSS classes `size-4` and `h-36`
-
-4. **Modules/Chart/resources/views/filament/widgets/samples/overlook.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-24`
-
-5. **Modules/Chart/resources/views/filament/widgets/samples/overlook-v2.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-36`
-
-## Solution Applied
-- **Removed all `size` attributes** from `x-filament::icon` components
-- **Maintained sizing** using Tailwind CSS classes in the `class` attribute
-- **Cleared view cache** to ensure changes are reflected
-
-## Best Practices for Filament v4 Icons
-1. Use CSS classes for icon sizing instead of the `size` attribute
-2. Use Tailwind utilities like `size-4`, `w-6 h-6`, etc.
-3. If enum is required, use `IconSize::ExtraLarge` etc.
-
-## Verification
-After applying these fixes:
-- ✅ Server starts without errors on port 8002
-- ✅ No more `TypeError` related to icon size
-- ✅ Icons maintain their visual appearance through CSS classes
-- ✅ All Blade templates compile successfully
-
-## Related Documentation
-- [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
-- [Filament v4 Icon Component](https://filamentphp.com/docs/4.x/support/icons)
-
-
-<a id="filament-v4-icon-size-fix-aca2c21e98"></a>
-
-## Filament v4 Icon Size Attribute Fix
-
-Fonte `filament/filament-v4-icon-size-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Filament v4 Icon Size Attribute Fix"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity, filament]
-qmd: "filament v4 icon size attribute fix activity"
-~~~
-
-</details>
-
-# Filament v4 Icon Size Attribute Fix
-
-## Issue Description
-After upgrading to Filament v4, the application was throwing `TypeError` when using `x-filament::icon` components with string `size` attributes.
-
-**Error Message:**
-```
-TypeError - Internal Server Error
-Filament\Support\generate_icon_html(): Argument #4 ($size) must be of type ?Filament\Support\Enums\IconSize, string given
-```
-
-## Root Cause
-In Filament v4, the `size` attribute for icons changed from accepting string values to requiring the `IconSize` enum type.
-
-**Before (Filament v3):**
-```blade
-<x-filament::icon icon="fas-futbol" size="24" />
-<x-filament::icon :icon="$icon" :size="24" />
-```
-
-**After (Filament v4):**
-```blade
-<x-filament::icon icon="fas-futbol" class="w-6 h-6" />
-<x-filament::icon :icon="$icon" class="size-6" />
-```
-
-## Files Fixed
-
-1. **Modules/UI/resources/views/filament/widgets/stat-with-icon.blade.php**
-   - Removed `size="24"` from icon component
-   - Kept `class="w-auto h-12"` for size control
-
-2. **Modules/UI/resources/views/filament/widgets/overlook.blade.php**
-   - Removed `:size="24"` from icon component
-   - Size controlled via CSS classes `h-36`
-
+3. **Modules/<nome progetto>/resources/views/filament/widgets/overlook-stats.blade.php**
 3. **Modules/Quaeris/resources/views/filament/widgets/overlook-stats.blade.php**3. **Modules/<nome progetto>/resources/views/filament/widgets/overlook-stats.blade.php**
    - Removed `:size="24"` from two icon instances
    - Size controlled via CSS classes `size-4` and `h-36`
@@ -2459,29 +2449,29 @@ In Filament v4, the `size` attribute for icons changed from accepting string val
    - Removed `:size="24"` from icon component
    - Size controlled via CSS classes `h-36`
 
-## Solution Applied
+#### Solution Applied
 - **Removed all `size` attributes** from `x-filament::icon` components
 - **Maintained sizing** using Tailwind CSS classes in the `class` attribute
 - **Cleared view cache** to ensure changes are reflected
 
-## Best Practices for Filament v4 Icons
+#### Best Practices for Filament v4 Icons
 1. Use CSS classes for icon sizing instead of the `size` attribute
 2. Use Tailwind utilities like `size-4`, `w-6 h-6`, etc.
 3. If enum is required, use `IconSize::ExtraLarge` etc.
 
-## Verification
+#### Verification
 After applying these fixes:
 - ✅ Server starts without errors on port 8002
 - ✅ No more `TypeError` related to icon size
 - ✅ Icons maintain their visual appearance through CSS classes
 - ✅ All Blade templates compile successfully
 
-## Related Documentation
+#### Related Documentation
 - [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
 - [Filament v4 Icon Component](https://filamentphp.com/docs/4.x/support/icons)
-# Filament v4 Icon Size Attribute Fix
+### Filament v4 Icon Size Attribute Fix
 
-## Issue Description
+#### Issue Description
 After upgrading to Filament v4, the application was throwing `TypeError` when using `x-filament::icon` components with string `size` attributes.
 
 **Error Message:**
@@ -2490,7 +2480,7 @@ TypeError - Internal Server Error
 Filament\Support\generate_icon_html(): Argument #4 ($size) must be of type ?Filament\Support\Enums\IconSize, string given
 ```
 
-## Root Cause
+#### Root Cause
 In Filament v4, the `size` attribute for icons changed from accepting string values to requiring the `IconSize` enum type.
 
 **Before (Filament v3):**
@@ -2505,7 +2495,7 @@ In Filament v4, the `size` attribute for icons changed from accepting string val
 <x-filament::icon :icon="$icon" class="size-6" />
 ```
 
-## Files Fixed
+#### Files Fixed
 
 1. **Modules/UI/resources/views/filament/widgets/stat-with-icon.blade.php**
    - Removed `size="24"` from icon component
@@ -2518,6 +2508,37 @@ In Filament v4, the `size` attribute for icons changed from accepting string val
 3. **Modules/Quaeris/resources/views/filament/widgets/overlook-stats.blade.php**
 3. **Modules/Quaeris/resources/views/filament/widgets/overlook-stats.blade.php**
 3. **Modules/healthcare_app/resources/views/filament/widgets/overlook-stats.blade.php**
+   - Removed `:size="24"` from two icon instances
+   - Size controlled via CSS classes `size-4` and `h-36`
+
+4. **Modules/Chart/resources/views/filament/widgets/samples/overlook.blade.php**
+   - Removed `:size="24"` from icon component
+   - Size controlled via CSS classes `h-24`
+
+5. **Modules/Chart/resources/views/filament/widgets/samples/overlook-v2.blade.php**
+   - Removed `:size="24"` from icon component
+   - Size controlled via CSS classes `h-36`
+
+#### Solution Applied
+- **Removed all `size` attributes** from `x-filament::icon` components
+- **Maintained sizing** using Tailwind CSS classes in the `class` attribute
+- **Cleared view cache** to ensure changes are reflected
+
+#### Best Practices for Filament v4 Icons
+1. Use CSS classes for icon sizing instead of the `size` attribute
+2. Use Tailwind utilities like `size-4`, `w-6 h-6`, etc.
+3. If enum is required, use `IconSize::ExtraLarge` etc.
+
+#### Verification
+After applying these fixes:
+- ✅ Server starts without errors on port 8002
+- ✅ No more `TypeError` related to icon size
+- ✅ Icons maintain their visual appearance through CSS classes
+- ✅ All Blade templates compile successfully
+
+#### Related Documentation
+- [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
+- [Filament v4 Icon Component](https://filamentphp.com/docs/4.x/support/icons)
 - [Filament v4 Icon Component](https://filamentphp.com/docs/4.x/support/icons)
 - [Filament v4 Icon Component](https://filamentphp.com/docs/4.x/support/icons)
 
@@ -2528,57 +2549,7 @@ In Filament v4, the `size` attribute for icons changed from accepting string val
 
 Fonte `filament/filament-v4-upgrade-2.md`
 
-# Filament v4 Upgrade Documentation
-
-## Overview
-This document outlines the key changes and upgrades implemented for Filament v4 in the Activity module.
-
-## Key Changes Made
-
-### 1. Schema-based Resource Definitions
-- **Updated**: `ActivityResource` now uses `getFormSchema()` method
-- **New Pattern**: Returns array of `Filament\Schemas\Components\Component`
-- **Migration**: Moved from v3 `form(Form $form)` to v4 schema approach
-
-```php
-// v4 Approach (Current)
-public function getFormSchema(): array
-{
-    return [
-        'log_name' => TextInput::make('log_name')->required()->maxLength(255),
-        'description' => TextInput::make('description')->required()->maxLength(255),
-        // ...
-    ];
-}
-```
-
-### 2. Table Method Updates
-- **Updated**: Table actions now use `recordActions()` instead of `actions()`
-- **Updated**: Bulk actions now use `toolbarActions()`
-- **Base Class**: `XotBaseListRecords` properly implements v4 table patterns
-
-### 3. Base Resource Updates
-- **XotBaseResource**: Updated to use `Filament\Schemas\Schema`
-- **Form Method**: Uses `$schema->components(static::getFormSchema())`
-- **Component Types**: Properly typed with `Filament\Schemas\Components\Component`
-
-## Verification Steps Completed
-
-1. ✅ Composer dependencies updated to Filament 4.0.18
-2. ✅ Resource classes using new schema patterns
-3. ✅ Table methods updated to v4 API
-4. ✅ Base classes properly configured
-
-## Next Steps
-
-- Run PHPStan analysis to ensure type safety
-- Test all Filament resources in browser
-- Verify all module integrations work correctly
-
-## References
-
-- [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
-- [Filament v4 Schema Documentation](https://filamentphp.com/docs/4.x/forms/fields)
+Testo uguale o quasi a [Filament v4 Upgrade Documentation](#filament-v4-upgrade-7cbe068361). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="filament-v4-upgrade-documentation-1dc1b3d8ad"></a>
@@ -2587,70 +2558,7 @@ public function getFormSchema(): array
 
 Fonte `filament/filament-v4-upgrade-documentation.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Filament v4 Upgrade Documentation"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, filament]
-qmd: "filament v4 upgrade documentation activity"
-~~~
-
-</details>
-
-# Filament v4 Upgrade Documentation
-
-## Overview
-This document outlines the key changes and upgrades implemented for Filament v4 in the Activity module.
-
-## Key Changes Made
-
-### 1. Schema-based Resource Definitions
-- **Updated**: `ActivityResource` now uses `getFormSchema()` method
-- **New Pattern**: Returns array of `Filament\Schemas\Components\Component`
-- **Migration**: Moved from v3 `form(Form $form)` to v4 schema approach
-
-```php
-// v4 Approach (Current)
-public function getFormSchema(): array
-{
-    return [
-        'log_name' => TextInput::make('log_name')->required()->maxLength(255),
-        'description' => TextInput::make('description')->required()->maxLength(255),
-        // ...
-    ];
-}
-```
-
-### 2. Table Method Updates
-- **Updated**: Table actions now use `recordActions()` instead of `actions()`
-- **Updated**: Bulk actions now use `toolbarActions()`
-- **Base Class**: `XotBaseListRecords` properly implements v4 table patterns
-
-### 3. Base Resource Updates
-- **XotBaseResource**: Updated to use `Filament\Schemas\Schema`
-- **Form Method**: Uses `$schema->components(static::getFormSchema())`
-- **Component Types**: Properly typed with `Filament\Schemas\Components\Component`
-
-## Verification Steps Completed
-
-1. ✅ Composer dependencies updated to Filament 4.0.18
-2. ✅ Resource classes using new schema patterns
-3. ✅ Table methods updated to v4 API
-4. ✅ Base classes properly configured
-
-## Next Steps
-
-- Run PHPStan analysis to ensure type safety
-- Test all Filament resources in browser
-- Verify all module integrations work correctly
-
-## References
-
-- [Filament v4 Upgrade Guide](https://filamentphp.com/docs/4.x/upgrade-guide)
-- [Filament v4 Schema Documentation](https://filamentphp.com/docs/4.x/forms/fields)
+Testo uguale o quasi a [Filament v4 Upgrade Documentation](#filament-v4-upgrade-7cbe068361). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="filament-v4-upgrade-7cbe068361"></a>
@@ -2658,19 +2566,6 @@ public function getFormSchema(): array
 ## Filament v4 Upgrade Documentation
 
 Fonte `filament/filament-v4-upgrade.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Filament v4 Upgrade Documentation"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity, filament]
-qmd: "filament v4 upgrade documentation activity"
-~~~
-
-</details>
 
 # Filament v4 Upgrade Documentation
 
@@ -2732,19 +2627,6 @@ public function getFormSchema(): array
 ## Filament 5.x Nested Resources - Guida Completa 2024
 
 Fonte `filament-5-nested-resources-complete-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Filament 5.x Nested Resources - Guida Completa 2024"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "filament 5.x nested resources - guida completa 2024 activity"
-~~~
-
-</details>
 
 # 🎯 Filament 5.x Nested Resources - Guida Completa 2024
 
@@ -3276,19 +3158,6 @@ class NestedResourceGenerator
 
 Fonte `filament-5-nested-resources.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Filament 5.x Nested Resources Guide"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "filament 5.x nested resources guide activity"
-~~~
-
-</details>
-
 # Filament 5.x Nested Resources Guide
 
 ## Overview
@@ -3586,19 +3455,6 @@ $this->assertDatabaseHas('posts', $data->toArray());
 ## Filament Actions nel Modulo Activity
 
 Fonte `filament-actions-usage.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Filament Actions nel Modulo Activity"
-type: note
-status: draft
-updated: 2026-10-23
-tags: [docs, activity]
-qmd: "filament actions nel modulo activity activity"
-~~~
-
-</details>
 
 # Filament Actions nel Modulo Activity
 
@@ -3976,26 +3832,11 @@ class ListMyModelActivities extends ListLogActivities
 
 ## Errori Comuni Filament nel Modulo Activity
 
-Fonte `filament-errors-duplicate.md`
+Fonte `filament-errors-duplicate.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Errori di Metodi Statici
 
-~~~yaml
-title: "Errori Comuni Filament nel Modulo Activity"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "errori comuni filament nel modulo activity activity"
-~~~
-
-</details>
-
-# Errori Comuni Filament nel Modulo Activity
-
-## Errori di Metodi Statici
-
-### 1. getTableColumns() non può essere statico
+##### 1. getTableColumns() non può essere statico
 
 **Errore:**
 ```php
@@ -4038,7 +3879,7 @@ Il metodo `getTableColumns()` è definito come non statico nella classe base `Li
   }
   ```
 
-### 2. Altri Metodi Non Statici di ListRecords
+##### 2. Altri Metodi Non Statici di ListRecords
 
 I seguenti metodi di `ListRecords` devono essere dichiarati come non statici in tutte le classi che estendono `ListRecords`:
 
@@ -4049,7 +3890,7 @@ I seguenti metodi di `ListRecords` devono essere dichiarati come non statici in 
 - `getTableRecordUrlUsing()`
 - `getTablePolling()`
 
-## Best Practices per i Metodi di ListRecords
+#### Best Practices per i Metodi di ListRecords
 
 1. **Visibilità dei Metodi**
    - Mantenere la stessa visibilità del metodo della classe padre
@@ -4069,9 +3910,9 @@ I seguenti metodi di `ListRecords` devono essere dichiarati come non statici in 
    - Mantenere la coerenza con il resto del codice
    - Documentare eventuali deviazioni dalle convenzioni standard
 
-## Esempi di Implementazione Corretta
+#### Esempi di Implementazione Corretta
 
-### ListActivities.php
+##### ListActivities.php
 ```php
 namespace Modules\Activity\Filament\Resources\ActivityResource\Pages;
 
@@ -4097,7 +3938,7 @@ class ListActivities extends ListRecords
 }
 ```
 
-### ListSnapshots.php
+##### ListSnapshots.php
 ```php
 namespace Modules\Activity\Filament\Resources\SnapshotResource\Pages;
 
@@ -4121,7 +3962,7 @@ class ListSnapshots extends ListRecords
 }
 ```
 
-## Note Importanti
+#### Note Importanti
 
 1. **Compatibilità**
    - Verificare sempre la compatibilità con la versione di Filament in uso
@@ -4147,7 +3988,183 @@ class ListSnapshots extends ListRecords
    - Controllare gli errori del linter
    - Testare manualmente le funzionalità delle liste
 
-## Checklist per la Correzione
+#### Checklist per la Correzione
+
+- [ ] Rimuovere `static` da `getTableColumns()` in `ListActivities`
+- [ ] Rimuovere `static` da `getTableColumns()` in `ListSnapshots`
+- [ ] Verificare altri metodi di `ListRecords` nelle classi
+- [ ] Testare il funzionamento delle liste dopo le modifiche
+- [ ] Aggiornare i test unitari se presenti
+- [ ] Documentare le modifiche nel CHANGELOG
+- [ ] Eseguire PHPStan per verificare altri possibili errori
+---
+title: "Errori Comuni Filament nel Modulo Activity"
+type: note
+status: draft
+updated: 2026-10-08
+tags: [docs, activity]
+qmd: "errori comuni filament nel modulo activity activity"
+---
+### Errori Comuni Filament nel Modulo Activity
+
+See canonical documentation: ../../../Themes/docs/shared-components/filament-errors-duplicate.md
+See canonical documentation: ../../../Themes/docs/shared-components/filament-errors-duplicate.md
+See canonical documentation: ../../../Themes/docs/shared-components/filament-errors-duplicate.md
+#### Errori di Metodi Statici
+
+##### 1. getTableColumns() non può essere statico
+
+**Errore:**
+```php
+Cannot make non static method Filament\Resources\Pages\ListRecords::getTableColumns() static in class Modules\Activity\Filament\Resources\ActivityResource\Pages\ListActivities
+
+Cannot make non static method Filament\Resources\Pages\ListRecords::getTableColumns() static in class Modules\Activity\Filament\Resources\SnapshotResource\Pages\ListSnapshots
+```
+
+**Causa:**
+Il metodo `getTableColumns()` è definito come non statico nella classe base `ListRecords` di Filament, quindi non può essere dichiarato come statico nelle classi che lo estendono. Questo errore si verifica in:
+- `ListActivities.php`
+- `ListSnapshots.php`
+
+**Soluzione:**
+- Rimuovere il modificatore `static` dal metodo:
+  1. Se la tua pagina estende `XotBaseListRecords`, **rimuovi completamente** l'override di `getTableColumns()` e utilizza `getListTableColumns()` per definire le colonne:
+  ```php
+  public function getListTableColumns(): array
+  {
+      return [
+          TextColumn::make('id')
+              ->sortable()
+              ->label('ID'),
+          // ... altre colonne ...
+      ];
+  }
+  ```
+  2. Se invece estendi direttamente `Filament\Resources\Pages\ListRecords`, rimuovi il modificatore `static` dal metodo e mantieni l'override di `getTableColumns()`:
+  ```php
+  // ❌ ERRATO (static)
+  public static function getTableColumns(): array
+  {
+      // ...
+  }
+
+  // ✅ CORRETTO (non-static)
+  public function getTableColumns(): array
+  {
+      // ...
+  }
+  ```
+
+##### 2. Altri Metodi Non Statici di ListRecords
+
+I seguenti metodi di `ListRecords` devono essere dichiarati come non statici in tutte le classi che estendono `ListRecords`:
+
+- `getTableColumns()`
+- `getTableFilters()`
+- `getTableActions()`
+- `getTableBulkActions()`
+- `getTableRecordUrlUsing()`
+- `getTablePolling()`
+
+#### Best Practices per i Metodi di ListRecords
+
+1. **Visibilità dei Metodi**
+   - Mantenere la stessa visibilità del metodo della classe padre
+   - Non rendere statico un metodo non statico
+   - Non rendere pubblico un metodo protetto
+   - Verificare sempre la firma del metodo nella classe padre prima di implementarlo
+
+2. **Estensione dei Metodi**
+   - Chiamare sempre il metodo parent quando necessario
+   - Aggiungere solo la logica specifica necessaria
+   - Non duplicare la logica della classe padre
+   - Mantenere la stessa struttura di parametri e tipo di ritorno
+
+3. **Convenzioni di Naming**
+   - Seguire le convenzioni di Filament
+   - Usare nomi descrittivi per le colonne
+   - Mantenere la coerenza con il resto del codice
+   - Documentare eventuali deviazioni dalle convenzioni standard
+
+#### Esempi di Implementazione Corretta
+
+##### ListActivities.php
+```php
+namespace Modules\Activity\Filament\Resources\ActivityResource\Pages;
+
+use Filament\Resources\Pages\ListRecords;
+use Filament\Tables\Columns\TextColumn;
+
+class ListActivities extends ListRecords
+{
+    public function getTableColumns(): array
+    {
+        return [
+            TextColumn::make('id')
+                ->sortable()
+                ->searchable(),
+            TextColumn::make('description')
+                ->limit(50)
+                ->searchable(),
+            TextColumn::make('created_at')
+                ->dateTime()
+                ->sortable(),
+        ];
+    }
+}
+```
+
+##### ListSnapshots.php
+```php
+namespace Modules\Activity\Filament\Resources\SnapshotResource\Pages;
+
+use Filament\Resources\Pages\ListRecords;
+use Filament\Tables\Columns\TextColumn;
+
+class ListSnapshots extends ListRecords
+{
+    public function getTableColumns(): array
+    {
+        return [
+            TextColumn::make('id')
+                ->sortable()
+                ->searchable(),
+            TextColumn::make('aggregate_uuid')
+                ->searchable(),
+            TextColumn::make('aggregate_version')
+                ->sortable(),
+        ];
+    }
+}
+```
+
+#### Note Importanti
+
+1. **Compatibilità**
+   - Verificare sempre la compatibilità con la versione di Filament in uso
+   - Controllare i breaking changes nelle nuove versioni
+   - Mantenere aggiornata la documentazione
+   - Testare tutte le classi che estendono `ListRecords`
+
+2. **Performance**
+   - Ottimizzare le query delle colonne
+   - Utilizzare gli indici appropriati
+   - Limitare il numero di relazioni caricate
+   - Monitorare le prestazioni delle liste con grandi quantità di dati
+
+3. **Manutenibilità**
+   - Commentare il codice complesso
+   - Mantenere i metodi piccoli e focalizzati
+   - Seguire il principio DRY (Don't Repeat Yourself)
+   - Documentare le modifiche nei file CHANGELOG.md
+
+4. **Verifica del Codice**
+   - Eseguire i test automatici dopo le modifiche
+   - Verificare la compatibilità con PHPStan
+   - Controllare gli errori del linter
+   - Testare manualmente le funzionalità delle liste
+
+#### Checklist per la Correzione
 
 - [ ] Rimuovere `static` da `getTableColumns()` in `ListActivities`
 - [ ] Rimuovere `static` da `getTableColumns()` in `ListSnapshots`
@@ -4164,369 +4181,42 @@ See canonical documentation: ../../../Themes/docs/shared-components/filament-err
 
 ## Errori Comuni Filament nel Modulo Activity
 
-Fonte `filament-errors.md`
+Fonte `filament-errors.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Errori Comuni Filament nel Modulo Activity](#filament-errors-duplicate-89f87bd3c0). Originale: `git cat-file -p 0b9b6df7cd8a907596d0415713ab381517caffdd`.
 
-~~~yaml
-title: "Errori Comuni Filament nel Modulo Activity"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "errori comuni filament nel modulo activity activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Errori Comuni Filament nel Modulo Activity
+**Checklist per la Correzione**
 
-## Errori di Metodi Statici
-
-### 1. getTableColumns() non può essere statico
-
-**Errore:**
-```php
-Cannot make non static method Filament\Resources\Pages\ListRecords::getTableColumns() static in class Modules\Activity\Filament\Resources\ActivityResource\Pages\ListActivities
-
-Cannot make non static method Filament\Resources\Pages\ListRecords::getTableColumns() static in class Modules\Activity\Filament\Resources\SnapshotResource\Pages\ListSnapshots
-```
-
-**Causa:**
-Il metodo `getTableColumns()` è definito come non statico nella classe base `ListRecords` di Filament, quindi non può essere dichiarato come statico nelle classi che lo estendono. Questo errore si verifica in:
-- `ListActivities.php`
-- `ListSnapshots.php`
-
-**Soluzione:**
-- Rimuovere il modificatore `static` dal metodo:
-  1. Se la tua pagina estende `XotBaseListRecords`, **rimuovi completamente** l'override di `getTableColumns()` e utilizza `getListTableColumns()` per definire le colonne:
-  ```php
-  public function getListTableColumns(): array
-  {
-      return [
-          TextColumn::make('id')
-              ->sortable()
-              ->label('ID'),
-          // ... altre colonne ...
-      ];
-  }
-  ```
-  2. Se invece estendi direttamente `Filament\Resources\Pages\ListRecords`, rimuovi il modificatore `static` dal metodo e mantieni l'override di `getTableColumns()`:
-  ```php
-  // ❌ ERRATO (static)
-  public static function getTableColumns(): array
-  {
-      // ...
-  }
-
-  // ✅ CORRETTO (non-static)
-  public function getTableColumns(): array
-  {
-      // ...
-  }
-  ```
-
-### 2. Altri Metodi Non Statici di ListRecords
-
-I seguenti metodi di `ListRecords` devono essere dichiarati come non statici in tutte le classi che estendono `ListRecords`:
-
-- `getTableColumns()`
-- `getTableFilters()`
-- `getTableActions()`
-- `getTableBulkActions()`
-- `getTableRecordUrlUsing()`
-- `getTablePolling()`
-
-## Best Practices per i Metodi di ListRecords
-
-1. **Visibilità dei Metodi**
-   - Mantenere la stessa visibilità del metodo della classe padre
-   - Non rendere statico un metodo non statico
-   - Non rendere pubblico un metodo protetto
-   - Verificare sempre la firma del metodo nella classe padre prima di implementarlo
-
-2. **Estensione dei Metodi**
-   - Chiamare sempre il metodo parent quando necessario
-   - Aggiungere solo la logica specifica necessaria
-   - Non duplicare la logica della classe padre
-   - Mantenere la stessa struttura di parametri e tipo di ritorno
-
-3. **Convenzioni di Naming**
-   - Seguire le convenzioni di Filament
-   - Usare nomi descrittivi per le colonne
-   - Mantenere la coerenza con il resto del codice
-   - Documentare eventuali deviazioni dalle convenzioni standard
-
-## Esempi di Implementazione Corretta
-
-### ListActivities.php
-```php
-namespace Modules\Activity\Filament\Resources\ActivityResource\Pages;
-
-use Filament\Resources\Pages\ListRecords;
-use Filament\Tables\Columns\TextColumn;
-
-class ListActivities extends ListRecords
-{
-    public function getTableColumns(): array
-    {
-        return [
-            TextColumn::make('id')
-                ->sortable()
-                ->searchable(),
-            TextColumn::make('description')
-                ->limit(50)
-                ->searchable(),
-            TextColumn::make('created_at')
-                ->dateTime()
-                ->sortable(),
-        ];
-    }
-}
-```
-
-### ListSnapshots.php
-```php
-namespace Modules\Activity\Filament\Resources\SnapshotResource\Pages;
-
-use Filament\Resources\Pages\ListRecords;
-use Filament\Tables\Columns\TextColumn;
-
-class ListSnapshots extends ListRecords
-{
-    public function getTableColumns(): array
-    {
-        return [
-            TextColumn::make('id')
-                ->sortable()
-                ->searchable(),
-            TextColumn::make('aggregate_uuid')
-                ->searchable(),
-            TextColumn::make('aggregate_version')
-                ->sortable(),
-        ];
-    }
-}
-```
-
-## Note Importanti
-
-1. **Compatibilità**
-   - Verificare sempre la compatibilità con la versione di Filament in uso
-   - Controllare i breaking changes nelle nuove versioni
-   - Mantenere aggiornata la documentazione
-   - Testare tutte le classi che estendono `ListRecords`
-
-2. **Performance**
-   - Ottimizzare le query delle colonne
-   - Utilizzare gli indici appropriati
-   - Limitare il numero di relazioni caricate
-   - Monitorare le prestazioni delle liste con grandi quantità di dati
-
-3. **Manutenibilità**
-   - Commentare il codice complesso
-   - Mantenere i metodi piccoli e focalizzati
-   - Seguire il principio DRY (Don't Repeat Yourself)
-   - Documentare le modifiche nei file CHANGELOG.md
-
-4. **Verifica del Codice**
-   - Eseguire i test automatici dopo le modifiche
-   - Verificare la compatibilità con PHPStan
-   - Controllare gli errori del linter
-   - Testare manualmente le funzionalità delle liste
-
-## Checklist per la Correzione
-
-- [ ] Rimuovere `static` da `getTableColumns()` in `ListActivities`
-- [ ] Rimuovere `static` da `getTableColumns()` in `ListSnapshots`
-- [ ] Verificare altri metodi di `ListRecords` nelle classi
-- [ ] Testare il funzionamento delle liste dopo le modifiche
-- [ ] Aggiornare i test unitari se presenti
-- [ ] Documentare le modifiche nel CHANGELOG
 - [ ] Eseguire PHPStan per verificare altri possibili errori - [ ] Eseguire PHPStan per verificare altri possibili errori
-# Errori Comuni Filament nel Modulo Activity
-
-## Errori di Metodi Statici
-
-### 1. getTableColumns() non può essere statico
-
-**Errore:**
-```php
-Cannot make non static method Filament\Resources\Pages\ListRecords::getTableColumns() static in class Modules\Activity\Filament\Resources\ActivityResource\Pages\ListActivities
-
-Cannot make non static method Filament\Resources\Pages\ListRecords::getTableColumns() static in class Modules\Activity\Filament\Resources\SnapshotResource\Pages\ListSnapshots
-```
-
-**Causa:**
-Il metodo `getTableColumns()` è definito come non statico nella classe base `ListRecords` di Filament, quindi non può essere dichiarato come statico nelle classi che lo estendono. Questo errore si verifica in:
-- `ListActivities.php`
-- `ListSnapshots.php`
-
-**Soluzione:**
-- Rimuovere il modificatore `static` dal metodo:
-  1. Se la tua pagina estende `XotBaseListRecords`, **rimuovi completamente** l'override di `getTableColumns()` e utilizza `getListTableColumns()` per definire le colonne:
-  ```php
-  public function getListTableColumns(): array
-  {
-      return [
-          TextColumn::make('id')
-              ->sortable()
-              ->label('ID'),
-          // ... altre colonne ...
-      ];
-  }
-  ```
-  2. Se invece estendi direttamente `Filament\Resources\Pages\ListRecords`, rimuovi il modificatore `static` dal metodo e mantieni l'override di `getTableColumns()`:
-  ```php
-  // ❌ ERRATO (static)
-  public static function getTableColumns(): array
-  {
-      // ...
-  }
-
-  // ✅ CORRETTO (non-static)
-  public function getTableColumns(): array
-  {
-      // ...
-  }
-  ```
-
-### 2. Altri Metodi Non Statici di ListRecords
-
-I seguenti metodi di `ListRecords` devono essere dichiarati come non statici in tutte le classi che estendono `ListRecords`:
-
-- `getTableColumns()`
-- `getTableFilters()`
-- `getTableActions()`
-- `getTableBulkActions()`
-- `getTableRecordUrlUsing()`
-- `getTablePolling()`
-
-## Best Practices per i Metodi di ListRecords
-
-1. **Visibilità dei Metodi**
-   - Mantenere la stessa visibilità del metodo della classe padre
-   - Non rendere statico un metodo non statico
-   - Non rendere pubblico un metodo protetto
-   - Verificare sempre la firma del metodo nella classe padre prima di implementarlo
-
-2. **Estensione dei Metodi**
-   - Chiamare sempre il metodo parent quando necessario
-   - Aggiungere solo la logica specifica necessaria
-   - Non duplicare la logica della classe padre
-   - Mantenere la stessa struttura di parametri e tipo di ritorno
-
-3. **Convenzioni di Naming**
-   - Seguire le convenzioni di Filament
-   - Usare nomi descrittivi per le colonne
-   - Mantenere la coerenza con il resto del codice
-   - Documentare eventuali deviazioni dalle convenzioni standard
-
-## Esempi di Implementazione Corretta
-
-### ListActivities.php
-```php
-namespace Modules\Activity\Filament\Resources\ActivityResource\Pages;
-
-use Filament\Resources\Pages\ListRecords;
-use Filament\Tables\Columns\TextColumn;
-
-class ListActivities extends ListRecords
-{
-    public function getTableColumns(): array
-    {
-        return [
-            TextColumn::make('id')
-                ->sortable()
-                ->searchable(),
-            TextColumn::make('description')
-                ->limit(50)
-                ->searchable(),
-            TextColumn::make('created_at')
-                ->dateTime()
-                ->sortable(),
-        ];
-    }
-}
-```
-
-### ListSnapshots.php
-```php
-namespace Modules\Activity\Filament\Resources\SnapshotResource\Pages;
-
-use Filament\Resources\Pages\ListRecords;
-use Filament\Tables\Columns\TextColumn;
-
-class ListSnapshots extends ListRecords
-{
-    public function getTableColumns(): array
-    {
-        return [
-            TextColumn::make('id')
-                ->sortable()
-                ->searchable(),
-            TextColumn::make('aggregate_uuid')
-                ->searchable(),
-            TextColumn::make('aggregate_version')
-                ->sortable(),
-        ];
-    }
-}
-```
-
-## Note Importanti
-
-1. **Compatibilità**
-   - Verificare sempre la compatibilità con la versione di Filament in uso
-   - Controllare i breaking changes nelle nuove versioni
-   - Mantenere aggiornata la documentazione
-   - Testare tutte le classi che estendono `ListRecords`
-
-2. **Performance**
-   - Ottimizzare le query delle colonne
-   - Utilizzare gli indici appropriati
-   - Limitare il numero di relazioni caricate
-   - Monitorare le prestazioni delle liste con grandi quantità di dati
-
-3. **Manutenibilità**
-   - Commentare il codice complesso
-   - Mantenere i metodi piccoli e focalizzati
-   - Seguire il principio DRY (Don't Repeat Yourself)
-   - Documentare le modifiche nei file CHANGELOG.md
-
-4. **Verifica del Codice**
-   - Eseguire i test automatici dopo le modifiche
-   - Verificare la compatibilità con PHPStan
-   - Controllare gli errori del linter
-   - Testare manualmente le funzionalità delle liste
-
-## Checklist per la Correzione
-
-- [ ] Rimuovere `static` da `getTableColumns()` in `ListActivities`
-- [ ] Rimuovere `static` da `getTableColumns()` in `ListSnapshots`
-- [ ] Verificare altri metodi di `ListRecords` nelle classi
-- [ ] Testare il funzionamento delle liste dopo le modifiche
-- [ ] Aggiornare i test unitari se presenti
-- [ ] Documentare le modifiche nel CHANGELOG
-- [ ] Eseguire PHPStan per verificare altri possibili errori
 
 
 <a id="filament-resource-guidelines-1-8f9766e179"></a>
 
-## filament resource guidelines 1
+## Activity Module Filament Resource Guidelines
 
 Fonte `filament-resource-guidelines-1.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Activity Module Filament Resource Guidelines](#filament-resource-guidelines-cacbc45fe3). Originale: `git cat-file -p b8a4d514ee92ac0e9104ffb6b19eac862a5a3e04`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
-~~~yaml
-module: theme
+Righe presenti solo qui:
+
+
+**❌ Forbidden Patterns**
+
+```text
+public static function form(\Filament\Schemas\Schema $form): \Filament\Schemas\Schema { ... }
+```
+
+**Related Documentation**
+
 topic: filament-resource-guidelines-1
 canonical: ../../../Themes/docs/shared-components/filament-resource-guidelines-1.md
-~~~
-
-</details>
-
+See canonical documentation: ../../../Themes/docs/shared-components/filament-resource-guidelines-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/filament-resource-guidelines-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/filament-resource-guidelines-1.md
 See canonical documentation: ../../../Themes/docs/shared-components/filament-resource-guidelines-1.md
 
 
@@ -4536,127 +4226,13 @@ See canonical documentation: ../../../Themes/docs/shared-components/filament-res
 
 Fonte `filament-resource-guidelines-activity-module.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Activity Module Filament Resource Guidelines](#filament-resource-guidelines-cacbc45fe3), [Activity Module Filament Resource Guidelines](#filament-resource-guidelines-1-8f9766e179). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
-~~~yaml
-title: "Activity Module Filament Resource Guidelines"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "activity module filament resource guidelines activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Activity Module Filament Resource Guidelines
+**Related Documentation**
 
-## Extension Patterns
-
-All Filament resources in the Activity module MUST extend `XotBaseResource` and follow the Laraxot extension patterns.
-
-### ✅ Correct Pattern
-
-```php
-use Modules\Activity\Models\Activity;
-use Modules\Xot\Filament\Resources\XotBaseResource;
-
-class ActivityResource extends XotBaseResource
-{
-    protected static ?string $model = Activity::class;
-
-    public function getFormSchema(): array
-    {
-        return [
-            // Form schema components only
-        ];
-    }
-}
-```
-
-### ❌ Forbidden Patterns
-
-**DO NOT implement these methods if they return standard/default values:**
-
-```php
-// ❌ WRONG - Don't implement getPages() for standard pages
-public static function getPages(): array
-{
-    return [
-        'index' => Pages\ListActivities::route('/'),
-        'create' => Pages\CreateActivity::route('/create'),
-        'edit' => Pages\EditActivity::route('/{record}/edit'),
-    ];
-}
-
-// ❌ WRONG - Don't implement getRelations() for empty relations
-public static function getRelations(): array
-{
-    return [];
-}
-
-// ❌ WRONG - Don't implement form() or table() directly
-public static function form(\Filament\Schemas\Schema $form): \Filament\Schemas\Schema { ... }
-public static function table(Table $table): Table { ... }
-```
-
-### Current Resource Status
-
-#### ✅ ActivityResource - CORRECT
-- Extends XotBaseResource ✓
-- Only implements getFormSchema() ✓
-- No unnecessary method overrides ✓
-
-#### ❌ SnapshotResource - NEEDS REFACTORING
-- Extends XotBaseResource ✓
-- Implements unnecessary getPages() and getRelations() methods ✗
-- These methods return standard/default values and should be removed
-
-#### ❌ StoredEventResource - NEEDS REFACTORING
-- Extends XotBaseResource ✓
-- Implements unnecessary getPages() and getRelations() methods ✗
-- These methods return standard/default values and should be removed
-
-### Refactoring Instructions
-
-For SnapshotResource and StoredEventResource, remove these methods:
-
-```php
-// REMOVE THESE METHODS:
-public static function getPages(): array
-{
-    return [
-        'index' => Pages\ListSnapshots::route('/'),
-        'create' => Pages\CreateSnapshot::route('/create'),
-        'edit' => Pages\EditSnapshot::route('/{record}/edit'),
-    ];
-}
-
-public static function getRelations(): array
-{
-    return [];
-}
-```
-
-The XotBaseResource automatically provides these standard implementations:
-- `getPages()` - Auto-generates standard pages based on naming conventions
-- `getRelations()` - Auto-discovers relation managers from RelationManagers directory
-- `form()` - Uses `getFormSchema()` method
-- `table()` - Uses `getListTableColumns()` method if implemented
-
-### Testing Requirements
-
-All resources must be tested to ensure:
-1. They extend XotBaseResource
-2. They don't implement unnecessary methods
-3. They provide the required getFormSchema() method
-4. They work correctly with the auto-generated functionality
-
-### Related Documentation
-
-- [XotBaseResource Documentation](../../../../Xot/docs/wiki/reference/raccolta-interfaccia.md#xot-base-resource-bc423e552e)
-- [Filament Best Practices](../../../../Xot/docs/wiki/reference/raccolta-interfaccia.md#filament-best-practices-390db8a19d)
-- [Laraxot Extension Patterns](../../Xot/docs/base-classes.md)=======
 See canonical documentation: ../../../Themes/docs/shared-components/filament-resource-guidelines-activity-module.md
 See canonical documentation: ../../../Themes/docs/shared-components/filament-resource-guidelines-activity-module.md
 
@@ -4665,28 +4241,13 @@ See canonical documentation: ../../../Themes/docs/shared-components/filament-res
 
 ## Activity Module Filament Resource Guidelines
 
-Fonte `filament-resource-guidelines.md`
+Fonte `filament-resource-guidelines.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Module Filament Resource Guidelines"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "activity module filament resource guidelines activity"
-~~~
-
-</details>
-
-# Activity Module Filament Resource Guidelines
-
-## Extension Patterns
+#### Extension Patterns
 
 All Filament resources in the Activity module MUST extend `XotBaseResource` and follow the Laraxot extension patterns.
 
-### ✅ Correct Pattern
+##### ✅ Correct Pattern
 
 ```php
 use Modules\Activity\Models\Activity;
@@ -4705,7 +4266,7 @@ class ActivityResource extends XotBaseResource
 }
 ```
 
-### ❌ Forbidden Patterns
+##### ❌ Forbidden Patterns
 
 **DO NOT implement these methods if they return standard/default values:**
 
@@ -4731,25 +4292,25 @@ public static function form(Form $form): Form { ... }
 public static function table(Table $table): Table { ... }
 ```
 
-### Current Resource Status
+##### Current Resource Status
 
-#### ✅ ActivityResource - CORRECT
+###### ✅ ActivityResource - CORRECT
 - Extends XotBaseResource ✓
 - Only implements getFormSchema() ✓
 - No unnecessary method overrides ✓
 
-#### ❌ SnapshotResource - NEEDS REFACTORING
+###### ❌ SnapshotResource - NEEDS REFACTORING
 - Extends XotBaseResource ✓
 - Implements unnecessary getPages() and getRelations() methods ✗
 - These methods return standard/default values and should be removed
 
-#### ❌ StoredEventResource - NEEDS REFACTORING  =======
-#### ❌ StoredEventResource - NEEDS REFACTORING
+###### ❌ StoredEventResource - NEEDS REFACTORING  =======
+###### ❌ StoredEventResource - NEEDS REFACTORING
 - Extends XotBaseResource ✓
 - Implements unnecessary getPages() and getRelations() methods ✗
 - These methods return standard/default values and should be removed
 
-### Refactoring Instructions
+##### Refactoring Instructions
 
 For SnapshotResource and StoredEventResource, remove these methods:
 
@@ -4776,7 +4337,7 @@ The XotBaseResource automatically provides these standard implementations:
 - `form()` - Uses `getFormSchema()` method
 - `table()` - Uses `getListTableColumns()` method if implemented
 
-### Testing Requirements
+##### Testing Requirements
 
 All resources must be tested to ensure:
 1. They extend XotBaseResource
@@ -4784,21 +4345,21 @@ All resources must be tested to ensure:
 3. They provide the required getFormSchema() method
 4. They work correctly with the auto-generated functionality
 
-### Related Documentation
+##### Related Documentation
 
-- [XotBaseResource Documentation](../../Xot/project_docs/filament/resources/xot-base-resource.md)
-- [Filament Best Practices](../../Xot/project_docs/filament-best-practices.md)
-- [Laraxot Extension Patterns](../../Xot/project_docs/base-classes.md)- [Laraxot Extension Patterns](../../Xot/project_docs/base-classes.md)
-- [XotBaseResource Documentation](../../xot/project_docs/filament/resources/xot-base-resource.md)
-- [Filament Best Practices](../../xot/project_docs/filament-best-practices.md)
-- [Laraxot Extension Patterns](../../xot/project_docs/base-classes.md)
-# Activity Module Filament Resource Guidelines
+- [XotBaseResource Documentation](../../../../Xot/project_docs/filament/resources/xot-base-resource.md)
+- [Filament Best Practices](../../../../Xot/project_docs/filament-best-practices.md)
+- [Laraxot Extension Patterns](../../../../Xot/project_docs/base-classes.md)- [Laraxot Extension Patterns](../../../../Xot/project_docs/base-classes.md)
+- [XotBaseResource Documentation](../../../../xot/project_docs/filament/resources/xot-base-resource.md)
+- [Filament Best Practices](../../../../xot/project_docs/filament-best-practices.md)
+- [Laraxot Extension Patterns](../../../../xot/project_docs/base-classes.md)
+### Activity Module Filament Resource Guidelines
 
-## Extension Patterns
+#### Extension Patterns
 
 All Filament resources in the Activity module MUST extend `XotBaseResource` and follow the Laraxot extension patterns.
 
-### ✅ Correct Pattern
+##### ✅ Correct Pattern
 
 ```php
 use Modules\Activity\Models\Activity;
@@ -4817,7 +4378,7 @@ class ActivityResource extends XotBaseResource
 }
 ```
 
-### ❌ Forbidden Patterns
+##### ❌ Forbidden Patterns
 
 **DO NOT implement these methods if they return standard/default values:**
 
@@ -4843,24 +4404,26 @@ public static function form(Form $form): Form { ... }
 public static function table(Table $table): Table { ... }
 ```
 
-### Current Resource Status
+##### Current Resource Status
 
-#### ✅ ActivityResource - CORRECT
+###### ✅ ActivityResource - CORRECT
 - Extends XotBaseResource ✓
 - Only implements getFormSchema() ✓
 - No unnecessary method overrides ✓
 
-#### ❌ SnapshotResource - NEEDS REFACTORING
+###### ❌ SnapshotResource - NEEDS REFACTORING
 - Extends XotBaseResource ✓
 - Implements unnecessary getPages() and getRelations() methods ✗
 - These methods return standard/default values and should be removed
 
-#### ❌ StoredEventResource - NEEDS REFACTORING
+###### ❌ StoredEventResource - NEEDS REFACTORING  
+###### ❌ StoredEventResource - NEEDS REFACTORING
+###### ❌ StoredEventResource - NEEDS REFACTORING
 - Extends XotBaseResource ✓
 - Implements unnecessary getPages() and getRelations() methods ✗
 - These methods return standard/default values and should be removed
 
-### Refactoring Instructions
+##### Refactoring Instructions
 
 For SnapshotResource and StoredEventResource, remove these methods:
 
@@ -4887,7 +4450,7 @@ The XotBaseResource automatically provides these standard implementations:
 - `form()` - Uses `getFormSchema()` method
 - `table()` - Uses `getListTableColumns()` method if implemented
 
-### Testing Requirements
+##### Testing Requirements
 
 All resources must be tested to ensure:
 1. They extend XotBaseResource
@@ -4895,34 +4458,134 @@ All resources must be tested to ensure:
 3. They provide the required getFormSchema() method
 4. They work correctly with the auto-generated functionality
 
-### Related Documentation
+##### Related Documentation
 
-- [XotBaseResource Documentation](../../Xot/project_docs/filament/resources/xot-base-resource.md)
-- [Filament Best Practices](../../Xot/project_docs/filament-best-practices.md)
-- [Laraxot Extension Patterns](../../Xot/project_docs/base-classes.md)
-- [XotBaseResource Documentation](../../xot/project_docs/filament/resources/xot-base-resource.md)
-- [Filament Best Practices](../../xot/project_docs/filament-best-practices.md)
-- [Laraxot Extension Patterns](../../xot/project_docs/base-classes.md)
+- [XotBaseResource Documentation](../../../../Xot/project_docs/filament/resources/xot-base-resource.md)
+- [Filament Best Practices](../../../../Xot/project_docs/filament-best-practices.md)
+- [Laraxot Extension Patterns](../../../../Xot/project_docs/base-classes.md)
+- [Laraxot Extension Patterns](../../../../Xot/project_docs/base-classes.md)
+- [XotBaseResource Documentation](../../../../xot/project_docs/filament/resources/xot-base-resource.md)
+- [Filament Best Practices](../../../../xot/project_docs/filament-best-practices.md)
+- [Laraxot Extension Patterns](../../../../xot/project_docs/base-classes.md)
+- [Laraxot Extension Patterns](../../../../xot/project_docs/base-classes.md)
+### Activity Module Filament Resource Guidelines
+
+#### Extension Patterns
+
+All Filament resources in the Activity module MUST extend `XotBaseResource` and follow the Laraxot extension patterns.
+
+##### ✅ Correct Pattern
+
+```php
+use Modules\Activity\Models\Activity;
+use Modules\Xot\Filament\Resources\XotBaseResource;
+
+class ActivityResource extends XotBaseResource
+{
+    protected static ?string $model = Activity::class;
+
+    public static function getFormSchema(): array
+    {
+        return [
+            // Form schema components only
+        ];
+    }
+}
+```
+
+##### ❌ Forbidden Patterns
+
+**DO NOT implement these methods if they return standard/default values:**
+
+```php
+// ❌ WRONG - Don't implement getPages() for standard pages
+public static function getPages(): array
+{
+    return [
+        'index' => Pages\ListActivities::route('/'),
+        'create' => Pages\CreateActivity::route('/create'),
+        'edit' => Pages\EditActivity::route('/{record}/edit'),
+    ];
+}
+
+// ❌ WRONG - Don't implement getRelations() for empty relations
+public static function getRelations(): array
+{
+    return [];
+}
+
+// ❌ WRONG - Don't implement form() or table() directly
+public static function form(Form $form): Form { ... }
+public static function table(Table $table): Table { ... }
+```
+
+##### Current Resource Status
+
+###### ✅ ActivityResource - CORRECT
+- Extends XotBaseResource ✓
+- Only implements getFormSchema() ✓
+- No unnecessary method overrides ✓
+
+###### ❌ SnapshotResource - NEEDS REFACTORING
+- Extends XotBaseResource ✓
+- Implements unnecessary getPages() and getRelations() methods ✗
+- These methods return standard/default values and should be removed
+
+###### ❌ StoredEventResource - NEEDS REFACTORING
+- Extends XotBaseResource ✓
+- Implements unnecessary getPages() and getRelations() methods ✗
+- These methods return standard/default values and should be removed
+
+##### Refactoring Instructions
+
+For SnapshotResource and StoredEventResource, remove these methods:
+
+```php
+// REMOVE THESE METHODS:
+public static function getPages(): array
+{
+    return [
+        'index' => Pages\ListSnapshots::route('/'),
+        'create' => Pages\CreateSnapshot::route('/create'),
+        'edit' => Pages\EditSnapshot::route('/{record}/edit'),
+    ];
+}
+
+public static function getRelations(): array
+{
+    return [];
+}
+```
+
+The XotBaseResource automatically provides these standard implementations:
+- `getPages()` - Auto-generates standard pages based on naming conventions
+- `getRelations()` - Auto-discovers relation managers from RelationManagers directory
+- `form()` - Uses `getFormSchema()` method
+- `table()` - Uses `getListTableColumns()` method if implemented
+
+##### Testing Requirements
+
+All resources must be tested to ensure:
+1. They extend XotBaseResource
+2. They don't implement unnecessary methods
+3. They provide the required getFormSchema() method
+4. They work correctly with the auto-generated functionality
+
+##### Related Documentation
+
+- [XotBaseResource Documentation](../../../../Xot/project_docs/filament/resources/xot-base-resource.md)
+- [Filament Best Practices](../../../../Xot/project_docs/filament-best-practices.md)
+- [Laraxot Extension Patterns](../../../../Xot/project_docs/base-classes.md)
+- [XotBaseResource Documentation](../../../../xot/project_docs/filament/resources/xot-base-resource.md)
+- [Filament Best Practices](../../../../xot/project_docs/filament-best-practices.md)
+- [Laraxot Extension Patterns](../../../../xot/project_docs/base-classes.md)
 
 
 <a id="filament-resources-6175c283df"></a>
 
 ## Filament Resources nel Modulo Activity
 
-Fonte `filament-resources.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Filament Resources nel Modulo Activity"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "filament resources nel modulo activity activity"
-~~~
-
-</details>
+Fonte `filament-resources.md` · stato draft
 
 # Filament Resources nel Modulo Activity
 
@@ -5271,27 +4934,13 @@ class ListSnapshots extends XotBaseListRecords
 
 <a id="filament-table-architecture-6fd8db3506"></a>
 
-## Dove si configura la tabella di una Resource Filament
+## La tabella si configura nella Table class, non nella pagina
 
-Fonte `filament-table-architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Dove si configura la tabella di una Resource Filament"
-type: guideline
-module: Activity
-updated: 2026-09-01
-qmd: "tabella filament resource table class getTableFilters XotBaseResourceTable HasXotTable list page activity"
-~~~
-
-</details>
-
-# La tabella si configura nella Table class, non nella pagina
+Fonte `filament-table-architecture.md` · stato draft
 
 Vale per ogni Resource di questo modulo.
 
-## La regola
+#### La regola
 
 Colonne, filtri e azioni di una Resource stanno in
 `app/Filament/Resources/<Nome>Resource/Tables/<Plurale>Table.php`, che estende
@@ -5315,7 +4964,7 @@ class FoosTable extends XotBaseResourceTable
 }
 ```
 
-## Il percorso, per intero
+#### Il percorso, per intero
 
 ```
 List<Plurale>  (estende XotBaseListRecords)
@@ -5331,12 +4980,12 @@ pagina, e in Filament il `table()` della pagina vince su quello della Resource: 
 class non verrebbe mai eseguita. E' esattamente quello che succedeva fino al 1 settembre
 2026, con 166 classi `*Table` scritte e mai chiamate.
 
-## I nomi dei metodi non hanno prefisso
+#### I nomi dei metodi non hanno prefisso
 
 Si chiamano `getTableColumns()`, `getTableFilters()`, `getTableActions()`,
 `getTableBulkActions()`, `getTableHeaderActions()`, `getTableHeading()`,
 `getTableEmptyStateActions()`, `getTableFiltersLayout()`,
-`getTableRecordActionsPosition()`, e — sulla sola `XotBaseResourceTable` —
+`getTableRecordActionsPosition()`, e: sulla sola `XotBaseResourceTable` -
 `getTableSortColumn()` / `getTableSortDirection()`.
 
 **Il nome dell'hook decide quanta impalcatura serve.** Tre casi:
@@ -5367,15 +5016,15 @@ ripetuto a ogni riga.
 
 **`getXotTableFilters()` e i suoi fratelli non esistono piu'.** Erano nati per non
 collidere con i metodi omonimi e deprecati di `Filament\Resources\Pages\ListRecords`,
-quando il trait stava sulla pagina. Da quando sta solo su `XotBaseResourceTable` — che e'
-una classe normale, non una pagina Filament — la collisione non c'e' e il prefisso non ha
+quando il trait stava sulla pagina. Da quando sta solo su `XotBaseResourceTable`: che e'
+una classe normale, non una pagina Filament: la collisione non c'e' e il prefisso non ha
 piu' ragione di esistere.
 
 Il prefisso non era neutro: `table()` chiamava il nome prefissato mentre le sottoclassi
 overridavano quello semplice, quindi ogni override veniva **ignorato in silenzio**. Nessun
 errore, nessun warning, nessun test rosso: solo filtri che non compaiono.
 
-## Il nome della Table class
+#### Il nome della Table class
 
 `getTableClass()` prova due candidati, in quest'ordine:
 
@@ -5392,7 +5041,7 @@ Table class non degrada a tabella vuota, va in errore. Il contratto e' tenuto da
 `Modules/Xot/tests/Unit/ListPageHasTableClassTest.php`, che percorre tutte le list page
 concrete del progetto.
 
-## Come accorgersi che si sta sbagliando
+#### Come accorgersi che si sta sbagliando
 
 Il sintomo e' sempre lo stesso: **la pagina si apre, la tabella c'e', i filtri no**.
 Nessun errore da nessuna parte.
@@ -5405,37 +5054,24 @@ php artisan tinker --execute="echo <Nome>Resource::getTableClass();"
 Se quello che vedi a schermo non corrisponde a quel file, stai modificando il file
 sbagliato.
 
-## Storia, per non ripeterla
+#### Storia, per non ripeterla
 
-- **19 agosto 2026** — rename da `getTableX()` a `getXotTableX()` per schivare la
+- **19 agosto 2026**: rename da `getTableX()` a `getXotTableX()` per schivare la
   deprecazione Filament. Fatto solo dentro `table()`: le sottoclassi restano al nome
   vecchio e diventano mute. `getTableColumns` fu l'unico salvato, con un adapter a
   reflection.
-- **1 settembre 2026** — segnalazione utente: i filtri non compaiono su
+- **1 settembre 2026**: segnalazione utente: i filtri non compaiono su
   `/indennitaresponsabilita/admin/scheda-dips`. La catena reale passava per
   `BaseListSchedas::getTableFilters()`, col nome vecchio.
-- **1 settembre 2026** — `use HasXotTable;` tolto da `XotBaseListRecords`, prefisso `Xot`
+- **1 settembre 2026**: `use HasXotTable;` tolto da `XotBaseListRecords`, prefisso `Xot`
   rimosso dai nomi, candidato per-Resource in `getTableClass()`, test di regressione.
 
 
 <a id="filament-version-da0eaa2acc"></a>
 
-## Filament Version Declaration: Activity
+## Filament Version Declaration — Activity
 
-Fonte `filament-version.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Filament Version Declaration: Activity"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "filament version declaration   activity activity"
-~~~
-
-</details>
+Fonte `filament-version.md` · stato draft
 
 # Filament Version Declaration: Activity
 
@@ -5462,19 +5098,6 @@ All resources, forms, tables, infolists, widgets and actions must follow the v5 
 
 Fonte `filament.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "filament activity"
-~~~
-
-</details>
-
 https://laraveldaily.com/post/filament-activity-logs-three-packages-comparison-review
 
 
@@ -5483,19 +5106,6 @@ https://laraveldaily.com/post/filament-activity-logs-three-packages-comparison-r
 ## Filament 5 Pattern Migration - Activity Module
 
 Fonte `filament5-pattern-migration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Filament 5 Pattern Migration - Activity Module"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "filament 5 pattern migration - activity module activity"
-~~~
-
-</details>
 
 # Filament 5 Pattern Migration - Activity Module
 
@@ -5578,171 +5188,7 @@ Apply this same pattern to ALL Filament Resources in ALL modules:
 
 Fonte `filament_errors.md`
 
-# Errori Comuni Filament nel Modulo Activity
-
-## Errori di Metodi Statici
-
-### 1. getTableColumns() non può essere statico
-
-**Errore:**
-```php
-Cannot make non static method Filament\Resources\Pages\ListRecords::getTableColumns() static in class Modules\Activity\Filament\Resources\ActivityResource\Pages\ListActivities
-
-Cannot make non static method Filament\Resources\Pages\ListRecords::getTableColumns() static in class Modules\Activity\Filament\Resources\SnapshotResource\Pages\ListSnapshots
-```
-
-**Causa:**
-Il metodo `getTableColumns()` è definito come non statico nella classe base `ListRecords` di Filament, quindi non può essere dichiarato come statico nelle classi che lo estendono. Questo errore si verifica in:
-- `ListActivities.php`
-- `ListSnapshots.php`
-
-**Soluzione:**
-- Rimuovere il modificatore `static` dal metodo:
-  1. Se la tua pagina estende `XotBaseListRecords`, **rimuovi completamente** l'override di `getTableColumns()` e utilizza `getListTableColumns()` per definire le colonne:
-  ```php
-  public function getListTableColumns(): array
-  {
-      return [
-          TextColumn::make('id')
-              ->sortable()
-              ->label('ID'),
-          // ... altre colonne ...
-      ];
-  }
-  ```
-  2. Se invece estendi direttamente `Filament\Resources\Pages\ListRecords`, rimuovi il modificatore `static` dal metodo e mantieni l'override di `getTableColumns()`:
-  ```php
-  // ❌ ERRATO (static)
-  public static function getTableColumns(): array
-  {
-      // ...
-  }
-
-  // ✅ CORRETTO (non-static)
-  public function getTableColumns(): array
-  {
-      // ...
-  }
-  ```
-
-### 2. Altri Metodi Non Statici di ListRecords
-
-I seguenti metodi di `ListRecords` devono essere dichiarati come non statici in tutte le classi che estendono `ListRecords`:
-
-- `getTableColumns()`
-- `getTableFilters()`
-- `getTableActions()`
-- `getTableBulkActions()`
-- `getTableRecordUrlUsing()`
-- `getTablePolling()`
-
-## Best Practices per i Metodi di ListRecords
-
-1. **Visibilità dei Metodi**
-   - Mantenere la stessa visibilità del metodo della classe padre
-   - Non rendere statico un metodo non statico
-   - Non rendere pubblico un metodo protetto
-   - Verificare sempre la firma del metodo nella classe padre prima di implementarlo
-
-2. **Estensione dei Metodi**
-   - Chiamare sempre il metodo parent quando necessario
-   - Aggiungere solo la logica specifica necessaria
-   - Non duplicare la logica della classe padre
-   - Mantenere la stessa struttura di parametri e tipo di ritorno
-
-3. **Convenzioni di Naming**
-   - Seguire le convenzioni di Filament
-   - Usare nomi descrittivi per le colonne
-   - Mantenere la coerenza con il resto del codice
-   - Documentare eventuali deviazioni dalle convenzioni standard
-
-## Esempi di Implementazione Corretta
-
-### ListActivities.php
-```php
-namespace Modules\Activity\Filament\Resources\ActivityResource\Pages;
-
-use Filament\Resources\Pages\ListRecords;
-use Filament\Tables\Columns\TextColumn;
-
-class ListActivities extends ListRecords
-{
-    public function getTableColumns(): array
-    {
-        return [
-            TextColumn::make('id')
-                ->sortable()
-                ->searchable(),
-            TextColumn::make('description')
-                ->limit(50)
-                ->searchable(),
-            TextColumn::make('created_at')
-                ->dateTime()
-                ->sortable(),
-        ];
-    }
-}
-```
-
-### ListSnapshots.php
-```php
-namespace Modules\Activity\Filament\Resources\SnapshotResource\Pages;
-
-use Filament\Resources\Pages\ListRecords;
-use Filament\Tables\Columns\TextColumn;
-
-class ListSnapshots extends ListRecords
-{
-    public function getTableColumns(): array
-    {
-        return [
-            TextColumn::make('id')
-                ->sortable()
-                ->searchable(),
-            TextColumn::make('aggregate_uuid')
-                ->searchable(),
-            TextColumn::make('aggregate_version')
-                ->sortable(),
-        ];
-    }
-}
-```
-
-## Note Importanti
-
-1. **Compatibilità**
-   - Verificare sempre la compatibilità con la versione di Filament in uso
-   - Controllare i breaking changes nelle nuove versioni
-   - Mantenere aggiornata la documentazione
-   - Testare tutte le classi che estendono `ListRecords`
-
-2. **Performance**
-   - Ottimizzare le query delle colonne
-   - Utilizzare gli indici appropriati
-   - Limitare il numero di relazioni caricate
-   - Monitorare le prestazioni delle liste con grandi quantità di dati
-
-3. **Manutenibilità**
-   - Commentare il codice complesso
-   - Mantenere i metodi piccoli e focalizzati
-   - Seguire il principio DRY (Don't Repeat Yourself)
-   - Documentare le modifiche nei file CHANGELOG.md
-
-4. **Verifica del Codice**
-   - Eseguire i test automatici dopo le modifiche
-   - Verificare la compatibilità con PHPStan
-   - Controllare gli errori del linter
-   - Testare manualmente le funzionalità delle liste
-
-## Checklist per la Correzione
-
-- [ ] Rimuovere `static` da `getTableColumns()` in `ListActivities`
-- [ ] Rimuovere `static` da `getTableColumns()` in `ListSnapshots`
-- [ ] Verificare altri metodi di `ListRecords` nelle classi
-- [ ] Testare il funzionamento delle liste dopo le modifiche
-- [ ] Aggiornare i test unitari se presenti
-- [ ] Documentare le modifiche nel CHANGELOG
-- [ ] Eseguire PHPStan per verificare altri possibili errori
+Testo uguale o quasi a [Errori Comuni Filament nel Modulo Activity](#filament-errors-duplicate-89f87bd3c0). Originale: `git cat-file -p 3f7b03a73712b90f28fd9cc02114dfc53ba9924f`.
 
 
 <a id="filament-resources-0ed1a2ce53"></a>
@@ -5751,197 +5197,14 @@ class ListSnapshots extends ListRecords
 
 Fonte `filament_resources.md`
 
-# Filament Resources nel Modulo Activity
-
-## Struttura delle Risorse
-
-Le risorse Filament nel modulo Activity seguono una struttura specifica che estende le classi base di Xot.
-
-### ActivityResource e SnapshotResource
-
-Le risorse principali per la gestione delle attività e degli snapshots.
-
-```php
-use Modules\Xot\Filament\Resources\XotBaseResource;
-
-class ActivityResource extends XotBaseResource
-{
-    // ...
-}
-
-class SnapshotResource extends XotBaseResource
-{
-    // ...
-}
-```
-
-## Pagine delle Risorse
-
-### ListActivities e ListSnapshots
-
-Le pagine di elenco devono seguire queste regole:
-
-1. Estendere `XotBaseListRecords` invece di `ListRecords`
-2. I metodi di configurazione della tabella devono essere non-statici
-3. Utilizzare i trait corretti per le funzionalità
-4. Mantenere la compatibilità con i metodi della classe base
-
-```php
-use Modules\Xot\Filament\Pages\XotBaseListRecords;
-
-class ListSnapshots extends XotBaseListRecords
-{
-    // CORRETTO: metodo non statico e compatibile con la classe base
-    public function getTableColumns(): array
-    {
-        return [
-            TextColumn::make('id')
-                ->sortable()
-                ->label('ID'),
-            TextColumn::make('aggregate_uuid')
-                ->searchable()
-                ->label('Aggregate UUID'),
-            // altre colonne...
-        ];
-    }
-
-    // ERRATO: non usare metodi statici
-    public static function getTableColumns(): array // ❌
-    {
-        // ...
-    }
-}
-```
-
-## Errori Comuni
-
-### 1. Metodi Statici vs Non-Statici
-
-**Errore**:
-```
-Cannot make non static method Filament\Resources\Pages\ListRecords::getTableColumns() static in class Modules\Activity\Filament\Resources\SnapshotResource\Pages\ListSnapshots
-```
-
-**Causa**:
-Il metodo `getTableColumns()` è stato dichiarato come statico mentre dovrebbe essere un metodo di istanza.
-
-**Soluzione**:
-1. Rimuovere la keyword `static` dalla dichiarazione del metodo
-2. Utilizzare `public function getTableColumns()`
-
-### 2. Compatibilità dei Metodi
-
-**Errore**:
-```
-Method 'ListSnapshots::getTableColumns()' is not compatible with method 'XotBaseListRecords::getTableColumns()'
-```
-
-**Causa**:
-La firma del metodo non corrisponde esattamente a quella della classe base.
-
-**Soluzione**:
-1. Assicurarsi che la firma del metodo sia identica a quella della classe base
-2. Verificare il tipo di ritorno e i parametri
-3. Controllare la visibilità del metodo (public/protected)
-
-### Best Practices
-
-1. Non rendere statici i metodi di configurazione della tabella
-2. Estendere sempre le classi base di Xot invece delle classi Filament dirette
-3. Utilizzare i trait appropriati per le funzionalità aggiuntive
-4. Seguire le convenzioni di naming del modulo
-5. Mantenere la compatibilità con i metodi della classe base
-
-## Configurazione Corretta
-
-### ListSnapshots
-
-```php
-namespace Modules\Activity\Filament\Resources\SnapshotResource\Pages;
-
-use Modules\Xot\Filament\Pages\XotBaseListRecords;
-use Filament\Tables\Columns\TextColumn;
-
-class ListSnapshots extends XotBaseListRecords
-{
-    protected static string $resource = SnapshotResource::class;
-
-    public function getTableColumns(): array
-    {
-        return [
-            TextColumn::make('id')
-                ->sortable()
-                ->label('ID'),
-            TextColumn::make('aggregate_uuid')
-                ->searchable()
-                ->label('Aggregate UUID'),
-            TextColumn::make('aggregate_version')
-                ->sortable()
-                ->label('Version'),
-            TextColumn::make('state')
-                ->searchable()
-                ->label('State'),
-            TextColumn::make('created_at')
-                ->sortable()
-                ->dateTime()
-                ->label('Created At'),
-        ];
-    }
-
-    protected function getTableFilters(): array
-    {
-        return [
-            // filtri...
-        ];
-    }
-
-    protected function getTableActions(): array
-    {
-        return [
-            // azioni...
-        ];
-    }
-}
-```
-
-## Note Aggiuntive
-
-- Tutti i metodi di configurazione della tabella devono essere non-statici
-- Le colonne devono essere definite nel metodo `getTableColumns()`
-- I filtri devono essere definiti nel metodo `getTableFilters()`
-- Le azioni devono essere definite nel metodo `getTableActions()`
-- Utilizzare i trait appropriati per funzionalità aggiuntive
-- Verificare sempre la compatibilità con i metodi della classe base
-
-## Riferimenti
-
-- [Documentazione Filament](https://filamentphp.com/project_docs/tables)
-- [XotBaseListRecords](../Xot/project_docs/filament-pages.md)
-- [Best Practices Filament](../Xot/project_docs/filament-best-practices.md)
-- [Compatibilità dei Metodi in PHP](https://www.php.net/manual/en/language.oop5.inheritance.php)
+Testo uguale o quasi a [Filament Resources nel Modulo Activity](#filament-resources-6175c283df). Originale: `git cat-file -p 3f8117be29e88648124a2ecfbace4eff95d20bbd`.
 
 
 <a id="filaments-7f71836a14"></a>
 
 ## filaments
 
-Fonte `filaments.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: filaments
-canonical: ../../../Themes/docs/shared-components/filament-errors-duplicate.md
-title: "filaments"
-type: note
-status: stub
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "filaments activity"
-~~~
-
-</details>
+Fonte `filaments.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/filament-errors-duplicate.md
 
@@ -5952,40 +5215,14 @@ See canonical documentation: ../../../Themes/docs/shared-components/filament-err
 
 Fonte `migration-filament-4.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: migration-filament-4
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-~~~
-
-</details>
-
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 
 <a id="migration-filament-c0862b262b"></a>
 
-## migration filament
+## migration-filament
 
-Fonte `migration-filament.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: migration-filament
-canonical: ../../../Themes/docs/shared-components/.gitkeep
-title: "migration filament"
-type: note
-status: stub
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "migration filament activity"
-~~~
-
-</details>
+Fonte `migration-filament.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
@@ -5996,40 +5233,14 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
 
 Fonte `migrazione-filament-4.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: migrazione-filament-4
-canonical: ../../../Themes/docs/shared-components/migrazione-filament-4-Modules.md
-~~~
-
-</details>
-
 See canonical documentation: ../../../Themes/docs/shared-components/migrazione-filament-4-Modules.md
 
 
 <a id="migrazione-filament-73d39e7ad7"></a>
 
-## migrazione filament
+## migrazione-filament
 
-Fonte `migrazione-filament.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: migrazione-filament
-canonical: ../../../Themes/docs/shared-components/migrazione-filament-4-Modules.md
-title: "migrazione filament"
-type: note
-status: stub
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "migrazione filament activity"
-~~~
-
-</details>
+Fonte `migrazione-filament.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/migrazione-filament-4-Modules.md
 
@@ -6040,289 +5251,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/migrazione-f
 
 Fonte `performance/ACTIVITY_LOG_OPTIMIZATION.md`
 
-# Activity Log Optimization - Activity Module
-
-## 🚨 Critical Issues Identified
-
-Based on the comprehensive performance analysis, the Activity module has **MEDIUM** priority performance issues affecting activity listing and batch processing.
-
-### Issue #1: Activity Listing Performance (MEDIUM)
-**Location**: Activity log listing and filtering
-**Impact**: 50-100 queries per page load
-
-#### Problem
-- N+1 queries when loading activity logs
-- No proper indexing for common queries
-- Missing eager loading for relationships
-
-#### Solution
-```php
-// EMERGENCY FIX - Optimized activity listing with eager loading
-public function getActivities($filters = [])
-{
-    $query = ActivityLog::with(['causer', 'subject'])
-        ->select([
-            'id',
-            'log_name',
-            'description',
-            'subject_type',
-            'subject_id',
-            'causer_type',
-            'causer_id',
-            'properties',
-            'created_at'
-        ]);
-
-    // Apply filters with proper indexing
-    if (isset($filters['causer_id'])) {
-        $query->where('causer_id', $filters['causer_id']);
-    }
-
-    if (isset($filters['subject_type'])) {
-        $query->where('subject_type', $filters['subject_type']);
-    }
-
-    if (isset($filters['date_from'])) {
-        $query->where('created_at', '>=', $filters['date_from']);
-    }
-
-    if (isset($filters['date_to'])) {
-        $query->where('created_at', '<=', $filters['date_to']);
-    }
-
-    return $query->orderBy('created_at', 'desc')
-        ->paginate(50);
-}
-```
-
-**Impact**: 50-100 queries → 1-2 queries (95% reduction)
-
-### Issue #2: Batch Processing Linear Degradation (MEDIUM)
-**Location**: Batch activity processing operations
-**Impact**: Performance degrades linearly with batch size
-
-#### Problem
-- Processing activities one by one
-- No bulk operations for similar activities
-- Missing database optimizations
-
-#### Solution
-```php
-// IMPLEMENT BULK ACTIVITY PROCESSING
-public function processBatchActivities($activities)
-{
-    $chunkSize = 1000;
-    $chunks = array_chunk($activities, $chunkSize);
-
-    foreach ($chunks as $chunk) {
-        $this->processActivityChunk($chunk);
-    }
-}
-
-private function processActivityChunk($activities)
-{
-    $processedActivities = [];
-
-    foreach ($activities as $activity) {
-        $processedActivities[] = [
-            'log_name' => $activity['log_name'],
-            'description' => $activity['description'],
-            'subject_type' => $activity['subject_type'],
-            'subject_id' => $activity['subject_id'],
-            'causer_type' => $activity['causer_type'],
-            'causer_id' => $activity['causer_id'],
-            'properties' => json_encode($activity['properties']),
-            'created_at' => now(),
-            'updated_at' => now(),
-        ];
-    }
-
-    DB::table('activity_log')->insert($processedActivities);
-}
-```
-
-### Issue #3: Search Operations Full Table Scans (MEDIUM)
-**Location**: Activity log search functionality
-**Impact**: Full table scans on large audit logs
-
-#### Problem
-- No proper indexing for search fields
-- Complex search queries without optimization
-- Missing search result caching
-
-#### Solution
-```php
-// IMPLEMENT OPTIMIZED SEARCH WITH CACHING
-public function searchActivities($searchTerm, $filters = [])
-{
-    $cacheKey = "activity_search_" . md5($searchTerm . serialize($filters));
-
-    return Cache::remember($cacheKey, 300, function() use ($searchTerm, $filters) {
-        $query = ActivityLog::with(['causer', 'subject'])
-            ->where(function($q) use ($searchTerm) {
-                $q->where('description', 'LIKE', "%{$searchTerm}%")
-                  ->orWhere('log_name', 'LIKE', "%{$searchTerm}%")
-                  ->orWhereHas('causer', function($subQ) use ($searchTerm) {
-                      $subQ->where('name', 'LIKE', "%{$searchTerm}%")
-                           ->orWhere('email', 'LIKE', "%{$searchTerm}%");
-                  });
-            });
-
-        // Apply additional filters
-        $this->applyFilters($query, $filters);
-
-        return $query->orderBy('created_at', 'desc')
-            ->paginate(50);
-    });
-}
-```
-
-## 🔧 Database Emergency Indexes
-
-### Critical Indexes (Add immediately):
-```sql
--- Activity log performance
-CREATE INDEX idx_activity_log_subject_created ON activity_log(subject_type, subject_id, created_at);
-CREATE INDEX idx_activity_log_causer_created ON activity_log(causer_type, causer_id, created_at);
-CREATE INDEX idx_activity_log_log_name_created ON activity_log(log_name, created_at);
-CREATE INDEX idx_activity_log_description ON activity_log(description(255));
-
--- Search performance
-CREATE INDEX idx_activity_log_search ON activity_log(description(100), log_name, created_at);
-
--- Filtering performance
-CREATE INDEX idx_activity_log_created_at ON activity_log(created_at);
-CREATE INDEX idx_activity_log_subject_type ON activity_log(subject_type);
-CREATE INDEX idx_activity_log_causer_type ON activity_log(causer_type);
-```
-
-## 📊 Expected Performance Improvements
-
-### After Emergency Fixes:
-- **Activity Listing**: 50-100 queries → 1-2 queries (95% reduction)
-- **Batch Processing**: Linear degradation → Constant time (100% improvement)
-- **Search Operations**: Full table scans → Indexed searches (90% improvement)
-- **Page Load Times**: 5-10 seconds → 1-2 seconds (80% improvement)
-
-## 🚀 Implementation Priority
-
-### Phase 1: Emergency Stabilization (Days 1-2)
-1. ✅ Add critical database indexes
-2. ✅ Implement optimized activity listing
-3. ✅ Add search result caching
-4. ✅ Implement bulk processing
-
-### Phase 2: Systematic Optimization (Week 1)
-1. Implement background job processing for heavy operations
-2. Add Redis caching for frequently accessed data
-3. Optimize complex activity queries
-4. Add comprehensive monitoring
-
-### Phase 3: Advanced Optimization (Week 2-3)
-1. Implement activity log partitioning
-2. Add advanced caching strategies
-3. Optimize activity log archiving
-4. Add real-time activity monitoring
-
-## 🔍 Monitoring and Validation
-
-### Performance Metrics to Track:
-- Activity listing query count
-- Search operation performance
-- Batch processing duration
-- Memory usage during operations
-- Cache hit rates
-
-### Testing Strategy:
-1. Load test with large activity datasets
-2. Test search performance with various terms
-3. Validate batch processing with large datasets
-4. Test caching effectiveness
-
-## 🛡️ Data Integrity Considerations
-
-### Activity Log Protection:
-- Maintain audit trail integrity
-- Ensure proper data validation
-- Implement proper error handling
-- Maintain data consistency during bulk operations
-
-### Performance vs Accuracy:
-- Balance between performance and data accuracy
-- Implement data validation checks
-- Monitor for data inconsistencies
-- Maintain comprehensive audit trails
-
-## 📚 Related Documentation
-
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./QUERY_OPTIMIZATION_ANALYSIS.md)
-- [bottlenecks.md](./bottlenecks.md)
-- [event-sourcing.md](./event-sourcing.md)
-
-## 🎯 Implementation Checklist
-
-### Emergency Fixes (Day 1):
-- [ ] Add critical database indexes
-- [ ] Implement optimized activity listing
-- [ ] Test with large activity datasets
-
-### Short-term Optimizations (Week 1):
-- [ ] Implement search result caching
-- [ ] Add bulk processing
-- [ ] Add performance monitoring
-- [ ] Test with production-like data volumes
-
-### Medium-term Improvements (Week 2-3):
-- [ ] Implement background job processing
-- [ ] Add Redis caching
-- [ ] Optimize complex queries
-- [ ] Add real-time monitoring
-
-## ⚠️ Risk Assessment
-
-### Low Risk:
-- Database index additions
-- Caching implementation
-- Background job creation
-
-### Medium Risk:
-- Activity listing logic changes
-- Search functionality modifications
-- Batch processing changes
-
-### High Risk:
-- Core activity log processing changes
-- Database schema modifications
-
-### Mitigation Strategies:
-- Test all changes with production-like data
-- Implement feature flags for new functionality
-- Monitor data integrity during rollout
-- Have rollback plan ready for critical changes
-- Maintain comprehensive data validation
-
-## 🔄 Rollback Plan
-
-### Emergency Rollback:
-1. Revert activity listing changes
-2. Remove new database indexes if causing issues
-3. Disable caching if data inconsistencies occur
-4. Restore original processing logic
-
-### Monitoring During Rollout:
-- Track activity listing performance
-- Monitor search operation accuracy
-- Check memory usage patterns
-- Validate data integrity
-
-## 🎯 Next Steps
-
-1. **Immediate**: Implement emergency fixes in order of priority
-2. **Short-term**: Add monitoring and validation
-3. **Medium-term**: Implement systematic optimizations
-4. **Long-term**: Advanced performance strategies
-
-This document provides the roadmap for resolving the performance issues in the Activity module while maintaining data integrity and functionality.
+Testo uguale o quasi a [Activity Log Optimization - Activity Module](#activity-log-optimization-e123532053). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="activity-log-optimization-2-e687c2bbd4"></a>
@@ -6331,290 +5260,7 @@ This document provides the roadmap for resolving the performance issues in the A
 
 Fonte `performance/activity-log-optimization-2.md`
 
-# Activity Log Optimization - Activity Module
-
-## 🚨 Critical Issues Identified
-
-Based on the comprehensive performance analysis, the Activity module has **MEDIUM** priority performance issues affecting activity listing and batch processing.
-
-### Issue #1: Activity Listing Performance (MEDIUM)
-**Location**: Activity log listing and filtering
-**Impact**: 50-100 queries per page load
-
-#### Problem
-- N+1 queries when loading activity logs
-- No proper indexing for common queries
-- Missing eager loading for relationships
-
-#### Solution
-```php
-// EMERGENCY FIX - Optimized activity listing with eager loading
-public function getActivities($filters = [])
-{
-    $query = ActivityLog::with(['causer', 'subject'])
-        ->select([
-            'id',
-            'log_name',
-            'description',
-            'subject_type',
-            'subject_id',
-            'causer_type',
-            'causer_id',
-            'properties',
-            'created_at'
-        ]);
-
-    // Apply filters with proper indexing
-    if (isset($filters['causer_id'])) {
-        $query->where('causer_id', $filters['causer_id']);
-    }
-
-    if (isset($filters['subject_type'])) {
-        $query->where('subject_type', $filters['subject_type']);
-    }
-
-    if (isset($filters['date_from'])) {
-        $query->where('created_at', '>=', $filters['date_from']);
-    }
-
-    if (isset($filters['date_to'])) {
-        $query->where('created_at', '<=', $filters['date_to']);
-    }
-
-    return $query->orderBy('created_at', 'desc')
-        ->paginate(50);
-}
-```
-
-**Impact**: 50-100 queries → 1-2 queries (95% reduction)
-
-### Issue #2: Batch Processing Linear Degradation (MEDIUM)
-**Location**: Batch activity processing operations
-**Impact**: Performance degrades linearly with batch size
-
-#### Problem
-- Processing activities one by one
-- No bulk operations for similar activities
-- Missing database optimizations
-
-#### Solution
-```php
-// IMPLEMENT BULK ACTIVITY PROCESSING
-public function processBatchActivities($activities)
-{
-    $chunkSize = 1000;
-    $chunks = array_chunk($activities, $chunkSize);
-
-    foreach ($chunks as $chunk) {
-        $this->processActivityChunk($chunk);
-    }
-}
-
-private function processActivityChunk($activities)
-{
-    $processedActivities = [];
-
-    foreach ($activities as $activity) {
-        $processedActivities[] = [
-            'log_name' => $activity['log_name'],
-            'description' => $activity['description'],
-            'subject_type' => $activity['subject_type'],
-            'subject_id' => $activity['subject_id'],
-            'causer_type' => $activity['causer_type'],
-            'causer_id' => $activity['causer_id'],
-            'properties' => json_encode($activity['properties']),
-            'created_at' => now(),
-            'updated_at' => now(),
-        ];
-    }
-
-    DB::table('activity_log')->insert($processedActivities);
-}
-```
-
-### Issue #3: Search Operations Full Table Scans (MEDIUM)
-**Location**: Activity log search functionality
-**Impact**: Full table scans on large audit logs
-
-#### Problem
-- No proper indexing for search fields
-- Complex search queries without optimization
-- Missing search result caching
-
-#### Solution
-```php
-// IMPLEMENT OPTIMIZED SEARCH WITH CACHING
-public function searchActivities($searchTerm, $filters = [])
-{
-    $cacheKey = "activity_search_" . md5($searchTerm . serialize($filters));
-
-    return Cache::remember($cacheKey, 300, function() use ($searchTerm, $filters) {
-        $query = ActivityLog::with(['causer', 'subject'])
-            ->where(function($q) use ($searchTerm) {
-                $q->where('description', 'LIKE', "%{$searchTerm}%")
-                  ->orWhere('log_name', 'LIKE', "%{$searchTerm}%")
-                  ->orWhereHas('causer', function($subQ) use ($searchTerm) {
-                      $subQ->where('name', 'LIKE', "%{$searchTerm}%")
-                           ->orWhere('email', 'LIKE', "%{$searchTerm}%");
-                  });
-            });
-
-        // Apply additional filters
-        $this->applyFilters($query, $filters);
-
-        return $query->orderBy('created_at', 'desc')
-            ->paginate(50);
-    });
-}
-```
-
-## 🔧 Database Emergency Indexes
-
-### Critical Indexes (Add immediately):
-```sql
--- Activity log performance
-CREATE INDEX idx_activity_log_subject_created ON activity_log(subject_type, subject_id, created_at);
-CREATE INDEX idx_activity_log_causer_created ON activity_log(causer_type, causer_id, created_at);
-CREATE INDEX idx_activity_log_log_name_created ON activity_log(log_name, created_at);
-CREATE INDEX idx_activity_log_description ON activity_log(description(255));
-
--- Search performance
-CREATE INDEX idx_activity_log_search ON activity_log(description(100), log_name, created_at);
-
--- Filtering performance
-CREATE INDEX idx_activity_log_created_at ON activity_log(created_at);
-CREATE INDEX idx_activity_log_subject_type ON activity_log(subject_type);
-CREATE INDEX idx_activity_log_causer_type ON activity_log(causer_type);
-```
-
-## 📊 Expected Performance Improvements
-
-### After Emergency Fixes:
-- **Activity Listing**: 50-100 queries → 1-2 queries (95% reduction)
-- **Batch Processing**: Linear degradation → Constant time (100% improvement)
-- **Search Operations**: Full table scans → Indexed searches (90% improvement)
-- **Page Load Times**: 5-10 seconds → 1-2 seconds (80% improvement)
-
-## 🚀 Implementation Priority
-
-### Phase 1: Emergency Stabilization (Days 1-2)
-1. ✅ Add critical database indexes
-2. ✅ Implement optimized activity listing
-3. ✅ Add search result caching
-4. ✅ Implement bulk processing
-
-### Phase 2: Systematic Optimization (Week 1)
-1. Implement background job processing for heavy operations
-2. Add Redis caching for frequently accessed data
-3. Optimize complex activity queries
-4. Add comprehensive monitoring
-
-### Phase 3: Advanced Optimization (Week 2-3)
-1. Implement activity log partitioning
-2. Add advanced caching strategies
-3. Optimize activity log archiving
-4. Add real-time activity monitoring
-
-## 🔍 Monitoring and Validation
-
-### Performance Metrics to Track:
-- Activity listing query count
-- Search operation performance
-- Batch processing duration
-- Memory usage during operations
-- Cache hit rates
-
-### Testing Strategy:
-1. Load test with large activity datasets
-2. Test search performance with various terms
-3. Validate batch processing with large datasets
-4. Test caching effectiveness
-
-## 🛡️ Data Integrity Considerations
-
-### Activity Log Protection:
-- Maintain audit trail integrity
-- Ensure proper data validation
-- Implement proper error handling
-- Maintain data consistency during bulk operations
-
-### Performance vs Accuracy:
-- Balance between performance and data accuracy
-- Implement data validation checks
-- Monitor for data inconsistencies
-- Maintain comprehensive audit trails
-
-## 📚 Related Documentation
-
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./QUERY_OPTIMIZATION_ANALYSIS.md)
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./QUERY_OPTIMIZATION_ANALYSIS.md)
-- [bottlenecks.md](./bottlenecks.md)
-- [event-sourcing.md](./event-sourcing.md)
-
-## 🎯 Implementation Checklist
-
-### Emergency Fixes (Day 1):
-- [ ] Add critical database indexes
-- [ ] Implement optimized activity listing
-- [ ] Test with large activity datasets
-
-### Short-term Optimizations (Week 1):
-- [ ] Implement search result caching
-- [ ] Add bulk processing
-- [ ] Add performance monitoring
-- [ ] Test with production-like data volumes
-
-### Medium-term Improvements (Week 2-3):
-- [ ] Implement background job processing
-- [ ] Add Redis caching
-- [ ] Optimize complex queries
-- [ ] Add real-time monitoring
-
-## ⚠️ Risk Assessment
-
-### Low Risk:
-- Database index additions
-- Caching implementation
-- Background job creation
-
-### Medium Risk:
-- Activity listing logic changes
-- Search functionality modifications
-- Batch processing changes
-
-### High Risk:
-- Core activity log processing changes
-- Database schema modifications
-
-### Mitigation Strategies:
-- Test all changes with production-like data
-- Implement feature flags for new functionality
-- Monitor data integrity during rollout
-- Have rollback plan ready for critical changes
-- Maintain comprehensive data validation
-
-## 🔄 Rollback Plan
-
-### Emergency Rollback:
-1. Revert activity listing changes
-2. Remove new database indexes if causing issues
-3. Disable caching if data inconsistencies occur
-4. Restore original processing logic
-
-### Monitoring During Rollout:
-- Track activity listing performance
-- Monitor search operation accuracy
-- Check memory usage patterns
-- Validate data integrity
-
-## 🎯 Next Steps
-
-1. **Immediate**: Implement emergency fixes in order of priority
-2. **Short-term**: Add monitoring and validation
-3. **Medium-term**: Implement systematic optimizations
-4. **Long-term**: Advanced performance strategies
-
-This document provides the roadmap for resolving the performance issues in the Activity module while maintaining data integrity and functionality.
+Testo uguale o quasi a [Activity Log Optimization - Activity Module](#activity-log-optimization-e123532053). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="activity-log-optimization-module-113a98e635"></a>
@@ -6623,323 +5269,14 @@ This document provides the roadmap for resolving the performance issues in the A
 
 Fonte `performance/activity-log-optimization-module.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Log Optimization - Activity Module"
-type: note
-status: draft
-updated: 2026-10-20
-tags: [docs, activity, performance]
-qmd: "activity log optimization - activity module activity"
-~~~
-
-</details>
-
-# Activity Log Optimization - Activity Module
-
-## 🚨 Critical Issues Identified
-
-Based on the comprehensive performance analysis, the Activity module has **MEDIUM** priority performance issues affecting activity listing and batch processing.
-
-### Issue #1: Activity Listing Performance (MEDIUM)
-**Location**: Activity log listing and filtering
-**Impact**: 50-100 queries per page load
-
-#### Problem
-- N+1 queries when loading activity logs
-- No proper indexing for common queries
-- Missing eager loading for relationships
-
-#### Solution
-```php
-// EMERGENCY FIX - Optimized activity listing with eager loading
-public function getActivities($filters = [])
-{
-    $query = ActivityLog::with(['causer', 'subject'])
-        ->select([
-            'id',
-            'log_name',
-            'description',
-            'subject_type',
-            'subject_id',
-            'causer_type',
-            'causer_id',
-            'properties',
-            'created_at'
-        ]);
-
-    // Apply filters with proper indexing
-    if (isset($filters['causer_id'])) {
-        $query->where('causer_id', $filters['causer_id']);
-    }
-
-    if (isset($filters['subject_type'])) {
-        $query->where('subject_type', $filters['subject_type']);
-    }
-
-    if (isset($filters['date_from'])) {
-        $query->where('created_at', '>=', $filters['date_from']);
-    }
-
-    if (isset($filters['date_to'])) {
-        $query->where('created_at', '<=', $filters['date_to']);
-    }
-
-    return $query->orderBy('created_at', 'desc')
-        ->paginate(50);
-}
-```
-
-**Impact**: 50-100 queries → 1-2 queries (95% reduction)
-
-### Issue #2: Batch Processing Linear Degradation (MEDIUM)
-**Location**: Batch activity processing operations
-**Impact**: Performance degrades linearly with batch size
-
-#### Problem
-- Processing activities one by one
-- No bulk operations for similar activities
-- Missing database optimizations
-
-#### Solution
-```php
-// IMPLEMENT BULK ACTIVITY PROCESSING
-public function processBatchActivities($activities)
-{
-    $chunkSize = 1000;
-    $chunks = array_chunk($activities, $chunkSize);
-
-    foreach ($chunks as $chunk) {
-        $this->processActivityChunk($chunk);
-    }
-}
-
-private function processActivityChunk($activities)
-{
-    $processedActivities = [];
-
-    foreach ($activities as $activity) {
-        $processedActivities[] = [
-            'log_name' => $activity['log_name'],
-            'description' => $activity['description'],
-            'subject_type' => $activity['subject_type'],
-            'subject_id' => $activity['subject_id'],
-            'causer_type' => $activity['causer_type'],
-            'causer_id' => $activity['causer_id'],
-            'properties' => json_encode($activity['properties']),
-            'created_at' => now(),
-            'updated_at' => now(),
-        ];
-    }
-
-    DB::table('activity_log')->insert($processedActivities);
-}
-```
-
-### Issue #3: Search Operations Full Table Scans (MEDIUM)
-**Location**: Activity log search functionality
-**Impact**: Full table scans on large audit logs
-
-#### Problem
-- No proper indexing for search fields
-- Complex search queries without optimization
-- Missing search result caching
-
-#### Solution
-```php
-// IMPLEMENT OPTIMIZED SEARCH WITH CACHING
-public function searchActivities($searchTerm, $filters = [])
-{
-    $cacheKey = "activity_search_" . md5($searchTerm . serialize($filters));
-
-    return Cache::remember($cacheKey, 300, function() use ($searchTerm, $filters) {
-        $query = ActivityLog::with(['causer', 'subject'])
-            ->where(function($q) use ($searchTerm) {
-                $q->where('description', 'LIKE', "%{$searchTerm}%")
-                  ->orWhere('log_name', 'LIKE', "%{$searchTerm}%")
-                  ->orWhereHas('causer', function($subQ) use ($searchTerm) {
-                      $subQ->where('name', 'LIKE', "%{$searchTerm}%")
-                           ->orWhere('email', 'LIKE', "%{$searchTerm}%");
-                  });
-            });
-
-        // Apply additional filters
-        $this->applyFilters($query, $filters);
-
-        return $query->orderBy('created_at', 'desc')
-            ->paginate(50);
-    });
-}
-```
-
-## 🔧 Database Emergency Indexes
-
-### Critical Indexes (Add immediately):
-```sql
--- Activity log performance
-CREATE INDEX idx_activity_log_subject_created ON activity_log(subject_type, subject_id, created_at);
-CREATE INDEX idx_activity_log_causer_created ON activity_log(causer_type, causer_id, created_at);
-CREATE INDEX idx_activity_log_log_name_created ON activity_log(log_name, created_at);
-CREATE INDEX idx_activity_log_description ON activity_log(description(255));
-
--- Search performance
-CREATE INDEX idx_activity_log_search ON activity_log(description(100), log_name, created_at);
-
--- Filtering performance
-CREATE INDEX idx_activity_log_created_at ON activity_log(created_at);
-CREATE INDEX idx_activity_log_subject_type ON activity_log(subject_type);
-CREATE INDEX idx_activity_log_causer_type ON activity_log(causer_type);
-```
-
-## 📊 Expected Performance Improvements
-
-### After Emergency Fixes:
-- **Activity Listing**: 50-100 queries → 1-2 queries (95% reduction)
-- **Batch Processing**: Linear degradation → Constant time (100% improvement)
-- **Search Operations**: Full table scans → Indexed searches (90% improvement)
-- **Page Load Times**: 5-10 seconds → 1-2 seconds (80% improvement)
-
-## 🚀 Implementation Priority
-
-### Phase 1: Emergency Stabilization (Days 1-2)
-1. ✅ Add critical database indexes
-2. ✅ Implement optimized activity listing
-3. ✅ Add search result caching
-4. ✅ Implement bulk processing
-
-### Phase 2: Systematic Optimization (Week 1)
-1. Implement background job processing for heavy operations
-2. Add Redis caching for frequently accessed data
-3. Optimize complex activity queries
-4. Add comprehensive monitoring
-
-### Phase 3: Advanced Optimization (Week 2-3)
-1. Implement activity log partitioning
-2. Add advanced caching strategies
-3. Optimize activity log archiving
-4. Add real-time activity monitoring
-
-## 🔍 Monitoring and Validation
-
-### Performance Metrics to Track:
-- Activity listing query count
-- Search operation performance
-- Batch processing duration
-- Memory usage during operations
-- Cache hit rates
-
-### Testing Strategy:
-1. Load test with large activity datasets
-2. Test search performance with various terms
-3. Validate batch processing with large datasets
-4. Test caching effectiveness
-
-## 🛡️ Data Integrity Considerations
-
-### Activity Log Protection:
-- Maintain audit trail integrity
-- Ensure proper data validation
-- Implement proper error handling
-- Maintain data consistency during bulk operations
-
-### Performance vs Accuracy:
-- Balance between performance and data accuracy
-- Implement data validation checks
-- Monitor for data inconsistencies
-- Maintain comprehensive audit trails
-
-## 📚 Related Documentation
-
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./QUERY_OPTIMIZATION_ANALYSIS.md)
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./QUERY_OPTIMIZATION_ANALYSIS.md)
-- [bottlenecks.md](raccolta-funzionalita.md#bottlenecks-162feaeb51)
-- [event-sourcing.md](./event-sourcing.md)
-
-## 🎯 Implementation Checklist
-
-### Emergency Fixes (Day 1):
-- [ ] Add critical database indexes
-- [ ] Implement optimized activity listing
-- [ ] Test with large activity datasets
-
-### Short-term Optimizations (Week 1):
-- [ ] Implement search result caching
-- [ ] Add bulk processing
-- [ ] Add performance monitoring
-- [ ] Test with production-like data volumes
-
-### Medium-term Improvements (Week 2-3):
-- [ ] Implement background job processing
-- [ ] Add Redis caching
-- [ ] Optimize complex queries
-- [ ] Add real-time monitoring
-
-## ⚠️ Risk Assessment
-
-### Low Risk:
-- Database index additions
-- Caching implementation
-- Background job creation
-
-### Medium Risk:
-- Activity listing logic changes
-- Search functionality modifications
-- Batch processing changes
-
-### High Risk:
-- Core activity log processing changes
-- Database schema modifications
-
-### Mitigation Strategies:
-- Test all changes with production-like data
-- Implement feature flags for new functionality
-- Monitor data integrity during rollout
-- Have rollback plan ready for critical changes
-- Maintain comprehensive data validation
-
-## 🔄 Rollback Plan
-
-### Emergency Rollback:
-1. Revert activity listing changes
-2. Remove new database indexes if causing issues
-3. Disable caching if data inconsistencies occur
-4. Restore original processing logic
-
-### Monitoring During Rollout:
-- Track activity listing performance
-- Monitor search operation accuracy
-- Check memory usage patterns
-- Validate data integrity
-
-## 🎯 Next Steps
-
-1. **Immediate**: Implement emergency fixes in order of priority
-2. **Short-term**: Add monitoring and validation
-3. **Medium-term**: Implement systematic optimizations
-4. **Long-term**: Advanced performance strategies
-
-This document provides the roadmap for resolving the performance issues in the Activity module while maintaining data integrity and functionality.
+Testo uguale o quasi a [Activity Log Optimization - Activity Module](#activity-log-optimization-e123532053). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="activity-log-optimization-e123532053"></a>
 
 ## Activity Log Optimization - Activity Module
 
-Fonte `performance/activity-log-optimization.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Log Optimization - Activity Module"
-type: note
-status: draft
-updated: 2026-10-23
-tags: [docs, activity, performance]
-qmd: "activity log optimization - activity module activity"
-~~~
-
-</details>
+Fonte `performance/activity-log-optimization.md` · stato draft
 
 # Activity Log Optimization - Activity Module
 
@@ -7516,610 +5853,23 @@ This document provides the roadmap for resolving the performance issues in the A
 
 Fonte `performance/activity_log_optimization.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Log Optimization - Activity Module"
-type: note
-status: draft
-updated: 2026-10-23
-tags: [docs, activity, performance]
-qmd: "activity log optimization - activity module activity"
-~~~
-
-</details>
-
-# Activity Log Optimization - Activity Module
-
-## 🚨 Critical Issues Identified
-
-Based on the comprehensive performance analysis, the Activity module has **MEDIUM** priority performance issues affecting activity listing and batch processing.
-
-### Issue #1: Activity Listing Performance (MEDIUM)
-**Location**: Activity log listing and filtering
-**Impact**: 50-100 queries per page load
-
-#### Problem
-- N+1 queries when loading activity logs
-- No proper indexing for common queries
-- Missing eager loading for relationships
-
-#### Solution
-```php
-// EMERGENCY FIX - Optimized activity listing with eager loading
-public function getActivities($filters = [])
-{
-    $query = ActivityLog::with(['causer', 'subject'])
-        ->select([
-            'id',
-            'log_name',
-            'description',
-            'subject_type',
-            'subject_id',
-            'causer_type',
-            'causer_id',
-            'properties',
-            'created_at'
-        ]);
-
-    // Apply filters with proper indexing
-    if (isset($filters['causer_id'])) {
-        $query->where('causer_id', $filters['causer_id']);
-    }
-
-    if (isset($filters['subject_type'])) {
-        $query->where('subject_type', $filters['subject_type']);
-    }
-
-    if (isset($filters['date_from'])) {
-        $query->where('created_at', '>=', $filters['date_from']);
-    }
-
-    if (isset($filters['date_to'])) {
-        $query->where('created_at', '<=', $filters['date_to']);
-    }
-
-    return $query->orderBy('created_at', 'desc')
-        ->paginate(50);
-}
-```
-
-**Impact**: 50-100 queries → 1-2 queries (95% reduction)
-
-### Issue #2: Batch Processing Linear Degradation (MEDIUM)
-**Location**: Batch activity processing operations
-**Impact**: Performance degrades linearly with batch size
-
-#### Problem
-- Processing activities one by one
-- No bulk operations for similar activities
-- Missing database optimizations
-
-#### Solution
-```php
-// IMPLEMENT BULK ACTIVITY PROCESSING
-public function processBatchActivities($activities)
-{
-    $chunkSize = 1000;
-    $chunks = array_chunk($activities, $chunkSize);
-
-    foreach ($chunks as $chunk) {
-        $this->processActivityChunk($chunk);
-    }
-}
-
-private function processActivityChunk($activities)
-{
-    $processedActivities = [];
-
-    foreach ($activities as $activity) {
-        $processedActivities[] = [
-            'log_name' => $activity['log_name'],
-            'description' => $activity['description'],
-            'subject_type' => $activity['subject_type'],
-            'subject_id' => $activity['subject_id'],
-            'causer_type' => $activity['causer_type'],
-            'causer_id' => $activity['causer_id'],
-            'properties' => json_encode($activity['properties']),
-            'created_at' => now(),
-            'updated_at' => now(),
-        ];
-    }
-
-    DB::table('activity_log')->insert($processedActivities);
-}
-```
-
-### Issue #3: Search Operations Full Table Scans (MEDIUM)
-**Location**: Activity log search functionality
-**Impact**: Full table scans on large audit logs
-
-#### Problem
-- No proper indexing for search fields
-- Complex search queries without optimization
-- Missing search result caching
-
-#### Solution
-```php
-// IMPLEMENT OPTIMIZED SEARCH WITH CACHING
-public function searchActivities($searchTerm, $filters = [])
-{
-    $cacheKey = "activity_search_" . md5($searchTerm . serialize($filters));
-
-    return Cache::remember($cacheKey, 300, function() use ($searchTerm, $filters) {
-        $query = ActivityLog::with(['causer', 'subject'])
-            ->where(function($q) use ($searchTerm) {
-                $q->where('description', 'LIKE', "%{$searchTerm}%")
-                  ->orWhere('log_name', 'LIKE', "%{$searchTerm}%")
-                  ->orWhereHas('causer', function($subQ) use ($searchTerm) {
-                      $subQ->where('name', 'LIKE', "%{$searchTerm}%")
-                           ->orWhere('email', 'LIKE', "%{$searchTerm}%");
-                  });
-            });
-
-        // Apply additional filters
-        $this->applyFilters($query, $filters);
-
-        return $query->orderBy('created_at', 'desc')
-            ->paginate(50);
-    });
-}
-```
-
-## 🔧 Database Emergency Indexes
-
-### Critical Indexes (Add immediately):
-```sql
--- Activity log performance
-CREATE INDEX idx_activity_log_subject_created ON activity_log(subject_type, subject_id, created_at);
-CREATE INDEX idx_activity_log_causer_created ON activity_log(causer_type, causer_id, created_at);
-CREATE INDEX idx_activity_log_log_name_created ON activity_log(log_name, created_at);
-CREATE INDEX idx_activity_log_description ON activity_log(description(255));
-
--- Search performance
-CREATE INDEX idx_activity_log_search ON activity_log(description(100), log_name, created_at);
-
--- Filtering performance
-CREATE INDEX idx_activity_log_created_at ON activity_log(created_at);
-CREATE INDEX idx_activity_log_subject_type ON activity_log(subject_type);
-CREATE INDEX idx_activity_log_causer_type ON activity_log(causer_type);
-```
-
-## 📊 Expected Performance Improvements
-
-### After Emergency Fixes:
-- **Activity Listing**: 50-100 queries → 1-2 queries (95% reduction)
-- **Batch Processing**: Linear degradation → Constant time (100% improvement)
-- **Search Operations**: Full table scans → Indexed searches (90% improvement)
-- **Page Load Times**: 5-10 seconds → 1-2 seconds (80% improvement)
-
-## 🚀 Implementation Priority
-
-### Phase 1: Emergency Stabilization (Days 1-2)
-1. ✅ Add critical database indexes
-2. ✅ Implement optimized activity listing
-3. ✅ Add search result caching
-4. ✅ Implement bulk processing
-
-### Phase 2: Systematic Optimization (Week 1)
-1. Implement background job processing for heavy operations
-2. Add Redis caching for frequently accessed data
-3. Optimize complex activity queries
-4. Add comprehensive monitoring
-
-### Phase 3: Advanced Optimization (Week 2-3)
-1. Implement activity log partitioning
-2. Add advanced caching strategies
-3. Optimize activity log archiving
-4. Add real-time activity monitoring
-
-## 🔍 Monitoring and Validation
-
-### Performance Metrics to Track:
-- Activity listing query count
-- Search operation performance
-- Batch processing duration
-- Memory usage during operations
-- Cache hit rates
-
-### Testing Strategy:
-1. Load test with large activity datasets
-2. Test search performance with various terms
-3. Validate batch processing with large datasets
-4. Test caching effectiveness
-
-## 🛡️ Data Integrity Considerations
-
-### Activity Log Protection:
-- Maintain audit trail integrity
-- Ensure proper data validation
-- Implement proper error handling
-- Maintain data consistency during bulk operations
-
-### Performance vs Accuracy:
-- Balance between performance and data accuracy
-- Implement data validation checks
-- Monitor for data inconsistencies
-- Maintain comprehensive audit trails
-
-## 📚 Related Documentation
-
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./QUERY_OPTIMIZATION_ANALYSIS.md)
-- [bottlenecks.md](raccolta-funzionalita.md#bottlenecks-162feaeb51)
-- [event-sourcing.md](./event-sourcing.md)
-
-## 🎯 Implementation Checklist
-
-### Emergency Fixes (Day 1):
-- [ ] Add critical database indexes
-- [ ] Implement optimized activity listing
-- [ ] Test with large activity datasets
-
-### Short-term Optimizations (Week 1):
-- [ ] Implement search result caching
-- [ ] Add bulk processing
-- [ ] Add performance monitoring
-- [ ] Test with production-like data volumes
-
-### Medium-term Improvements (Week 2-3):
-- [ ] Implement background job processing
-- [ ] Add Redis caching
-- [ ] Optimize complex queries
-- [ ] Add real-time monitoring
-
-## ⚠️ Risk Assessment
-
-### Low Risk:
-- Database index additions
-- Caching implementation
-- Background job creation
-
-### Medium Risk:
-- Activity listing logic changes
-- Search functionality modifications
-- Batch processing changes
-
-### High Risk:
-- Core activity log processing changes
-- Database schema modifications
-
-### Mitigation Strategies:
-- Test all changes with production-like data
-- Implement feature flags for new functionality
-- Monitor data integrity during rollout
-- Have rollback plan ready for critical changes
-- Maintain comprehensive data validation
-
-## 🔄 Rollback Plan
-
-### Emergency Rollback:
-1. Revert activity listing changes
-2. Remove new database indexes if causing issues
-3. Disable caching if data inconsistencies occur
-4. Restore original processing logic
-
-### Monitoring During Rollout:
-- Track activity listing performance
-- Monitor search operation accuracy
-- Check memory usage patterns
-- Validate data integrity
-
-## 🎯 Next Steps
-
-1. **Immediate**: Implement emergency fixes in order of priority
-2. **Short-term**: Add monitoring and validation
-3. **Medium-term**: Implement systematic optimizations
-4. **Long-term**: Advanced performance strategies
-
-This document provides the roadmap for resolving the performance issues in the Activity module while maintaining data integrity and functionality.
+Testo uguale o quasi a [Activity Log Optimization - Activity Module](#activity-log-optimization-e123532053). Originale: `git cat-file -p 0288a43198f5a2840e5ac8319cd7e75987973670`.
 
 
 <a id="activity-log-optimization-6ba7a7191b"></a>
 
 ## Activity Log Optimization - Activity Module
 
-Fonte `performance/archive/activity-log-optimization.md`
+Fonte `performance/archive/activity-log-optimization.md` · archivio
 
-# Activity Log Optimization - Activity Module
-
-## 🚨 Critical Issues Identified
-
-Based on the comprehensive performance analysis, the Activity module has **MEDIUM** priority performance issues affecting activity listing and batch processing.
-
-### Issue #1: Activity Listing Performance (MEDIUM)
-**Location**: Activity log listing and filtering
-**Impact**: 50-100 queries per page load
-
-#### Problem
-- N+1 queries when loading activity logs
-- No proper indexing for common queries
-- Missing eager loading for relationships
-
-#### Solution
-```php
-// EMERGENCY FIX - Optimized activity listing with eager loading
-public function getActivities($filters = [])
-{
-    $query = ActivityLog::with(['causer', 'subject'])
-        ->select([
-            'id',
-            'log_name',
-            'description',
-            'subject_type',
-            'subject_id',
-            'causer_type',
-            'causer_id',
-            'properties',
-            'created_at'
-        ]);
-
-    // Apply filters with proper indexing
-    if (isset($filters['causer_id'])) {
-        $query->where('causer_id', $filters['causer_id']);
-    }
-
-    if (isset($filters['subject_type'])) {
-        $query->where('subject_type', $filters['subject_type']);
-    }
-
-    if (isset($filters['date_from'])) {
-        $query->where('created_at', '>=', $filters['date_from']);
-    }
-
-    if (isset($filters['date_to'])) {
-        $query->where('created_at', '<=', $filters['date_to']);
-    }
-
-    return $query->orderBy('created_at', 'desc')
-        ->paginate(50);
-}
-```
-
-**Impact**: 50-100 queries → 1-2 queries (95% reduction)
-
-### Issue #2: Batch Processing Linear Degradation (MEDIUM)
-**Location**: Batch activity processing operations
-**Impact**: Performance degrades linearly with batch size
-
-#### Problem
-- Processing activities one by one
-- No bulk operations for similar activities
-- Missing database optimizations
-
-#### Solution
-```php
-// IMPLEMENT BULK ACTIVITY PROCESSING
-public function processBatchActivities($activities)
-{
-    $chunkSize = 1000;
-    $chunks = array_chunk($activities, $chunkSize);
-
-    foreach ($chunks as $chunk) {
-        $this->processActivityChunk($chunk);
-    }
-}
-
-private function processActivityChunk($activities)
-{
-    $processedActivities = [];
-
-    foreach ($activities as $activity) {
-        $processedActivities[] = [
-            'log_name' => $activity['log_name'],
-            'description' => $activity['description'],
-            'subject_type' => $activity['subject_type'],
-            'subject_id' => $activity['subject_id'],
-            'causer_type' => $activity['causer_type'],
-            'causer_id' => $activity['causer_id'],
-            'properties' => json_encode($activity['properties']),
-            'created_at' => now(),
-            'updated_at' => now(),
-        ];
-    }
-
-    DB::table('activity_log')->insert($processedActivities);
-}
-```
-
-### Issue #3: Search Operations Full Table Scans (MEDIUM)
-**Location**: Activity log search functionality
-**Impact**: Full table scans on large audit logs
-
-#### Problem
-- No proper indexing for search fields
-- Complex search queries without optimization
-- Missing search result caching
-
-#### Solution
-```php
-// IMPLEMENT OPTIMIZED SEARCH WITH CACHING
-public function searchActivities($searchTerm, $filters = [])
-{
-    $cacheKey = "activity_search_" . md5($searchTerm . serialize($filters));
-
-    return Cache::remember($cacheKey, 300, function() use ($searchTerm, $filters) {
-        $query = ActivityLog::with(['causer', 'subject'])
-            ->where(function($q) use ($searchTerm) {
-                $q->where('description', 'LIKE', "%{$searchTerm}%")
-                  ->orWhere('log_name', 'LIKE', "%{$searchTerm}%")
-                  ->orWhereHas('causer', function($subQ) use ($searchTerm) {
-                      $subQ->where('name', 'LIKE', "%{$searchTerm}%")
-                           ->orWhere('email', 'LIKE', "%{$searchTerm}%");
-                  });
-            });
-
-        // Apply additional filters
-        $this->applyFilters($query, $filters);
-
-        return $query->orderBy('created_at', 'desc')
-            ->paginate(50);
-    });
-}
-```
-
-## 🔧 Database Emergency Indexes
-
-### Critical Indexes (Add immediately):
-```sql
--- Activity log performance
-CREATE INDEX idx_activity_log_subject_created ON activity_log(subject_type, subject_id, created_at);
-CREATE INDEX idx_activity_log_causer_created ON activity_log(causer_type, causer_id, created_at);
-CREATE INDEX idx_activity_log_log_name_created ON activity_log(log_name, created_at);
-CREATE INDEX idx_activity_log_description ON activity_log(description(255));
-
--- Search performance
-CREATE INDEX idx_activity_log_search ON activity_log(description(100), log_name, created_at);
-
--- Filtering performance
-CREATE INDEX idx_activity_log_created_at ON activity_log(created_at);
-CREATE INDEX idx_activity_log_subject_type ON activity_log(subject_type);
-CREATE INDEX idx_activity_log_causer_type ON activity_log(causer_type);
-```
-
-## 📊 Expected Performance Improvements
-
-### After Emergency Fixes:
-- **Activity Listing**: 50-100 queries → 1-2 queries (95% reduction)
-- **Batch Processing**: Linear degradation → Constant time (100% improvement)
-- **Search Operations**: Full table scans → Indexed searches (90% improvement)
-- **Page Load Times**: 5-10 seconds → 1-2 seconds (80% improvement)
-
-## 🚀 Implementation Priority
-
-### Phase 1: Emergency Stabilization (Days 1-2)
-1. ✅ Add critical database indexes
-2. ✅ Implement optimized activity listing
-3. ✅ Add search result caching
-4. ✅ Implement bulk processing
-
-### Phase 2: Systematic Optimization (Week 1)
-1. Implement background job processing for heavy operations
-2. Add Redis caching for frequently accessed data
-3. Optimize complex activity queries
-4. Add comprehensive monitoring
-
-### Phase 3: Advanced Optimization (Week 2-3)
-1. Implement activity log partitioning
-2. Add advanced caching strategies
-3. Optimize activity log archiving
-4. Add real-time activity monitoring
-
-## 🔍 Monitoring and Validation
-
-### Performance Metrics to Track:
-- Activity listing query count
-- Search operation performance
-- Batch processing duration
-- Memory usage during operations
-- Cache hit rates
-
-### Testing Strategy:
-1. Load test with large activity datasets
-2. Test search performance with various terms
-3. Validate batch processing with large datasets
-4. Test caching effectiveness
-
-## 🛡️ Data Integrity Considerations
-
-### Activity Log Protection:
-- Maintain audit trail integrity
-- Ensure proper data validation
-- Implement proper error handling
-- Maintain data consistency during bulk operations
-
-### Performance vs Accuracy:
-- Balance between performance and data accuracy
-- Implement data validation checks
-- Monitor for data inconsistencies
-- Maintain comprehensive audit trails
-
-## 📚 Related Documentation
-
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./query_optimization_analysis.md)
-- [bottlenecks.md](./bottlenecks.md)
-- [event-sourcing.md](./event-sourcing.md)
-
-## 🎯 Implementation Checklist
-
-### Emergency Fixes (Day 1):
-- [ ] Add critical database indexes
-- [ ] Implement optimized activity listing
-- [ ] Test with large activity datasets
-
-### Short-term Optimizations (Week 1):
-- [ ] Implement search result caching
-- [ ] Add bulk processing
-- [ ] Add performance monitoring
-- [ ] Test with production-like data volumes
-
-### Medium-term Improvements (Week 2-3):
-- [ ] Implement background job processing
-- [ ] Add Redis caching
-- [ ] Optimize complex queries
-- [ ] Add real-time monitoring
-
-## ⚠️ Risk Assessment
-
-### Low Risk:
-- Database index additions
-- Caching implementation
-- Background job creation
-
-### Medium Risk:
-- Activity listing logic changes
-- Search functionality modifications
-- Batch processing changes
-
-### High Risk:
-- Core activity log processing changes
-- Database schema modifications
-
-### Mitigation Strategies:
-- Test all changes with production-like data
-- Implement feature flags for new functionality
-- Monitor data integrity during rollout
-- Have rollback plan ready for critical changes
-- Maintain comprehensive data validation
-
-## 🔄 Rollback Plan
-
-### Emergency Rollback:
-1. Revert activity listing changes
-2. Remove new database indexes if causing issues
-3. Disable caching if data inconsistencies occur
-4. Restore original processing logic
-
-### Monitoring During Rollout:
-- Track activity listing performance
-- Monitor search operation accuracy
-- Check memory usage patterns
-- Validate data integrity
-
-## 🎯 Next Steps
-
-1. **Immediate**: Implement emergency fixes in order of priority
-2. **Short-term**: Add monitoring and validation
-3. **Medium-term**: Implement systematic optimizations
-4. **Long-term**: Advanced performance strategies
-
-This document provides the roadmap for resolving the performance issues in the Activity module while maintaining data integrity and functionality.
+Testo uguale o quasi a [Activity Log Optimization - Activity Module](#activity-log-optimization-e123532053). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="activity-log-optimization-renamed-81b37b178a"></a>
 
 ## activity_log_optimization renamed
 
-Fonte `performance/archive/activity_log_optimization-renamed.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: ACTIVITY_LOG_OPTIMIZATION
-canonical: ../../../../../Themes/docs/shared-components/ACTIVITY_LOG_OPTIMIZATION.md
-~~~
-
-</details>
+Fonte `performance/archive/activity_log_optimization-renamed.md` · archivio
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/ACTIVITY_LOG_OPTIMIZATION.md
 
@@ -8128,329 +5878,34 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/ACTIVI
 
 ## Activity Log Optimization - Activity Module
 
-Fonte `performance/archive/activity_log_optimization.md`
+Fonte `performance/archive/activity_log_optimization.md` · archivio
 
-# Activity Log Optimization - Activity Module
-
-## 🚨 Critical Issues Identified
-
-Based on the comprehensive performance analysis, the Activity module has **MEDIUM** priority performance issues affecting activity listing and batch processing.
-
-### Issue #1: Activity Listing Performance (MEDIUM)
-**Location**: Activity log listing and filtering
-**Impact**: 50-100 queries per page load
-
-#### Problem
-- N+1 queries when loading activity logs
-- No proper indexing for common queries
-- Missing eager loading for relationships
-
-#### Solution
-```php
-// EMERGENCY FIX - Optimized activity listing with eager loading
-public function getActivities($filters = [])
-{
-    $query = ActivityLog::with(['causer', 'subject'])
-        ->select([
-            'id',
-            'log_name',
-            'description',
-            'subject_type',
-            'subject_id',
-            'causer_type',
-            'causer_id',
-            'properties',
-            'created_at'
-        ]);
-
-    // Apply filters with proper indexing
-    if (isset($filters['causer_id'])) {
-        $query->where('causer_id', $filters['causer_id']);
-    }
-
-    if (isset($filters['subject_type'])) {
-        $query->where('subject_type', $filters['subject_type']);
-    }
-
-    if (isset($filters['date_from'])) {
-        $query->where('created_at', '>=', $filters['date_from']);
-    }
-
-    if (isset($filters['date_to'])) {
-        $query->where('created_at', '<=', $filters['date_to']);
-    }
-
-    return $query->orderBy('created_at', 'desc')
-        ->paginate(50);
-}
-```
-
-**Impact**: 50-100 queries → 1-2 queries (95% reduction)
-
-### Issue #2: Batch Processing Linear Degradation (MEDIUM)
-**Location**: Batch activity processing operations
-**Impact**: Performance degrades linearly with batch size
-
-#### Problem
-- Processing activities one by one
-- No bulk operations for similar activities
-- Missing database optimizations
-
-#### Solution
-```php
-// IMPLEMENT BULK ACTIVITY PROCESSING
-public function processBatchActivities($activities)
-{
-    $chunkSize = 1000;
-    $chunks = array_chunk($activities, $chunkSize);
-
-    foreach ($chunks as $chunk) {
-        $this->processActivityChunk($chunk);
-    }
-}
-
-private function processActivityChunk($activities)
-{
-    $processedActivities = [];
-
-    foreach ($activities as $activity) {
-        $processedActivities[] = [
-            'log_name' => $activity['log_name'],
-            'description' => $activity['description'],
-            'subject_type' => $activity['subject_type'],
-            'subject_id' => $activity['subject_id'],
-            'causer_type' => $activity['causer_type'],
-            'causer_id' => $activity['causer_id'],
-            'properties' => json_encode($activity['properties']),
-            'created_at' => now(),
-            'updated_at' => now(),
-        ];
-    }
-
-    DB::table('activity_log')->insert($processedActivities);
-}
-```
-
-### Issue #3: Search Operations Full Table Scans (MEDIUM)
-**Location**: Activity log search functionality
-**Impact**: Full table scans on large audit logs
-
-#### Problem
-- No proper indexing for search fields
-- Complex search queries without optimization
-- Missing search result caching
-
-#### Solution
-```php
-// IMPLEMENT OPTIMIZED SEARCH WITH CACHING
-public function searchActivities($searchTerm, $filters = [])
-{
-    $cacheKey = "activity_search_" . md5($searchTerm . serialize($filters));
-
-    return Cache::remember($cacheKey, 300, function() use ($searchTerm, $filters) {
-        $query = ActivityLog::with(['causer', 'subject'])
-            ->where(function($q) use ($searchTerm) {
-                $q->where('description', 'LIKE', "%{$searchTerm}%")
-                  ->orWhere('log_name', 'LIKE', "%{$searchTerm}%")
-                  ->orWhereHas('causer', function($subQ) use ($searchTerm) {
-                      $subQ->where('name', 'LIKE', "%{$searchTerm}%")
-                           ->orWhere('email', 'LIKE', "%{$searchTerm}%");
-                  });
-            });
-
-        // Apply additional filters
-        $this->applyFilters($query, $filters);
-
-        return $query->orderBy('created_at', 'desc')
-            ->paginate(50);
-    });
-}
-```
-
-## 🔧 Database Emergency Indexes
-
-### Critical Indexes (Add immediately):
-```sql
--- Activity log performance
-CREATE INDEX idx_activity_log_subject_created ON activity_log(subject_type, subject_id, created_at);
-CREATE INDEX idx_activity_log_causer_created ON activity_log(causer_type, causer_id, created_at);
-CREATE INDEX idx_activity_log_log_name_created ON activity_log(log_name, created_at);
-CREATE INDEX idx_activity_log_description ON activity_log(description(255));
-
--- Search performance
-CREATE INDEX idx_activity_log_search ON activity_log(description(100), log_name, created_at);
-
--- Filtering performance
-CREATE INDEX idx_activity_log_created_at ON activity_log(created_at);
-CREATE INDEX idx_activity_log_subject_type ON activity_log(subject_type);
-CREATE INDEX idx_activity_log_causer_type ON activity_log(causer_type);
-```
-
-## 📊 Expected Performance Improvements
-
-### After Emergency Fixes:
-- **Activity Listing**: 50-100 queries → 1-2 queries (95% reduction)
-- **Batch Processing**: Linear degradation → Constant time (100% improvement)
-- **Search Operations**: Full table scans → Indexed searches (90% improvement)
-- **Page Load Times**: 5-10 seconds → 1-2 seconds (80% improvement)
-
-## 🚀 Implementation Priority
-
-### Phase 1: Emergency Stabilization (Days 1-2)
-1. ✅ Add critical database indexes
-2. ✅ Implement optimized activity listing
-3. ✅ Add search result caching
-4. ✅ Implement bulk processing
-
-### Phase 2: Systematic Optimization (Week 1)
-1. Implement background job processing for heavy operations
-2. Add Redis caching for frequently accessed data
-3. Optimize complex activity queries
-4. Add comprehensive monitoring
-
-### Phase 3: Advanced Optimization (Week 2-3)
-1. Implement activity log partitioning
-2. Add advanced caching strategies
-3. Optimize activity log archiving
-4. Add real-time activity monitoring
-
-## 🔍 Monitoring and Validation
-
-### Performance Metrics to Track:
-- Activity listing query count
-- Search operation performance
-- Batch processing duration
-- Memory usage during operations
-- Cache hit rates
-
-### Testing Strategy:
-1. Load test with large activity datasets
-2. Test search performance with various terms
-3. Validate batch processing with large datasets
-4. Test caching effectiveness
-
-## 🛡️ Data Integrity Considerations
-
-### Activity Log Protection:
-- Maintain audit trail integrity
-- Ensure proper data validation
-- Implement proper error handling
-- Maintain data consistency during bulk operations
-
-### Performance vs Accuracy:
-- Balance between performance and data accuracy
-- Implement data validation checks
-- Monitor for data inconsistencies
-- Maintain comprehensive audit trails
-
-## 📚 Related Documentation
-
-- [QUERY_OPTIMIZATION_ANALYSIS.md](./QUERY_OPTIMIZATION_ANALYSIS.md)
-- [bottlenecks.md](./bottlenecks.md)
-- [event-sourcing.md](./event-sourcing.md)
-
-## 🎯 Implementation Checklist
-
-### Emergency Fixes (Day 1):
-- [ ] Add critical database indexes
-- [ ] Implement optimized activity listing
-- [ ] Test with large activity datasets
-
-### Short-term Optimizations (Week 1):
-- [ ] Implement search result caching
-- [ ] Add bulk processing
-- [ ] Add performance monitoring
-- [ ] Test with production-like data volumes
-
-### Medium-term Improvements (Week 2-3):
-- [ ] Implement background job processing
-- [ ] Add Redis caching
-- [ ] Optimize complex queries
-- [ ] Add real-time monitoring
-
-## ⚠️ Risk Assessment
-
-### Low Risk:
-- Database index additions
-- Caching implementation
-- Background job creation
-
-### Medium Risk:
-- Activity listing logic changes
-- Search functionality modifications
-- Batch processing changes
-
-### High Risk:
-- Core activity log processing changes
-- Database schema modifications
-
-### Mitigation Strategies:
-- Test all changes with production-like data
-- Implement feature flags for new functionality
-- Monitor data integrity during rollout
-- Have rollback plan ready for critical changes
-- Maintain comprehensive data validation
-
-## 🔄 Rollback Plan
-
-### Emergency Rollback:
-1. Revert activity listing changes
-2. Remove new database indexes if causing issues
-3. Disable caching if data inconsistencies occur
-4. Restore original processing logic
-
-### Monitoring During Rollout:
-- Track activity listing performance
-- Monitor search operation accuracy
-- Check memory usage patterns
-- Validate data integrity
-
-## 🎯 Next Steps
-
-1. **Immediate**: Implement emergency fixes in order of priority
-2. **Short-term**: Add monitoring and validation
-3. **Medium-term**: Implement systematic optimizations
-4. **Long-term**: Advanced performance strategies
-
-This document provides the roadmap for resolving the performance issues in the Activity module while maintaining data integrity and functionality.
+Testo uguale o quasi a [Activity Log Optimization - Activity Module](#activity-log-optimization-e123532053). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="performance-optimization-8c37e64ed5"></a>
 
-## Performance Optimization — Module Activity
+## Performance Optimization — Module **Activity**
 
-Fonte `performance-optimization.md`
+Fonte `performance-optimization.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Ottimizzazioni Applicate
 
-~~~yaml
-title: "Performance Optimization — Module Activity"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [performance, optimization, tokens, context]
-related:
-  - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-status: draft
-qmd: "performance optimization   module **activity** activity"
-~~~
-
-</details>
-
-# Performance Optimization — Module **Activity**
-
-## Ottimizzazioni Applicate
-
-### 1. On-Demand Loading (principale)
+##### 1. On-Demand Loading (principale)
 
 **Prima**: Bootstrap caricava tutte le rules (50K+ token)
 **Dopo**: Carico solo what's needed (~2K startup)
 
 ```diff
-- 150+ rules embeddate in agents.md+ 0 rules embeddate — tutte on-demand
+- 150+ rules embeddate in AGENTS.md
+
+- 150+ rules embeddate in AGENTS.md
++ 0 rules embeddate — tutte on-demand
+
+- 150+ rules embeddate in AGENTS.md+ 0 rules embeddate — tutte on-demand
 ```
 
-### 2. Cache Esterna al Repo
+##### 2. Cache Esterna al Repo
 
 ```diff
 - .cache/ (8KB nel repo)
@@ -8462,21 +5917,21 @@ qmd: "performance optimization   module **activity** activity"
 - Git history pulito
 - Nessun rischio di commit cache
 
-### 3. Node Modules Puliti
+##### 3. Node Modules Puliti
 
 ```diff
 - bashscripts/ai/.agents/node_modules/ (58MB)
 + laravel/node_modules/ (singola installazione)
 ```
 
-### 4. Wiki Indici Locali
+##### 4. Wiki Indici Locali
 
 Ogni modulo ha i propri :
 - Ricerca più rapida (scope limitato)
 - Context rilevante per il modulo
 - Non mischia contenuti eterogenei
 
-## Metriche Attuali
+#### Metriche Attuali
 
 | Metric | Before | After |
 |--------|--------|-------|
@@ -8486,9 +5941,9 @@ Ogni modulo ha i propri :
 | **Repo size** | +58MB | -58MB |
 | **Cache in git** | 8KB tracked | 0KB |
 
-## Best Practice per Sviluppatori
+#### Best Practice per Sviluppatori
 
-### Caricamento Efficiente
+##### Caricamento Efficiente
 
 ```python
 # ❌ MAI fare così
@@ -8500,7 +5955,7 @@ if trigger in trigger_map:
     Read specific_rule = Read docs/wiki/rules/$trigger.md
 ```
 
-### Query QMD Efficienti
+##### Query QMD Efficienti
 
 ```bash
 # ❌ Troppo generico — risultati enormi
@@ -8510,7 +5965,7 @@ qmd search "form"
 qmd search "filament form schema conventions"
 ```
 
-### Limitare lo Scope
+##### Limitare lo Scope
 
 ```bash
 # Cerca solo nel modulo corrente
@@ -8520,14 +5975,14 @@ qmd search "validation" -c Activity
 qmd search "global validation rules"
 ```
 
-## Prossimi Miglioramenti (TODO)
+#### Prossimi Miglioramenti (TODO)
 
 1. **Auto-index rebuild** — Dopo 500 file changes, `qmd index rebuild`
 2. **Hooks pre-task** — Auto-memory sync
 3. **Context-mode batch** — Convertire script in batch exec
 4. **Permissions allowlist** — .claude/settings.json
 
-## Monitoring
+#### Monitoring
 
 Controlla performance attuali:
 
@@ -8539,11 +5994,11 @@ du -sh ~/.cache/qmd-cache/
 context-mode ctx-stats
 ```
 
-## Riferimenti
+#### Riferimenti
 
-- [Global Performance Guide](../../docs/wiki/concepts/performance-optimization.md)
-- [On-Demand Pattern](raccolta-architettura.md#on-demand-pattern-f9bad3ffd7)
-- [QMD Setup](raccolta-strumenti.md#qmd-setup-b64aa36846)
+- [Global Performance Guide](../../../../docs/wiki/concepts/performance-optimization.md)
+- [On-Demand Pattern](raccolta-architettura.md#on-demand-pattern-1df90351a0)
+- [QMD Setup](raccolta-strumenti.md#qmd-setup-aae4857211)
 
 ---
 *Status: Ottimizzato | Token risparmiati: ~48K per session*
@@ -8573,22 +6028,6 @@ https://laraveldaily.com/post/filament-activity-logs-three-packages-comparison-r
 
 Fonte `root-txt-files/filament-1.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: 'Filament 1 — risorse esterne'
-module: Activity
-type: reference
-slug: filament-1
-description: 'Elenco di 1 riferimenti esterni raccolti per filament 1, deduplicati e convertiti da un dump di link.'
-tags: [migrato-da-txt, activity]
-converted_from: filament-1.txt
-created: 2026-08-24
-updated: 2026-08-24
-~~~
-
-</details>
-
 # Filament 1 — risorse esterne
 
 > Fonti raccolte durante lo studio dell'argomento. Una fonte vale quando la si
@@ -8604,22 +6043,6 @@ updated: 2026-08-24
 ## Filament import — risorse esterne
 
 Fonte `root-txt-files/filament-import.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: 'Filament import — risorse esterne'
-module: Activity
-type: reference
-slug: filament-import
-description: 'Elenco di 1 riferimenti esterni raccolti per filament import, deduplicati e convertiti da un dump di link.'
-tags: [migrato-da-txt, activity]
-converted_from: filament-import.txt
-created: 2026-08-24
-updated: 2026-08-24
-~~~
-
-</details>
 
 # Filament import — risorse esterne
 
@@ -8637,22 +6060,6 @@ updated: 2026-08-24
 
 Fonte `root-txt-files/filament.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: 'Filament — risorse esterne'
-module: Activity
-type: reference
-slug: filament
-description: 'Elenco di 1 riferimenti esterni raccolti per filament, deduplicati e convertiti da un dump di link.'
-tags: [migrato-da-txt, activity]
-converted_from: filament.txt
-created: 2026-08-24
-updated: 2026-08-24
-~~~
-
-</details>
-
 # Filament — risorse esterne
 
 > Fonti raccolte durante lo studio dell'argomento. Una fonte vale quando la si
@@ -8668,19 +6075,6 @@ updated: 2026-08-24
 ## SimpleChartWidget - Analisi Problemi e Miglioramenti UI/UX
 
 Fonte `simplechartwidget-problems-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "SimpleChartWidget - Analisi Problemi e Miglioramenti UI/UX"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "simplechartwidget - analisi problemi e miglioramenti ui/ux activity"
-~~~
-
-</details>
 
 # SimpleChartWidget - Analisi Problemi e Miglioramenti UI/UX
 
@@ -9184,8 +6578,8 @@ Nessuna.
 
 ## Collegamenti
 
-- [Roadmap Activity](raccolta-storie-e-requisiti-parte-b.md#roadmap-51abe96bc4)
-- [Indice task Activity](raccolta-funzionalita-parte-b.md#tasks-index-bfd6b8402c)
+- [Roadmap Activity](raccolta-storie-e-requisiti.md#roadmap-51abe96bc4)
+- [Indice task Activity](raccolta-funzionalita-parte-a.md#tasks-index-bfd6b8402c)
 
 
 <a id="performance-optimization-f6e0fb5f4d"></a>
@@ -9249,32 +6643,7 @@ Consider using read replicas for read-heavy workloads. Implement query result pa
 
 ## Pagina Log — consultare i file di storage/logs dal pannello, senza SSH/FTP
 
-Fonte `wiki/concepts/log-viewer-page-no-ssh.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Pagina Log — consultare i file di storage/logs dal pannello, senza SSH/FTP"
-type: concept
-status: implemented-pending-production-check
-module: Activity
-created: 2026-09-20
-updated: 2026-09-20
-tags: [log, logs, log-viewer, filament, no-ssh, monitoring, storage-logs, invites]
-qmd: "Activity LogViewer pagina log storage/logs senza ssh ftp file di log survey app_requests laravel.log coda tail download"
-related:
-  - ../../stories/activity-admin-log-viewer-page.story.md
-  - ../../../../Quaeris/docs/stories/quaeris-admin-log-viewer-no-ssh.md
-  - ../../../../Xot/docs/wiki/concepts/env-widget-no-ssh-env-editor.md
-  - ../../../../Xot/app/Filament/Resources/LogResource.php
-issues:
-  - "https://github.com/laraxot/module_quaeris_fila5/issues/49"
-  - "https://github.com/laraxot/base_quaeris_fila5/issues/204"
-discussions:
-  - "https://github.com/laraxot/base_quaeris_fila5/discussions/205"
-~~~
-
-</details>
+Fonte `wiki/concepts/log-viewer-page-no-ssh.md` · stato implemented-pending-production-check
 
 # Pagina Log — leggere i file di `storage/logs` dal pannello
 
@@ -9384,7 +6753,7 @@ una decisione o un ambiente che qui manca:
    contraddicono. Le chiavi seguono la prassi delle pagine esistenti (es. `xot::artisan-commands-manager.messages.command_completed`).
 
 Corretto nello stesso giro: la story ora esiste anche in Activity (`docs/stories/activity-admin-log-viewer-page.story.md`, `related:`
-bidirezionale con quella di Quaeris) e le story sono registrate in `docs/implementation-artifacts/sprint-status.yaml`.
+bidirezionale con quella di Quaeris) e le story sono registrate in `docs/agenti-e-operazioni/implementation-artifacts/sprint-status.yaml`.
 
 ## Relazione con `/xot/admin/logs`
 
@@ -9413,21 +6782,6 @@ con `useStoragePath()`: non leggono né scrivono mai il vero `storage/logs`.
 ## Wiki Overview
 
 Fonte `wiki/overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Wiki Overview"
-module: "Activity"
-type: overview
-created: "2026-04-15T08:28:40Z"
-updated: "2026-04-15T08:28:40Z"
-status: draft
-tags: [docs, activity, wiki]
-qmd: "activity wiki overview activity"
-~~~
-
-</details>
 
 # Activity Wiki Overview
 
@@ -9491,39 +6845,15 @@ docs/
 
 <a id="completion-status-3b20579c65"></a>
 
-## Activity: stato completamento modulo
+## Activity — stato completamento
 
-Fonte `wiki/overviews/completion-status.md`
+Fonte `wiki/overviews/completion-status.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity: stato completamento modulo"
-type: overview
-tags: [activity, completion, phpstan, pest, audit-log]
-created: 2026-06-13
-updated: 2026-06-13
-qmd: "Activity modulo completamento audit log PHPStan Pest expect Assert"
-issues:
-  - "https://github.com/laraxot/module_activity_fila5/issues/18"
-discussions:
-  - "https://github.com/laraxot/module_activity_fila5/discussions/16"
-related:
-  - ../concepts/phpstan-pest-discipline.md
-  - ../concepts/activity-log-single-migration-contract.md
-  - ../../../Xot/docs/wiki/overviews/platform-completion-roadmap.md
-status: draft
-~~~
-
-</details>
-
-# Activity: stato completamento
-
-## Scopo modulo
+#### Scopo modulo
 
 Tracciamento eventi utente/modello (audit log) per Fixcity e piattaforma. Business: **sapere chi ha fatto cosa e quando** senza duplicare logica in ogni modulo.
 
-## Qualità (2026-06-13)
+#### Qualità (2026-06-13)
 
 | Gate | Stato |
 |------|-------|
@@ -9531,11 +6861,11 @@ Tracciamento eventi utente/modello (audit log) per Fixcity e piattaforma. Busine
 | Pest | 🔄 verificare dopo fix DB test (`forge_mysql_25_1`) |
 | Migrazione `activity_log` | ✅ 1 file `create_*` owner |
 
-## Migliorie applicate (sessione gate)
+#### Migliorie applicate (sessione gate)
 
 Convertiti **7 file** in `tests/Unit/Actions/`:
 
-- `ActivityLoggerTest.php`: massivo: tutte le `expect()` → `Assert::assert*()`
+- `ActivityLoggerTest.php` — massivo: tutte le `expect()` → `Assert::assert*()`
 - `LogActionsTest.php`, `LogModelCreatedActionTest.php`, `LogModelUpdatedActionTest.php`, `LogModelDeletedActionTest.php`
 - `LogUserLoginActionTest.php`, `LogUserLogoutActionTest.php`
 
@@ -9544,36 +6874,36 @@ Pattern:
 ```php
 use PHPUnit\Framework\Assert;
 
-// Factory: createOne() non make(): evita argument.type Collection|User
+// Factory: createOne() non make() — evita argument.type Collection|User
 $user = UserFactory::new()->createOne();
 Assert::assertInstanceOf(User::class, $user);
 
 // Eccezioni: try/catch, non test()->throws() (PHPStan function.void)
 ```
 
-Dettaglio: [phpstan-pest-discipline](raccolta-verifiche-parte-d.md#phpstan-pest-discipline-6fe2823c5f).
+Dettaglio: [phpstan-pest-discipline](raccolta-verifiche-parte-b.md#phpstan-pest-discipline-6fe2823c5f).
 
-## Da completare
+#### Da completare
 
-### P1: Test runtime
+##### P1 — Test runtime
 - [ ] Pest green su `Modules/Activity/tests` con DB test configurato
 - [ ] Issue [#18](https://github.com/laraxot/module_activity_fila5/issues/18) coverage
 
-### P2: Pulizia legacy
+##### P2 — Pulizia legacy
 - [ ] Audit test duplicati `BaseModelBusinessLogic*` in `tests/` (se ancora presenti)
 - [ ] Rimuovere file obsoleti in `docs/archive/` solo dopo ingest wiki
 
-### P3: Integrazione Fixcity
+##### P3 — Integrazione Fixcity
 - [ ] Verificare `LogUserLoginAction` / logout su flusso auth User
 - [ ] Activity su CRUD ticket (created/updated/deleted) via listener o Action
 
-## Non fare
+#### Non fare
 
 - Convertire Pest in classi PHPUnit
 - `RefreshDatabase` / `migrate:fresh`
 - Modificare `phpstan.neon`
 
-## Hub piattaforma
+#### Hub piattaforma
 
 [Roadmap completamento piattaforma](../../../Xot/docs/wiki/overviews/platform-completion-roadmap.md)
 
@@ -9675,7 +7005,7 @@ _Fonte: `filament/archive/filament-v4-upgrade.md`_
 
 # Filament v4 Upgrade Documentation
 
-This archived copy points to the maintained module documentation: [filament-v4-upgrade.md](../filament-v4-upgrade.md).
+This archived copy points to the maintained module documentation: [filament-v4-upgrade.md](#filament-v4-upgrade-7cbe068361).
 
 ## Filament v4 Icon Size Attribute Fix
 

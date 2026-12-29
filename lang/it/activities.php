@@ -7,6 +7,8 @@ return [
     'title' => 'Cronologia :record',
     'default_datetime_format' => 'd/m/Y, H:i:s',
     'table' => [
+        'empty_heading' => 'Nessuna attività registrata',
+        'empty_description' => 'Non ci sono attività da mostrare: rimuovi i filtri attivi.',
         'field' => 'Campo',
         'old' => 'Vecchio',
         'new' => 'Nuovo',
@@ -34,17 +36,17 @@ return [
     'no_description' => 'Nessuna descrizione disponibile',
     'modified' => 'Modificato',
     'fields_modified' => ':count campo modificato|:count campi modificati',
-    'anonymous' => 'Utente Anonimo',
-    'label' => 'Activities',
-    'plural_label' => 'Activities (Plurale)',
+    'anonymous' => 'Utente anonimo',
+    'label' => 'Attività',
+    'plural_label' => 'Attività',
     'navigation' => [
-        'name' => 'Activities',
-        'plural' => 'Activities',
+        'name' => 'Attività',
+        'plural' => 'Attività',
         'group' => [
-            'name' => 'General',
-            'description' => 'General Settings',
+            'name' => 'Generale',
+            'description' => 'Impostazioni generali',
         ],
-        'label' => 'Activities',
+        'label' => 'Attività',
         'sort' => 1,
         'icon' => 'heroicon-o-collection',
     ],
@@ -56,54 +58,54 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'log_name' => [
-            'label' => 'Log name',
+            'label' => 'Registro',
         ],
         'description' => [
             'label' => 'Descrizione',
         ],
         'event' => [
-            'label' => 'Event',
+            'label' => 'Evento',
         ],
         'subject_type' => [
-            'label' => 'Subject type',
+            'label' => 'Tipo di oggetto',
         ],
         'subject_id' => [
-            'label' => 'Subject id',
+            'label' => 'ID dell\'oggetto',
         ],
         'causer_type' => [
-            'label' => 'Causer type',
+            'label' => 'Tipo di autore',
         ],
         'causer_id' => [
-            'label' => 'Causer id',
+            'label' => 'ID dell\'autore',
         ],
         'batch_uuid' => [
-            'label' => 'Batch uuid',
+            'label' => 'UUID del gruppo',
         ],
         'properties' => [
-            'label' => 'Properties',
+            'label' => 'Proprietà',
         ],
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Activities',
+            'label' => 'Crea attività',
         ],
         'edit' => [
-            'label' => 'Modifica Activities',
+            'label' => 'Modifica attività',
         ],
         'delete' => [
-            'label' => 'Elimina Activities',
+            'label' => 'Elimina attività',
             'tooltip' => 'Elimina',
         ],
         'layout' => [
@@ -111,6 +113,14 @@ return [
         ],
         'view' => [
             'label' => 'Visualizza',
+        ],
+    ],
+    'filters' => [
+        'log_name' => [
+            'label' => 'Registro',
+        ],
+        'event' => [
+            'label' => 'Evento',
         ],
     ],
 ];

@@ -6,7 +6,7 @@ return [
     'navigation' => [
         'icon' => 'heroicon-o-document-text',
         'group' => 'Überwachung',
-        'label' => 'Log',
+        'label' => 'Systemlog',
         'sort' => 64,
     ],
     'title' => 'Systemlog',

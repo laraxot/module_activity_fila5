@@ -3,7 +3,8 @@ title: "Activity · Architettura"
 type: reference
 qmd: "Activity Architettura indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Activity · Architettura
@@ -16,302 +17,79 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Activity — Migrazioni](#migrations-cb9d5b8565) · `MIGRATIONS.md`
 - [On-Demand Pattern — Module Activity](#on-demand-pattern-f9bad3ffd7) · `ON-DEMAND-PATTERN.md`
 - [Activity Module Patterns](#patterns-33b2d9ba43) · `PATTERNS.md`
-- [Accessor Delegation Pattern (SACRO)](#accessor-delegation-pattern-015ad1a796) · `accessor-delegation-pattern.md`
+- [Accessor Delegation Pattern (SACRO)](#accessor-delegation-pattern-015ad1a796) · `accessor-delegation-pattern.md` · stato draft
 - [ListLogActivitiesAction - Documentazione Completa](#list-log-activities-action-6c8a67fd3c) · `actions/list-log-activities-action.md`
 - [Actions Convention](#actions-convention-cc2493b974) · `actions-convention.md`
 - [Advanced Event Sourcing Patterns for Healthcare Applications](#advanced-event-sourcing-patterns-1-549fc07cc4) · `advanced-event-sourcing-patterns-1.md`
 - [Advanced Event Sourcing Patterns for Healthcare Applications](#advanced-event-sourcing-patterns-duplicate-5202ebc159) · `advanced-event-sourcing-patterns-duplicate.md`
 - [Advanced Event Sourcing Patterns for Healthcare Applications](#advanced-event-sourcing-patterns-healthcare-applications-d9b759360c) · `advanced-event-sourcing-patterns-healthcare-applications.md`
-- [Advanced Event Sourcing Patterns for Healthcare Applications](#advanced-event-sourcing-patterns-7d105d0e06) · `advanced-event-sourcing-patterns.md`
+- [Advanced Event Sourcing Patterns for Healthcare Applications](#advanced-event-sourcing-patterns-7d105d0e06) · `advanced-event-sourcing-patterns.md` · stato draft
 - [Advanced Event Sourcing Patterns for Healthcare Applications](#advanced-event-sourcing-patterns-bffce3e2c6) · `advanced_event_sourcing_patterns.md`
 - [Anti-Pattern: Environment-Specific Logic in Models](#anti-pattern-model-env-hack-606176d3b6) · `anti-pattern-model-env-hack.md`
 - [Anti-Pattern: Redundant Property Override in Extended Models](#anti-pattern-redundant-property-override-3c168bc221) · `anti-pattern-redundant-property-override.md`
-- [Activity Module: Database Connection: Pattern Corretto](#dedicated-connection-59823a1dcb) · `architecture/dedicated-connection.md`
-- [Modulo Activity](#structure-21124eb80b) · `architecture/structure.md`
-- [Architecture rules (puntatore)](#architecture-rules-0166b43811) · `architecture-rules.md`
-- [Activity Module Architecture](#architecture-4e03c430fc) · `architecture.md`
-- [BaseModel Activity: Perché $connection = 'activity' e NON null](#basemodel-connection-why-activity-not-null-d0e5a3a403) · `basemodel-connection-why-activity-not-null.md`
+- [Activity Module — Database Connection: Pattern Corretto](#dedicated-connection-59823a1dcb) · `architecture/dedicated-connection.md` · stato draft
+- [Modulo Activity](#structure-21124eb80b) · `architecture/structure.md` · stato draft
+- [Architecture rules (puntatore)](#architecture-rules-0166b43811) · `architecture-rules.md` · stato draft
+- [Architecture Documentation](#architecture-4e03c430fc) · `architecture.md` · stato stale
+- [BaseModel Activity: Perché $connection = 'activity' e NON null](#basemodel-connection-why-activity-not-null-d0e5a3a403) · `basemodel-connection-why-activity-not-null.md` · stato draft
 - [Contracts Naming & Placement](#contracts-naming-8570a3aea6) · `contracts-naming.md`
-- [⚠️ CRITICAL: MAI FARE migrate:refresh/fresh/rollback O --force 🔴🔴](#critical-migration-constraints-dcfdb1b9b3) · `critical-migration-constraints.md`
-- [⚠️ CRITICAL: MAI FARE migrate:refresh/fresh/rollback O --force 🔴🔴](#critical-migration-constraints-dcfdb1b9b3) · `critical_migration_constraints.md`
 - [Data Models](#data-models-597474d653) · `data-models.md`
 - [Migrazioni del modulo Activity](#migrations-9e8d56dc1b) · `database/migrations.md`
 - [Regola: Connessioni Database - Modulo Activity](#database-connections-2314aebb91) · `database-connections.md`
-- [Activity Module Database Schema](#database-schema-41ac4d4405) · `database-schema.md`
-- [Fix: subject_id e causer_id devono supportare UUID](#subject-id-causer-id-uuid-migration-fix-d6a03777a1) · `errori/subject-id-causer-id-uuid-migration-fix.md`
+- [Fix: subject_id e causer_id devono supportare UUID](#subject-id-causer-id-uuid-migration-fix-d6a03777a1) · `errori/subject-id-causer-id-uuid-migration-fix.md` · stato draft
 - [JpGraph Class Reference - Analisi Completta 2024](#jpgraph-class-reference-comprehensive-analysis-45639cae85) · `jpgraph-class-reference-comprehensive-analysis.md`
-- [Migration Spatie Activity Log Integration](#migration-spatie-integration-881f39e36c) · `migration-spatie-integration.md`
-- [Activity — Migrazioni](#migrations-cb9d5b8565) · `migrations.md`
+- [Migration Spatie Activity Log Integration](#migration-spatie-integration-881f39e36c) · `migration-spatie-integration.md` · stato draft
 - [Activity Module - Model Classification](#model-classification-7fb745de86) · `model-classification.md`
-- [modelli factory seeder analisi 1](#modelli-factory-seeder-analisi-1-317410cd0f) · `modelli-factory-seeder-analisi-1.md`
+- [Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, , Xot](#modelli-factory-seeder-analisi-1-317410cd0f) · `modelli-factory-seeder-analisi-1.md`
 - [Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, SaluteMo, Xot=======](#modelli-factory-seeder-analisi-b248e73702) · `modelli-factory-seeder-analisi.md`
 - [Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, SaluteMo, Xot](#modelli-factory-seeder-analisi-c46c4fa77f) · `modelli_factory_seeder_analisi.md`
 - [Models Analysis - Activity Module](#models-analysis-fc6afa5bd5) · `models-analysis.md`
 - [Analisi Modelli, Factory e Seeder - Modulo Activity](#models-factory-seeder-analysis-54cbe33bc4) · `models-factory-seeder-analysis.md`
-- [NestedSet Migration Best Practices - Activity Module](#nestedset-migration-best-practices-fa92d045a3) · `nestedset-migration-best-practices.md`
-- [On-Demand Pattern — Module Activity](#on-demand-pattern-1df90351a0) · `on-demand-pattern.md`
-- [Activity Module Patterns](#patterns-33b2d9ba43) · `patterns.md`
-- [Queueable Actions: Activity Module](#queueable-actions-c2ff2aa791) · `queueable-actions.md`
+- [NestedSet Migration Best Practices - Activity Module](#nestedset-migration-best-practices-fa92d045a3) · `nestedset-migration-best-practices.md` · stato draft
+- [On-Demand Pattern — Module **Activity**](#on-demand-pattern-1df90351a0) · `on-demand-pattern.md` · stato draft
+- [Queueable Actions — Activity Module Doctrine](#queueable-actions-c2ff2aa791) · `queueable-actions.md` · stato draft
 - [Karpathy LLM Wiki Pattern](#karpathy-llm-wiki-pattern-0d745c535b) · `raw/articles/karpathy-llm-wiki-pattern.md`
 - [Migration: Support → Actions](#support-to-actions-migration-4c45c2463c) · `support-to-actions-migration.md`
 - [Activity Module - Third-Party Model Patterns](#third-party-model-patterns-87f4543169) · `third-party-model-patterns.md`
 - [Architettura Bank (Event Sourcing)](#02-architettura-5e9b8e1c6b) · `use_cases/bank/02-architettura.md`
-- [Architettura di Larabank con Event Sourcing](#architecture-ec98f1268f) · `use_cases/bank/architecture.md`
-- [Architettura Bank (Event Sourcing)](#architettura-a23c8d62f5) · `use_cases/bank/architettura.md`
+- [Architettura di Larabank con Event Sourcing](#architecture-ec98f1268f) · `use_cases/bank/architecture.md` · stato draft
+- [Architettura Bank (Event Sourcing)](#architettura-a23c8d62f5) · `use_cases/bank/architettura.md` · stato draft
 - [Modello di Dominio - Use Case Bancario](#domain-model-a8e064d37e) · `use_cases/bank/domain-model.md`
 - [Architettura di un  nome progetto ion Market](#02-architettura-efc0740a58) · `use_cases/prediction_market/02-architettura.md`
 - [Architettura a Moduli vs Domain per  nome progetto ion Market](#11-architettura-moduli-vs-domain-0d34436f46) · `use_cases/prediction_market/11-architettura-moduli-vs-domain.md`
-- [Architettura del Modulo  nome progetto ion Market](#architecture-dcb2321b94) · `use_cases/prediction_market/architecture.md`
+- [🏗️ Architettura del Modulo ion Market](#architecture-dcb2321b94) · `use_cases/prediction_market/architecture.md` · stato draft
 - [Architettura a Moduli vs Domain per  nome progetto ion Market](#architettura-moduli-vs-domain-f89dcf455d) · `use_cases/prediction_market/architettura-moduli-vs-domain.md`
-- [Architettura di un  nome progetto ion Market](#architettura-fea48e8503) · `use_cases/prediction_market/architettura.md`
+- [Architettura di un ion Market](#architettura-fea48e8503) · `use_cases/prediction_market/architettura.md` · stato draft
 - [Modello di Dominio -  nome progetto ion Market](#domain-model-9fd7dd36fb) · `use_cases/prediction_market/domain-model.md`
 - [Architettura di uno Shop Event Sourced](#02-architettura-c0afb29cdf) · `use_cases/shop/02-architettura.md`
 - [Architettura del Carrello della Spesa](#architecture-54a287dd1b) · `use_cases/shop/architecture.md`
-- [Architettura di uno Shop Event Sourced](#architettura-bb108d24f0) · `use_cases/shop/architettura.md`
+- [Architettura di uno Shop Event Sourced](#architettura-bb108d24f0) · `use_cases/shop/architettura.md` · stato draft
 - [Actions convention](#actions-convention-0cfc474190) · `wiki/concepts/actions-convention.md`
 - [activity_log — una migrazione per modello](#activity-log-single-migration-contract-ceb0a9a447) · `wiki/concepts/activity-log-single-migration-contract.md`
 - [Activity Migration Ownership](#activity-migration-ownership-94aad52f3b) · `wiki/concepts/activity-migration-ownership.md`
-- [Anti pattern model env hack](#anti-pattern-model-env-hack-5d1b074285) · `wiki/concepts/anti-pattern-model-env-hack.md`
+- [Anti-Pattern: Environment-Specific Logic in Models](#anti-pattern-model-env-hack-5d1b074285) · `wiki/concepts/anti-pattern-model-env-hack.md` · stato superseded
 - [Anti pattern redundant property override](#anti-pattern-redundant-property-override-1b838f6d8d) · `wiki/concepts/anti-pattern-redundant-property-override.md`
 - [Event sourcing patterns](#event-sourcing-patterns-8c7b7fb055) · `wiki/concepts/event-sourcing-patterns.md`
-- [Regola: 1 Modello = 1 Migration + 1 Seeder: Modulo Activity](#model-migration-seeder-rule-d3e2ee0c7c) · `wiki/concepts/model-migration-seeder-rule.md`
-- [no app/Support — Activity QueueableAction](#no-app-support-queueable-actions-1051fd06fd) · `wiki/concepts/no-app-support-queueable-actions.md`
+- [Regola: 1 Modello = 1 Migration + 1 Seeder — Modulo Activity](#model-migration-seeder-rule-d3e2ee0c7c) · `wiki/concepts/model-migration-seeder-rule.md` · stato draft
+- [Activity — app/Support/ eliminato](#no-app-support-queueable-actions-1051fd06fd) · `wiki/concepts/no-app-support-queueable-actions.md` · stato draft
 - [No Services / No Support — QueueableAction only](#no-services-no-support-queueable-actions-5a3c50107f) · `wiki/concepts/no-services-no-support-queueable-actions.md`
-- [QueueableAction: unico ingresso execute](#queueable-action-execute-entrypoint-fdf71edc8e) · `wiki/concepts/queueable-action-execute-entrypoint.md`
-- [QueueableAction trait mandatory](#queueable-action-trait-mandatory-bd87d37d25) · `wiki/concepts/queueable-action-trait-mandatory.md`
-- [Schemas & Tables Pattern](#schemas-tables-pattern-dd855b94fe) · `wiki/concepts/schemas-tables-pattern.md`
+- [QueueableAction — unico ingresso execute](#queueable-action-execute-entrypoint-fdf71edc8e) · `wiki/concepts/queueable-action-execute-entrypoint.md` · stato draft
+- [QueueableAction trait — Activity](#queueable-action-trait-mandatory-bd87d37d25) · `wiki/concepts/queueable-action-trait-mandatory.md` · stato draft
+- [Schemas & Tables Pattern](#schemas-tables-pattern-dd855b94fe) · `wiki/concepts/schemas-tables-pattern.md` · stato draft
 - [XotBaseResource Zen Pattern](#xotbase-resource-zen-pattern-a36b3b0bb7) · `wiki/concepts/xotbase-resource-zen-pattern.md`
 - [Anti patterns](#anti-patterns-0d213c4d81) · `wiki/patterns/anti-patterns.md`
 - [QueueableAction execute entrypoint](#queueable-action-execute-entrypoint-f4f685020c) · `wiki/rules/queueable-action-execute-entrypoint.md`
 - [Topic anti-pattern](#anti-pattern-ede649bdb5) · `wiki/topics/anti-pattern.md`
-- [Topic architecture](#architecture-a14a7698b5) · `wiki/topics/architecture.md`
-- [Topic architettura](#architettura-f4e7ac9171) · `wiki/topics/architettura.md`
+- [Topic architecture](#architecture-a14a7698b5) · `wiki/topics/architecture.md` · stato active
+- [Topic architettura](#architettura-f4e7ac9171) · `wiki/topics/architettura.md` · stato active
 
 <a id="architecture-8f6366fd8e"></a>
 
 ## Activity: architettura (diagramma non allineato al codice)
 
-Fonte `ARCHITECTURE.md`
+Fonte `ARCHITECTURE.md` · stato stale
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity: architettura (diagramma non allineato al codice)"
-type: reference
-status: stale
-module: Activity
-updated: 2026-10-14
-tags: [activity, architecture, stale]
-qmd: "activity architettura diagramma repositories services projections stale"
-~~~
-
-</details>
-
-> Nota 2026-10-14 (docs-audit): il diagramma elenca Repositories, Services, Commands e Projections che non esistono in `app/` (cartelle reali: Actions, Adapters, Console, Contracts, Datas, Enums, Events, Exceptions, Filament, Http, Listeners, Models, Providers, Traits, View; `Support` assente, riverificato 2026-10-23). Il modulo non ha un layer Services (regola no-services). Fonte corretta: [README.md](../../README.md) e [wiki/concepts/queueable-action-execute-entrypoint.md](raccolta-architettura.md#queueable-action-execute-entrypoint-fdf71edc8e). Contenuto non riscritto, verificare prima di usarlo.
-
-# Architecture Documentation
-## Activity Module Architecture
-
-### System Overview
-
-The Activity module provides a comprehensive activity logging and event sourcing system for the Laraxot ecosystem. This document describes the module's architecture, components, and design patterns.
-
-### Core Components
-
-Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](raccolta-architettura.md#queueable-action-execute-entrypoint-fdf71edc8e) per la mappa Actions attuale (no Services layer).
-
-```
-Activity Module Architecture
-┌─────────────────────────────────────────────────────────────┐
-│                     Activity Module                          │
-├─────────────────────────────────────────────────────────────┤
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
-│  │   Models     │  │ Repositories │  │  Services    │       │
-│  │              │  │              │  │              │       │
-│  │ ActivityLog  │  │ ActivityRepo │  │ ActivitySvc  │       │
-│  │ StoredEvent  │  │ EventRepo    │  │ EventSvc     │       │
-│  │ Snapshot     │  │ SnapRepo     │  │ SnapSvc      │       │
-│  └──────────────┘  └──────────────┘  └──────────────┘       │
-├─────────────────────────────────────────────────────────────┤
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
-│  │   Events     │  │   Commands   │  │  Projections │       │
-│  │              │  │              │  │              │       │
-│  │ DomainEvent  │  │ CreateAct    │  │ ActivityView │       │
-│  │ StoredEvt    │  │ UpdateAct    │  │ EventView    │       │
-│  └──────────────┘  └──────────────┘  └──────────────┘       │
-├─────────────────────────────────────────────────────────────┤
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
-│  │   Policies   │  │   Actions    │  │   Pages      │       │
-│  │              │  │              │  │              │       │
-│  │ ActPolicy    │  │ LogAct       │  │ ActListPage  │       │
-│  │ EvtPolicy    │  │ RevAct       │  │ EvtListPage  │       │
-│  └──────────────┘  └──────────────┘  └──────────────┘       │
-└─────────────────────────────────────────────────────────────┘
-```
-
-### Data Flow
-
-## Quality Gates
-✅ PHPStan L10: Executed (2026-07-28)# Architecture Documentation
-
-## Activity Module Architecture
-
-### System Overview
-
-The Activity module provides a comprehensive activity logging and event sourcing system for the Laraxot ecosystem. This document describes the module's architecture, components, and design patterns.
-
-### Core Components
-
-Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](raccolta-architettura.md#queueable-action-execute-entrypoint-fdf71edc8e) per la mappa Actions attuale (no Services layer).
-
-```
-Activity Module Architecture
-┌─────────────────────────────────────────────────────────────┐
-│                     Activity Module                          │
-├─────────────────────────────────────────────────────────────┤
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
-│  │   Models     │  │ Repositories │  │  Services    │       │
-│  │              │  │              │  │              │       │
-│  │ ActivityLog  │  │ ActivityRepo │  │ ActivitySvc  │       │
-│  │ StoredEvent  │  │ EventRepo    │  │ EventSvc     │       │
-│  │ Snapshot     │  │ SnapRepo     │  │ SnapSvc      │       │
-│  └──────────────┘  └──────────────┘  └──────────────┘       │
-├─────────────────────────────────────────────────────────────┤
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
-│  │   Events     │  │   Commands   │  │  Projections │       │
-│  │              │  │              │  │              │       │
-│  │ DomainEvent  │  │ CreateAct    │  │ ActivityView │       │
-│  │ StoredEvt    │  │ UpdateAct    │  │ EventView    │       │
-│  └──────────────┘  └──────────────┘  └──────────────┘       │
-├─────────────────────────────────────────────────────────────┤
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
-│  │   Policies   │  │   Actions    │  │   Pages      │       │
-│  │              │  │              │  │              │       │
-│  │ ActPolicy    │  │ LogAct       │  │ ActListPage  │       │
-│  │ EvtPolicy    │  │ RevAct       │  │ EvtListPage  │       │
-│  └──────────────┘  └──────────────┘  └──────────────┘       │
-└─────────────────────────────────────────────────────────────┘
-```
-
-### Data Flow
-
-1. **Event Creation**: User actions trigger domain events
-2. **Event Storage**: Events persisted to `stored_events` table
-3. **Snapshot Creation**: Aggregates create snapshots for performance
-4. **Projection Update**: Read models updated via event handlers
-5. **Query Handling**: Projections queried for activity listings
-
-### Database Schema
-
-```sql
--- Activity Logs
-CREATE TABLE activity_log (
-    id BIGINT PRIMARY KEY,
-    log_name VARCHAR(255),
-    description TEXT,
-    subject_type VARCHAR(255),
-    subject_id BIGINT,
-    causer_type VARCHAR(255),
-    causer_id BIGINT,
-    properties JSON,
-    created_at TIMESTAMP,
-    updated_at TIMESTAMP
-);
-
--- Event Sourcing Tables
-CREATE TABLE stored_events (
-    id BIGINT PRIMARY KEY,
-    event_name VARCHAR(255),
-    aggregate_id VARCHAR(255),
-    aggregate_type VARCHAR(255),
-    event_data JSON,
-    created_at TIMESTAMP
-);
-
-CREATE TABLE snapshots (
-    id BIGINT PRIMARY KEY,
-    aggregate_id VARCHAR(255),
-    aggregate_type VARCHAR(255),
-    version INTEGER,
-    data JSON,
-    created_at TIMESTAMP
-);
-```
-
-### Design Patterns
-
-#### 1. Repository Pattern
-```php
-interface ActivityRepositoryInterface
-{
-    public function find(int $id): ?Activity;
-    public function findBySubject(string $type, int $id): Collection;
-    public function paginate(int $perPage): LengthAwarePaginator;
-}
-```
-
-#### 2. CQRS Pattern
-- **Command Side**: Handles mutations, validates business rules
-- **Query Side**: Optimized read models via projections
-
-#### 3. Event Sourcing
-```php
-class ActivityCreated extends ShouldBroadcast
-{
-    public function __construct(
-        public readonly string $activityType,
-        public readonly array $data
-    ) {}
-}
-```
-
-#### 4. Policy-Based Authorization
-```php
-class ActivityPolicy
-{
-    public function viewAny(User $user): bool
-    {
-        return $user->hasPermissionTo('activities.view');
-    }
-}
-```
-
-### Integration Points
-
-| Component | Integration | Purpose |
-|-----------|-------------|---------|
-| Xot | BaseRepository | Generic repository patterns |
-| User | UserModel | User activity tracking |
-| Filament | ActivityResource | Admin UI integration |
-| spatie/laravel-activitylog | Third-party | Alternative logging |
-| spatie/laravel-event-sourcing | Core dependency | Event sourcing engine |
-
-### Performance Considerations
-
-1. **Database Indexing**: Composite indexes on `subject_type`, `causer_type`
-2. **Caching**: Redis cache for activity counts (TTL: 5 minutes)
-3. **Pagination**: Cursor-based pagination for large datasets
-4. **Archiving**: Old events archived to separate table
-
-### Scaling Strategy
-
-- **Horizontal**: Read replicas for query-heavy operations
-- **Vertical**: Index optimization for write-heavy periods
-- **Event Sourcing**: Enables temporal querying and replay
-
-### Extension Points
-
-1. **Event Handlers**: Add custom handlers via service container
-2. **Projectors**: Create new projections for specialized views
-3. **Middleware**: Add activity logging middleware to routes
-4. **Custom Events**: Extend base event classes
-
-### Related Documentation
-
-- [Security](raccolta-sicurezza.md#security-013c61324b)
-- [Quality](raccolta-storie-e-requisiti-parte-b.md#quality-15f87b2da9)
-- [Performance](PERFORMANCE.md) _(target mancante, verificato 2026-10-14)_
-- [Testing](raccolta-verifiche-parte-d.md#testing-c7f6993de0)
+Testo uguale o quasi a [Architecture Documentation](#architecture-4e03c430fc). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="critical-migration-constraints-dcfdb1b9b3"></a>
@@ -320,73 +98,12 @@ class ActivityPolicy
 
 Fonte `CRITICAL_MIGRATION_CONSTRAINTS.md`
 
-# ⚠️ CRITICAL: MAI FARE migrate:refresh/fresh/rollback O --force 🔴🔴
+Testo uguale o quasi a [⚠️ CRITICAL: MAI FARE migrate:refresh/fresh/rollback O --force 🔴🔴](../argomenti/dati.md#critical-migration-constraints-aab72afb3c). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
-## I Dati Sono SACRI
+Righe presenti solo qui:
 
-**QUESTO È UN PROMEMORIA PERMANENTE PER TUTTI GLI AI AGENTI**
 
-### ❌ MAI E POI MAI FARE
-
-```bash
-php artisan migrate:refresh    # CANCELLA I DATI
-php artisan migrate:fresh      # CANCELLA I DATI
-php artisan migrate:rollback   # CANCELLA I DATI
-php artisan migrate --force    # PERICOLOSO IN PRODUZIONE
-```
-
-### ✅ SOLO FARE QUESTO
-
-```bash
-php artisan migrate                         # ✅ Preserva i dati
-php artisan migrate --path=...              # ✅ Preserva i dati
-
-# Produzione (con backup e maintenance)
-php artisan down                            # Maintenance mode
-mysqldump -u user -p db > backup.sql        # Backup
-php artisan migrate --path=...              # Migration SENZA --force
-php artisan up                              # Riattiva
-```
-
-## Perché
-
-Le migration Laraxot sono **IDEMPOTENTI**:
-- Usano `if (! $this->hasColumn())`
-- Aggiungono solo ciò che manca
-- **NON cancellano MAI i dati**
-
-`migrate:refresh` esegue `down()` che **DISTRUGGE** la tabella e **CANCELLA** tutti i dati.
-
-`migrate --force` **BYPASSA LA SICUREZZA** di produzione:
-- Nessuna conferma richiesta
-- Può eseguire migration distruttive
-- **SOLO per CI/CD automatizzato**
-
-## Conseguenze
-
-Se esegui `migrate:refresh`:
-1. **Perdi tutti i dati** nella tabella
-2. **Violazione grave** delle regole del progetto
-3. **Devi ripristinare** da backup
-
-Se esegui `migrate --force` in produzione:
-1. **Bypassi le protezioni** di Laravel
-2. **Rischio corruzione** dati
-3. **Possibile downtime** non pianificato
-
-## Documentazione Completa
-
-📖 `laravel/Modules/Activity/docs/errori/MAI_FARE_MIGRATE_REFRESH.md`
-
-## Regole Correlate
-
-- [Forward-Only Philosophy](docs/claude/project-rules-summary.md)
-- [QWEN.md](QWEN.md) - Sezione 7: Database SACRO
-- [AGENTS.md](AGENTS.md) - Regola Critica
-
----
-
-**URLATO PER ESSERE LETTO PRIMA DI OGNI MIGRATION** 🔴🔴🔴
+**⚠️ CRITICAL: MAI FARE migrate:refresh/fresh/rollback O --force 🔴🔴**
 
 
 <a id="database-schema-41ac4d4405"></a>
@@ -394,18 +111,6 @@ Se esegui `migrate --force` in produzione:
 ## Activity Module Database Schema
 
 Fonte `DATABASE-SCHEMA.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Module Database Schema"
-type: reference
-tags: [activity, database, schema]
-created: 2026-07-28
-updated: 2026-07-28
-~~~
-
-</details>
 
 # Activity Module — Database Schema
 
@@ -434,28 +139,12 @@ created_at, updated_at TIMESTAMP
 
 Fonte `MIGRATIONS.md`
 
-# Activity — Migrazioni
+Testo uguale o quasi a [Activity: Migrazioni](../argomenti/dati.md#migrations-4b178d34aa). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
-Bridge minimale alla **fonte canonica**:
+Righe presenti solo qui:
 
-> **docs/wiki/rules/migration-convention-zen.md**
 
-Non duplicare la filosofia qui. Questa pagina è solo un ponte.
-
----
-
-## Regola rapida per Activity
-
-- Tutte le migrazioni estendono `XotBaseMigration`
-- Nessun `protected $connection` (si ricava dal modello)
-- Nomi file: `YYYY_MM_DD_HHMMSS_create_<tabella>_table.php`
-- Parità: 1 migrazione = 1 modello = 1 seeder = 1 factory
-
-## Riferimenti
-
-- Regola tecnica: `.kilo/rules/migration-xot-base-standard.md`
-- Pattern completo: `docs/wiki/patterns/migration-xot-base-pattern.md`
-- Zen: `docs/wiki/rules/migration-convention-zen.md`
+**Activity — Migrazioni**
 
 
 <a id="on-demand-pattern-f9bad3ffd7"></a>
@@ -463,21 +152,6 @@ Non duplicare la filosofia qui. Questa pagina è solo un ponte.
 ## On-Demand Pattern — Module Activity
 
 Fonte `ON-DEMAND-PATTERN.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "On-Demand Pattern — Module Activity"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [on-demand, pattern, wiki, qmd]
-related:
-  - ../../docs/wiki/rules/on-demand-pattern.md
-  - ../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-~~~
-
-</details>
 
 # On-Demand Pattern — Module **Activity**
 
@@ -571,119 +245,26 @@ qmd search "<topic>"
 
 Fonte `PATTERNS.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Activity Module: Patterns](../argomenti/architettura.md#patterns-25969847e2). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
-~~~yaml
-title: "Activity Module Patterns"
-type: guide
-tags: [activity, patterns]
-created: 2026-07-28
-updated: 2026-07-28
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Activity Module — Patterns
-
-## Audit Trail Pattern
-
-✅ Log all state changes in Actions:
-```php
-class UpdateUserAction {
-    public function execute(User $user, array $data) {
-        $oldEmail = $user->email;
-        $user->update($data);
-
-        (new LogActivityAction)->execute([
-            'description' => 'Email changed',
-            'type' => 'user.email_changed',
-            'properties' => ['old' => $oldEmail, 'new' => $data['email']],
-        ]);
-    }
-}
-```
-
-## Event Sourcing Pattern
-
-✅ Use event sourcing for critical workflows:
-- Log immutable events in `activities` table
-- Never delete activities (only archive)
-- Replay events to reconstruct state
-
-## Query Pattern
-
-✅ Filter by causer, subject, type:
-```php
-Activity::where('causer_type', User::class)
-    ->where('type', 'post.created')
-    ->orderBy('created_at', 'desc')
-    ->get();
-```
+**Activity Module — Patterns**
 
 
 <a id="accessor-delegation-pattern-015ad1a796"></a>
 
 ## Accessor Delegation Pattern (SACRO)
 
-Fonte `accessor-delegation-pattern.md`
+Fonte `accessor-delegation-pattern.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Accessor Delegation Pattern (SACRO)](../argomenti/documentazione-e-agenti.md#accessor-delegation-pattern-1a258b8def). Originale: `git cat-file -p b2fa075a30501d0db193ecbb01da888c80d2e6f5`.
 
-~~~yaml
-title: "Accessor Delegation Pattern (SACRO)"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "accessor delegation pattern (sacro) activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Accessor Delegation Pattern (SACRO)
-
-Questo documento descrive il pattern di delegazione per gli accessor Eloquent con auto-persistenza, parte degli standard architetturali del modulo.
-
-## Descrizione
-
-Il pattern separa l'orchestrazione dell'accessor dalla logica di calcolo pura. Questo garantisce testabilità, performance e pulizia del codice.
-
-### Struttura
-
-1.  **Accessor (`getSomeValueAttribute`)**: Gestisce il controllo della cache (DB), l'orchestrazione e la persistenza silenziosa.
-2.  **Metodo Puro (`getSomeValue`)**: Contiene la logica di calcolo complessa, senza dipendenze dal DB o effetti collaterali. Deve essere posizionato **vicino** all'accessor per facilità di lettura.
-
-## Esempio
-
-```php
-protected function getSomeValueAttribute(?float $value): ?float
-{
-    if (is_float($value)) {
-        return $value;
-    }
-
-    $result = $this->getSomeValue();
-
-    if ($this->exists) {
-        static::withoutEvents(function () use ($result): void {
-            $this->update(['some_value' => $result]);
-        });
-    }
-
-    return $result;
-}
-
-protected function getSomeValue(): float
-{
-    // Logica complessa...
-    return 42.0;
-}
-```
-
----
-**Riferimenti**:
-- [Documento Canonico AI Agents](../../../../../../.agents/docs/accessor-auto-persistence.md)
-- [00-INDEX.md](../../00-index.md)
+**Accessor Delegation Pattern (SACRO)**
 
 
 <a id="list-log-activities-action-6c8a67fd3c"></a>
@@ -691,19 +272,6 @@ protected function getSomeValue(): float
 ## ListLogActivitiesAction - Documentazione Completa
 
 Fonte `actions/list-log-activities-action.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "ListLogActivitiesAction - Documentazione Completa"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, actions]
-qmd: "listlogactivitiesaction - documentazione completa activity"
-~~~
-
-</details>
 
 # ListLogActivitiesAction - Documentazione Completa
 
@@ -1007,64 +575,12 @@ it('navigates to correct activities page', function () {
 
 Fonte `actions-convention.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Actions Convention](../argomenti/documentazione-e-agenti.md#actions-convention-ee49b383bc). Originale: `git cat-file -p ee4dcddc525c6e6c86f5388d28ab86851b8fb990`.
 
-~~~yaml
-title: "Actions Convention"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "actions convention activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Actions Convention
-
-All classes under `app/Actions/` MUST use the **Spatie QueueableAction** trait
-(`Spatie\QueueableAction\QueueableAction`) and expose a single **`execute()`**
-method as the primary entry point.
-
-## Rationale
-
-- Consistent dispatch: any action can be queued with `dispatch()` without
-  changing its signature.
-- Uniform call site: `(new SomeAction)->execute(...)` across the entire
-  module, making it easy to switch between sync and async execution.
-
-## Enforcement
-
-PHPStan rule `RequireQueueableAction` (see `phpstan.neon`) ensures every
-concrete class in `app/Actions/` uses the trait and declares `execute()`.
-
-## Creation checklist
-
-When adding a new Action class:
-
-```php
-use Spatie\QueueableAction\QueueableAction;
-
-class MyAction
-{
-    use QueueableAction;
-
-    public function execute(/* … */): /* … */
-    {
-        // …
-    }
-}
-```
-
-## Dispatching
-
-```php
-// synchronous
-(new MyAction)->execute($arg);
-
-// queued
-MyAction::dispatch($arg);
-```
+**Actions Convention**
 
 
 <a id="advanced-event-sourcing-patterns-1-549fc07cc4"></a>
@@ -1073,224 +589,15 @@ MyAction::dispatch($arg);
 
 Fonte `advanced-event-sourcing-patterns-1.md`
 
-# Advanced Event Sourcing Patterns for Healthcare Applications
+<a id="advanced-event-sourcing-patterns-1-549fc07cc4-introduction"></a>
+<a id="advanced-event-sourcing-patterns-1-549fc07cc4-core-concepts"></a>
+<a id="advanced-event-sourcing-patterns-1-549fc07cc4-implementation-in-healthcare"></a>
+<a id="advanced-event-sourcing-patterns-1-549fc07cc4-practical-examples"></a>
+<a id="advanced-event-sourcing-patterns-1-549fc07cc4-performance-considerations"></a>
+<a id="advanced-event-sourcing-patterns-1-549fc07cc4-best-practices"></a>
+<a id="advanced-event-sourcing-patterns-1-549fc07cc4-real-world-use-cases"></a>
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Core Concepts](#core-concepts)
-- [Implementation in Healthcare](#implementation-in-healthcare)
-- [Practical Examples](#practical-examples)
-- [Performance Considerations](#performance-considerations)
-- [Best Practices](#best-practices)
-- [Real-world Use Cases](#real-world-use-cases)
-
-## Introduction
-
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-
-## Core Concepts
-
-### 1. Event Sourcing Fundamentals
-- **Events as Source of Truth**: Store all state changes as immutable events
-- **Event Store**: Append-only database for events
-- **Projections**: Materialized views built from events
-- **CQRS**: Separate read and write models
-
-### 2. Advanced Patterns
-- **Aggregate Roots**: Transactional boundaries and consistency
-- **Sagas/Process Managers**: Complex workflows across aggregates
-- **Event Versioning**: Handling schema evolution
-- **Snapshots**: Performance optimization for large aggregates
-
-## Implementation in Healthcare
-
-### Patient Management
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant A as API
-    participant AR as PatientAggregate
-    participant ES as Event Store
-
-    C->>A: Register Patient
-    A->>AR: handle(RegisterPatientCommand)
-    AR->>ES: store(PatientRegistered)
-    AR->>ES: store(ContactInfoUpdated)
-    ES-->>A: Events stored
-    A-->>C: Patient ID
-
-    Note right of ES: Projectors update read models asynchronously
-```
-
-### Medical Record System
-- Each medical interaction generates events
-- Full audit trail of all changes
-- Temporal queries ("show me the record as of last Tuesday")
-
-## Practical Examples
-
-### 1. Prescription Management
-```php
-class PrescriptionAggregate extends AggregateRoot
-{
-    private array $medications = [];
-    private bool $isApproved = false;
-
-    public function prescribe(
-        string $patientId,
-        string $medicationId,
-        string $dosage,
-        string $doctorId
-    ): void {
-        $this->recordThat(new MedicationPrescribed(
-            prescriptionId: $this->uuid(),
-            patientId: $patientId,
-            medicationId: $medicationId,
-            dosage: $dosage,
-            prescribedBy: $doctorId,
-            prescribedAt: now()
-        ));
-    }
-
-    protected function applyMedicationPrescribed(MedicationPrescribed $event): void
-    {
-        $this->medications[$event->medicationId] = [
-            'dosage' => $event->dosage,
-            'status' => 'active',
-            'prescribed_at' => $event->prescribedAt
-        ];
-    }
-}
-```
-
-### 2. Appointment Scheduling
-```php
-class ScheduleAppointmentHandler
-{
-    public function __construct(
-        private EventBus $eventBus,
-        private AppointmentRepository $appointments
-    ) {}
-
-    public function handle(ScheduleAppointmentCommand $command): void
-    {
-        $appointment = Appointment::schedule(
-            $command->appointmentId,
-            $command->patientId,
-            $command->doctorId,
-            $command->scheduledTime,
-            $command->duration
-        );
-
-        $this->appointments->save($appointment);
-
-        $this->eventBus->publish(new AppointmentScheduled(
-            $appointment->id,
-            $appointment->patientId,
-            $appointment->doctorId,
-            $appointment->scheduledTime,
-            $appointment->duration
-        ));
-    }
-}
-```
-
-## Performance Considerations
-
-### 1. Snapshotting
-```php
-class PatientAggregate extends AggregateRoot
-{
-    private int $version = 0;
-    private array $events = [];
-
-    public static function reconstituteFromEvents(UuidInterface $uuid, array $events): self
-    {
-        $aggregate = new static($uuid);
-
-        // Apply all events
-        foreach ($events as $event) {
-            $aggregate->apply($event);
-            $aggregate->version++;
-        }
-
-        return $aggregate;
-    }
-
-    public function snapshot(): PatientSnapshot
-    {
-        return new PatientSnapshot([
-            'aggregate_id' => $this->uuid->toString(),
-            'version' => $this->version,
-            'state' => [
-                // Current state properties
-            ]
-        ]);
-    }
-}
-```
-
-### 2. Read Model Optimization
-- Use dedicated read models for common queries
-- Implement caching strategies
-- Consider eventual consistency where appropriate
-
-## Best Practices
-
-### 1. Event Design
-- Keep events small and focused
-- Use past tense for event names
-- Include all necessary context
-- Make events immutable
-
-### 2. Testing
-```php
-class PatientRegistrationTest extends TestCase
-{
-    /** @test */
-    public function it_registers_a_new_patient()
-    {
-        $patientId = PatientId::generate();
-
-        $this->given()
-            ->when(new RegisterPatient($patientId, 'John', 'Doe', 'john@example.com'))
-            ->then([
-                new PatientRegistered($patientId, 'John', 'Doe', 'john@example.com')
-            ]);
-    }
-}
-```
-
-### 3. Monitoring and Maintenance
-- Monitor event store growth
-- Archive old events when necessary
-- Implement proper backup strategies
-
-## Real-world Use Cases
-
-### 1. Audit Trail
-- Track all changes to patient records
-- Support for regulatory compliance (HIPAA, GDPR)
-- Forensic analysis of data changes
-
-### 2. Temporal Queries
-- View patient history at any point in time
-- Reconstruct state for specific dates
-- Support for "what if" scenarios
-
-### 3. Integration with External Systems
-- Publish events to message queues
-- React to external events
-- Maintain consistency across services
-
-## Conclusion
-
-Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `<nome progetto>` can build a system that not only meets current requirements but can also evolve with future needs.
-
-## References
-- [Event Sourcing in Laravel by Brent Roose](https://event-sourcing-laravel.com/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/project_docs/laravel-event-sourcing/v7/)
-- [Domain-Driven Design by Eric Evans](https://domainlanguage.com/ddd/)
+Testo uguale o quasi a [Advanced Event Sourcing Patterns for Healthcare Applications](../argomenti/event-sourcing.md#advanced-event-sourcing-patterns-1-d62bd87ab1), [Topic event-sourcing](raccolta-conoscenza-parte-a.md#event-sourcing-2b586fa871). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="advanced-event-sourcing-patterns-duplicate-5202ebc159"></a>
@@ -1299,242 +606,15 @@ Event Sourcing provides a robust foundation for healthcare applications by ensur
 
 Fonte `advanced-event-sourcing-patterns-duplicate.md`
 
-<details><summary>Metadati della fonte</summary>
+<a id="advanced-event-sourcing-patterns-duplicate-5202ebc159-introduction"></a>
+<a id="advanced-event-sourcing-patterns-duplicate-5202ebc159-core-concepts"></a>
+<a id="advanced-event-sourcing-patterns-duplicate-5202ebc159-implementation-in-healthcare"></a>
+<a id="advanced-event-sourcing-patterns-duplicate-5202ebc159-practical-examples"></a>
+<a id="advanced-event-sourcing-patterns-duplicate-5202ebc159-performance-considerations"></a>
+<a id="advanced-event-sourcing-patterns-duplicate-5202ebc159-best-practices"></a>
+<a id="advanced-event-sourcing-patterns-duplicate-5202ebc159-real-world-use-cases"></a>
 
-~~~yaml
-title: "Advanced Event Sourcing Patterns for Healthcare Applications"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "advanced event sourcing patterns for healthcare applications activity"
-~~~
-
-</details>
-
-# Advanced Event Sourcing Patterns for Healthcare Applications
-
-## Table of Contents
-- [Introduction](#introduction)
-- [Core Concepts](#core-concepts)
-- [Implementation in Healthcare](#implementation-in-healthcare)
-- [Practical Examples](#practical-examples)
-- [Performance Considerations](#performance-considerations)
-- [Best Practices](#best-practices)
-- [Real-world Use Cases](#real-world-use-cases)
-
-## Introduction
-
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-
-## Core Concepts
-
-### 1. Event Sourcing Fundamentals
-- **Events as Source of Truth**: Store all state changes as immutable events
-- **Event Store**: Append-only database for events
-- **Projections**: Materialized views built from events
-- **CQRS**: Separate read and write models
-
-### 2. Advanced Patterns
-- **Aggregate Roots**: Transactional boundaries and consistency
-- **Sagas/Process Managers**: Complex workflows across aggregates
-- **Event Versioning**: Handling schema evolution
-- **Snapshots**: Performance optimization for large aggregates
-
-## Implementation in Healthcare
-
-### Patient Management
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant A as API
-    participant AR as PatientAggregate
-    participant ES as Event Store
-
-    C->>A: Register Patient
-    A->>AR: handle(RegisterPatientCommand)
-    AR->>ES: store(PatientRegistered)
-    AR->>ES: store(ContactInfoUpdated)
-    ES-->>A: Events stored
-    A-->>C: Patient ID
-
-    Note right of ES: Projectors update read models asynchronously
-```
-
-### Medical Record System
-- Each medical interaction generates events
-- Full audit trail of all changes
-- Temporal queries ("show me the record as of last Tuesday")
-
-## Practical Examples
-
-### 1. Prescription Management
-```php
-class PrescriptionAggregate extends AggregateRoot
-{
-    private array $medications = [];
-    private bool $isApproved = false;
-
-    public function prescribe(
-        string $patientId,
-        string $medicationId,
-        string $dosage,
-        string $doctorId
-    ): void {
-        $this->recordThat(new MedicationPrescribed(
-            prescriptionId: $this->uuid(),
-            patientId: $patientId,
-            medicationId: $medicationId,
-            dosage: $dosage,
-            prescribedBy: $doctorId,
-            prescribedAt: now()
-        ));
-    }
-
-    protected function applyMedicationPrescribed(MedicationPrescribed $event): void
-    {
-        $this->medications[$event->medicationId] = [
-            'dosage' => $event->dosage,
-            'status' => 'active',
-            'prescribed_at' => $event->prescribedAt
-        ];
-    }
-}
-```
-
-### 2. Appointment Scheduling
-```php
-class ScheduleAppointmentHandler
-{
-    public function __construct(
-        private EventBus $eventBus,
-        private AppointmentRepository $appointments
-    ) {}
-
-    public function handle(ScheduleAppointmentCommand $command): void
-    {
-        $appointment = Appointment::schedule(
-            $command->appointmentId,
-            $command->patientId,
-            $command->doctorId,
-            $command->scheduledTime,
-            $command->duration
-        );
-
-        $this->appointments->save($appointment);
-
-        $this->eventBus->publish(new AppointmentScheduled(
-            $appointment->id,
-            $appointment->patientId,
-            $appointment->doctorId,
-            $appointment->scheduledTime,
-            $appointment->duration
-        ));
-    }
-}
-```
-
-## Performance Considerations
-
-### 1. Snapshotting
-```php
-class PatientAggregate extends AggregateRoot
-{
-    private int $version = 0;
-    private array $events = [];
-
-    public static function reconstituteFromEvents(UuidInterface $uuid, array $events): self
-    {
-        $aggregate = new static($uuid);
-
-        // Apply all events
-        foreach ($events as $event) {
-            $aggregate->apply($event);
-            $aggregate->version++;
-        }
-
-        return $aggregate;
-    }
-
-    public function snapshot(): PatientSnapshot
-    {
-        return new PatientSnapshot([
-            'aggregate_id' => $this->uuid->toString(),
-            'version' => $this->version,
-            'state' => [
-                // Current state properties
-            ]
-        ]);
-    }
-}
-```
-
-### 2. Read Model Optimization
-- Use dedicated read models for common queries
-- Implement caching strategies
-- Consider eventual consistency where appropriate
-
-## Best Practices
-
-### 1. Event Design
-- Keep events small and focused
-- Use past tense for event names
-- Include all necessary context
-- Make events immutable
-
-### 2. Testing
-```php
-class PatientRegistrationTest extends TestCase
-{
-    /** @test */
-    public function it_registers_a_new_patient()
-    {
-        $patientId = PatientId::generate();
-
-        $this->given()
-            ->when(new RegisterPatient($patientId, 'John', 'Doe', 'john@example.com'))
-            ->then([
-                new PatientRegistered($patientId, 'John', 'Doe', 'john@example.com')
-            ]);
-    }
-}
-```
-
-### 3. Monitoring and Maintenance
-- Monitor event store growth
-- Archive old events when necessary
-- Implement proper backup strategies
-
-## Real-world Use Cases
-
-### 1. Audit Trail
-- Track all changes to patient records
-- Support for regulatory compliance (HIPAA, GDPR)
-- Forensic analysis of data changes
-
-### 2. Temporal Queries
-- View patient history at any point in time
-- Reconstruct state for specific dates
-- Support for "what if" scenarios
-
-### 3. Integration with External Systems
-- Publish events to message queues
-- React to external events
-- Maintain consistency across services
-
-## Conclusion
-
-Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `<nome progetto>` can build a system that not only meets current requirements but can also evolve with future needs.
-Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `<nome progetto>` can build a system that not only meets current requirements but can also evolve with future needs.
-
-## References
-- [Event Sourcing in Laravel by Brent Roose](https://event-sourcing-laravel.com/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/docs/laravel-event-sourcing/v7/)
-
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/project_docs/laravel-event-sourcing/v7/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/docs/laravel-event-sourcing/v7/)
-- [Domain-Driven Design by Eric Evans](https://domainlanguage.com/ddd/)
+Testo uguale o quasi a [Advanced Event Sourcing Patterns for Healthcare Applications](../argomenti/event-sourcing.md#advanced-event-sourcing-patterns-1-d62bd87ab1), [Topic event-sourcing](raccolta-conoscenza-parte-a.md#event-sourcing-2b586fa871). Originale: `git cat-file -p d1378ec0d6d7ccc0b6dfc956b21800796dc4eba9`.
 
 
 <a id="advanced-event-sourcing-patterns-healthcare-applications-d9b759360c"></a>
@@ -1543,442 +623,38 @@ Event Sourcing provides a robust foundation for healthcare applications by ensur
 
 Fonte `advanced-event-sourcing-patterns-healthcare-applications.md`
 
-<details><summary>Metadati della fonte</summary>
+<a id="advanced-event-sourcing-patterns-healthcare-applications-d9b759360c-introduction"></a>
+<a id="advanced-event-sourcing-patterns-healthcare-applications-d9b759360c-core-concepts"></a>
+<a id="advanced-event-sourcing-patterns-healthcare-applications-d9b759360c-implementation-in-healthcare"></a>
+<a id="advanced-event-sourcing-patterns-healthcare-applications-d9b759360c-practical-examples"></a>
+<a id="advanced-event-sourcing-patterns-healthcare-applications-d9b759360c-performance-considerations"></a>
+<a id="advanced-event-sourcing-patterns-healthcare-applications-d9b759360c-best-practices"></a>
+<a id="advanced-event-sourcing-patterns-healthcare-applications-d9b759360c-real-world-use-cases"></a>
 
-~~~yaml
-title: "Advanced Event Sourcing Patterns for Healthcare Applications"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "advanced event sourcing patterns for healthcare applications activity"
-~~~
-
-</details>
-
-# Advanced Event Sourcing Patterns for Healthcare Applications
-
-## Table of Contents
-- [Introduction](#introduction)
-- [Core Concepts](#core-concepts)
-- [Implementation in Healthcare](#implementation-in-healthcare)
-- [Practical Examples](#practical-examples)
-- [Performance Considerations](#performance-considerations)
-- [Best Practices](#best-practices)
-- [Real-world Use Cases](#real-world-use-cases)
-
-## Introduction
-
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-
-## Core Concepts
-
-### 1. Event Sourcing Fundamentals
-- **Events as Source of Truth**: Store all state changes as immutable events
-- **Event Store**: Append-only database for events
-- **Projections**: Materialized views built from events
-- **CQRS**: Separate read and write models
-
-### 2. Advanced Patterns
-- **Aggregate Roots**: Transactional boundaries and consistency
-- **Sagas/Process Managers**: Complex workflows across aggregates
-- **Event Versioning**: Handling schema evolution
-- **Snapshots**: Performance optimization for large aggregates
-
-## Implementation in Healthcare
-
-### Patient Management
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant A as API
-    participant AR as PatientAggregate
-    participant ES as Event Store
-
-    C->>A: Register Patient
-    A->>AR: handle(RegisterPatientCommand)
-    AR->>ES: store(PatientRegistered)
-    AR->>ES: store(ContactInfoUpdated)
-    ES-->>A: Events stored
-    A-->>C: Patient ID
-
-    Note right of ES: Projectors update read models asynchronously
-```
-
-### Medical Record System
-- Each medical interaction generates events
-- Full audit trail of all changes
-- Temporal queries ("show me the record as of last Tuesday")
-
-## Practical Examples
-
-### 1. Prescription Management
-```php
-class PrescriptionAggregate extends AggregateRoot
-{
-    private array $medications = [];
-    private bool $isApproved = false;
-
-    public function prescribe(
-        string $patientId,
-        string $medicationId,
-        string $dosage,
-        string $doctorId
-    ): void {
-        $this->recordThat(new MedicationPrescribed(
-            prescriptionId: $this->uuid(),
-            patientId: $patientId,
-            medicationId: $medicationId,
-            dosage: $dosage,
-            prescribedBy: $doctorId,
-            prescribedAt: now()
-        ));
-    }
-
-    protected function applyMedicationPrescribed(MedicationPrescribed $event): void
-    {
-        $this->medications[$event->medicationId] = [
-            'dosage' => $event->dosage,
-            'status' => 'active',
-            'prescribed_at' => $event->prescribedAt
-        ];
-    }
-}
-```
-
-### 2. Appointment Scheduling
-```php
-class ScheduleAppointmentHandler
-{
-    public function __construct(
-        private EventBus $eventBus,
-        private AppointmentRepository $appointments
-    ) {}
-
-    public function handle(ScheduleAppointmentCommand $command): void
-    {
-        $appointment = Appointment::schedule(
-            $command->appointmentId,
-            $command->patientId,
-            $command->doctorId,
-            $command->scheduledTime,
-            $command->duration
-        );
-
-        $this->appointments->save($appointment);
-
-        $this->eventBus->publish(new AppointmentScheduled(
-            $appointment->id,
-            $appointment->patientId,
-            $appointment->doctorId,
-            $appointment->scheduledTime,
-            $appointment->duration
-        ));
-    }
-}
-```
-
-## Performance Considerations
-
-### 1. Snapshotting
-```php
-class PatientAggregate extends AggregateRoot
-{
-    private int $version = 0;
-    private array $events = [];
-
-    public static function reconstituteFromEvents(UuidInterface $uuid, array $events): self
-    {
-        $aggregate = new static($uuid);
-
-        // Apply all events
-        foreach ($events as $event) {
-            $aggregate->apply($event);
-            $aggregate->version++;
-        }
-
-        return $aggregate;
-    }
-
-    public function snapshot(): PatientSnapshot
-    {
-        return new PatientSnapshot([
-            'aggregate_id' => $this->uuid->toString(),
-            'version' => $this->version,
-            'state' => [
-                // Current state properties
-            ]
-        ]);
-    }
-}
-```
-
-### 2. Read Model Optimization
-- Use dedicated read models for common queries
-- Implement caching strategies
-- Consider eventual consistency where appropriate
-
-## Best Practices
-
-### 1. Event Design
-- Keep events small and focused
-- Use past tense for event names
-- Include all necessary context
-- Make events immutable
-
-### 2. Testing
-```php
-class PatientRegistrationTest extends TestCase
-{
-    /** @test */
-    public function it_registers_a_new_patient()
-    {
-        $patientId = PatientId::generate();
-
-        $this->given()
-            ->when(new RegisterPatient($patientId, 'John', 'Doe', 'john@example.com'))
-            ->then([
-                new PatientRegistered($patientId, 'John', 'Doe', 'john@example.com')
-            ]);
-    }
-}
-```
-
-### 3. Monitoring and Maintenance
-- Monitor event store growth
-- Archive old events when necessary
-- Implement proper backup strategies
-
-## Real-world Use Cases
-
-### 1. Audit Trail
-- Track all changes to patient records
-- Support for regulatory compliance (HIPAA, GDPR)
-- Forensic analysis of data changes
-
-### 2. Temporal Queries
-- View patient history at any point in time
-- Reconstruct state for specific dates
-- Support for "what if" scenarios
-
-### 3. Integration with External Systems
-- Publish events to message queues
-- React to external events
-- Maintain consistency across services
-
-## Conclusion
-
-Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `<nome progetto>` can build a system that not only meets current requirements but can also evolve with future needs.
-
-## References
-- [Event Sourcing in Laravel by Brent Roose](https://event-sourcing-laravel.com/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/project_docs/laravel-event-sourcing/v7/)
-- [Domain-Driven Design by Eric Evans](https://domainlanguage.com/ddd/)
+Testo uguale o quasi a [Advanced Event Sourcing Patterns for Healthcare Applications](../argomenti/event-sourcing.md#advanced-event-sourcing-patterns-1-d62bd87ab1), [Topic event-sourcing](raccolta-conoscenza-parte-a.md#event-sourcing-2b586fa871). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="advanced-event-sourcing-patterns-7d105d0e06"></a>
 
 ## Advanced Event Sourcing Patterns for Healthcare Applications
 
-Fonte `advanced-event-sourcing-patterns.md`
+Fonte `advanced-event-sourcing-patterns.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+<a id="advanced-event-sourcing-patterns-7d105d0e06-practical-examples"></a>
+<a id="advanced-event-sourcing-patterns-7d105d0e06-performance-considerations"></a>
+<a id="advanced-event-sourcing-patterns-7d105d0e06-real-world-use-cases"></a>
+<a id="advanced-event-sourcing-patterns-7d105d0e06-introduction"></a>
+<a id="advanced-event-sourcing-patterns-7d105d0e06-core-concepts"></a>
+<a id="advanced-event-sourcing-patterns-7d105d0e06-implementation-in-healthcare"></a>
 
-~~~yaml
-title: "Advanced Event Sourcing Patterns for Healthcare Applications"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "advanced event sourcing patterns for healthcare applications activity"
-~~~
+Testo uguale o quasi a [Advanced Event Sourcing Patterns for Healthcare Applications](../argomenti/event-sourcing.md#advanced-event-sourcing-patterns-1-d62bd87ab1), [Topic event-sourcing](raccolta-conoscenza-parte-a.md#event-sourcing-2b586fa871), [Event sourcing patterns](#event-sourcing-patterns-8c7b7fb055). Originale: `git cat-file -p fd24ceb46053d277925622a200b8990ea9337dd3`.
 
-</details>
-
-# Advanced Event Sourcing Patterns for Healthcare Applications
-
-## Table of Contents
-- [Introduction](#introduction)
-- [Core Concepts](#core-concepts)
-- [Implementation in Healthcare](#implementation-in-healthcare)
-- [Practical Examples](#practical-examples)
-- [Performance Considerations](#performance-considerations)
-- [Best Practices](#best-practices)
-- [Real-world Use Cases](#real-world-use-cases)
-
-## Introduction
-
-Event Sourcing is particularly valuable in healthcare applications like `saluteora` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.=======
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-
-## Core Concepts
-
-### 1. Event Sourcing Fundamentals
-- **Events as Source of Truth**: Store all state changes as immutable events
-- **Event Store**: Append-only database for events
-- **Projections**: Materialized views built from events
-- **CQRS**: Separate read and write models
-
-### 2. Advanced Patterns
-- **Aggregate Roots**: Transactional boundaries and consistency
-- **Sagas/Process Managers**: Complex workflows across aggregates
-- **Event Versioning**: Handling schema evolution
-- **Snapshots**: Performance optimization for large aggregates
-
-## Implementation in Healthcare
-
-### Patient Management
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant A as API
-    participant AR as PatientAggregate
-    participant ES as Event Store
-
-    C->>A: Register Patient
-    A->>AR: handle(RegisterPatientCommand)
-    AR->>ES: store(PatientRegistered)
-    AR->>ES: store(ContactInfoUpdated)
-    ES-->>A: Events stored
-    A-->>C: Patient ID
-
-    Note right of ES: Projectors update read models asynchronously
-```
-
-### Medical Record System
-- Each medical interaction generates events
-- Full audit trail of all changes
-- Temporal queries ("show me the record as of last Tuesday")
-
-## Practical Examples
-
-### 1. Prescription Management
-```php
-class PrescriptionAggregate extends AggregateRoot
-{
-    private array $medications = [];
-    private bool $isApproved = false;
-
-    public function prescribe(
-        string $patientId,
-        string $medicationId,
-    public function prescribe(
-        string $patientId,
-        string $medicationId,
-
-    protected function applyMedicationPrescribed(MedicationPrescribed $event): void
-    {
-        $this->medications[$event->medicationId] = [
-            'dosage' => $event->dosage,
-            'status' => 'active',
-            'prescribed_at' => $event->prescribedAt
-        ];
-    }
-}
-```
-
-### 2. Appointment Scheduling
-```php
-class ScheduleAppointmentHandler
-{
-    public function __construct(
-        private EventBus $eventBus,
-        private AppointmentRepository $appointments
-    ) {}
-
-    public function handle(ScheduleAppointmentCommand $command): void
-    {
-        $appointment = Appointment::schedule(
-            $command->appointmentId,
-            $command->patientId,
-            $command->doctorId,
-            $command->scheduledTime,
-            $command->duration
-        );
-
-        $this->appointments->save($appointment);
-
-        $this->eventBus->publish(new AppointmentScheduled(
-            $appointment->id,
-            $appointment->patientId,
-            $appointment->doctorId,
-            $appointment->scheduledTime,
-            $appointment->duration
-        ));
-    }
-}
-```
-
-## Performance Considerations
-
-### 1. Snapshotting
-```php
-class PatientAggregate extends AggregateRoot
-{
-    private int $version = 0;
-    private array $events = [];
-
-    public static function reconstituteFromEvents(UuidInterface $uuid, array $events): self
-    {
-        $aggregate = new static($uuid);
-
-    public static function reconstituteFromEvents(UuidInterface $uuid, array $events): self
-    {
-        $aggregate = new static($uuid);
-
-        return $aggregate;
-    }
+Righe presenti solo qui:
 
 
-        $this->given()
-            ->when(new RegisterPatient($patientId, 'John', 'Doe', 'john@example.com'))
-            ->then([
-                new PatientRegistered($patientId, 'John', 'Doe', 'john@example.com')
-            ]);
-    }
-}
-```
+**References**
 
-### 3. Monitoring and Maintenance
-- Monitor event store growth
-- Archive old events when necessary
-- Implement proper backup strategies
-
-## Real-world Use Cases
-
-### 1. Audit Trail
-- Track all changes to patient records
-- Support for regulatory compliance (HIPAA, GDPR)
-- Forensic analysis of data changes
-
-### 2. Temporal Queries
-- View patient history at any point in time
-- Reconstruct state for specific dates
-- Support for "what if" scenarios
-
-### 3. Integration with External Systems
-- Publish events to message queues
-- React to external events
-- Maintain consistency across services
-
-## Conclusion
-
-Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `saluteora` can build a system that not only meets current requirements but can also evolve with future needs.
-
-## References
-- [Event Sourcing in Laravel by Brent Roose](https://event-sourcing-laravel.com/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/project_docs/laravel-event-sourcing/v7/)
 - [Domain-Driven Design by Eric Evans](https://domainlanguage.com/ddd/)Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `<nome progetto>` can build a system that not only meets current requirements but can also evolve with future needs.
-Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `<nome progetto>` can build a system that not only meets current requirements but can also evolve with future needs.
-
-## References
-- [Event Sourcing in Laravel by Brent Roose](https://event-sourcing-laravel.com/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/docs/laravel-event-sourcing/v7/)
-
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/project_docs/laravel-event-sourcing/v7/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/docs/laravel-event-sourcing/v7/)
-- [Domain-Driven Design by Eric Evans](https://domainlanguage.com/ddd/)
 
 
 <a id="advanced-event-sourcing-patterns-bffce3e2c6"></a>
@@ -1987,224 +663,15 @@ Event Sourcing provides a robust foundation for healthcare applications by ensur
 
 Fonte `advanced_event_sourcing_patterns.md`
 
-# Advanced Event Sourcing Patterns for Healthcare Applications
+<a id="advanced-event-sourcing-patterns-bffce3e2c6-introduction"></a>
+<a id="advanced-event-sourcing-patterns-bffce3e2c6-core-concepts"></a>
+<a id="advanced-event-sourcing-patterns-bffce3e2c6-implementation-in-healthcare"></a>
+<a id="advanced-event-sourcing-patterns-bffce3e2c6-practical-examples"></a>
+<a id="advanced-event-sourcing-patterns-bffce3e2c6-performance-considerations"></a>
+<a id="advanced-event-sourcing-patterns-bffce3e2c6-best-practices"></a>
+<a id="advanced-event-sourcing-patterns-bffce3e2c6-real-world-use-cases"></a>
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Core Concepts](#core-concepts)
-- [Implementation in Healthcare](#implementation-in-healthcare)
-- [Practical Examples](#practical-examples)
-- [Performance Considerations](#performance-considerations)
-- [Best Practices](#best-practices)
-- [Real-world Use Cases](#real-world-use-cases)
-
-## Introduction
-
-Event Sourcing is particularly valuable in healthcare applications like `saluteora` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-
-## Core Concepts
-
-### 1. Event Sourcing Fundamentals
-- **Events as Source of Truth**: Store all state changes as immutable events
-- **Event Store**: Append-only database for events
-- **Projections**: Materialized views built from events
-- **CQRS**: Separate read and write models
-
-### 2. Advanced Patterns
-- **Aggregate Roots**: Transactional boundaries and consistency
-- **Sagas/Process Managers**: Complex workflows across aggregates
-- **Event Versioning**: Handling schema evolution
-- **Snapshots**: Performance optimization for large aggregates
-
-## Implementation in Healthcare
-
-### Patient Management
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant A as API
-    participant AR as PatientAggregate
-    participant ES as Event Store
-
-    C->>A: Register Patient
-    A->>AR: handle(RegisterPatientCommand)
-    AR->>ES: store(PatientRegistered)
-    AR->>ES: store(ContactInfoUpdated)
-    ES-->>A: Events stored
-    A-->>C: Patient ID
-
-    Note right of ES: Projectors update read models asynchronously
-```
-
-### Medical Record System
-- Each medical interaction generates events
-- Full audit trail of all changes
-- Temporal queries ("show me the record as of last Tuesday")
-
-## Practical Examples
-
-### 1. Prescription Management
-```php
-class PrescriptionAggregate extends AggregateRoot
-{
-    private array $medications = [];
-    private bool $isApproved = false;
-
-    public function prescribe(
-        string $patientId,
-        string $medicationId,
-        string $dosage,
-        string $doctorId
-    ): void {
-        $this->recordThat(new MedicationPrescribed(
-            prescriptionId: $this->uuid(),
-            patientId: $patientId,
-            medicationId: $medicationId,
-            dosage: $dosage,
-            prescribedBy: $doctorId,
-            prescribedAt: now()
-        ));
-    }
-
-    protected function applyMedicationPrescribed(MedicationPrescribed $event): void
-    {
-        $this->medications[$event->medicationId] = [
-            'dosage' => $event->dosage,
-            'status' => 'active',
-            'prescribed_at' => $event->prescribedAt
-        ];
-    }
-}
-```
-
-### 2. Appointment Scheduling
-```php
-class ScheduleAppointmentHandler
-{
-    public function __construct(
-        private EventBus $eventBus,
-        private AppointmentRepository $appointments
-    ) {}
-
-    public function handle(ScheduleAppointmentCommand $command): void
-    {
-        $appointment = Appointment::schedule(
-            $command->appointmentId,
-            $command->patientId,
-            $command->doctorId,
-            $command->scheduledTime,
-            $command->duration
-        );
-
-        $this->appointments->save($appointment);
-
-        $this->eventBus->publish(new AppointmentScheduled(
-            $appointment->id,
-            $appointment->patientId,
-            $appointment->doctorId,
-            $appointment->scheduledTime,
-            $appointment->duration
-        ));
-    }
-}
-```
-
-## Performance Considerations
-
-### 1. Snapshotting
-```php
-class PatientAggregate extends AggregateRoot
-{
-    private int $version = 0;
-    private array $events = [];
-
-    public static function reconstituteFromEvents(UuidInterface $uuid, array $events): self
-    {
-        $aggregate = new static($uuid);
-
-        // Apply all events
-        foreach ($events as $event) {
-            $aggregate->apply($event);
-            $aggregate->version++;
-        }
-
-        return $aggregate;
-    }
-
-    public function snapshot(): PatientSnapshot
-    {
-        return new PatientSnapshot([
-            'aggregate_id' => $this->uuid->toString(),
-            'version' => $this->version,
-            'state' => [
-                // Current state properties
-            ]
-        ]);
-    }
-}
-```
-
-### 2. Read Model Optimization
-- Use dedicated read models for common queries
-- Implement caching strategies
-- Consider eventual consistency where appropriate
-
-## Best Practices
-
-### 1. Event Design
-- Keep events small and focused
-- Use past tense for event names
-- Include all necessary context
-- Make events immutable
-
-### 2. Testing
-```php
-class PatientRegistrationTest extends TestCase
-{
-    /** @test */
-    public function it_registers_a_new_patient()
-    {
-        $patientId = PatientId::generate();
-
-        $this->given()
-            ->when(new RegisterPatient($patientId, 'John', 'Doe', 'john@example.com'))
-            ->then([
-                new PatientRegistered($patientId, 'John', 'Doe', 'john@example.com')
-            ]);
-    }
-}
-```
-
-### 3. Monitoring and Maintenance
-- Monitor event store growth
-- Archive old events when necessary
-- Implement proper backup strategies
-
-## Real-world Use Cases
-
-### 1. Audit Trail
-- Track all changes to patient records
-- Support for regulatory compliance (HIPAA, GDPR)
-- Forensic analysis of data changes
-
-### 2. Temporal Queries
-- View patient history at any point in time
-- Reconstruct state for specific dates
-- Support for "what if" scenarios
-
-### 3. Integration with External Systems
-- Publish events to message queues
-- React to external events
-- Maintain consistency across services
-
-## Conclusion
-
-Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `saluteora` can build a system that not only meets current requirements but can also evolve with future needs.
-
-## References
-- [Event Sourcing in Laravel by Brent Roose](https://event-sourcing-laravel.com/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/project_docs/laravel-event-sourcing/v7/)
-- [Domain-Driven Design by Eric Evans](https://domainlanguage.com/ddd/)
+Testo uguale o quasi a [Advanced Event Sourcing Patterns for Healthcare Applications](../argomenti/event-sourcing.md#advanced-event-sourcing-patterns-1-d62bd87ab1), [Topic event-sourcing](raccolta-conoscenza-parte-a.md#event-sourcing-2b586fa871), [Event sourcing patterns](#event-sourcing-patterns-8c7b7fb055). Originale: `git cat-file -p dd545970dea4baccb0f0ca9e37e12aa54cc0854a`.
 
 
 <a id="anti-pattern-model-env-hack-606176d3b6"></a>
@@ -2325,19 +792,6 @@ La filosofia DRY + KISS + Laraxot richiede:
 
 Fonte `anti-pattern-redundant-property-override.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Anti-Pattern: Redundant Property Override in Extended Models"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "anti-pattern: redundant property override in extended models activity"
-~~~
-
-</details>
-
 # Anti-Pattern: Redundant Property Override in Extended Models
 
 ## Il Problema
@@ -2434,22 +888,9 @@ class CustomActivity extends SpatieActivity
 
 <a id="dedicated-connection-59823a1dcb"></a>
 
-## Activity Module: Database Connection: Pattern Corretto
+## Activity Module — Database Connection: Pattern Corretto
 
-Fonte `architecture/dedicated-connection.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Module: Database Connection: Pattern Corretto"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity, architecture]
-qmd: "activity module   database connection: pattern corretto activity"
-~~~
-
-</details>
+Fonte `architecture/dedicated-connection.md` · stato draft
 
 # Activity Module: Database Connection: Pattern Corretto
 
@@ -2564,505 +1005,67 @@ protected $connection = null;
 
 ## Modulo Activity
 
-Fonte `architecture/structure.md`
+Fonte `architecture/structure.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Modulo Activity](raccolta-funzionalita-parte-a.md#structure-762facfb81). Originale: `git cat-file -p 040f82dc7b27efc1f7f7a0bcba9ac8091f913fe9`.
 
-~~~yaml
-title: "Modulo Activity"
-type: note
-status: draft
-updated: 2026-10-20
-tags: [docs, activity, architecture]
-qmd: "modulo activity activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Modulo Activity
+**Modulo Activity**
 
 Data: 2025-04-23 19:09:55
-
-## Informazioni generali
-
-- **Namespace principale**: Modules\\Activity
-Modules\\Activity\\Database\\Factories
-Modules\\Activity\\Database\\Seeders
-Workbench\\App
-Workbench\\Database\\Factories
-Workbench\\Database\\Seeders
-- **Pacchetto Composer**: laraxot/module_activity_fila5
-Marco Sottana
-- **Dipendenze**: spatie/laravel-activitylog * spatie/laravel-event-sourcing * repositories type path url ../Xot type path url ../Tenant type path url ../UI scripts post-autoload-dump
-- **Totale file PHP**: 55
-- **Totale classi/interfacce**: 30
-
-## Struttura delle directory
-
-```
-
-.git
-.git/branches
-.git/hooks
-.git/info
-.git/logs
-.git/logs/refs
-.git/logs/refs/heads
-.git/logs/refs/remotes
-.git/logs/refs/remotes/aurmich
-.git/objects
-.git/objects/02
-.git/objects/03
-.git/objects/04
-.git/objects/05
-.git/objects/06
-.git/objects/08
-.git/objects/09
-.git/objects/0a
-.git/objects/0c
-.git/objects/11
-.git/objects/14
-.git/objects/16
-.git/objects/17
-.git/objects/19
-.git/objects/1e
-.git/objects/20
-.git/objects/21
-.git/objects/22
-.git/objects/24
-.git/objects/25
-.git/objects/26
-.git/objects/27
-.git/objects/29
-.git/objects/2b
-.git/objects/2e
-.git/objects/31
-.git/objects/32
-.git/objects/33
-.git/objects/34
-.git/objects/35
-.git/objects/36
-.git/objects/37
-.git/objects/3a
-.git/objects/3b
-.git/objects/3e
-.git/objects/3f
-.git/objects/42
-.git/objects/43
-.git/objects/48
-.git/objects/49
-.git/objects/4b
-.git/objects/4c
-.git/objects/4d
-.git/objects/50
-.git/objects/51
-.git/objects/53
-.git/objects/56
-.git/objects/57
-.git/objects/58
-.git/objects/59
-.git/objects/5c
-.git/objects/5d
-.git/objects/5e
-.git/objects/60
-.git/objects/61
-.git/objects/63
-.git/objects/65
-.git/objects/66
-.git/objects/67
-.git/objects/69
-.git/objects/6a
-.git/objects/6c
-.git/objects/6d
-.git/objects/6e
-.git/objects/70
-.git/objects/73
-.git/objects/75
-.git/objects/76
-.git/objects/79
-.git/objects/7a
-.git/objects/7d
-.git/objects/7e
-.git/objects/80
-.git/objects/81
-.git/objects/82
-.git/objects/83
-.git/objects/86
-.git/objects/8f
-.git/objects/90
-.git/objects/91
-.git/objects/93
-.git/objects/95
-.git/objects/96
-.git/objects/97
-.git/objects/99
-.git/objects/9a
-.git/objects/9d
-.git/objects/9e
-.git/objects/a0
-.git/objects/a2
-.git/objects/a4
-.git/objects/a5
-.git/objects/a6
-.git/objects/a7
-.git/objects/a8
-.git/objects/a9
-.git/objects/ab
-.git/objects/ac
-.git/objects/ad
-.git/objects/af
-.git/objects/b2
-.git/objects/b4
-.git/objects/b5
-.git/objects/b7
-.git/objects/bd
-.git/objects/be
-.git/objects/bf
-.git/objects/c0
-.git/objects/c1
-.git/objects/c3
-.git/objects/c4
-.git/objects/c6
-.git/objects/c7
-.git/objects/c9
-.git/objects/ca
-.git/objects/cb
-.git/objects/cd
-.git/objects/ce
-.git/objects/cf
-.git/objects/d0
-.git/objects/d3
-.git/objects/d4
-.git/objects/d5
-.git/objects/d6
-.git/objects/d7
-.git/objects/d8
-.git/objects/d9
-.git/objects/da
-.git/objects/db
-.git/objects/dc
-.git/objects/dd
-.git/objects/de
-.git/objects/df
-.git/objects/e1
-.git/objects/e2
-.git/objects/e6
-.git/objects/e8
-.git/objects/ea
-.git/objects/ec
-.git/objects/ed
-.git/objects/ee
-.git/objects/ef
-.git/objects/f0
-.git/objects/f1
-.git/objects/f2
-.git/objects/f3
-.git/objects/f4
-.git/objects/f7
-.git/objects/f9
-.git/objects/fc
-.git/objects/fd
-.git/objects/fe
-.git/objects/ff
-.git/objects/info
-.git/objects/pack
-.git/refs
-.git/refs/heads
-.git/refs/remotes
-.git/refs/remotes/aurmich
-.git/refs/tags
-.github
-.github/ISSUE_TEMPLATE
-.github/workflows
-.vscode
-View
-View/Components
-_docs
-app
-app/Actions
-app/Console
-app/Console/Commands
-app/Enums
-app/Events
-app/Filament
-app/Filament/Forms
-app/Filament/Forms/Components
-app/Filament/Pages
-app/Filament/Resources
-app/Filament/Resources/ActivityResource
-app/Filament/Resources/ActivityResource/Pages
-app/Filament/Resources/SnapshotResource
-app/Filament/Resources/SnapshotResource/Pages
-app/Filament/Resources/StoredEventResource
-app/Filament/Resources/StoredEventResource/Pages
-app/Http
-app/Http/Controllers
-app/Http/Livewire
-app/Http/Middleware
-app/Http/Requests
-app/Listeners
-app/Models
-app/Models/Policies
-app/Providers
-app/Providers/Filament
-app/View
-app/View/Components
-bashscripts
-config
-database
-database/factories
-database/migrations
-database/seeders
-docs
-docs/.github
-docs/.github/workflows
-docs/archivedd
-docs/archivedd/.github
-docs/archivedd/.github/workflows
-docs/database
-docs/phpstan
-lang
-lang/it
-resources
-resources/assets
-resources/assets/js
-resources/assets/sass
-resources/svg
-resources/views
-resources/views/admin
-resources/views/admin/dashboard
-resources/views/components
-resources/views/filament
-resources/views/filament/pages
-resources/views/filament/tables
-resources/views/filament/tables/columns
-resources/views/layouts
-routes
-tests
-tests/Feature
-tests/Unit
-tests/tests
-tests/tests/Feature
-tests/tests/Unit
-tests_old
-workbench
-workbench/app
-workbench/app/Models
-workbench/app/Providers
-workbench/database
-workbench/database/factories
-workbench/database/migrations
-workbench/database/seeders
-workbench/resources
-workbench/resources/views
-workbench/routes
-```
-
-## Namespace e autoload
-
-## Collegamenti
-
-- [Torna a README](./README.md)
-- [Torna a README](./readme.md)
-- [Vai a Roadmap](./roadmap.md)
-- [Vai a Bottlenecks](raccolta-funzionalita.md#bottlenecks-162feaeb51)
-
-```json
-    "autoload": {
-        "psr-4": {
-            "Modules\\Activity\\": "app/",
-            "Modules\\Activity\\Database\\Factories\\": "database/factories/",
-            "Modules\\Activity\\Database\\Seeders\\": "database/seeders/"
-        }
-    },
-    "require": {
-        "spatie/laravel-activitylog": "*",
-        "spatie/laravel-event-sourcing": "*"
-    },
-    "require-dev": {},
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../Xot"
---
-        "post-autoload-dump": [],
-        "post-update-cmd": [
-            "Illuminate\\Foundation\\ComposerScripts::postUpdate"
-        ],
-        "analyse": "vendor/bin/phpstan analyse",
-        "test": "./vendor/bin/pest --no-coverage",
-        "test-coverage": "vendor/bin/pest --coverage-html coverage",
-        "format": "vendor/bin/php-cs-fixer fix --allow-risky=yes",
-        "clear": "@php vendor/bin/testbench package:purge-skeleton --ansi",
-        "prepare": "@php vendor/bin/testbench package:discover --ansi",
-        "build": "@php vendor/bin/testbench workbench:build --ansi",
-        "serve": [
-            "Composer\\Config::disableProcessTimeout",
-            "@build",
-            "@php vendor/bin/testbench serve"
-        ],
---
-    "autoload-dev": {
-        "psr-4": {
-            "Workbench\\App\\": "workbench/app/",
-            "Workbench\\Database\\Factories\\": "workbench/database/factories/",
-            "Workbench\\Database\\Seeders\\": "workbench/database/seeders/"
-        }
-    }
-}
-```
-
-## Dipendenze da altri moduli
-
--       4 Modules\Xot\Database\Migrations\XotBaseMigration;
--       3 Modules\Xot\Filament\Resources\XotBaseResource;
--       3 Modules\Xot\Filament\Resources\Pages\XotBaseListRecords;
--       1 Modules\Xot\Traits\Updater;
--       1 Modules\Xot\Providers\XotBaseServiceProvider;
--       1 Modules\Xot\Providers\XotBaseRouteServiceProvider;
--       1 Modules\Xot\Providers\Filament\XotBasePanelProvider;
--       1 Modules\Xot\Actions\Factory\GetFactoryAction;
-
-## Collegamenti alla documentazione generale
-
-- [Analisi strutturale complessiva](/docs/phpstan/modules_structure_analysis.md)
-- [Report PHPStan](/docs/phpstan/)
-
-## Collegamenti tra versioni di structure.md
-* [structure.md](bashscripts/docs/structure.md)
-* [structure.md](laravel/modules/gdpr/docs/structure.md)
-* [structure.md](laravel/modules/notify/docs/structure.md)
-* [structure.md](laravel/modules/xot/docs/structure.md)
-* [structure.md](laravel/modules/xot/docs/base/structure.md)
-* [structure.md](laravel/modules/xot/docs/config/structure.md)
-* [structure.md](laravel/modules/user/docs/structure.md)
-* [structure.md](laravel/modules/ui/docs/structure.md)
-* [structure.md](laravel/modules/lang/docs/structure.md)
-* [structure.md](laravel/modules/job/docs/structure.md)
-* [structure.md](laravel/modules/media/docs/structure.md)
-* [structure.md](laravel/modules/tenant/docs/structure.md)
-* [structure.md](laravel/modules/activity/docs/structure.md)
-* [structure.md](laravel/modules/cms/docs/structure.md)
-* [structure.md](laravel/modules/cms/docs/themes/structure.md)
-* [structure.md](laravel/modules/cms/docs/components/structure.md)
-* [structure.md](laravel/Modules/Gdpr/docs/structure.md)
-* [structure.md](laravel/Modules/Notify/docs/structure.md)
-* [structure.md](laravel/Modules/Xot/docs/structure.md)
-* [structure.md](laravel/Modules/Xot/docs/base/structure.md)
-* [structure.md](laravel/Modules/Xot/docs/config/structure.md)
-* [structure.md](laravel/Modules/User/docs/structure.md)
-* [structure.md](laravel/Modules/UI/docs/structure.md)
-* [structure.md](laravel/Modules/Lang/docs/structure.md)
-* [structure.md](laravel/Modules/Job/docs/structure.md)
-* [structure.md](laravel/Modules/Media/docs/structure.md)
-* [structure.md](laravel/Modules/Tenant/docs/structure.md)
-* [structure.md](laravel/Modules/Activity/docs/structure.md)
-* [structure.md](laravel/Modules/Cms/docs/structure.md)
-* [structure.md](laravel/Modules/Cms/docs/themes/structure.md)
-* [structure.md](laravel/Modules/Cms/docs/components/structure.md)
-
-## Architettura Event Sourcing e Activity Log
-
-- **Event Store**: tabella/event store per la persistenza degli eventi
-- **Aggregate**: classi che rappresentano la logica di dominio e ricostruiscono lo stato tramite replay eventi
-- **Projector**: classi che trasformano eventi in viste/materializzazioni (es. ActivityProjector, UserActivityProjector)
-- **Reactor**: classi che reagiscono agli eventi per side effect (es. invio notifiche)
-- **Snapshot**: meccanismo per salvare lo stato corrente e velocizzare il replay
-
-### Esempio struttura directory
-```
-Modules/Activity/
-├── app/
-│   ├── Aggregates/
-│   │   └── UserActivityAggregate.php
-│   ├── Projectors/
-│   │   ├── ActivityProjector.php
-│   │   └── UserActivityProjector.php
-│   ├── Reactors/
-│   │   └── NotificationReactor.php
-│   ├── Events/
-│   │   └── UserLoggedIn.php
-│   ├── Snapshots/
-│   │   └── UserActivitySnapshot.php
-│   └── ...
-```
-
-### Integrazione con activitylog
-- Le proiezioni possono scrivere anche su activity_log per compatibilità legacy
-- È possibile sincronizzare eventi e log tramite reactor dedicati
-
-### Collegamenti
-- [Best Practice Event Sourcing .mdc](../../.cursor/rules/ACTIVITY_EVENT_SOURCING_BEST_PRACTICES.mdc)
 
 
 <a id="architecture-rules-0166b43811"></a>
 
 ## Architecture rules (puntatore)
 
-Fonte `architecture-rules.md`
+Fonte `architecture-rules.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Architecture rules (puntatore)](../argomenti/documentazione-e-agenti.md#architecture-rules-9be7c78118). Originale: `git cat-file -p e4715a965c73ec463c33ae855f8fa3566e069b5d`.
 
-~~~yaml
-title: "Architecture rules (puntatore)"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "architecture rules (puntatore) activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
--   [Super Cow Methodology](../../Xot/docs/super_cow_methodology.md)
--   [PHP Quality Guide](../../Xot/docs/php_quality_guide.md)
--   [Filament Extension Rules](../../Xot/docs/filament_extension_rules.md)
-
-**Key Principles:**
-1.  **DRY & KISS**: Don't repeat yourself, keep it simple.
-2.  **Zero Errors**: PHPStan Level 10 compliance is mandatory.
-3.  **XotBase**: Always extend `XotBase` classes, never Filament classes directly.
-4.  **Translations**: Use `LangServiceProvider` for automatic label resolution.
----
-title: architecture rules: puntatore
-type: reference
-updated: 2026-05-21
----
-
-# Architecture rules (puntatore)
-
-Regole globali: [../../../../docs/wiki/rules/00-TRIGGER_MAP.md](../../../../../../docs/wiki/rules/00-TRIGGER_MAP.md).
+**Architecture rules (puntatore)**
 
 
 <a id="architecture-4e03c430fc"></a>
 
-## Activity Module Architecture
+## Architecture Documentation
 
-Fonte `architecture.md`
+Fonte `architecture.md` · stato stale
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
+---
 title: "Activity Module Architecture"
 type: architecture
 tags: [module, architecture, audit]
 created: 2026-07-28
 updated: 2026-07-28
-~~~
+---
+---
+title: "Activity: architettura (diagramma non allineato al codice)"
+type: reference
+status: stale
+module: Activity
+updated: 2026-10-14
+tags: [activity, architecture, stale]
+qmd: "activity architettura diagramma repositories services projections stale"
+---
 
-</details>
+> Nota 2026-10-14 (docs-audit): il diagramma elenca Repositories, Services, Commands e Projections che non esistono in `app/` (cartelle reali: Actions, Adapters, Console, Contracts, Datas, Enums, Events, Exceptions, Filament, Http, Listeners, Models, Providers, Traits, View; `Support` assente, riverificato 2026-10-23). Il modulo non ha un layer Services (regola no-services). Fonte corretta: [README.md](../../README.md) e [wiki/concepts/queueable-action-execute-entrypoint.md](#queueable-action-execute-entrypoint-fdf71edc8e). Contenuto non riscritto, verificare prima di usarlo.
 
-# Architecture Documentation
+### Architecture Documentation
+#### Activity Module Architecture
 
-## Activity Module Architecture
-
-### System Overview
+##### System Overview
 
 The Activity module provides a comprehensive activity logging and event sourcing system for the Laraxot ecosystem. This document describes the module's architecture, components, and design patterns.
 
-### Core Components
+##### Core Components
 
-Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](raccolta-architettura.md#queueable-action-execute-entrypoint-fdf71edc8e) per la mappa Actions attuale (no Services layer).
+Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](#queueable-action-execute-entrypoint-fdf71edc8e) per la mappa Actions attuale (no Services layer).
 
 ```
 Activity Module Architecture
@@ -3093,7 +1096,96 @@ Activity Module Architecture
 └─────────────────────────────────────────────────────────────┘
 ```
 
-### Data Flow
+##### Data Flow
+
+#### Quality Gates
+✅ PHPStan L10: Executed (2026-07-28)# Architecture Documentation
+
+#### Activity Module Architecture
+
+##### System Overview
+
+The Activity module provides a comprehensive activity logging and event sourcing system for the Laraxot ecosystem. This document describes the module's architecture, components, and design patterns.
+
+##### Core Components
+
+Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](#queueable-action-execute-entrypoint-fdf71edc8e) per la mappa Actions attuale (no Services layer).
+
+```
+Activity Module Architecture
+┌─────────────────────────────────────────────────────────────┐
+│                     Activity Module                          │
+├─────────────────────────────────────────────────────────────┤
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
+│  │   Models     │  │ Repositories │  │  Services    │       │
+│  │              │  │              │  │              │       │
+│  │ ActivityLog  │  │ ActivityRepo │  │ ActivitySvc  │       │
+│  │ StoredEvent  │  │ EventRepo    │  │ EventSvc     │       │
+│  │ Snapshot     │  │ SnapRepo     │  │ SnapSvc      │       │
+│  └──────────────┘  └──────────────┘  └──────────────┘       │
+├─────────────────────────────────────────────────────────────┤
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
+│  │   Events     │  │   Commands   │  │  Projections │       │
+│  │              │  │              │  │              │       │
+│  │ DomainEvent  │  │ CreateAct    │  │ ActivityView │       │
+│  │ StoredEvt    │  │ UpdateAct    │  │ EventView    │       │
+│  └──────────────┘  └──────────────┘  └──────────────┘       │
+├─────────────────────────────────────────────────────────────┤
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
+│  │   Policies   │  │   Actions    │  │   Pages      │       │
+│  │              │  │              │  │              │       │
+│  │ ActPolicy    │  │ LogAct       │  │ ActListPage  │       │
+│  │ EvtPolicy    │  │ RevAct       │  │ EvtListPage  │       │
+│  └──────────────┘  └──────────────┘  └──────────────┘       │
+└─────────────────────────────────────────────────────────────┘
+```
+
+##### Data Flow
+
+#### Quality Gates
+✅ PHPStan L10: Executed (2026-07-28)
+### Architecture Documentation
+
+#### Activity Module Architecture
+
+##### System Overview
+
+The Activity module provides a comprehensive activity logging and event sourcing system for the Laraxot ecosystem. This document describes the module's architecture, components, and design patterns.
+
+##### Core Components
+
+Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](#queueable-action-execute-entrypoint-fdf71edc8e) per la mappa Actions attuale (no Services layer).
+
+```
+Activity Module Architecture
+┌─────────────────────────────────────────────────────────────┐
+│                     Activity Module                          │
+├─────────────────────────────────────────────────────────────┤
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
+│  │   Models     │  │ Repositories │  │  Services    │       │
+│  │              │  │              │  │              │       │
+│  │ ActivityLog  │  │ ActivityRepo │  │ ActivitySvc  │       │
+│  │ StoredEvent  │  │ EventRepo    │  │ EventSvc     │       │
+│  │ Snapshot     │  │ SnapRepo     │  │ SnapSvc      │       │
+│  └──────────────┘  └──────────────┘  └──────────────┘       │
+├─────────────────────────────────────────────────────────────┤
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
+│  │   Events     │  │   Commands   │  │  Projections │       │
+│  │              │  │              │  │              │       │
+│  │ DomainEvent  │  │ CreateAct    │  │ ActivityView │       │
+│  │ StoredEvt    │  │ UpdateAct    │  │ EventView    │       │
+│  └──────────────┘  └──────────────┘  └──────────────┘       │
+├─────────────────────────────────────────────────────────────┤
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐       │
+│  │   Policies   │  │   Actions    │  │   Pages      │       │
+│  │              │  │              │  │              │       │
+│  │ ActPolicy    │  │ LogAct       │  │ ActListPage  │       │
+│  │ EvtPolicy    │  │ RevAct       │  │ EvtListPage  │       │
+│  └──────────────┘  └──────────────┘  └──────────────┘       │
+└─────────────────────────────────────────────────────────────┘
+```
+
+##### Data Flow
 
 1. **Event Creation**: User actions trigger domain events
 2. **Event Storage**: Events persisted to `stored_events` table
@@ -3101,7 +1193,7 @@ Activity Module Architecture
 4. **Projection Update**: Read models updated via event handlers
 5. **Query Handling**: Projections queried for activity listings
 
-### Database Schema
+##### Database Schema
 
 ```sql
 -- Activity Logs
@@ -3138,9 +1230,9 @@ CREATE TABLE snapshots (
 );
 ```
 
-### Design Patterns
+##### Design Patterns
 
-#### 1. Repository Pattern
+###### 1. Repository Pattern
 ```php
 interface ActivityRepositoryInterface
 {
@@ -3150,11 +1242,11 @@ interface ActivityRepositoryInterface
 }
 ```
 
-#### 2. CQRS Pattern
+###### 2. CQRS Pattern
 - **Command Side**: Handles mutations, validates business rules
 - **Query Side**: Optimized read models via projections
 
-#### 3. Event Sourcing
+###### 3. Event Sourcing
 ```php
 class ActivityCreated extends ShouldBroadcast
 {
@@ -3165,7 +1257,7 @@ class ActivityCreated extends ShouldBroadcast
 }
 ```
 
-#### 4. Policy-Based Authorization
+###### 4. Policy-Based Authorization
 ```php
 class ActivityPolicy
 {
@@ -3176,7 +1268,7 @@ class ActivityPolicy
 }
 ```
 
-### Integration Points
+##### Integration Points
 
 | Component | Integration | Purpose |
 |-----------|-------------|---------|
@@ -3186,52 +1278,44 @@ class ActivityPolicy
 | spatie/laravel-activitylog | Third-party | Alternative logging |
 | spatie/laravel-event-sourcing | Core dependency | Event sourcing engine |
 
-### Performance Considerations
+##### Performance Considerations
 
 1. **Database Indexing**: Composite indexes on `subject_type`, `causer_type`
 2. **Caching**: Redis cache for activity counts (TTL: 5 minutes)
 3. **Pagination**: Cursor-based pagination for large datasets
 4. **Archiving**: Old events archived to separate table
 
-### Scaling Strategy
+##### Scaling Strategy
 
 - **Horizontal**: Read replicas for query-heavy operations
 - **Vertical**: Index optimization for write-heavy periods
 - **Event Sourcing**: Enables temporal querying and replay
 
-### Extension Points
+##### Extension Points
 
 1. **Event Handlers**: Add custom handlers via service container
 2. **Projectors**: Create new projections for specialized views
 3. **Middleware**: Add activity logging middleware to routes
 4. **Custom Events**: Extend base event classes
 
-### Related Documentation
+##### Related Documentation
 
 - [Security](raccolta-sicurezza.md#security-f6ed156e4b)
-- [Quality](QUALITY.md)
-- [Performance](PERFORMANCE.md)
-- [Testing](raccolta-verifiche.md#testing-4da5f2fd7b)
+- [Quality](../../QUALITY.md)
+- [Performance](../../PERFORMANCE.md)
+- [Testing](raccolta-verifiche-parte-b.md#testing-4da5f2fd7b)
+- [Testing](raccolta-verifiche-parte-b.md#testing-4da5f2fd7b)
+- [Security](raccolta-sicurezza.md#security-013c61324b)
+- [Quality](raccolta-storie-e-requisiti.md#quality-15f87b2da9)
+- [Performance](../../PERFORMANCE.md) _(target mancante, verificato 2026-10-14)_
+- [Testing](raccolta-verifiche-parte-b.md#testing-c7f6993de0)
 
 
 <a id="basemodel-connection-why-activity-not-null-d0e5a3a403"></a>
 
 ## BaseModel Activity: Perché $connection = 'activity' e NON null
 
-Fonte `basemodel-connection-why-activity-not-null.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "BaseModel Activity: Perché $connection = 'activity' e NON null"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "basemodel activity: perché $connection = 'activity' e non null activity"
-~~~
-
-</details>
+Fonte `basemodel-connection-why-activity-not-null.md` · stato draft
 
 # BaseModel Activity: Perché $connection = 'activity' e NON null
 
@@ -3282,7 +1366,15 @@ protected $connection = null;
 
 - [basemodel-connection-religion (canon Xot)](../../Xot/docs/wiki/concepts/basemodel-connection-religion.md)- [fix01](prompts/fix01.txt)
 - [database-connections](raccolta-architettura.md#database-connections-2314aebb91)
-- [testing-testcase-database-connection-fix](raccolta-verifiche-parte-d.md#testing-testcase-database-connection-fix-e9bff7812a)
+- [testing-testcase-database-connection-fix](raccolta-verifiche-parte-b.md#testing-testcase-database-connection-fix-e9bff7812a)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+- [basemodel-connection-religion (canon Xot)](../../../../Xot/docs/wiki/concepts/basemodel-connection-religion.md)
+~~~~~~
+
+</details>
 
 
 <a id="contracts-naming-8570a3aea6"></a>
@@ -3290,22 +1382,6 @@ protected $connection = null;
 ## Contracts Naming & Placement
 
 Fonte `contracts-naming.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Contracts Naming & Placement"
-type: concept
-created: 2026-07-12
-updated: 2026-07-12
-tags: [contract, naming, architecture, laraxot, activity]
-related:
-  - ../../../../docs/wiki/rules/module-contracts-naming-placement.md
-status: draft
-qmd: "contracts naming & placement in activity activity"
-~~~
-
-</details>
 
 # Contracts Naming & Placement in Activity
 
@@ -3338,19 +1414,6 @@ See the project rule for full rationale: `docs/wiki/rules/module-contracts-namin
 
 Fonte `data-models.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Data Models"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "data models activity"
-~~~
-
-</details>
-
 # Data Models
 
 
@@ -3360,22 +1423,9 @@ qmd: "data models activity"
 
 Fonte `database/migrations.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Migrazioni del modulo Activity"
-qmd: "activity database migrations md"
-type: note
-tags: [documentation]
-~~~
-
-</details>
-
-# Migrazioni del modulo Activity
-
 Questo documento descrive le migrazioni del database per il modulo Activity. Ogni migrazione include un docblock e un type hint `Blueprint $table` per migliorare la leggibilità e l'analisi statica con PHPStan.
 
-## 2023_03_31_103350_create_activity_table.php
+#### 2023_03_31_103350_create_activity_table.php
 - Crea la tabella `activity` con i campi:
   - `id`, `log_name`, `description`, `subject`, `causer`, `properties`, `batch_uuid`, `event`, indici su `log_name`
 - Utilizza una closure tipizzata e documentata:
@@ -3388,17 +1438,17 @@ Questo documento descrive le migrazioni del database per il modulo Activity. Ogn
   }
   ```
 
-## 2023_10_30_103350_create_stored_events_table.php
+#### 2023_10_30_103350_create_stored_events_table.php
 - Crea la tabella `stored_events` per l'Event Sourcing con i campi:
   - `id`, `aggregate_uuid`, `aggregate_version`, `event_version`, `event_class`, `event_properties`, `meta_data`, `created_at`
 - Docblock e type hint già presenti
 
-## 2023_10_31_103350_create_snapshots_table.php
+#### 2023_10_31_103350_create_snapshots_table.php
 - Crea la tabella `snapshots` con i campi:
   - `id`, `aggregate_uuid`, `aggregate_version`, `state`
 - Docblock e type hint già presenti
 
-## Collegamenti tra versioni di migrations.md
+#### Collegamenti tra versioni di migrations.md
 * [migrations.md](../../../../Gdpr/docs/wiki/reference/raccolta-architettura.md#migrations-e1c370534d)
 * [migrations.md](../../../../Notify/docs/wiki/reference/raccolta-architettura.md#migrations-e1c370534d)
 
@@ -3408,19 +1458,6 @@ Questo documento descrive le migrazioni del database per il modulo Activity. Ogn
 ## Regola: Connessioni Database - Modulo Activity
 
 Fonte `database-connections.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Regola: Connessioni Database - Modulo Activity"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "regola: connessioni database - modulo activity activity"
-~~~
-
-</details>
 
 # Regola: Connessioni Database - Modulo Activity
 
@@ -3458,7 +1495,7 @@ NON usare DB_DATABASE_ACTIVITY, DB_USERNAME_ACTIVITY, DB_PASSWORD_ACTIVITY in .e
 - [fix02](prompts/fix02.txt)
 - [fix03](prompts/fix03.txt)
 - [basemodel-connection-why-activity-not-null](raccolta-architettura.md#basemodel-connection-why-activity-not-null-d0e5a3a403)
-- [testing-coverage-policy](raccolta-verifiche-parte-c.md#testing-coverage-policy-cea5b8c103)
+- [testing-coverage-policy](raccolta-verifiche-parte-b.md#testing-coverage-policy-cea5b8c103)
 - [database-connections rule](../../../.cursor/rules/database-connections.mdc)
 
 
@@ -3466,20 +1503,7 @@ NON usare DB_DATABASE_ACTIVITY, DB_USERNAME_ACTIVITY, DB_PASSWORD_ACTIVITY in .e
 
 ## Fix: subject_id e causer_id devono supportare UUID
 
-Fonte `errori/subject-id-causer-id-uuid-migration-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Fix: subject_id e causer_id devono supportare UUID"
-type: note
-status: draft
-updated: 2026-10-23
-tags: [docs, activity, errori]
-qmd: "fix: subject_id e causer_id devono supportare uuid activity"
-~~~
-
-</details>
+Fonte `errori/subject-id-causer-id-uuid-migration-fix.md` · stato draft
 
 # Fix: subject_id e causer_id devono supportare UUID
 
@@ -3530,25 +1554,22 @@ APP_ENV=testing DB_DATABASE=<nome progetto>_data_test DB_DATABASE_USER=<nome pro
 - [migration-spatie-integration.md](raccolta-architettura.md#migration-spatie-integration-881f39e36c)
 - [errori-migrazione-activity-table-lezioni-1.md](raccolta-diagnostica.md#errori-migrazione-activity-table-lezioni-apprese-d3184aba51)
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+APP_ENV=testing DB_DATABASE=<nome progetto>_data_test DB_DATABASE_USER=<nome progetto>_user_test php artisan migrate:fresh --force
+APP_ENV=testing DB_DATABASE=laravelpizza_data_test DB_DATABASE_USER=laravelpizza_user_test php artisan migrate:fresh --force
+APP_ENV=testing DB_DATABASE=<nome progetto>_data_test DB_DATABASE_USER=<nome progetto>_user_test php artisan migrate:fresh --force (.) 9daa1718 (refactor: update project references to use `<nome progetto>` in various documentation and configuration files)APP_ENV=testing DB_DATABASE=<nome progetto>_data_test DB_DATABASE_USER=<nome progetto>_user_test php artisan migrate:fresh --force
+~~~~~~
+
+</details>
+
 
 <a id="jpgraph-class-reference-comprehensive-analysis-45639cae85"></a>
 
 ## JpGraph Class Reference - Analisi Completta 2024
 
 Fonte `jpgraph-class-reference-comprehensive-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "JpGraph Class Reference - Analisi Completta 2024"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "jpgraph class reference - analisi completta 2024 activity"
-~~~
-
-</details>
 
 # 📚 JpGraph Class Reference - Analisi Completta 2024
 
@@ -4034,20 +2055,7 @@ class JpGraphChartGenerator
 
 ## Migration Spatie Activity Log Integration
 
-Fonte `migration-spatie-integration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Migration Spatie Activity Log Integration"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "migration spatie activity log integration activity"
-~~~
-
-</details>
+Fonte `migration-spatie-integration.md` · stato draft
 
 # Migration Spatie Activity Log Integration
 
@@ -4187,19 +2195,6 @@ Per activity_log, il nome corretto è `create_activity_log_table.php`, non `fix_
 
 Fonte `model-classification.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Module - Model Classification"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "activity module - model classification activity"
-~~~
-
-</details>
-
 # Activity Module - Model Classification
 
 ## Business-Relevant Models (Require Factories/Seeders)
@@ -4224,20 +2219,22 @@ qmd: "activity module - model classification activity"
 
 <a id="modelli-factory-seeder-analisi-1-317410cd0f"></a>
 
-## modelli factory seeder analisi 1
+## Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, <nome progetto>, Xot
 
 Fonte `modelli-factory-seeder-analisi-1.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, SaluteMo, Xot=======](#modelli-factory-seeder-analisi-b248e73702). Originale: `git cat-file -p 2626a1b3973609b69fd58a2a150b634a7ee93cad`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
-~~~yaml
-module: theme
+Righe presenti solo qui:
+
+
+**Moduli di Supporto**
+
 topic: modelli-factory-seeder-analisi-1
 canonical: ../../../Themes/docs/shared-components/modelli-factory-seeder-analisi-1.md
-~~~
-
-</details>
-
+See canonical documentation: ../../../Themes/docs/shared-components/modelli-factory-seeder-analisi-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/modelli-factory-seeder-analisi-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/modelli-factory-seeder-analisi-1.md
 See canonical documentation: ../../../Themes/docs/shared-components/modelli-factory-seeder-analisi-1.md
 
 
@@ -4246,19 +2243,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/modelli-fact
 ## Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, SaluteMo, Xot=======
 
 Fonte `modelli-factory-seeder-analisi.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, SaluteMo, Xot======="
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "analisi modelli, factory e seeder - moduli activity, gdpr, tenant, ui, salutemo, xot======= activity"
-~~~
-
-</details>
 
 # Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, SaluteMo, Xot=======
 # Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, <nome progetto>, Xot
@@ -4649,205 +2633,13 @@ Modulo specifico per Modena, attualmente non utilizzato attivamente.
 
 Fonte `modelli_factory_seeder_analisi.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, SaluteMo, Xot=======](#modelli-factory-seeder-analisi-b248e73702). Originale: `git cat-file -p 6b037a02d36e7ae4b23989ddf348253b3977c777`.
 
-~~~yaml
-title: "Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, SaluteMo, Xot"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "analisi modelli, factory e seeder - moduli activity, gdpr, tenant, ui, salutemo, xot activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, SaluteMo, Xot
+**Moduli di Supporto**
 
-## Modulo Activity
-
-### Modelli Attivi e Business Logic
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Activity** | ✅ ActivityFactory | ✅ ActivityDatabaseSeeder | Core - Log attività sistema |
-| **Snapshot** | ✅ SnapshotFactory | ❌ | Core - Snapshot stati |
-| **StoredEvent** | ✅ StoredEventFactory | ❌ | Core - Eventi archiviati |
-| **BaseModel** | ❌ | ❌ | Abstract |
-| **BaseActivity** | ❌ | ❌ | Abstract |
-| **BaseSnapshot** | ❌ | ❌ | Abstract |
-| **BaseStoredEvent** | ❌ | ❌ | Abstract |
-
-### Modelli Obsoleti
-- **BaseActivity.php.no** - 🗑️ File backup da rimuovere
-
-### Seeder Mancanti
-1. **SnapshotSeeder** - Per snapshot esempio
-2. **StoredEventSeeder** - Per eventi archiviati
-
----
-
-## Modulo Gdpr
-
-### Modelli Attivi e Business Logic
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Consent** | ✅ ConsentFactory | ✅ GdprDatabaseSeeder | Core - Consensi GDPR |
-| **Event** | ✅ EventFactory | ❌ | Core - Eventi privacy |
-| **Profile** | ✅ ProfileFactory | ❌ | Core - Profili privacy |
-| **Treatment** | ✅ TreatmentFactory | ❌ | Core - Trattamenti dati |
-| **BaseModel** | ❌ | ❌ | Abstract |
-| **BasePivot** | ❌ | ❌ | Abstract |
-| **BaseMorphPivot** | ❌ | ❌ | Abstract |
-
-### Seeder Mancanti
-1. **EventSeeder** - Per eventi privacy
-2. **ProfileSeeder** - Per profili privacy
-3. **TreatmentSeeder** - Per trattamenti dati
-
----
-
-## Modulo Tenant
-
-### Modelli Attivi e Business Logic
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Domain** | ✅ DomainFactory | ✅ TenantDatabaseSeeder | Core - Domini tenant |
-| **BaseModel** | ❌ | ❌ | Abstract |
-| **BaseModelJsons** | ❌ | ❌ | Abstract |
-
-### Modelli Obsoleti
-- **tenant.php.no** - 🗑️ File disabilitato
-- **Tenant.php.no** - 🗑️ File disabilitato
-
-### Seeder Mancanti
-Nessuno - Modulo minimale con solo Domain
-
----
-
-## Modulo UI
-
-### Modelli Attivi e Business Logic
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| Nessun modello presente | - | - | Modulo solo componenti UI |
-
-### Note
-Il modulo UI contiene solo componenti Blade e risorse frontend, nessun modello Eloquent.
-
----
-
-## Modulo SaluteMo
-
-### Modelli Attivi e Business Logic
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **BaseModel** | ❌ | ❌ | Abstract |
-| **BasePivot** | ❌ | ❌ | Abstract |
-
-### Modelli Obsoleti
-- **Patient.php.old** - 🗑️ Paziente specifico Modena (obsoleto)
-
-### Factory Obsolete
-- **PatientFactory.php.old** - 🗑️ Da rimuovere
-
-### Seeder Obsoleti
-- **PatientSeeder.php.old** - 🗑️ Da rimuovere
-- **SaluteMoDatabaseSeeder.php** - ✅ Mantiene struttura
-
-### Note
-Modulo specifico per Modena, attualmente non utilizzato attivamente.
-
----
-
-## Modulo Xot
-
-### Modelli Attivi e Business Logic
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Cache** | ✅ CacheFactory | ✅ XotDatabaseSeeder | System - Cache sistema |
-| **CacheLock** | ✅ CacheLockFactory | ❌ | System - Lock cache |
-| **Extra** | ✅ ExtraFactory | ❌ | System - Metadati extra |
-| **Feed** | ✅ FeedFactory | ❌ | System - Feed RSS |
-| **HealthCheckResultHistoryItem** | ✅ HealthCheckResultHistoryItemFactory | ❌ | System - Health check |
-| **InformationSchemaTable** | ✅ InformationSchemaTableFactory | ❌ | System - Schema DB |
-| **Log** | ✅ LogFactory | ❌ | System - Log sistema |
-| **Module** | ✅ ModuleFactory | ❌ | System - Moduli |
-| **PulseAggregate** | ✅ PulseAggregateFactory | ❌ | System - Metriche Pulse |
-| **PulseEntry** | ✅ PulseEntryFactory | ❌ | System - Entry Pulse |
-| **PulseValue** | ✅ PulseValueFactory | ❌ | System - Valori Pulse |
-| **Session** | ✅ SessionFactory | ❌ | System - Sessioni |
-
-### Modelli Base
-- **BaseModel** - Abstract base
-- **XotBaseModel** - Abstract base Xot
-- **XotBaseUuidModel** - Abstract base UUID
-- **BaseComment** - Abstract commenti
-- **BaseExtra** - Abstract metadati
-- **BaseMorphPivot** - Abstract pivot
-- **BaseRating** - Abstract rating
-- **BaseRatingMorph** - Abstract rating morph
-- **BaseTreeModel** - Abstract tree
-
-### Seeder Mancanti
-1. **CacheLockSeeder** - Per lock cache
-2. **ExtraSeeder** - Per metadati
-3. **FeedSeeder** - Per feed RSS
-4. **HealthCheckSeeder** - Per health check
-5. **LogSeeder** - Per log sistema
-6. **ModuleSeeder** - Per moduli
-7. **PulseSeeder** - Per metriche Pulse
-8. **SessionSeeder** - Per sessioni
-
----
-
-## Riepilogo Generale
-
-### Totale Modelli Analizzati
-- **SaluteOra**: 20 modelli attivi, 7 obsoleti
-- **User**: 35+ modelli attivi
-- **Geo**: 12 modelli attivi, 1 obsoleto
-- **Media**: 4 modelli attivi
-- **Notify**: 10 modelli attivi, 4 file backup
-- **Job**: 15 modelli attivi, 2 disabilitati
-- **Lang**: 6 modelli, 2 file backup
-- **Cms**: 9 modelli
-- **Activity**: 6 modelli, 1 backup
-- **Gdpr**: 7 modelli
-- **Tenant**: 3 modelli, 2 obsoleti
-- **UI**: 0 modelli (solo componenti)
-- **SaluteMo**: 2 modelli base, 1 obsoleto
-- **Xot**: 12+ modelli sistema, molti base abstract
-
-### Factory Coverage
-- **✅ Completa**: Tutti i modelli attivi hanno factory
-- **❌ Mancanti**: Nessuna factory mancante per modelli concreti
-
-### Seeder Coverage
-- **✅ Parziale**: Molti seeder principali presenti
-- **❌ Mancanti**: ~50 seeder da creare per copertura completa
-
-### Azioni Prioritarie
-1. **Pulizia file obsoleti**: ~15 file .old, .no, .up, .fixed da rimuovere
-2. **Creazione seeder mancanti**: ~50 seeder da implementare
-3. **Validazione PHPStan**: Tutti i file factory livello 9
-4. **Documentazione**: Aggiornare documentazione moduli
-
-### Moduli Critici per Business Logic
-1. **SaluteOra** - Core sanitario ✅ Completo
-2. **User** - Autenticazione ✅ Completo
-3. **Notify** - Comunicazioni ✅ Completo
-4. **Media** - File management ✅ Completo
-5. **Geo** - Localizzazione ✅ Completo
-
-### Moduli di Supporto
-1. **Job** - Processing asincrono ✅ Completo
-2. **Lang** - Traduzioni ✅ Completo
-3. **Cms** - Contenuti ✅ Completo
-4. **Activity** - Audit trail ✅ Completo
-5. **Gdpr** - Compliance privacy ✅ Completo
-6. **Xot** - Framework base ✅ Completo
-
-*Ultimo aggiornamento: Gennaio 2025*
 *Analisi completa sistema SaluteOra: 150+ modelli, 14 moduli*
 
 
@@ -4856,19 +2648,6 @@ Modulo specifico per Modena, attualmente non utilizzato attivamente.
 ## Models Analysis - Activity Module
 
 Fonte `models-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Models Analysis - Activity Module"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "models analysis - activity module activity"
-~~~
-
-</details>
 
 # Models Analysis - Activity Module
 
@@ -4953,19 +2732,6 @@ Factories enable testing of:
 
 Fonte `models-factory-seeder-analysis.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Analisi Modelli, Factory e Seeder - Modulo Activity"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "analisi modelli, factory e seeder - modulo activity activity"
-~~~
-
-</details>
-
 # Analisi Modelli, Factory e Seeder - Modulo Activity
 
 ## Riepilogo Modelli
@@ -5042,20 +2808,7 @@ Il modulo Activity è completamente configurato con tutte le factory necessarie 
 
 ## NestedSet Migration Best Practices - Activity Module
 
-Fonte `nestedset-migration-best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "NestedSet Migration Best Practices - Activity Module"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "nestedset migration best practices - activity module activity"
-~~~
-
-</details>
+Fonte `nestedset-migration-best-practices.md` · stato draft
 
 # NestedSet Migration Best Practices - Activity Module
 
@@ -5256,152 +3009,62 @@ $table->index('sort_order');
 - [Documentazione principale](/docs/migration/nestedset-best-practices.md)
 - [Activity Module Architecture](/docs/architecture/activity-module.md)
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-<a id="on-demand-pattern-1df90351a0"></a>
-
-## On-Demand Pattern — Module Activity
-
-Fonte `on-demand-pattern.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "On-Demand Pattern — Module Activity"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [on-demand, pattern, wiki, qmd]
-related:
-  - ../../docs/wiki/rules/on-demand-pattern.md
-  - ../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-~~~
+~~~~~~text
+### NestedSet Migration Best Practices — DOCUMENTO LEGACY
+> **ATTENZIONE**: Questo documento è **legacy**. Il progetto ha completato la migrazione
+> da `kalnoy/nestedset` a `staudenmeir/laravel-adjacency-list` (marzo 2026).
+> Il pacchetto `kalnoy/nestedset` è stato **rimosso** dal progetto.
+#### Documento Aggiornato
+Per le best practices attuali sulle strutture ad albero, consultare:
+- **[Adjacency List Migration — Filosofia Completa](../../../../Xot/docs/adjacency-list-migration.md)**
+- **[Adjacency List Best Practices](../../../../Xot/docs/best-practices/adjacency-list-best-practices.md)**
+- **[BaseTreeModel Documentation](../../../../Xot/docs/models/base-tree-model.md)**
+#### Regola Attuale
+Per tutti i nuovi modelli ad albero:
+use Modules\Xot\Models\BaseTreeModel;
+class MyTreeModel extends BaseTreeModel
+    // Tutto il tree functionality è ereditato automaticamente
+**NON usare** `NodeTrait`, `NestedSet::columns()`, o colonne `_lft`/`_rgt`.
+#### Cronologia
+- **Pre-2025**: Progetto usava `kalnoy/nestedset`
+- **2025**: Migrazione progressiva a `staudenmeir/laravel-adjacency-list`
+- **2026-03**: Rimozione completa di `kalnoy/nestedset`
+*Ultimo aggiornamento: marzo 2026*
+~~~~~~
 
 </details>
 
-# On-Demand Pattern — Module **Activity**
 
-**Fonte canonica**: [../../docs/wiki/rules/on-demand-pattern.md](../../docs/wiki/rules/on-demand-pattern.md)
+<a id="on-demand-pattern-1df90351a0"></a>
 
-## Principio
+## On-Demand Pattern — Module **Activity**
 
-Questo Module segue il **pattern on-demand** per rules, skills, commands e memories:
+Fonte `on-demand-pattern.md` · stato draft
 
-- ✅ **Vivono solo nel wiki** — ../../docs/wiki/
-- ✅ **Caricati on-demand** — via trigger map o
-- ❌ **NON pre-caricati** — mai embeddare nei bootstrap files
-- ❌ **Nessuna duplicazione** — wiki = sorgente di verità unica
-
-## Perché On-Demand?
-
-1. **Contesto minimo** — Carico solo le regole pertinenti al task corrente
-2. **Token efficient** — Nessun carico inutile all'avvio (~50K → ~2K token)
-3. **Scalabile** — Aggiungere nuove rules non richiede modifiche ai bootstrap
-4. **Manutenibile** — Una sola fonte di verità (wiki)
-
-## Come Funziona
-
-### Step-by-Step
-
-```bash
-# 1. Identifico il trigger nel task
-# 2. Consulto la trigger map globale
-Read ../../docs/wiki/rules/00-TRIGGER_MAP.md
-
-# 3. Carico on-demand la risorsa
-Read docs/wiki/rules/<file>.md
-# OPPURE
-qmd search "<topic>"
-
-# 4. Applico la regola/skill/command/memory
-```
-
-### Local vs Global
-
-- **Locali** → Usa  (module-specific)
-- **Globali** → Usa  (project-wide)
-
-## Struttura di Questo Modulo
-
-```
-./laravel/Modules/Activity/docs/
-├── wiki/                    # Knowledge base locale
-│   ├── rules/INDEX.md      # Indice rules modulo-specifiche
-│   ├── skills/INDEX.md     # Indice skills modulo-specifiche
-│   ├── commands/INDEX.md   # Indici commands
-│   └── memories/INDEX.md   # Indice memories
-└── ON-DEMAND-PATTERN.md     # Questo file
-```
-
-## Quick Reference
-
-| Bisogno | Azione |
-|---------|--------|
-| Trigger map globale | `Read ../../docs/wiki/rules/00-TRIGGER_MAP.md` |
-| Pattern on-demand | `Read ../../docs/wiki/rules/on-demand-pattern.md` |
-| Ricerca locale | `qmd search "topic" -c Activity` |
-| Wiki locale | `Read ./laravel/Modules/Activity/docs/wiki/index.md` |
-
-## Regole Critiche per Module
-
-1. **Nessun bootstrap pesante** — Non elencare rules in AGENTS.md o CLAUDE.md
-2. **Carica only what you need** — Ogni task carica max 3-5 file
-3. **Mantieni la wiki aggiornata** — Dopo ogni task, aggiorna ./laravel/Modules/Activity/docs/wiki/log.md
-4. **Rispetta la trigger map** — Se esiste, usala; altrimenti usa qmd search
-
-## Eccezioni
-
-- **Emergency fixes**: Puoi caricare regole aggiuntive se bloccante
-- **Cross-module**: Quando un task tocca più moduli, carica i rispettivi local wiki
-
-## Riferimenti
-
-- [Global On-Demand Pattern](../../docs/wiki/rules/on-demand-pattern.md)
-- [LLM Wiki Operational Discipline](../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
-- [Trigger Map](../../docs/wiki/rules/00-TRIGGER_MAP.md)
-- [Module Wiki Index](../index.md)
-
----
-*Ultimo aggiornamento: 2026-05-11 | Pattern: on-demand via QMD*
+Testo uguale o quasi a [On-Demand Pattern — Module Activity](#on-demand-pattern-f9bad3ffd7). Originale: `git cat-file -p 0cd1fddefb214797e25c8458e89a98cd2fa96527`.
 
 
 <a id="queueable-actions-c2ff2aa791"></a>
 
-## Queueable Actions: Activity Module
+## Queueable Actions — Activity Module Doctrine
 
-Fonte `queueable-actions.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Queueable Actions: Activity Module"
-type: concept
-created: 2026-07-12
-updated: 2026-07-12
-confidence: high
-tags: [queueable-action, spatie, architecture, laraxot, activity]
-related:
-  - Modules/Xot/docs/queueable-actions.md
-status: draft
-qmd: "queueable actions   activity module doctrine activity"
-~~~
-
-</details>
-
-# Queueable Actions: Activity Module Doctrine
+Fonte `queueable-actions.md` · stato draft
 
 > The full doctrine lives in `Modules/Xot/docs/queueable-actions.md`.
 > This module follows the same rules.
 
-## Rules
+#### Rules
 
 1. Every class under `app/Actions/` is a [Spatie Laravel Queueable Action](https://github.com/spatie/laravel-queueable-action).
 2. The only public entry point is `execute()`.
-3. No repository pattern: no `*Repository` classes, no repository injection.
+3. No repository pattern — no `*Repository` classes, no repository injection.
 4. No inline `new ...Action` or `new ...Repository` in constructor default parameters.
 5. Retire files by renaming with `.old` suffix; do not `rm` and do not create `archive/` directories.
 6. YAGNI: reuse existing code, prefer stdlib/native Laravel, keep it minimal.
 
-## Example
+#### Example
 
 ```php
 <?php
@@ -5423,13 +3086,13 @@ class DoSomethingAction
 }
 ```
 
-## Calling Convention
+#### Calling Convention
 
 ```php
 app(DoSomethingAction::class)->execute();
 ```
 
-## Verification
+#### Verification
 
 After every change:
 
@@ -5541,6 +3204,19 @@ docs/
 
 Fonte `support-to-actions-migration.md`
 
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Migration: Support → Actions"
+type: note
+status: done
+updated: 2026-10-22
+tags: [docs, activity]
+qmd: "migration: support → actions activity"
+~~~
+
+</details>
+
 # Migration: Support → Actions
 
 **Module:** Activity
@@ -5596,19 +3272,6 @@ php vendor/bin/pest Modules/Activity/tests/Unit/Actions/IsActivityLogSchemaWrita
 ## Activity Module - Third-Party Model Patterns
 
 Fonte `third-party-model-patterns.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Module - Third-Party Model Patterns"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "activity module - third-party model patterns activity"
-~~~
-
-</details>
 
 # Activity Module - Third-Party Model Patterns
 
@@ -5872,7 +3535,7 @@ public function test_event_storage(): void
 
 ### Laraxot Philosophy
 - [Third-Party Model Inheritance](../xot/docs/third-party-model-inheritance-philosophy.md)
-- [Event Sourcing Patterns](../xot/docs/event-sourcing-patterns.md)
+- [Event Sourcing Patterns](#event-sourcing-patterns-8c7b7fb055)
 
 ---
 
@@ -5885,7 +3548,7 @@ public function test_event_storage(): void
 
 ## Architettura Bank (Event Sourcing)
 
-Fonte `use_cases/bank/02-architettura.md`
+Fonte `use_cases/bank/02-architettura.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -5901,48 +3564,14 @@ superseded_by: architettura.md
 
 </details>
 
-# Architettura Bank (Event Sourcing)
-
-## Pattern Principali
-- **Event Sourcing**: ogni operazione bancaria (apertura conto, deposito, prelievo, limite raggiunto) è registrata come evento immutabile.
-- **Aggregate Root**: la logica di business (es. calcolo saldo, verifica limiti) è centralizzata nell'aggregate del conto.
-- **Proiettori**: generano viste di lettura (es. saldo attuale, storico movimenti) a partire dagli eventi.
-- **Reattori**: gestiscono effetti collaterali (es. invio email per proposta prestito).
-
-## Struttura Consigliata
-- Modulo Bank con:
-  - Aggregate per il conto
-  - Eventi: AccountCreated, MoneyAdded, MoneySubtracted, AccountLimitHit, LoanProposed
-  - Proiettori per saldo e storico movimenti
-  - Reattori per notifiche e automazioni
-- Database solo per eventi e proiezioni (nessun dato "di stato" mutabile)
-- Test automatici su regole di business e proiezioni
-
-## Tecnologie
-- Laravel
-- spatie/laravel-event-sourcing
-
-Questa architettura garantisce coerenza, auditabilità e facilità di estensione.
+Testo uguale o quasi a [Topic architettura](#architettura-f4e7ac9171). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="architecture-ec98f1268f"></a>
 
 ## Architettura di Larabank con Event Sourcing
 
-Fonte `use_cases/bank/architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Architettura di Larabank con Event Sourcing"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, use_cases]
-qmd: "architettura di larabank con event sourcing activity"
-~~~
-
-</details>
+Fonte `use_cases/bank/architecture.md` · stato draft
 
 # Architettura di Larabank con Event Sourcing
 
@@ -6032,30 +3661,9 @@ L'architettura di Larabank separa chiaramente le responsabilità tra logica di b
 
 ## Architettura Bank (Event Sourcing)
 
-Fonte `use_cases/bank/architettura.md`
+Fonte `use_cases/bank/architettura.md` · stato draft
 
-# Architettura Bank (Event Sourcing)
-
-## Pattern Principali
-- **Event Sourcing**: ogni operazione bancaria (apertura conto, deposito, prelievo, limite raggiunto) è registrata come evento immutabile.
-- **Aggregate Root**: la logica di business (es. calcolo saldo, verifica limiti) è centralizzata nell'aggregate del conto.
-- **Proiettori**: generano viste di lettura (es. saldo attuale, storico movimenti) a partire dagli eventi.
-- **Reattori**: gestiscono effetti collaterali (es. invio email per proposta prestito).
-
-## Struttura Consigliata
-- Modulo Bank con:
-  - Aggregate per il conto
-  - Eventi: AccountCreated, MoneyAdded, MoneySubtracted, AccountLimitHit, LoanProposed
-  - Proiettori per saldo e storico movimenti
-  - Reattori per notifiche e automazioni
-- Database solo per eventi e proiezioni (nessun dato "di stato" mutabile)
-- Test automatici su regole di business e proiezioni
-
-## Tecnologie
-- Laravel
-- spatie/laravel-event-sourcing
-
-Questa architettura garantisce coerenza, auditabilità e facilità di estensione.
+Testo uguale o quasi a [Topic architettura](#architettura-f4e7ac9171). Originale: `git cat-file -p 758caba1ae3452f9ccd0b155740bf09fd546a7e8`.
 
 
 <a id="domain-model-a8e064d37e"></a>
@@ -6063,19 +3671,6 @@ Questa architettura garantisce coerenza, auditabilità e facilità di estensione
 ## Modello di Dominio - Use Case Bancario
 
 Fonte `use_cases/bank/domain-model.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Modello di Dominio - Use Case Bancario"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, use_cases]
-qmd: "modello di dominio - use case bancario activity"
-~~~
-
-</details>
 
 # Modello di Dominio - Use Case Bancario
 
@@ -6128,7 +3723,7 @@ class DepositMoney
 
 ## Architettura di un  nome progetto ion Market
 
-Fonte `use_cases/prediction_market/02-architettura.md`
+Fonte `use_cases/prediction_market/02-architettura.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -6144,50 +3739,7 @@ superseded_by: architettura.md
 
 </details>
 
-# Architettura di un <nome progetto>ion Market
-
-## Pattern Principali
-- **Event Sourcing**: ogni cambiamento di stato è registrato come evento immutabile.
-- **Proiezioni**: viste di lettura generate dagli eventi (es. saldo, classifica, storico scommesse).
-- **Reattori**: gestiscono effetti collaterali (notifiche, pagamenti, aggiornamento quote).
-- **Aggregate Root**: incapsula la logica di business e garantisce la coerenza dello stato.
-- **CQRS**: separa le operazioni di scrittura (comandi) da quelle di lettura (query).
-- **Bus dei Comandi**: instrada i comandi verso le aggregate root.
-- **Oracoli**: servizi che forniscono dati reali (esito eventi) agli smart contract.
-- **Microservizi**: ogni dominio (mercato, utente, pagamento) può essere un servizio separato.
-
-## Struttura Consigliata
-- Moduli separati per Activity (mercati), User (utenti), Wallet (pagamenti), Oracle (esiti)
-- Event sourcing tramite `spatie/laravel-event-sourcing`
-- CQRS e bus dei comandi
-- Integrazione con oracoli esterni per la chiusura dei mercati
-- Proiezioni ottimizzate per query rapide
-- Snapshotting per aggregati con molti eventi
-
-## Approccio Minimalista e Pragmatico (ispirato a cnastasi/event-sourcing-with-laravel)
-- Per PoC/demo, una struttura semplice con pochi context e comandi console è efficace e facilmente testabile.
-- **Context**: separare la logica in MarketContext, UserContext, WalletContext, OracleContext.
-- **Console Commands**: entrypoint principale per interagire con il dominio (es. `market:create`, `market:bet`, `market:close`, `user:deposit`, `user:withdraw`).
-- **Motivazione**: semplicità, automazione, testabilità.
-
-## Esempio di Context e Comando Console
-```php
-// app/Contexts/MarketContext/Console/CreateMarket.php
-class CreateMarket extends Command {
-    protected $signature = 'market:create {question}';
-    public function handle() {
-        // logica per creare un nuovo mercato
-    }
-}
-```
-
-## Evoluzione verso Modularità
-- Da una struttura minimalista si può evolvere verso moduli separati e architetture più complesse man mano che il progetto cresce.
-- Ogni context può diventare un modulo indipendente.
-
-## Zen
-- "Sii pragmatico: la semplicità vince nelle demo e nei PoC."
-- "Ogni cambiamento è una storia, ogni comando è un'intenzione esplicita."
+Testo uguale o quasi a [Architettura di un <nome progetto>ion Market](#architettura-fea48e8503). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="11-architettura-moduli-vs-domain-0d34436f46"></a>
@@ -6196,121 +3748,14 @@ class CreateMarket extends Command {
 
 Fonte `use_cases/prediction_market/11-architettura-moduli-vs-domain.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Architettura a Moduli vs Domain per <nome progetto>ion Market"
-type: note
-status: draft
-updated: 2026-10-23
-tags: [docs, activity, use_cases]
-qmd: "architettura a moduli vs domain per <nome progetto>ion market activity"
-~~~
-
-</details>
-
-# Architettura a Moduli vs Domain per <nome progetto>ion Market
-
-## Introduzione
-Un <nome progetto>ion market può essere implementato sia seguendo una struttura a moduli (Laravel Modules) sia una struttura a bounded context (Domain). Qui spieghiamo differenze, vantaggi, svantaggi e best practice.
-
-## Struttura a Moduli (Laravel Modules)
-- Ogni modulo è un dominio funzionale isolato (es. <nome progetto>ionMarket, User, Payment).
-- Ogni modulo ha la sua `app/`, `config/`, `database/`, `resources/`, `routes/`, `tests/`, `composer.json`, `module.json`.
-- Ideale per progetti enterprise, multi-team, multi-prodotto.
-- Esempio:
-```
-Modules/
-  <nome progetto>ionMarket/
-    app/Events/
-    app/Actions/
-    app/Projectors/
-    app/Reactors/
-    app/Models/
-    app/Providers/
-    app/Http/
-    app/Enums/
-    app/DTO/
-    config/
-    database/
-    resources/
-    routes/
-    tests/
-    composer.json
-    module.json
-```
-
-## Struttura a Domain (Bounded Context)
-- Tutto il dominio <nome progetto>ion market è in una cartella (es. `app/Domain/<nome progetto>ionMarket/`).
-- Suddivisione interna: `Events/`, `Actions/`, `Projectors/`, ecc.
-- Ideale per progetti monolitici o con pochi domini.
-- Esempio:
-```
-app/Domain/<nome progetto>ionMarket/
-  Events/
-  Actions/
-  Projectors/
-  Reactors/
-  Models/
-  Providers/
-  Http/
-  Enums/
-  DTO/
-```
-
-## Tabella Comparativa
-| Aspetto                | Moduli (Laravel Modules)         | Domain (Bounded Context)         |
-|------------------------|----------------------------------|----------------------------------|
-| Isolamento fisico      | ✅                               | ❌                               |
-| Versionamento          | ✅                               | ❌                               |
-| Riusabilità            | Alta                             | Limitata                         |
-| Testabilità            | Alta                             | Alta                             |
-| Dipendenze             | Isolate per modulo               | Centralizzate                    |
-| Deploy indipendente    | Sì                               | No                               |
-| Multi-prodotto         | Sì                               | No                               |
-
-## Pro e Contro
-- **Moduli**: +Riusabilità, +Isolamento, +Deploy, -Boilerplate
-- **Domain**: +Semplicità, +Chiarezza, -Riusabilità, -Isolamento
-
-## Linee Guida
-- Progetti enterprise: preferire moduli
-- Progetti piccoli: domain
-- Ogni modulo = bounded context
-- All'interno del modulo, seguire pattern Domain (Events, Actions, ecc.)
-
-## Collegamenti correlati
-- [Documentazione Laravel Modules](https://laravelmodules.com/docs/12/getting-started/introduction)
-- [Event Sourcing Spatie](https://spatie.be/docs/laravel-event-sourcing)
-- [CQRS e DDD](https://martinfowler.com/bliki/CQRS.html)
-- [Best practice modularità](https://laravelmodules.com/docs/12/basic-usage/creating-a-module)
-- [Esempi di modularizzazione](https://github.com/nWidart/laravel-modules)
-- [Indice prediction_market](./readme.md)
-- [Indice prediction_market](raccolta-funzionalita-parte-c.md#readme-aefc7e9958)
-- [Architettura prediction_market](./02_architettura.md)
-- [Best practice prediction_market](./04_best_practice.md)
-- [API prediction_market](./06_api.md)
-- [Testing prediction_market](./07_test.md)
+Testo uguale o quasi a [Architettura a Moduli vs Domain per  nome progetto ion Market](#architettura-moduli-vs-domain-f89dcf455d). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="architecture-dcb2321b94"></a>
 
-## Architettura del Modulo  nome progetto ion Market
+## 🏗️ Architettura del Modulo <nome progetto>ion Market
 
-Fonte `use_cases/prediction_market/architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Architettura del Modulo <nome progetto>ion Market"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, use_cases]
-qmd: "architettura del modulo <nome progetto>ion market activity"
-~~~
-
-</details>
+Fonte `use_cases/prediction_market/architecture.md` · stato draft
 
 # 🏗️ Architettura del Modulo <nome progetto>ion Market
 
@@ -6765,7 +4210,7 @@ app/Domain/<nome progetto>ionMarket/
 - [CQRS e DDD](https://martinfowler.com/bliki/CQRS.html)
 - [Best practice modularità](https://laravelmodules.com/docs/12/basic-usage/creating-a-module)
 - [Esempi di modularizzazione](https://github.com/nWidart/laravel-modules)
-- [Indice prediction_market](raccolta-funzionalita-parte-c.md#readme-aefc7e9958)
+- [Indice prediction_market](raccolta-funzionalita-parte-a.md#readme-aefc7e9958)
 - [Architettura prediction_market](./02_architettura.md)
 - [Best practice prediction_market](./04_best_practice.md)
 - [API prediction_market](./06_api.md)
@@ -6779,13 +4224,11 @@ app/Domain/<nome progetto>ionMarket/
 
 <a id="architettura-fea48e8503"></a>
 
-## Architettura di un  nome progetto ion Market
+## Architettura di un <nome progetto>ion Market
 
-Fonte `use_cases/prediction_market/architettura.md`
+Fonte `use_cases/prediction_market/architettura.md` · stato draft
 
-# Architettura di un <nome progetto>ion Market
-
-## Pattern Principali
+#### Pattern Principali
 - **Event Sourcing**: ogni cambiamento di stato è registrato come evento immutabile.
 - **Proiezioni**: viste di lettura generate dagli eventi (es. saldo, classifica, storico scommesse).
 - **Reattori**: gestiscono effetti collaterali (notifiche, pagamenti, aggiornamento quote).
@@ -6795,7 +4238,7 @@ Fonte `use_cases/prediction_market/architettura.md`
 - **Oracoli**: servizi che forniscono dati reali (esito eventi) agli smart contract.
 - **Microservizi**: ogni dominio (mercato, utente, pagamento) può essere un servizio separato.
 
-## Struttura Consigliata
+#### Struttura Consigliata
 - Moduli separati per Activity (mercati), User (utenti), Wallet (pagamenti), Oracle (esiti)
 - Event sourcing tramite `spatie/laravel-event-sourcing`
 - CQRS e bus dei comandi
@@ -6803,13 +4246,13 @@ Fonte `use_cases/prediction_market/architettura.md`
 - Proiezioni ottimizzate per query rapide
 - Snapshotting per aggregati con molti eventi
 
-## Approccio Minimalista e Pragmatico (ispirato a cnastasi/event-sourcing-with-laravel)
+#### Approccio Minimalista e Pragmatico (ispirato a cnastasi/event-sourcing-with-laravel)
 - Per PoC/demo, una struttura semplice con pochi context e comandi console è efficace e facilmente testabile.
 - **Context**: separare la logica in MarketContext, UserContext, WalletContext, OracleContext.
 - **Console Commands**: entrypoint principale per interagire con il dominio (es. `market:create`, `market:bet`, `market:close`, `user:deposit`, `user:withdraw`).
 - **Motivazione**: semplicità, automazione, testabilità.
 
-## Esempio di Context e Comando Console
+#### Esempio di Context e Comando Console
 ```php
 // app/Contexts/MarketContext/Console/CreateMarket.php
 class CreateMarket extends Command {
@@ -6820,11 +4263,11 @@ class CreateMarket extends Command {
 }
 ```
 
-## Evoluzione verso Modularità
+#### Evoluzione verso Modularità
 - Da una struttura minimalista si può evolvere verso moduli separati e architetture più complesse man mano che il progetto cresce.
 - Ogni context può diventare un modulo indipendente.
 
-## Zen
+#### Zen
 - "Sii pragmatico: la semplicità vince nelle demo e nei PoC."
 - "Ogni cambiamento è una storia, ogni comando è un'intenzione esplicita."
 
@@ -6834,19 +4277,6 @@ class CreateMarket extends Command {
 ## Modello di Dominio -  nome progetto ion Market
 
 Fonte `use_cases/prediction_market/domain-model.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Modello di Dominio - <nome progetto>ion Market"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, use_cases]
-qmd: "modello di dominio - <nome progetto>ion market activity"
-~~~
-
-</details>
 
 # Modello di Dominio - <nome progetto>ion Market
 
@@ -6890,7 +4320,7 @@ class BetPlaced implements ShouldBeStored
 
 ## Architettura di uno Shop Event Sourced
 
-Fonte `use_cases/shop/02-architettura.md`
+Fonte `use_cases/shop/02-architettura.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -6906,97 +4336,7 @@ superseded_by: architettura.md
 
 </details>
 
-# Architettura di uno Shop Event Sourced
-
-## 1. Modularità e Bounded Context
-- Ogni dominio (Order, Cart, Product, Payment, Inventory, Customer) è una cartella autonoma.
-- Ogni dominio contiene: AggregateRoot, Events, Projectors, Projections, Actions, DTO, State, Exceptions.
-
-## 2. Event Sourcing
-- Ogni cambiamento di stato è un evento immutabile (es. `OrderCreated`, `ProductAddedToCart`).
-- Gli eventi sono l'unica fonte di verità: lo stato si ricostruisce dal log eventi.
-- **Esempio**:
-```php
-class OrderCreated extends ShouldBeStored {
-    public function __construct(public string $orderUuid, public OrderData $orderData, public Carbon $createdAt) {}
-}
-```
-
-## 3. CQRS (Command Query Responsibility Segregation)
-- **Comandi**: mutano lo stato (es. `CreateOrder`, `AddProductToCart`).
-- **Query**: leggono lo stato (es. `GetOrderDetails`).
-- **Pro**: performance, chiarezza, scalabilità.
-- **Contro**: maggiore complessità iniziale.
-
-## 4. Aggregate Root
-- Incapsula la logica di business e decide se un evento può essere registrato.
-- Garantisce la coerenza delle regole di dominio.
-- **Esempio**:
-```php
-class OrderAggregateRoot extends AggregateRoot {
-    public function create(Cart $cart) { ... }
-    public function complete(string $invoicePath) { ... }
-}
-```
-
-## 5. Projectors e Projections
-- I projectors ascoltano gli eventi e aggiornano le tabelle di lettura (proiezioni).
-- Le proiezioni sono ottimizzate per la lettura (es. dashboard, report, API).
-- **Esempio**:
-```php
-class OrderProjector extends Projector {
-    public function onOrderCreated(OrderCreated $event) { ... }
-}
-```
-
-## 6. Reactors
-- Gestiscono effetti collaterali (es. invio email, notifiche, integrazioni esterne).
-- Separano la logica di dominio dagli effetti esterni.
-- **Esempio**:
-```php
-class SecondCompletedOrderReactor implements Reactor {
-    public function onOrderCompleted(OrderCompleted $event) {
-        // invia email di congratulazioni se è il secondo ordine completato
-    }
-}
-```
-
-## 7. DTO (Data Transfer Object)
-- Oggetti immutabili per passare dati tra livelli.
-- Favoriscono chiarezza e type safety.
-
-## 8. State Machine
-- Gestione esplicita degli stati (Pending, Completed, Cancelled, ecc.).
-- Più leggibile e testabile di semplici flag.
-
-## 9. Eccezioni di Dominio
-- Ogni violazione di regola di business lancia un'eccezione specifica.
-- Migliora la robustezza e la chiarezza del dominio.
-
-## 10. Console Commands come entrypoint
-- I comandi console sono spesso il modo più semplice e pragmatico per interagire con il dominio in demo, PoC o sistemi semplici.
-- Esempi: `product:list`, `product:purchase`, `product:register`, `product:replenish`.
-- **Motivazione**: semplicità, testabilità, automazione.
-
-## 11. Pattern Phoenix Context
-- Separare la logica di dominio in "contesti" (es. ProductContext, OrderContext) per isolare responsabilità e facilitare la manutenzione.
-- Ogni context gestisce la propria logica, eventi, proiezioni e reactors.
-
-## 12. Testabilità
-- Ogni aggregate, evento, proiezione è testabile in isolamento.
-- Test di flusso end-to-end tramite replay degli eventi.
-
-## 13. Alternative e Scelte
-- **CRUD tradizionale**: più semplice, ma senza audit e rollback.
-- **Event Sourcing**: più complesso, ma auditabile e estendibile.
-- **CQRS**: separa responsabilità, ma richiede più codice.
-- **Approccio minimalista**: per demo o PoC, una struttura semplice con pochi comandi console e proiezioni può essere sufficiente.
-
-## 14. Zen e Religione
-- Ogni modulo fa una cosa sola e bene.
-- La logica di business non conosce la persistenza.
-- Ogni cambiamento è un evento, ogni evento è una storia.
-- "Sii pragmatico: la semplicità vince sempre nelle demo e nei PoC".
+Testo uguale o quasi a [Architettura di uno Shop Event Sourced](#architettura-bb108d24f0). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="architecture-54a287dd1b"></a>
@@ -7048,15 +4388,13 @@ Il progetto `laravel-shop-command-bus` è un pacchetto più strutturato, con un 
 
 ## Architettura di uno Shop Event Sourced
 
-Fonte `use_cases/shop/architettura.md`
+Fonte `use_cases/shop/architettura.md` · stato draft
 
-# Architettura di uno Shop Event Sourced
-
-## 1. Modularità e Bounded Context
+#### 1. Modularità e Bounded Context
 - Ogni dominio (Order, Cart, Product, Payment, Inventory, Customer) è una cartella autonoma.
 - Ogni dominio contiene: AggregateRoot, Events, Projectors, Projections, Actions, DTO, State, Exceptions.
 
-## 2. Event Sourcing
+#### 2. Event Sourcing
 - Ogni cambiamento di stato è un evento immutabile (es. `OrderCreated`, `ProductAddedToCart`).
 - Gli eventi sono l'unica fonte di verità: lo stato si ricostruisce dal log eventi.
 - **Esempio**:
@@ -7066,13 +4404,13 @@ class OrderCreated extends ShouldBeStored {
 }
 ```
 
-## 3. CQRS (Command Query Responsibility Segregation)
+#### 3. CQRS (Command Query Responsibility Segregation)
 - **Comandi**: mutano lo stato (es. `CreateOrder`, `AddProductToCart`).
 - **Query**: leggono lo stato (es. `GetOrderDetails`).
 - **Pro**: performance, chiarezza, scalabilità.
 - **Contro**: maggiore complessità iniziale.
 
-## 4. Aggregate Root
+#### 4. Aggregate Root
 - Incapsula la logica di business e decide se un evento può essere registrato.
 - Garantisce la coerenza delle regole di dominio.
 - **Esempio**:
@@ -7083,7 +4421,7 @@ class OrderAggregateRoot extends AggregateRoot {
 }
 ```
 
-## 5. Projectors e Projections
+#### 5. Projectors e Projections
 - I projectors ascoltano gli eventi e aggiornano le tabelle di lettura (proiezioni).
 - Le proiezioni sono ottimizzate per la lettura (es. dashboard, report, API).
 - **Esempio**:
@@ -7093,7 +4431,7 @@ class OrderProjector extends Projector {
 }
 ```
 
-## 6. Reactors
+#### 6. Reactors
 - Gestiscono effetti collaterali (es. invio email, notifiche, integrazioni esterne).
 - Separano la logica di dominio dagli effetti esterni.
 - **Esempio**:
@@ -7105,38 +4443,38 @@ class SecondCompletedOrderReactor implements Reactor {
 }
 ```
 
-## 7. DTO (Data Transfer Object)
+#### 7. DTO (Data Transfer Object)
 - Oggetti immutabili per passare dati tra livelli.
 - Favoriscono chiarezza e type safety.
 
-## 8. State Machine
+#### 8. State Machine
 - Gestione esplicita degli stati (Pending, Completed, Cancelled, ecc.).
 - Più leggibile e testabile di semplici flag.
 
-## 9. Eccezioni di Dominio
+#### 9. Eccezioni di Dominio
 - Ogni violazione di regola di business lancia un'eccezione specifica.
 - Migliora la robustezza e la chiarezza del dominio.
 
-## 10. Console Commands come entrypoint
+#### 10. Console Commands come entrypoint
 - I comandi console sono spesso il modo più semplice e pragmatico per interagire con il dominio in demo, PoC o sistemi semplici.
 - Esempi: `product:list`, `product:purchase`, `product:register`, `product:replenish`.
 - **Motivazione**: semplicità, testabilità, automazione.
 
-## 11. Pattern Phoenix Context
+#### 11. Pattern Phoenix Context
 - Separare la logica di dominio in "contesti" (es. ProductContext, OrderContext) per isolare responsabilità e facilitare la manutenzione.
 - Ogni context gestisce la propria logica, eventi, proiezioni e reactors.
 
-## 12. Testabilità
+#### 12. Testabilità
 - Ogni aggregate, evento, proiezione è testabile in isolamento.
 - Test di flusso end-to-end tramite replay degli eventi.
 
-## 13. Alternative e Scelte
+#### 13. Alternative e Scelte
 - **CRUD tradizionale**: più semplice, ma senza audit e rollback.
 - **Event Sourcing**: più complesso, ma auditabile e estendibile.
 - **CQRS**: separa responsabilità, ma richiede più codice.
 - **Approccio minimalista**: per demo o PoC, una struttura semplice con pochi comandi console e proiezioni può essere sufficiente.
 
-## 14. Zen e Religione
+#### 14. Zen e Religione
 - Ogni modulo fa una cosa sola e bene.
 - La logica di business non conosce la persistenza.
 - Ogni cambiamento è un evento, ogni evento è una storia.
@@ -7147,7 +4485,7 @@ class SecondCompletedOrderReactor implements Reactor {
 
 ## Actions convention
 
-Fonte `wiki/concepts/actions-convention.md`
+Fonte `wiki/concepts/actions-convention.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7164,51 +4502,7 @@ superseded_by: ../../actions-convention.md
 
 </details>
 
-# Actions Convention
-
-All classes under `app/Actions/` MUST use the **Spatie QueueableAction** trait
-(`Spatie\QueueableAction\QueueableAction`) and expose a single **`execute()`**
-method as the primary entry point.
-
-## Rationale
-
-- Consistent dispatch: any action can be queued with `dispatch()` without
-  changing its signature.
-- Uniform call site: `(new SomeAction)->execute(...)` across the entire
-  module, making it easy to switch between sync and async execution.
-
-## Enforcement
-
-PHPStan rule `RequireQueueableAction` (see `phpstan.neon`) ensures every
-concrete class in `app/Actions/` uses the trait and declares `execute()`.
-
-## Creation checklist
-
-When adding a new Action class:
-
-```php
-use Spatie\QueueableAction\QueueableAction;
-
-class MyAction
-{
-    use QueueableAction;
-
-    public function execute(/* … */): /* … */
-    {
-        // …
-    }
-}
-```
-
-## Dispatching
-
-```php
-// synchronous
-(new MyAction)->execute($arg);
-
-// queued
-MyAction::dispatch($arg);
-```
+Testo uguale o quasi a [Actions Convention](../argomenti/documentazione-e-agenti.md#actions-convention-ee49b383bc). Originale: `git cat-file -p 8c77854edeee723c8a6396939ec979a9c90bde35`.
 
 
 <a id="activity-log-single-migration-contract-ceb0a9a447"></a>
@@ -7217,70 +4511,29 @@ MyAction::dispatch($arg);
 
 Fonte `wiki/concepts/activity-log-single-migration-contract.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Topic activity-log](raccolta-conoscenza-parte-a.md#activity-log-42e41d5187). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-architettura.md`.
 
-~~~yaml
-title: "activity_log — una migrazione per modello"
-type: concept
-tags: [activity, migration, spatie, activitylog, xotbasemigration]
-created: 2026-06-10
-updated: 2026-06-10
-qmd: activity_log single migration xotbasemigration add fix update forbidden
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# activity_log — una migrazione per modello
+**Bump timestamp**
 
-## Religione
-
-Un modello (`Modules\Activity\Models\Activity` → `activity_log`) = **un solo** `create_activity_table.php`.
-
-| Vietato | Perché | Consentito |
-|---------|--------|------------|
-| `add_*_to_activity_table` | seconda migrazione schema | `tableUpdate` nel file owner |
-| `fix_*_causer_id_*` | idem | idem |
-| `update_activity_log_schema` | `extends Migration` + nome fuori prototipo | `extends XotBaseMigration` |
-| Secondo `create_activity_table` | DRY/KISS | edit owner + bump timestamp |
-
-## Anti-pattern espliciti (rimossi)
-
-```
-❌ 2024_10_10_000000_add_attribute_changes_to_activity_table.php
-❌ 2026_02_13_171410_fix_causer_id_to_uuid.php
-❌ 2026_07_01_000000_update_activity_log_schema.php  (extends Migration)
-```
-
-Logica assorbita in `tableCreate` + `tableUpdate` idempotente: `attribute_changes`, `causer_id` uuid(36), morph subject, audit timestamps.
-
-## Fonte di verità
-
-`laravel/Modules/Activity/database/migrations/2026_06_10_141000_create_activity_table.php`
-
-- Connessione: `activitylog` / `activity`
-- `model_class` = `Modules\Activity\Models\Activity`
-
-## Bump timestamp
-
-```bash
+```text
 cd laravel/Modules/Activity/database/migrations
 mv 2026_06_10_141000_create_activity_table.php \
    2026_06_10_142000_create_activity_table.php
-cd ../../../..
-php artisan migrate
 ```
-
 Mai `--force`. Mai `RefreshDatabase`.
 
-## Storico
+**Storico**
 
 File errati in `database/migrations/_bak/README.md`.
 
-## Runtime
+**Runtime**
 
 `ActivityLogSchema::isWritable()` — verifica `attribute_changes` prima di loggare (FO/registrazione).
 
-## Collegamenti
+**Collegamenti**
 
 - activity-log-attribute-changes-column
 - [notifications-database-contract](../../../Notify/docs/wiki/concepts/notifications-database-contract.md)
@@ -7292,24 +4545,6 @@ File errati in `database/migrations/_bak/README.md`.
 ## Activity Migration Ownership
 
 Fonte `wiki/concepts/activity-migration-ownership.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Migration Ownership"
-type: concept
-sources: []
-confidence: high
-created: 2026-06-10
-updated: 2026-06-10
-tags: [migration, activity, module-owner, one-per-model]
-related:
-  - ../../../../wiki/rules/one-migration-per-model.md
-status: draft
-qmd: "activity migration ownership activity"
-~~~
-
-</details>
 
 # Activity Migration Ownership
 
@@ -7330,9 +4565,9 @@ qmd: "activity migration ownership activity"
 
 <a id="anti-pattern-model-env-hack-5d1b074285"></a>
 
-## Anti pattern model env hack
+## Anti-Pattern: Environment-Specific Logic in Models
 
-Fonte `wiki/concepts/anti-pattern-model-env-hack.md`
+Fonte `wiki/concepts/anti-pattern-model-env-hack.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7349,117 +4584,14 @@ superseded_by: ../../anti-pattern-model-env-hack.md
 
 </details>
 
-# Anti-Pattern: Environment-Specific Logic in Models
-
-## Il Problema
-
-```php
-// ❌ ERRATO - MAI FARE QUESTO
-class Activity extends Model
-{
-    public function __construct(array $attributes = [])
-    {
-        parent::__construct($attributes);
-
-        // HACK: Anti-pattern!
-        if (app()->environment('testing')) {
-            $this->connection = config('database.default');
-        }
-    }
-}
-```
-
-## Perché è una Cagata
-
-1. **Violazione Single Responsibility Principle**
-   - Il modello gestisce dati, non configurazione ambientale
-   - Mescola logica di business con logica di deployment
-
-2. **Mascheramento del Problema Reale**
-   - Il problema è la configurazione DB di test, non il modello
-   - Invece di fixare `.env.testing` o `TestCase`, si bypassa
-   - Il debito tecnico rimane nascosto
-
-3. **Comportamento Implicito e Pericoloso**
-   - Non è ovvio leggendo il codice
-   - Può causare bug subdoli in produzione
-   - Difficile da debuggare quando fallisce
-
-4. **Accoppiamento Indesiderato**
-   - Il modello dipende dall'ambiente
-   - Non è più riutilizzabile in contesti diversi
-   - Testing diventa più difficile, non più facile
-
-## Soluzione Corretta
-
-### Opzione 1: Configurazione TestCase (Consigliata)
-
-```php
-// ✅ CORRETTO
-class TestCase extends XotBaseTestCase
-{
-    protected function setUp(): void
-    {
-        parent::setUp();
-
-        // Configura DB per test
-        config(['database.connections.activity' => [
-            'driver' => 'mysql',
-            'database' => 'test_db',
-            // ...
-        ]]);
-    }
-}
-```
-
-### Opzione 2: phpunit.xml Configuration
-
-```xml
-<!-- ✅ CORRETTO -->
-<phpunit>
-    <php>
-        <env name="DB_CONNECTION" value="mysql"/>
-        <env name="DB_DATABASE" value="<nome progetto>_test"/>
-    </php>
-</phpunit>
-```
-
-### Opzione 3: TenantServiceProvider per Test
-
-```php
-// ✅ CORRETTO - Configurazione dinamica nel provider
-class TenantServiceProvider extends ServiceProvider
-{
-    public function boot(): void
-    {
-        if ($this->app->environment('testing')) {
-            // Clona connessione di default per tenant
-            $this->cloneDefaultConnectionForTesting();
-        }
-    }
-}
-```
-
-## Zen del Testing
-
-> "Se il test richiede un hack nel modello, il test sbagliato non è."
-
-La filosofia DRY + KISS + Laraxot richiede:
-- Configurazione esplicita, non implicita
-- Separazione chiara tra codice e configurazione
-- Nessun accoppiamento tra modelli e ambiente
-
-## Collegamenti
-
-- [Testing Strategy](./testing-strategy.md)
-- [XotBaseTestCase Rule](./xotbasetestcase-rule.md)
+Testo uguale o quasi a [Anti-Pattern: Environment-Specific Logic in Models](#anti-pattern-model-env-hack-606176d3b6). Originale: `git cat-file -p 8435ad2e664c4ac12852ae2eca3abb44b455efd4`.
 
 
 <a id="anti-pattern-redundant-property-override-1b838f6d8d"></a>
 
 ## Anti pattern redundant property override
 
-Fonte `wiki/concepts/anti-pattern-redundant-property-override.md`
+Fonte `wiki/concepts/anti-pattern-redundant-property-override.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7476,98 +4608,7 @@ superseded_by: ../../anti-pattern-redundant-property-override.md
 
 </details>
 
-# Anti-Pattern: Redundant Property Override in Extended Models
-
-## Il Problema
-
-```php
-// ❌ ERRATO - MAI FARE QUESTO
-namespace Modules\Activity\Models;
-
-use Spatie\Activitylog\Models\Activity as SpatieActivity;
-
-class Activity extends SpatieActivity
-{
-    // VIOLAZIONE: Il parent già definisce questa proprietà!
-    protected $table = 'activity_log';  // CAGATA!
-
-    protected $fillable = [
-        // ...
-    ];
-}
-```
-
-## Perché è una Cagata
-
-1. **Violazione DRY** - La proprietà è già definita nel parent `Spatie\Activitylog\Models\Activity`
-2. **Debito Tecnico** - Se Spatie cambia il nome tabella, il nostro override rompe l'aggiornamento
-3. **Confusione** - Chi legge il codice pensa ci sia una ragione specifica per l'override
-4. **Manutenzione** - Doppio punto di verità, aggiornamenti più complessi
-
-## Regola d'Oro
-
-> **MAI** sovrascrivere proprietà già definite nella classe base, **a meno che**:
-> - La logica di business lo richieda esplicitamente
-> - Si stia cambiando comportamento (non solo ripetendo)
-> - Ci sia un commento che spiega il perché
-
-## Esempio Corretto
-
-```php
-// ✅ CORRETTO
-namespace Modules\Activity\Models;
-
-use Spatie\Activitylog\Models\Activity as SpatieActivity;
-
-class Activity extends SpatieActivity
-{
-    // NIENTE override di $table - ereditato dal parent
-
-    // Aggiungiamo SOLO ciò che serve (campi fillable estesi)
-    /** @var list<string> */
-    protected $fillable = [
-        'id',
-        'log_name',
-        'description',
-        'subject_type',
-        'event',
-        'subject_id',
-        'causer_type',
-        'causer_id',
-        'properties',
-    ];
-}
-```
-
-## Quando è OK Sovrascrivere
-
-```php
-// ✅ OK - Cambio comportamento con motivazione
-class CustomActivity extends SpatieActivity
-{
-    /**
-     * Override necessario per multi-tenancy.
-     * Ogni tenant ha il proprio schema activity_log.
-     */
-    public function getTable(): string
-    {
-        return Tenant::current()?->getActivityTable() ?? 'activity_log';
-    }
-}
-```
-
-## Collegamenti
-
-- [Ereditarietà e Override](../../docs/inheritance-overrides.md)
-- [DRY Principle](../../docs/dry-principle.md)
-- [Spatie ActivityLog Docs](https://spatie.be/docs/laravel-activitylog/)
-
-## Checklist Review
-
-- [ ] Verificare che il parent non definisca già la proprietà
-- [ ] Se override necessario, documentare il perché
-- [ ] Preferire composition over inheritance quando possibile
-- [ ] Review di codice: flaggare ridondanze
+Testo uguale o quasi a [Anti-Pattern: Redundant Property Override in Extended Models](#anti-pattern-redundant-property-override-3c168bc221). Originale: `git cat-file -p 9f5207eb65d4ca2ec083d4747689c996ad9e127d`.
 
 
 <a id="event-sourcing-patterns-8c7b7fb055"></a>
@@ -7576,316 +4617,29 @@ class CustomActivity extends SpatieActivity
 
 Fonte `wiki/concepts/event-sourcing-patterns.md`
 
-<details><summary>Metadati della fonte</summary>
+<a id="event-sourcing-patterns-8c7b7fb055-introduction"></a>
+<a id="event-sourcing-patterns-8c7b7fb055-core-concepts"></a>
+<a id="event-sourcing-patterns-8c7b7fb055-implementation-in-healthcare"></a>
+<a id="event-sourcing-patterns-8c7b7fb055-practical-examples"></a>
+<a id="event-sourcing-patterns-8c7b7fb055-performance-considerations"></a>
+<a id="event-sourcing-patterns-8c7b7fb055-best-practices"></a>
+<a id="event-sourcing-patterns-8c7b7fb055-real-world-use-cases"></a>
 
-~~~yaml
-title: Event sourcing patterns
-module: Activity
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity, wiki]
-qmd: "advanced event sourcing patterns for healthcare applications activity"
-~~~
+Testo uguale o quasi a [Advanced Event Sourcing Patterns for Healthcare Applications](../argomenti/event-sourcing.md#advanced-event-sourcing-patterns-1-d62bd87ab1), [Topic event-sourcing](raccolta-conoscenza-parte-a.md#event-sourcing-2b586fa871). Originale: `git cat-file -p be5b41b8b91cc9447b57536510d058742ee87503`.
 
-</details>
+Righe presenti solo qui:
 
-# Advanced Event Sourcing Patterns for Healthcare Applications
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Core Concepts](#core-concepts)
-- [Implementation in Healthcare](#implementation-in-healthcare)
-- [Practical Examples](#practical-examples)
-- [Performance Considerations](#performance-considerations)
-- [Best Practices](#best-practices)
-- [Real-world Use Cases](#real-world-use-cases)
-
-## Introduction
-
-Event Sourcing is particularly valuable in healthcare applications like `saluteora` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `saluteora` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-Event Sourcing is particularly valuable in healthcare applications like `<nome progetto>` where data integrity, audit trails, and historical tracking are crucial. This document expands on the basic concepts with advanced patterns and practical implementations.
-
-## Core Concepts
-
-### 1. Event Sourcing Fundamentals
-- **Events as Source of Truth**: Store all state changes as immutable events
-- **Event Store**: Append-only database for events
-- **Projections**: Materialized views built from events
-- **CQRS**: Separate read and write models
-
-### 2. Advanced Patterns
-- **Aggregate Roots**: Transactional boundaries and consistency
-- **Sagas/Process Managers**: Complex workflows across aggregates
-- **Event Versioning**: Handling schema evolution
-- **Snapshots**: Performance optimization for large aggregates
-
-## Implementation in Healthcare
-
-### Patient Management
-```mermaid
-sequenceDiagram
-    participant C as Client
-    participant A as API
-    participant AR as PatientAggregate
-    participant ES as Event Store
-
-
-
-
-    C->>A: Register Patient
-    A->>AR: handle(RegisterPatientCommand)
-    AR->>ES: store(PatientRegistered)
-    AR->>ES: store(ContactInfoUpdated)
-    ES-->>A: Events stored
-    A-->>C: Patient ID
-
-
-
-
-    Note right of ES: Projectors update read models asynchronously
-```
-
-### Medical Record System
-- Each medical interaction generates events
-- Full audit trail of all changes
-- Temporal queries ("show me the record as of last Tuesday")
-
-## Practical Examples
-
-### 1. Prescription Management
-```php
-class PrescriptionAggregate extends AggregateRoot
-{
-    private array $medications = [];
-    private bool $isApproved = false;
-
-    public function prescribe(
-        string $patientId,
-        string $medicationId,
-
-    public function prescribe(
-        string $patientId,
-        string $medicationId,
-        string $dosage,
-        string $doctorId
-    ): void {
-        $this->recordThat(new MedicationPrescribed(
-            prescriptionId: $this->uuid(),
-            patientId: $patientId,
-            medicationId: $medicationId,
-            dosage: $dosage,
-            prescribedBy: $doctorId,
-            prescribedAt: now()
-        ));
-    }
-
-
-
-
-    protected function applyMedicationPrescribed(MedicationPrescribed $event): void
-    {
-        $this->medications[$event->medicationId] = [
-            'dosage' => $event->dosage,
-            'status' => 'active',
-            'prescribed_at' => $event->prescribedAt
-        ];
-    }
-}
-```
-
-### 2. Appointment Scheduling
-```php
-class ScheduleAppointmentHandler
-{
-    public function __construct(
-        private EventBus $eventBus,
-        private AppointmentRepository $appointments
-    ) {}
-
-
-
-
-    public function handle(ScheduleAppointmentCommand $command): void
-    {
-        $appointment = Appointment::schedule(
-            $command->appointmentId,
-            $command->patientId,
-            $command->doctorId,
-            $command->scheduledTime,
-            $command->duration
-        );
-
-        $this->appointments->save($appointment);
-
-
-        $this->appointments->save($appointment);
-
-
-        $this->appointments->save($appointment);
-
-
-        $this->appointments->save($appointment);
-
-        $this->eventBus->publish(new AppointmentScheduled(
-            $appointment->id,
-            $appointment->patientId,
-            $appointment->doctorId,
-            $appointment->scheduledTime,
-            $appointment->duration
-        ));
-    }
-}
-```
-
-## Performance Considerations
-
-### 1. Snapshotting
-```php
-class PatientAggregate extends AggregateRoot
-{
-    private int $version = 0;
-    private array $events = [];
-
-    public static function reconstituteFromEvents(UuidInterface $uuid, array $events): self
-    {
-        $aggregate = new static($uuid);
-
-
-    public static function reconstituteFromEvents(UuidInterface $uuid, array $events): self
-    {
-        $aggregate = new static($uuid);
-
-        // Apply all events
-        foreach ($events as $event) {
-            $aggregate->apply($event);
-            $aggregate->version++;
-        }
-
-        return $aggregate;
-    }
-
-
-        return $aggregate;
-    }
-
-    public function snapshot(): PatientSnapshot
-    {
-        return new PatientSnapshot([
-            'aggregate_id' => $this->uuid->toString(),
-            'version' => $this->version,
-            'state' => [
-                // Current state properties
-            ]
-        ]);
-    }
-}
-```
-
-### 2. Read Model Optimization
-- Use dedicated read models for common queries
-- Implement caching strategies
-- Consider eventual consistency where appropriate
-
-## Best Practices
-
-### 1. Event Design
-- Keep events small and focused
-- Use past tense for event names
-- Include all necessary context
-- Make events immutable
-
-### 2. Testing
-```php
-class PatientRegistrationTest extends TestCase
-{
-    /** @test */
-    public function it_registers_a_new_patient()
-    {
-        $patientId = PatientId::generate();
-
-
-
-
-        $this->given()
-            ->when(new RegisterPatient($patientId, 'John', 'Doe', 'john@example.com'))
-            ->then([
-                new PatientRegistered($patientId, 'John', 'Doe', 'john@example.com')
-            ]);
-    }
-}
-```
-
-### 3. Monitoring and Maintenance
-- Monitor event store growth
-- Archive old events when necessary
-- Implement proper backup strategies
-
-## Real-world Use Cases
-
-### 1. Audit Trail
-- Track all changes to patient records
-- Support for regulatory compliance (HIPAA, GDPR)
-- Forensic analysis of data changes
-
-### 2. Temporal Queries
-- View patient history at any point in time
-- Reconstruct state for specific dates
-- Support for "what if" scenarios
-
-### 3. Integration with External Systems
-- Publish events to message queues
-- React to external events
-- Maintain consistency across services
-
-## Conclusion
+**Conclusion**
 
 Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `saluteora` can build a system that not only meets current requirements but can also evolve with future needs.
-
-## References
-- [Event Sourcing in Laravel by Brent Roose](https://event-sourcing-laravel.com/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/project_docs/laravel-event-sourcing/v7/)
-- [Domain-Driven Design by Eric Evans](https://domainlanguage.com/ddd/)
-Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `<nome progetto>` can build a system that not only meets current requirements but can also evolve with future needs.
-Event Sourcing provides a robust foundation for healthcare applications by ensuring data integrity, auditability, and flexibility. By implementing these advanced patterns, `<nome progetto>` can build a system that not only meets current requirements but can also evolve with future needs.
-
-## References
-- [Event Sourcing in Laravel by Brent Roose](https://event-sourcing-laravel.com/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/docs/laravel-event-sourcing/v7/)
-
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/project_docs/laravel-event-sourcing/v7/)
-- [Spatie Laravel Event Sourcing Documentation](https://spatie.be/docs/laravel-event-sourcing/v7/)
-- [Domain-Driven Design by Eric Evans](https://domainlanguage.com/ddd/)
 
 
 <a id="model-migration-seeder-rule-d3e2ee0c7c"></a>
 
-## Regola: 1 Modello = 1 Migration + 1 Seeder: Modulo Activity
+## Regola: 1 Modello = 1 Migration + 1 Seeder — Modulo Activity
 
-Fonte `wiki/concepts/model-migration-seeder-rule.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-name: model-migration-seeder-rule
-description: Implementation of 1 model = 1 migration + 1 seeder rule for Activity module
-metadata:
-  type: reference
-title: "Regola: 1 Modello = 1 Migration + 1 Seeder: Modulo Activity"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, wiki]
-qmd: "regola: 1 modello = 1 migration + 1 seeder   modulo activity activity"
-~~~
-
-</details>
+Fonte `wiki/concepts/model-migration-seeder-rule.md` · stato draft
 
 # Regola: 1 Modello = 1 Migration + 1 Seeder: Modulo Activity
 
@@ -7944,26 +4698,9 @@ qmd: "regola: 1 modello = 1 migration + 1 seeder   modulo activity activity"
 
 <a id="no-app-support-queueable-actions-1051fd06fd"></a>
 
-## no app/Support — Activity QueueableAction
+## Activity — `app/Support/` eliminato
 
-Fonte `wiki/concepts/no-app-support-queueable-actions.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "no app/Support — Activity QueueableAction"
-type: concept
-tags: [activity, actions, queueable-action, support]
-created: 2026-07-12
-updated: 2026-10-22
-qmd: "Activity module no Support RedactModelAttributes IsActivityLogSchemaWritable ActivityLogger adapter"
-related:
-  - ../../../../../../docs/second-brain/process/no-app-support-queueable-actions.md
-  - ../../../../../../bashscripts/ai/wiki/concepts/no-app-support-monorepo-migration.md
-status: draft
-~~~
-
-</details>
+Fonte `wiki/concepts/no-app-support-queueable-actions.md` · stato draft
 
 # Activity — `app/Support/` eliminato
 
@@ -8021,37 +4758,11 @@ Vedi [no-app-support-queueable-actions.md](raccolta-architettura.md#no-app-suppo
 
 <a id="queueable-action-execute-entrypoint-fdf71edc8e"></a>
 
-## QueueableAction: unico ingresso execute
+## QueueableAction — unico ingresso `execute`
 
-Fonte `wiki/concepts/queueable-action-execute-entrypoint.md`
+Fonte `wiki/concepts/queueable-action-execute-entrypoint.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "QueueableAction: unico ingresso execute"
-type: concept
-module: Activity
-tags: [activity, queueable-action, spatie, execute, architecture]
-created: 2026-07-12
-updated: 2026-07-12
-qmd: "Activity QueueableAction execute entrypoint religion spatie laravel-queueable-action"
-issues:
-  - "https://github.com/laraxot/base_fixcity_fila5/issues/372"
-discussions:
-  - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
-related:
-  - ../../../../docs/QUEUEABLE-ACTION-RULE.md
-  - ../../../Xot/docs/queueable-actions.md
-  - ./activity-domain-focus.md
-  - ../../../../../../docs/wiki/rules/no-services-rule.md
-status: draft
-~~~
-
-</details>
-
-# QueueableAction: unico ingresso `execute`
-
-## Religione (perché)
+#### Religione (perché)
 
 [spatie/laravel-queueable-action](https://github.com/spatie/laravel-queueable-action) incapsula **un’unità di business** in una classe con trait `QueueableAction`. Il contratto Laraxot fissa **un solo punto di ingresso pubblico**: `execute()`.
 
@@ -8060,18 +4771,18 @@ status: draft
 | **Un verbo** | Ogni Action = un’intenzione; `execute` = «fallo ora» (sync o queued via `->onQueue()`) |
 | **No Services** | Vietato `*Service`; la logica vive in `app/Actions/*Action.php` |
 | **No metodi domain su Action aliasing** | Vietato `recordSubject()`, `cleanOld()`, `handle()` come API pubblica alternativa |
-| **Trait obbligatorio** | Ogni file in `app/Actions/` usa `use QueueableAction`: audit: `bash bashscripts/tools/audit-queueable-action-trait.sh` |
-| **Facade sì, duplicazione no** | Coordinatori in `app/Adapters/`: **senza** trait; delegano a `*Action->execute()` (`app/Support/` eliminato 2026-07-12) |
+| **Trait obbligatorio** | Ogni file in `app/Actions/` usa `use QueueableAction` — audit: `bash bashscripts/tools/audit-queueable-action-trait.sh` |
+| **Facade sì, duplicazione no** | Coordinatori in `app/Adapters/` — **senza** trait; delegano a `*Action->execute()` (`app/Support/` eliminato 2026-07-12) |
 
-### Filosofia
+##### Filosofia
 
 - **DRY:** un percorso di scrittura/lettura per ogni use case → meno divergenze (es. `ActivityLogger::recordSubject` vs `Activity::create` duplicati).
 - **KISS:** `app(FooAction::class)->execute($args)` è grep-able e uniforme in tutto il monorepo.
 - **Coda:** Spatie serializza la stessa `execute()`; metodi custom non entrano nel pipeline queueable.
 
-## Politica nel modulo Activity
+#### Politica nel modulo Activity
 
-### Scrittura audit cross-modulo
+##### Scrittura audit cross-modulo
 
 `ActivityRecorderInterface` (altri moduli) → implementazione sottile:
 
@@ -8079,9 +4790,9 @@ status: draft
 app(RecordSubjectActivityAction::class)->execute($modelClass, $modelId, $action, $changes);
 ```
 
-**Vietato:** `app(ActivityLogger::class)->recordSubject(...)`: `ActivityLogger` non è l’Action; è un coordinator legacy.
+**Vietato:** `app(ActivityLogger::class)->recordSubject(...)` — `ActivityLogger` non è l’Action; è un coordinator legacy.
 
-### Mappa Actions (canon)
+##### Mappa Actions (canon)
 
 | Action | `execute()` |
 |--------|-------------|
@@ -8093,14 +4804,14 @@ app(RecordSubjectActivityAction::class)->execute($modelClass, $modelId, $action,
 | `Query/GetSubjectActivityLogAction` | lettura log per subject |
 | `Query/GetUserActivitiesAction` | … altre query in `Actions/Query/` |
 
-### Coordinator `ActivityLogger`
+##### Coordinator `ActivityLogger`
 
 Metodi pubblici (`log`, `created`, `getRecent`, `cleanOld`) **non** reimplementano SQL: chiamano `app(*Action::class)->execute(...)` o `new *Action(...)->execute()`.
 
-## Esempi
+#### Esempi
 
 ```php
-// ✅ Cross-modulo: contract ActivityRecorder
+// ✅ Cross-modulo — contract ActivityRecorder
 app(RecordSubjectActivityAction::class)->execute(Ticket::class, $id, 'update', $changes);
 
 // ✅ Query
@@ -8115,88 +4826,58 @@ app(ActivityLogger::class)->recordSubject(...);
 // ❌ handle() al posto di execute() (non è la convenzione Laraxot)
 ```
 
-## Riferimenti progetto
+#### Riferimenti progetto
 
-- [QUEUEABLE-ACTION-RULE](../../../../docs/QUEUEABLE-ACTION-RULE.md): regola moduli
-- [Xot queueable-actions](../../../Xot/docs/queueable-actions.md): pattern DI + queue
-- [no-services-rule](../../../../../../docs/wiki/rules/no-services-rule.md): vietati Services
+- [QUEUEABLE-ACTION-RULE](../../../../docs/QUEUEABLE-ACTION-RULE.md) — regola moduli
+- [Xot queueable-actions](#queueable-actions-c2ff2aa791) — pattern DI + queue
+- [no-services-rule](../../../../../../docs/wiki/rules/no-services-rule.md) — vietati Services
 
-## Backlink
+#### Backlink
 
 - [wiki index Activity](../index.md)
-- [ARCHITECTURE.md](raccolta-architettura.md#architecture-8f6366fd8e): overview (in aggiornamento verso Actions-only)
+- [architecture.md](#architecture-4e03c430fc) — overview (in aggiornamento verso Actions-only)
 
 
 <a id="queueable-action-trait-mandatory-bd87d37d25"></a>
 
-## QueueableAction trait mandatory
+## QueueableAction trait — Activity
 
-Fonte `wiki/concepts/queueable-action-trait-mandatory.md`
+Fonte `wiki/concepts/queueable-action-trait-mandatory.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "QueueableAction trait mandatory"
-type: concept
-module: Activity
-tags: [activity, queueable-action, spatie, trait]
-created: 2026-07-12
-updated: 2026-07-12
-qmd: "Activity QueueableAction trait mandatory app Actions Support Adapters"
-issues:
-  - "https://github.com/laraxot/base_fixcity_fila5/issues/372"
-discussions:
-  - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
-related:
-  - ./queueable-action-execute-entrypoint.md
-  - ../../../../../../docs/wiki/rules/queueable-action-trait-mandatory.md
-  - ../../../Xot/docs/wiki/concepts/queueable-action-trait-mandatory.md
-status: draft
-~~~
-
-</details>
-
-# QueueableAction trait: Activity
-
-## Audit modulo
+#### Audit modulo
 
 ```bash
 bash bashscripts/tools/audit-queueable-action-trait.sh
 ```
 
-Stato 2026-07-12: **OK**: ogni file in `app/Actions/` ha il trait.
+Stato 2026-07-12: **OK** — ogni file in `app/Actions/` ha il trait.
 
-## Fuori da `app/Actions/` (corretto)
+#### Fuori da `app/Actions/` (corretto)
 
 | Classe | Path | Motivo |
 |--------|------|--------|
 | `ActivityLogger` | `app/Adapters/` | Facade multi-metodo (ex-`Support/`, eliminato 2026-07-12) |
 | `ActivityRecorder` | `app/Adapters/` | Implementazione interface cross-modulo |
 
-## Canon
+#### Canon
 
-- [execute entrypoint](raccolta-architettura.md#queueable-action-execute-entrypoint-fdf71edc8e)
+- [execute entrypoint](#queueable-action-execute-entrypoint-fdf71edc8e)
 - [Regola progetto](../../../../../../docs/wiki/rules/queueable-action-trait-mandatory.md)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# QueueableAction trait: Activity
+~~~~~~
+
+</details>
 
 
 <a id="schemas-tables-pattern-dd855b94fe"></a>
 
 ## Schemas & Tables Pattern
 
-Fonte `wiki/concepts/schemas-tables-pattern.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Schemas & Tables Pattern"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, wiki]
-qmd: "schemas & tables pattern activity"
-~~~
-
-</details>
+Fonte `wiki/concepts/schemas-tables-pattern.md` · stato draft
 
 # Schemas & Tables Pattern
 
@@ -8243,24 +4924,6 @@ public function getFormSchema(): array
 ## XotBaseResource Zen Pattern
 
 Fonte `wiki/concepts/xotbase-resource-zen-pattern.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "activity wiki concepts xotbase resource zen pattern md"
-title: "XotBaseResource Zen Pattern"
-type: concept
-sources: []
-confidence: high
-created: 2026-05-06
-updated: 2026-07-16
-tags: [filament, xotbase, zen-pattern, resource]
-related:
-  - ../../Xot/docs/wiki/concepts/xotbase-resourceform-zen-pattern.md
-  - ../../Xot/docs/wiki/concepts/xotbase-resource-table-zen-pattern.md
-~~~
-
-</details>
 
 # XotBaseResource Zen Pattern
 
@@ -8352,20 +5015,6 @@ XotBaseResource::table()
 
 Fonte `wiki/patterns/anti-patterns.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: Anti patterns
-module: Activity
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity, wiki]
-qmd: "anti-patterns in activity module activity"
-~~~
-
-</details>
-
 # Anti-patterns in Activity Module
 
 ## Model Environment Variable Hack
@@ -8392,7 +5041,7 @@ created: 2026-07-12
 updated: 2026-07-12
 tags: [activity, actions, queueable-action, execute]
 related:
-  - ../../../../../../docs/wiki/rules/queueable-action-execute-entrypoint.md
+  - ../../../../../docs/wiki/rules/queueable-action-execute-entrypoint.md
 status: stub
 qmd: "queueableaction execute entrypoint activity"
 ~~~
@@ -8536,7 +5185,7 @@ class Activity extends SpatieActivity
 
 ## Topic architecture
 
-Fonte `wiki/topics/architecture.md`
+Fonte `wiki/topics/architecture.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
@@ -8549,26 +5198,24 @@ qmd: "digest ceiling 100 architecture"
 
 </details>
 
-# Topic architecture
-
 Sintesi automatica di 4 documenti (chiave `architecture`).
 
-## Architecture Documentation
+#### Architecture Documentation
 
 _Fonte: `architecture.md`_
 
-> Nota 2026-10-14 (docs-audit): il diagramma elenca Repositories, Services, Commands e Projections che non esistono in `app/` (cartelle reali: Actions, Adapters, Console, Contracts, Datas, Enums, Events, Exceptions, Filament, Http, Listeners, Models, Providers, Traits, View; `Support` assente, riverificato 2026-10-23). Il modulo non ha un layer Services (regola no-services). Fonte corretta: [README.md](./README.md) e [wiki/concepts/queueable-action-execute-entrypoint.md](./wiki/concepts/queueable-action-execute-entrypoint.md). Contenuto non riscritto, verificare prima di usarlo.
+> Nota 2026-10-14 (docs-audit): il diagramma elenca Repositories, Services, Commands e Projections che non esistono in `app/` (cartelle reali: Actions, Adapters, Console, Contracts, Datas, Enums, Events, Exceptions, Filament, Http, Listeners, Models, Providers, Traits, View; `Support` assente, riverificato 2026-10-23). Il modulo non ha un layer Services (regola no-services). Fonte corretta: [README.md](../topics/README.md) e [wiki/concepts/queueable-action-execute-entrypoint.md](../topics/wiki/concepts/queueable-action-execute-entrypoint.md). Contenuto non riscritto, verificare prima di usarlo.
 
-# Architecture Documentation
-## Activity Module Architecture
+### Architecture Documentation
+#### Activity Module Architecture
 
-### System Overview
+##### System Overview
 
 The Activity module provides a comprehensive activity logging and event sourcing system for the Laraxot ecosystem. This document describes the module's architecture, components, and design patterns.
 
-### Core Components
+##### Core Components
 
-Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](wiki/concepts/queueable-action-execute-entrypoint.md) per la mappa Actions attuale (no Services layer).
+Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](../topics/wiki/concepts/queueable-action-execute-entrypoint.md) per la mappa Actions attuale (no Services layer).
 
 ```
 Activity Module Architecture
@@ -8681,7 +5328,6 @@ L'architettura del modulo <nome progetto>ion Market è progettata seguendo i pri
   - Validazione della capacità di scommessa
 
 #### Value Objects
-
 ```
 
 
@@ -8689,7 +5335,7 @@ L'architettura del modulo <nome progetto>ion Market è progettata seguendo i pri
 
 ## Topic architettura
 
-Fonte `wiki/topics/architettura.md`
+Fonte `wiki/topics/architettura.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
@@ -8702,23 +5348,21 @@ qmd: "digest ceiling 100 architettura"
 
 </details>
 
-# Topic architettura
-
 Sintesi automatica di 3 documenti (chiave `architettura`).
 
-## Architettura Bank (Event Sourcing)
+#### Architettura Bank (Event Sourcing)
 
 _Fonte: `use_cases/bank/architettura.md`_
 
-# Architettura Bank (Event Sourcing)
+### Architettura Bank (Event Sourcing)
 
-## Pattern Principali
+#### Pattern Principali
 - **Event Sourcing**: ogni operazione bancaria (apertura conto, deposito, prelievo, limite raggiunto) è registrata come evento immutabile.
 - **Aggregate Root**: la logica di business (es. calcolo saldo, verifica limiti) è centralizzata nell'aggregate del conto.
 - **Proiettori**: generano viste di lettura (es. saldo attuale, storico movimenti) a partire dagli eventi.
 - **Reattori**: gestiscono effetti collaterali (es. invio email per proposta prestito).
 
-## Struttura Consigliata
+#### Struttura Consigliata
 - Modulo Bank con:
   - Aggregate per il conto
   - Eventi: AccountCreated, MoneyAdded, MoneySubtracted, AccountLimitHit, LoanProposed
@@ -8727,19 +5371,19 @@ _Fonte: `use_cases/bank/architettura.md`_
 - Database solo per eventi e proiezioni (nessun dato "di stato" mutabile)
 - Test automatici su regole di business e proiezioni
 
-## Tecnologie
+#### Tecnologie
 - Laravel
 - spatie/laravel-event-sourcing
 
 Questa architettura garantisce coerenza, auditabilità e facilità di estensione.
 
-## Architettura di un <nome progetto>ion Market
+#### Architettura di un <nome progetto>ion Market
 
 _Fonte: `use_cases/prediction_market/architettura.md`_
 
-# Architettura di un <nome progetto>ion Market
+### Architettura di un <nome progetto>ion Market
 
-## Pattern Principali
+#### Pattern Principali
 - **Event Sourcing**: ogni cambiamento di stato è registrato come evento immutabile.
 - **Proiezioni**: viste di lettura generate dagli eventi (es. saldo, classifica, storico scommesse).
 - **Reattori**: gestiscono effetti collaterali (notifiche, pagamenti, aggiornamento quote).
@@ -8749,7 +5393,7 @@ _Fonte: `use_cases/prediction_market/architettura.md`_
 - **Oracoli**: servizi che forniscono dati reali (esito eventi) agli smart contract.
 - **Microservizi**: ogni dominio (mercato, utente, pagamento) può essere un servizio separato.
 
-## Struttura Consigliata
+#### Struttura Consigliata
 - Moduli separati per Activity (mercati), User (utenti), Wallet (pagamenti), Oracle (esiti)
 - Event sourcing tramite `spatie/laravel-event-sourcing`
 - CQRS e bus dei comandi
@@ -8757,22 +5401,22 @@ _Fonte: `use_cases/prediction_market/architettura.md`_
 - Proiezioni ottimizzate per query rapide
 - Snapshotting per aggregati con molti eventi
 
-## Approccio Minimalista e Pragmatico (ispirato a cnastasi/event-sourcing-with-laravel)
+#### Approccio Minimalista e Pragmatico (ispirato a cnastasi/event-sourcing-with-laravel)
 - Per PoC/demo, una struttura semplice con pochi context e comandi console è efficace e facilmente testabile.
 - **Context**: separare la logica in MarketContext, UserContext, WalletContext, OracleContext.
 - **Console Commands**: entrypoint principale per interagire con il dominio (es. `
 
-## Architettura di uno Shop Event Sourced
+#### Architettura di uno Shop Event Sourced
 
 _Fonte: `use_cases/shop/architettura.md`_
 
-# Architettura di uno Shop Event Sourced
+### Architettura di uno Shop Event Sourced
 
-## 1. Modularità e Bounded Context
+#### 1. Modularità e Bounded Context
 - Ogni dominio (Order, Cart, Product, Payment, Inventory, Customer) è una cartella autonoma.
 - Ogni dominio contiene: AggregateRoot, Events, Projectors, Projections, Actions, DTO, State, Exceptions.
 
-## 2. Event Sourcing
+#### 2. Event Sourcing
 - Ogni cambiamento di stato è un evento immutabile (es. `OrderCreated`, `ProductAddedToCart`).
 - Gli eventi sono l'unica fonte di verità: lo stato si ricostruisce dal log eventi.
 - **Esempio**:
@@ -8782,13 +5426,13 @@ class OrderCreated extends ShouldBeStored {
 }
 ```
 
-## 3. CQRS (Command Query Responsibility Segregation)
+#### 3. CQRS (Command Query Responsibility Segregation)
 - **Comandi**: mutano lo stato (es. `CreateOrder`, `AddProductToCart`).
 - **Query**: leggono lo stato (es. `GetOrderDetails`).
 - **Pro**: performance, chiarezza, scalabilità.
 - **Contro**: maggiore complessità iniziale.
 
-## 4. Aggregate Root
+#### 4. Aggregate Root
 - Incapsula la logica di business e decide se un evento può essere registrato.
 - Garantisce la coerenza delle regole di dominio.
 - **Esempio**:
@@ -8796,5 +5440,4 @@ class OrderCreated extends ShouldBeStored {
 class OrderAggregateRoot extends AggregateRoot {
     public function create(Cart $cart) { ... }
     public function complete(string $invoicePath) { ... }
-
 ```

@@ -49,7 +49,7 @@
 
                     {{-- Description Field (CRITICAL!) --}}
                     @if ($activityItem->description)
-                        <div class="mt-3 px-4 py-3 bg-blue-50 dark:bg-blue-900/20 rounded-lg border-l-4 border-blue-500">
+                        <div class="mt-3 px-4 py-3 bg-blue-50 dark:bg-blue-900/20 rounded-lg border border-blue-200 dark:border-blue-800">
                             <div class="flex items-start gap-2">
                                 <x-filament::icon icon="heroicon-o-information-circle" class="w-5 h-5 text-blue-600 dark:text-blue-400 flex-shrink-0 mt-0.5" />
                                 <p class="text-sm font-medium text-blue-900 dark:text-blue-100">
@@ -83,22 +83,22 @@
 
                 @if ($changes->isNotEmpty())
                     <div class="px-4 pb-4">
-                        <table class="fi-ta-table w-full overflow-hidden text-sm rounded-lg border border-gray-200 dark:border-gray-700">
+                        <div class="overflow-x-auto"><table class="fi-ta-table w-full overflow-hidden text-sm rounded-lg border border-gray-200 dark:border-gray-700">
                             <thead class="bg-gray-50 dark:bg-gray-800">
                                 <tr>
-                                    <th class="fi-ta-header-cell px-4 py-3 text-left">
+                                    <th scope="col" class="fi-ta-header-cell px-4 py-3 text-left">
                                         <div class="flex items-center gap-2">
                                             <x-filament::icon icon="heroicon-o-pencil-square" class="w-4 h-4" />
                                             <span>{{ __('activity::activities.table.field') }}</span>
                                         </div>
                                     </th>
-                                    <th class="fi-ta-header-cell px-4 py-3 text-left">
+                                    <th scope="col" class="fi-ta-header-cell px-4 py-3 text-left">
                                         <div class="flex items-center gap-2">
                                             <x-filament::icon icon="heroicon-o-arrow-left" class="w-4 h-4" />
                                             <span>{{ __('activity::activities.table.old') }}</span>
                                         </div>
                                     </th>
-                                    <th class="fi-ta-header-cell px-4 py-3 text-left">
+                                    <th scope="col" class="fi-ta-header-cell px-4 py-3 text-left">
                                         <div class="flex items-center gap-2">
                                             <x-filament::icon icon="heroicon-o-arrow-right" class="w-4 h-4" />
                                             <span>{{ __('activity::activities.table.new') }}</span>
@@ -124,7 +124,7 @@
                                 </td>
                                 <td width="40%" class="fi-ta-cell px-4 py-3 align-top break-all whitespace-normal">
                                     @if($oldValue === '' || $oldValue === null)
-                                        <span class="text-xs italic text-gray-400 dark:text-gray-600">—</span>
+                                        <span class="text-xs italic text-gray-600 dark:text-gray-400">—</span>
                                     @elseif(is_array($oldValue))
                                         <pre class="text-xs text-gray-600 dark:text-gray-400 p-2 bg-gray-50 dark:bg-gray-900 rounded">{{ json_encode($oldValue, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) }}</pre>
                                     @elseif(is_bool($oldValue))
@@ -137,7 +137,7 @@
                                 </td>
                                 <td width="40%" class="fi-ta-cell px-4 py-3 align-top break-all whitespace-normal">
                                     @if($newValue === '' || $newValue === null)
-                                        <span class="text-xs italic text-gray-400 dark:text-gray-600">—</span>
+                                        <span class="text-xs italic text-gray-600 dark:text-gray-400">—</span>
                                     @elseif(is_bool($newValue))
                                         <x-filament::badge :color="$newValue ? 'success' : 'danger'" size="sm">
                                             {{ $newValue ? 'true' : 'false' }}
@@ -151,7 +151,7 @@
                             </tr>
                             @endforeach
                         </tbody>
-                        </table>
+                        </table></div>
                     </div>
                 @endif
             </div>

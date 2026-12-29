@@ -1,28 +1,14 @@
-const dotenvExpand = require('dotenv-expand');
-dotenvExpand.expand(require('dotenv').config({ path: '../../.env'/*, debug: true*/ }));
-
 import { defineConfig } from 'vite';
 import laravel from 'laravel-vite-plugin';
 
-export default defineConfig(
-    {
-        build: {
-            outDir: '../../public/build-activity',
-            emptyOutDir: true,
-            manifest: true,
-        },
-        plugins: [
-            laravel(
-                {
-                    publicDirectory: '../../public',
-                    buildDirectory: 'build-activity',
-                    input: [
-                        __dirname + '/resources/assets/sass/app.scss',
-                        __dirname + '/resources/assets/js/app.js'
-                    ],
-                    refresh: true,
-                }
-            ),
-        ],
-    }
-);
+// Modulo senza asset sorgente (#1298 round5): nessun asset sorgente css/js (solo svg e viste Filament).
+// `npm run build` lo dichiara e passa; il gate bin/check-asset-builds.py
+// fallisce se compaiono sorgenti css/js non vuote senza input qui.
+export default defineConfig({
+    plugins: [
+        laravel({
+            input: [],
+            refresh: true,
+        }),
+    ],
+});

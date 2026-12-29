@@ -5,42 +5,51 @@ declare(strict_types=1);
 return [
     'actions' => [
         'delete' => [
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'create' => [
             'label' => 'create',
         ],
         'layout' => [
-            'label' => 'layout',
+            'label' => 'Layout',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
-            'label' => 'edit',
+            'label' => 'Modifica',
         ],
     ],
     'fields' => [
         'event_class' => [
-            'label' => 'Classe Evento',
+            'label' => 'Classe dell\'evento',
         ],
         'aggregate_uuid' => [
-            'label' => 'UUID Aggregato',
+            'label' => 'UUID dell\'aggregato',
         ],
         'aggregate_version' => [
-            'label' => 'Versione Aggregato',
+            'label' => 'Versione dell\'aggregato',
         ],
         'event_version' => [
-            'label' => 'Versione Evento',
+            'label' => 'Versione dell\'evento',
         ],
         'event_properties' => [
-            'label' => 'Proprietà Evento',
+            'label' => 'Proprietà dell\'evento',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
         ],
         'updated_at' => [
-            'label' => 'updated_at',
+            'label' => 'Aggiornato il',
+        ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun evento registrato',
+        'empty_description' => 'Non ci sono eventi da mostrare: rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'event_class' => [
+            'label' => 'Tipo di evento',
         ],
     ],
 ];

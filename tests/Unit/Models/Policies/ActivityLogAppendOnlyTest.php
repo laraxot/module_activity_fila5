@@ -55,6 +55,7 @@ test('la lettura del registro resta possibile a chi ne ha titolo', function (): 
         static fn (mixed $asked): bool => $asked === 'super-admin'
     );
     $user->method('hasPermissionTo')->willReturn(true);
+    $user->method('hasPermissionToOrCreate')->willReturn(true);
     $policy = new ActivityPolicy;
 
     Assert::assertTrue($policy->before($user, 'viewAny'));

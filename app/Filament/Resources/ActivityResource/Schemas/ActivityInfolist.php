@@ -6,6 +6,7 @@ namespace Modules\Activity\Filament\Resources\ActivityResource\Schemas;
 
 use Filament\Infolists\Components\TextEntry;
 use Filament\Schemas\Components\Component;
+use Modules\Activity\Filament\Resources\ActivityResource\Tables\ActivitiesTable;
 use Modules\Xot\Filament\Resources\Schemas\XotBaseResourceInfolist;
 
 class ActivityInfolist extends XotBaseResourceInfolist
@@ -16,16 +17,19 @@ class ActivityInfolist extends XotBaseResourceInfolist
     public function getInfolistSchema(): array
     {
         return [
-            'id' => TextEntry::make('id'),
             'log_name' => TextEntry::make('log_name'),
-            'description' => TextEntry::make('description'),
-            'event' => TextEntry::make('event'),
+            'description' => TextEntry::make('description')->columnSpanFull(),
+            'event' => TextEntry::make('event')
+                ->badge()
+                ->color(static fn (?string $state): string => ActivitiesTable::eventColor($state))
+                ->formatStateUsing(static fn (string $state): string => ActivitiesTable::eventLabel($state)),
             'subject_type' => TextEntry::make('subject_type'),
             'subject_id' => TextEntry::make('subject_id'),
             'causer_type' => TextEntry::make('causer_type'),
             'causer_id' => TextEntry::make('causer_id'),
             'batch_uuid' => TextEntry::make('batch_uuid')->limit(30),
             'created_at' => TextEntry::make('created_at')->dateTime(),
+            'id' => TextEntry::make('id'),
         ];
     }
 }

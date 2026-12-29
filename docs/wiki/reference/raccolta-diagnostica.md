@@ -3,73 +3,56 @@ title: "Activity · Diagnostica"
 type: reference
 qmd: "Activity Diagnostica indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Activity · Diagnostica
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [boost skill fix summary](#boost-skill-fix-summary-7b3ff449f5) · `boost-skill-fix-summary.md`
-- [Bugfix: `getTablePage()` returns `mixed` instead of `int` (PHPStan)](#bugfix-get-table-page-mixed-return-9e62250b75) · `bugfix-get-table-page-mixed-return.md`
-- [Bugfix: PHPStan `getUrl()` signature mismatch + enum/getColumnDefinitions drift](#bugfix-get-url-signature-mismatch-d0e3d60d01) · `bugfix-get-url-signature-mismatch.md`
-- [Bugfix: `getTablePage()` returns `mixed` instead of `int` (PHPStan)](#bugfix-gettablepage-mixed-return-acc6a4ce6a) · `bugfix-getTablePage-mixed-return.md`
-- [Bugfix: PHPStan `getUrl()` signature mismatch + enum/getColumnDefinitions drift](#bugfix-geturl-signature-mismatch-659f2f94ad) · `bugfix-getUrl-signature-mismatch.md`
-- [Bugfix: `getTablePage()` returns `mixed` instead of `int` (PHPStan)](#bugfix-gettablepage-mixed-return-acc6a4ce6a) · `bugfix-gettablepage-mixed-return.md`
-- [Bugfix: PHPStan `getUrl()` signature mismatch + enum/getColumnDefinitions drift](#bugfix-geturl-signature-mismatch-659f2f94ad) · `bugfix-geturl-signature-mismatch.md`
+- [boost skill fix summary](#boost-skill-fix-summary-7b3ff449f5) · `boost-skill-fix-summary.md` · stato stub
+- [Bugfix: getTablePage() returns mixed instead of int (PHPStan)](#bugfix-get-table-page-mixed-return-9e62250b75) · `bugfix-get-table-page-mixed-return.md`
+- [Bugfix: PHPStan getUrl() signature mismatch + enum/getColumnDefinitions drift](#bugfix-get-url-signature-mismatch-d0e3d60d01) · `bugfix-get-url-signature-mismatch.md`
+- [Bugfix: getTablePage() returns mixed instead of int (PHPStan)](#bugfix-gettablepage-mixed-return-acc6a4ce6a) · `bugfix-getTablePage-mixed-return.md`
+- [Bugfix: PHPStan getUrl() signature mismatch + enum/getColumnDefinitions drift](#bugfix-geturl-signature-mismatch-659f2f94ad) · `bugfix-getUrl-signature-mismatch.md`
 - [codex error fix](#codex-error-fix-f27ee691d0) · `codex-error-fix.md`
-- [Conflict Resolution: Module Activity](#conflict-resolution-a4141ba3a2) · `conflict-resolution.md`
+- [Conflict resolution — Activity (PHP)](#conflict-resolution-a4141ba3a2) · `conflict-resolution.md` · stato active
 - [Fix: ActivityFactory subject_id deve usare UUID](#activity-factory-uuid-consistency-3e90ca2241) · `errori/activity-factory-uuid-consistency.md`
-- [Errore: Attempt to read property 'attributeRawValues' on null durante firstOrCreate](#attributerawvalues-null-firstorcreate-034724d6c9) · `errori/attributerawvalues-null-firstorcreate.md`
-- [Errore: Duplicate Entry Durante Activity Log](#duplicate-entry-accessor-save-9774726864) · `errori/duplicate-entry-accessor-save.md`
-- [Errore: Modulo Activity Disabilitato](#modulo-disabilitato-24aaa2d565) · `errori/modulo-disabilitato.md`
+- [Errore: Attempt to read property "attributeRawValues" on null durante firstOrCreate](#attributerawvalues-null-firstorcreate-034724d6c9) · `errori/attributerawvalues-null-firstorcreate.md` · stato draft
+- [Errore: Duplicate Entry Durante Activity Log](#duplicate-entry-accessor-save-9774726864) · `errori/duplicate-entry-accessor-save.md` · stato draft
+- [Errore: Modulo Activity Disabilitato](#modulo-disabilitato-24aaa2d565) · `errori/modulo-disabilitato.md` · stato draft
 - [Errore: No hint path defined for  activity](#no-hint-path-defined-52f4bfed30) · `errori/no-hint-path-defined.md`
 - [Errore: Method ::route does not exist](#route-method-does-not-exist-9f7e4c603b) · `errori/route-method-does-not-exist.md`
-- [errori migrazione activity table lezioni 1](#errori-migrazione-activity-table-lezioni-1-797a307083) · `errori-migrazione-activity-table-lezioni-1.md`
+- [Lezioni Apprese: Errori Migrazione Activity Table](#errori-migrazione-activity-table-lezioni-1-797a307083) · `errori-migrazione-activity-table-lezioni-1.md`
 - [Lezioni Apprese: Errori Migrazione Activity Table](#errori-migrazione-activity-table-lezioni-apprese-d3184aba51) · `errori-migrazione-activity-table-lezioni-apprese.md`
-- [Lezioni Apprese: Errori Migrazione Activity Table](#errori-migrazione-activity-table-lezioni-1d1f465f94) · `errori-migrazione-activity-table-lezioni.md`
-- [Lezioni Apprese: Errori Migrazione Activity Table](#errori-migrazione-activity-table-lezioni-f4f1519031) · `errori_migrazione_activity_table_lezioni.md`
-- [Activity Module - Errori Rilevati e Soluzioni](#errors-and-fixes-90873155ea) · `errors-and-fixes.md`
+- [Lezioni Apprese: Errori Migrazione Activity Table](#errori-migrazione-activity-table-lezioni-1d1f465f94) · `errori-migrazione-activity-table-lezioni.md` · stato draft
+- [Lezioni Apprese: Errori Migrazione Activity Table](#errori-migrazione-activity-table-lezioni-f4f1519031) · `errori_migrazione_activity_table_lezioni.md` · stato draft
+- [Activity Module - Errori Rilevati e Soluzioni](#errors-and-fixes-90873155ea) · `errors-and-fixes.md` · stato draft
 - [Activity Module - Path Assets Resolution](#module-path-assets-resolution-71a5d700b0) · `module-path-assets-resolution.md`
-- [Troubleshooting: Properties Vuote in Activity Log](#properties-vuote-activity-log-d0e8b02755) · `troubleshooting/properties-vuote-activity-log.md`
+- [Troubleshooting: Properties Vuote in Activity Log](#properties-vuote-activity-log-d0e8b02755) · `troubleshooting/properties-vuote-activity-log.md` · stato draft
 - [Troubleshooting](#troubleshooting-4fdfa57f3f) · `troubleshooting.md`
 
 <a id="boost-skill-fix-summary-7b3ff449f5"></a>
 
 ## boost skill fix summary
 
-Fonte `boost-skill-fix-summary.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: boost_skill_fix_summary
-canonical: ../../../Themes/docs/shared-components/boost-skill-fix-summary-Modules.md
-title: "boost skill fix summary"
-type: note
-status: stub
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "boost skill fix summary activity"
-~~~
-
-</details>
+Fonte `boost-skill-fix-summary.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/boost-skill-fix-summary-Modules.md# Boost Skill Fix Summary - Activity Module
 
-**Date**: 2026-03-02
+**Date**: 2026-03-02  
 **Module**: Activity (Activity Tracking & Logging)
 
-## Issue Overview
+#### Issue Overview
 
 The Activity module was unable to track activities due to missing Laravel framework dependencies.
 
-## Root Cause
+#### Root Cause
 
 Missing Laravel framework dependencies prevented activity tracking services.
 
-## Impact on Activity Module
+#### Impact on Activity Module
 
 The Activity module couldn't:
 - Log activities
@@ -77,11 +60,11 @@ The Activity module couldn't:
 - Generate activity reports
 - Integrate with other modules
 
-## Solution Applied
+#### Solution Applied
 
 See `/docs/BOOST_SKILL_SOLUTION_PLAN.md` for complete solution details.
 
-## Activity Module Status
+#### Activity Module Status
 
 ✅ **Restored functionality**:
 - Activity logging
@@ -96,95 +79,12 @@ See `/docs/BOOST_SKILL_SOLUTION_PLAN.md` for complete solution details.
 
 Fonte `bugfix-get-table-page-mixed-return.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Bugfix: getTablePage() returns mixed instead of int (PHPStan)](../argomenti/errori-risolti.md#bugfix-gettablepage-mixed-return-c4942be2ce), [Bugfix: PHPStan getUrl() signature mismatch + enum/getColumnDefinitions drift](#bugfix-get-url-signature-mismatch-d0e3d60d01). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-diagnostica.md`.
 
-~~~yaml
-title: "Bugfix: `getTablePage()` returns `mixed` instead of `int` (PHPStan)"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "bugfix: `gettablepage()` returns `mixed` instead of `int` (phpstan) activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Bugfix: `getTablePage()` returns `mixed` instead of `int` (PHPStan)
-
-## 🐛 Errore
-
-**Data:** 2026-07-17
-**Comando:** `php -d memory_limit=2048M ./vendor/bin/phpstan analyse Modules` (root, `laravel/phpstan.neon`, invariata)
-
-**File:** `Modules/Activity/app/Filament/Pages/Concerns/CanPaginate.php` (segnalato
-"in context of class `Modules\Activity\Filament\Pages\ListLogActivities`")
-
-```
-Method Modules\Activity\Filament\Pages\ListLogActivities::getTablePage()
-should return int but returns mixed.
-```
-
-### Causa
-
-`getTablePage()` chiama `$this->getPage($this->getPaginationPageName())`.
-`getPage()` **non** è definito dal trait `CanPaginate` stesso: viene risolto
-da `Livewire\Features\SupportPagination\HandlesPagination::getPage($pageName = 'page')`,
-che non ha alcun tipo di ritorno dichiarato (nè nativo nè PHPDoc) e internamente
-legge da `public $paginators = [];` (proprietà non tipizzata): quindi PHPStan
-inferisce `mixed`.
-
-Il codice originale:
-
-```php
-return is_numeric($page) ? (int) $page : 1;
-```
-
-In questa versione di PHPStan, la funzione di type-guard `is_numeric()` **non
-restringe in modo affidabile un valore tipizzato come `mixed` puro** (a
-differenza di union type più specifiche): il ramo vero del ternario restava
-`mixed`, quindi il tipo di ritorno complessivo restava `mixed` invece di `int`.
-
-### Fix
-
-Cast esplicito, che PHPStan considera sempre attendibile indipendentemente dal
-tipo sorgente:
-
-```php
-public function getTablePage(): int
-{
-    $page = $this->getPage($this->getPaginationPageName());
-
-    return (int) ($page ?? 1);
-}
-```
-
-## ✅ Verifica
-
-```bash
-cd laravel
-./vendor/bin/phpstan clear-result-cache
-./vendor/bin/phpstan analyse Modules/Activity --memory-limit=-1   # 0 errori (solo baseline noise)
-```
-
-## Lezione generale
-
-Quando un trait chiama un metodo definito **altrove** (mixin/altro trait/classe
-padre) senza tipo di ritorno dichiarato, PHPStan lo tratta come `mixed` e alcune
-funzioni di narrowing "leggere" (`is_numeric`, `is_scalar`) potrebbero non
-restringere in modo sufficiente un `mixed` puro in ogni versione di PHPStan.
-Preferire un cast esplicito (`(int) $x`) o guardie di tipo native più forti
-(`is_int`/`is_string`/`is_float`) quando il valore sorgente proviene da un
-metodo esterno non tipizzato.
-
-## Riferimenti
-
-- Issue: https://github.com/laraxot/module_activity_fila5/issues/15 (STORY-303: PHPStan zero-error Activity tests: riaperta/verificata per questo secondo errore)
-- Regola correlata: `docs/wiki/rules/module-git-sync-after-fix.md` (root del progetto)
-
---- BMAD + Second Brain ---
-- Scopo: documentazione tecnica del modulo.
-- Utilità: riferimento sviluppatori/audit.
-- Funzionalità: struttura, dipendenze, convenzioni (no date .md, git avanti).
+**Bugfix: `getTablePage()` returns `mixed` instead of `int` (PHPStan)**
 
 
 <a id="bugfix-get-url-signature-mismatch-d0e3d60d01"></a>
@@ -193,120 +93,15 @@ metodo esterno non tipizzato.
 
 Fonte `bugfix-get-url-signature-mismatch.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Bugfix: PHPStan getUrl() signature mismatch + enum/getColumnDefinitions drift](../argomenti/errori-risolti.md#bugfix-geturl-signature-mismatch-96a111e9db). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-diagnostica.md`.
 
-~~~yaml
-title: "Bugfix: PHPStan `getUrl()` signature mismatch + enum/getColumnDefinitions drift"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "bugfix: phpstan `geturl()` signature mismatch + enum/getcolumndefinitions drift activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Bugfix: PHPStan `getUrl()` signature mismatch + enum/getColumnDefinitions drift
+**Bugfix: PHPStan `getUrl()` signature mismatch + enum/getColumnDefinitions drift**
 
-## 🐛 Errori
 
-**Data:** 2026-07-16/17
-**Comando:** `php -d memory_limit=2048M ./vendor/bin/phpstan analyse Modules` (root, `laravel/phpstan.neon`)
-
-### 1. `getUrl()` override incompatibile con Filament
-
-**File:**
-- `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestResource.php:20`
-- `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestResourceSimple.php:20`
-- `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestPage.php:26` (chiamante)
-
-Le fixture di test dichiaravano:
-
-```php
-public static function getUrl(string $name, array $parameters = []): string
-```
-
-mentre la firma reale ereditata è
-`Filament\Resources\Resource\Concerns\CanGenerateUrls::getUrl()`:
-
-```php
-public static function getUrl(?string $name = null, array $parameters = [], bool $isAbsolute = true, ?string $panel = null, ?Model $tenant = null, bool $shouldGuessMissingParameters = false, ?string $configuration = null): string
-```
-
-PHPStan (identificatori `parameter.missing`, `method.childParameterType`,
-`parameter.notOptional`, tutti `non-ignorable`): 5 parametri mancanti + il
-parametro `$name` non contravariante (richiesto invece che opzionale).
-
-**Fix:** allineata la firma di entrambe le fixture a quella reale di Filament,
-mantenendo solo `$name` e `$parameters` effettivamente usati nel corpo.
-
-### 2. `getResource(): string` non narrowed a `class-string<XotBaseResource>`
-
-**File:** `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestPage.php:28`
-
-`self::$resourceClass` è una proprietà `private static string` mutabile via
-`usingResource(string $resourceClass)` (parametro nativo `string`, non
-`class-string<T>`). Il solo `@return class-string<XotBaseResource>` non basta
-a PHPStan per fidarsi del narrowing lungo tutta la catena di assegnazione.
-
-**Fix:** aggiunta `Webmozart\Assert\Assert::subclassOf(...)` sia in
-`usingResource()` sia in `getResource()` prima del return: stesso pattern già
-in uso in `Modules\Xot\Filament\Resources\XotBaseResource::getModel()`.
-
-### 3. (Modulo Geo, correlato) `AddressItemEnum::getColumnDefinitions()` referenziava case commentate
-
-Non in questo modulo, ma stessa causa radice architetturale: un enum con
-alcune `case` disabilitate via commento ma ancora referenziate in un metodo
-che le consuma (`self::CASE_DISABILITATA->value`): errore `classConstant.notFound`,
-avrebbe fatto fallire qualsiasi migrazione che chiamasse `EnumTrait::columns()`.
-Documentato qui perché è un pattern di bug ricorrente nell'architettura
-XotBase-Enum: se si commenta una `case`, va rimossa anche ovunque referenziata,
-non lasciata "morta" in mappe consumate a runtime.
-
-### 4. `CanPaginate::getTablePage()` restituiva `mixed` invece di `int`
-
-**File:** `Modules/Activity/app/Filament/Pages/Concerns/CanPaginate.php:38-41`
-
-```php
-public function getTablePage(): int
-{
-    return $this->getPage($this->getPaginationPageName());
-}
-```
-
-`$this->getPage()` (metodo di paginazione Livewire) ha un tipo di ritorno
-non stretto (`mixed`/`int|string` a seconda del contesto), incompatibile con
-il return type dichiarato `int` del metodo del trait.
-
-**Fix:**
-
-```php
-public function getTablePage(): int
-{
-    $page = $this->getPage($this->getPaginationPageName());
-
-    return is_numeric($page) ? (int) $page : 1;
-}
-```
-
-Coerente con la regola del progetto di evitare `mixed`: narrowing esplicito
-con `is_numeric()` + cast, fallback a `1` (prima pagina) se il valore non è
-numerico, invece di propagare `mixed` o forzare un cast non sicuro.
-
-## ✅ Verifica
-
-```bash
-cd laravel
-./vendor/bin/phpstan analyse Modules/Activity --memory-limit=-1   # 0 errori (solo baseline noise)
-./tools/phpmd.sh Modules/Activity/tests/Fixtures/*.php text phpmd.xml   # 0 findings
-./vendor/bin/phpinsights analyse Modules/Activity/tests/Fixtures --no-interaction
-```
-
-## Riferimenti
-
-- Issue: https://github.com/laraxot/module_activity_fila5/issues/15 (STORY-303: PHPStan zero-error Activity tests)
-- Issue: https://github.com/laraxot/module_activity_fila5/issues/8 (Fix PHPStan errors: PHPDoc union syntax and return types)
-- Regola correlata: `docs/wiki/rules/module-git-sync-after-fix.md` (root del progetto)
+**Riferimenti**
 
 --- BMAD + Second Brain ---
 - Scopo: documentazione tecnica del modulo.
@@ -320,77 +115,7 @@ cd laravel
 
 Fonte `bugfix-getTablePage-mixed-return.md`
 
-# Bugfix: `getTablePage()` returns `mixed` instead of `int` (PHPStan)
-
-## 🐛 Errore
-
-**Data:** 2026-07-17
-**Comando:** `php -d memory_limit=2048M ./vendor/bin/phpstan analyse Modules` (root, `laravel/phpstan.neon`, invariata)
-
-**File:** `Modules/Activity/app/Filament/Pages/Concerns/CanPaginate.php` (segnalato
-"in context of class `Modules\Activity\Filament\Pages\ListLogActivities`")
-
-```
-Method Modules\Activity\Filament\Pages\ListLogActivities::getTablePage()
-should return int but returns mixed.
-```
-
-### Causa
-
-`getTablePage()` chiama `$this->getPage($this->getPaginationPageName())`.
-`getPage()` **non** è definito dal trait `CanPaginate` stesso: viene risolto
-da `Livewire\Features\SupportPagination\HandlesPagination::getPage($pageName = 'page')`,
-che non ha alcun tipo di ritorno dichiarato (nè nativo nè PHPDoc) e internamente
-legge da `public $paginators = [];` (proprietà non tipizzata) — quindi PHPStan
-inferisce `mixed`.
-
-Il codice originale:
-
-```php
-return is_numeric($page) ? (int) $page : 1;
-```
-
-In questa versione di PHPStan, la funzione di type-guard `is_numeric()` **non
-restringe in modo affidabile un valore tipizzato come `mixed` puro** (a
-differenza di union type più specifiche): il ramo vero del ternario restava
-`mixed`, quindi il tipo di ritorno complessivo restava `mixed` invece di `int`.
-
-### Fix
-
-Cast esplicito, che PHPStan considera sempre attendibile indipendentemente dal
-tipo sorgente:
-
-```php
-public function getTablePage(): int
-{
-    $page = $this->getPage($this->getPaginationPageName());
-
-    return (int) ($page ?? 1);
-}
-```
-
-## ✅ Verifica
-
-```bash
-cd laravel
-./vendor/bin/phpstan clear-result-cache
-./vendor/bin/phpstan analyse Modules/Activity --memory-limit=-1   # 0 errori (solo baseline noise)
-```
-
-## Lezione generale
-
-Quando un trait chiama un metodo definito **altrove** (mixin/altro trait/classe
-padre) senza tipo di ritorno dichiarato, PHPStan lo tratta come `mixed` e alcune
-funzioni di narrowing "leggere" (`is_numeric`, `is_scalar`) potrebbero non
-restringere in modo sufficiente un `mixed` puro in ogni versione di PHPStan.
-Preferire un cast esplicito (`(int) $x`) o guardie di tipo native più forti
-(`is_int`/`is_string`/`is_float`) quando il valore sorgente proviene da un
-metodo esterno non tipizzato.
-
-## Riferimenti
-
-- Issue: https://github.com/laraxot/module_activity_fila5/issues/15 (STORY-303: PHPStan zero-error Activity tests — riaperta/verificata per questo secondo errore)
-- Regola correlata: `docs/wiki/rules/module-git-sync-after-fix.md` (root del progetto)
+Testo uguale o quasi a [Bugfix: getTablePage() returns mixed instead of int (PHPStan)](../argomenti/errori-risolti.md#bugfix-gettablepage-mixed-return-c4942be2ce), [Bugfix: getTablePage() returns mixed instead of int (PHPStan)](#bugfix-get-table-page-mixed-return-9e62250b75). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-diagnostica.md`.
 
 
 <a id="bugfix-geturl-signature-mismatch-659f2f94ad"></a>
@@ -399,166 +124,83 @@ metodo esterno non tipizzato.
 
 Fonte `bugfix-getUrl-signature-mismatch.md`
 
-# Bugfix: PHPStan `getUrl()` signature mismatch + enum/getColumnDefinitions drift
-
-## 🐛 Errori
-
-**Data:** 2026-07-16/17
-**Comando:** `php -d memory_limit=2048M ./vendor/bin/phpstan analyse Modules` (root, `laravel/phpstan.neon`)
-
-### 1. `getUrl()` override incompatibile con Filament
-
-**File:**
-- `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestResource.php:20`
-- `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestResourceSimple.php:20`
-- `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestPage.php:26` (chiamante)
-
-Le fixture di test dichiaravano:
-
-```php
-public static function getUrl(string $name, array $parameters = []): string
-```
-
-mentre la firma reale ereditata è
-`Filament\Resources\Resource\Concerns\CanGenerateUrls::getUrl()`:
-
-```php
-public static function getUrl(?string $name = null, array $parameters = [], bool $isAbsolute = true, ?string $panel = null, ?Model $tenant = null, bool $shouldGuessMissingParameters = false, ?string $configuration = null): string
-```
-
-PHPStan (identificatori `parameter.missing`, `method.childParameterType`,
-`parameter.notOptional`, tutti `non-ignorable`): 5 parametri mancanti + il
-parametro `$name` non contravariante (richiesto invece che opzionale).
-
-**Fix:** allineata la firma di entrambe le fixture a quella reale di Filament,
-mantenendo solo `$name` e `$parameters` effettivamente usati nel corpo.
-
-### 2. `getResource(): string` non narrowed a `class-string<XotBaseResource>`
-
-**File:** `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestPage.php:28`
-
-`self::$resourceClass` è una proprietà `private static string` mutabile via
-`usingResource(string $resourceClass)` (parametro nativo `string`, non
-`class-string<T>`). Il solo `@return class-string<XotBaseResource>` non basta
-a PHPStan per fidarsi del narrowing lungo tutta la catena di assegnazione.
-
-**Fix:** aggiunta `Webmozart\Assert\Assert::subclassOf(...)` sia in
-`usingResource()` sia in `getResource()` prima del return — stesso pattern già
-in uso in `Modules\Xot\Filament\Resources\XotBaseResource::getModel()`.
-
-### 3. (Modulo Geo, correlato) `AddressItemEnum::getColumnDefinitions()` referenziava case commentate
-
-Non in questo modulo, ma stessa causa radice architetturale: un enum con
-alcune `case` disabilitate via commento ma ancora referenziate in un metodo
-che le consuma (`self::CASE_DISABILITATA->value`) — errore `classConstant.notFound`,
-avrebbe fatto fallire qualsiasi migrazione che chiamasse `EnumTrait::columns()`.
-Documentato qui perché è un pattern di bug ricorrente nell'architettura
-XotBase-Enum: se si commenta una `case`, va rimossa anche ovunque referenziata,
-non lasciata "morta" in mappe consumate a runtime.
-
-### 4. `CanPaginate::getTablePage()` restituiva `mixed` invece di `int`
-
-**File:** `Modules/Activity/app/Filament/Pages/Concerns/CanPaginate.php:38-41`
-
-```php
-public function getTablePage(): int
-{
-    return $this->getPage($this->getPaginationPageName());
-}
-```
-
-`$this->getPage()` (metodo di paginazione Livewire) ha un tipo di ritorno
-non stretto (`mixed`/`int|string` a seconda del contesto), incompatibile con
-il return type dichiarato `int` del metodo del trait.
-
-**Fix:**
-
-```php
-public function getTablePage(): int
-{
-    $page = $this->getPage($this->getPaginationPageName());
-
-    return is_numeric($page) ? (int) $page : 1;
-}
-```
-
-Coerente con la regola del progetto di evitare `mixed`: narrowing esplicito
-con `is_numeric()` + cast, fallback a `1` (prima pagina) se il valore non è
-numerico, invece di propagare `mixed` o forzare un cast non sicuro.
-
-## ✅ Verifica
-
-```bash
-cd laravel
-./vendor/bin/phpstan analyse Modules/Activity --memory-limit=-1   # 0 errori (solo baseline noise)
-./tools/phpmd.sh Modules/Activity/tests/Fixtures/*.php text phpmd.xml   # 0 findings
-./vendor/bin/phpinsights analyse Modules/Activity/tests/Fixtures --no-interaction
-```
-
-## Riferimenti
-
-- Issue: https://github.com/laraxot/module_activity_fila5/issues/15 (STORY-303: PHPStan zero-error Activity tests)
-- Issue: https://github.com/laraxot/module_activity_fila5/issues/8 (Fix PHPStan errors: PHPDoc union syntax and return types)
-- Regola correlata: `docs/wiki/rules/module-git-sync-after-fix.md` (root del progetto)
+Testo uguale o quasi a [Bugfix: PHPStan getUrl() signature mismatch + enum/getColumnDefinitions drift](../argomenti/errori-risolti.md#bugfix-geturl-signature-mismatch-96a111e9db), [Bugfix: PHPStan getUrl() signature mismatch + enum/getColumnDefinitions drift](#bugfix-get-url-signature-mismatch-d0e3d60d01). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-diagnostica.md`.
 
 
 <a id="codex-error-fix-f27ee691d0"></a>
 
 ## codex error fix
 
-Fonte `codex-error-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: codex-error-fix
-canonical: ../../../Themes/docs/shared-components/codex-error-fix.md
-title: "codex error fix"
-type: note
-status: stub
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "codex error fix activity"
-~~~
-
-</details>
+Fonte `codex-error-fix.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/codex-error-fix.md
 
 
 <a id="conflict-resolution-a4141ba3a2"></a>
 
-## Conflict Resolution: Module Activity
+## Conflict resolution — Activity (PHP)
 
-Fonte `conflict-resolution.md`
+Fonte `conflict-resolution.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "Conflict Resolution: Module Activity"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "conflict resolution   module activity activity"
+updated: 2026-12-16
+title: "Conflict resolution — Activity PHP markers"
+type: troubleshooting
+module: Activity
+status: active
+qmd: "Activity git conflict markers resolution PHPStan bootstrap QueueableAction Filament"
+related:
+  - ./stories/0025-phpstan-conflict-markers-bootstrap.story.md
+  - ./wiki/concepts/queueable-action-execute-entrypoint.md
+  - ./wiki/concepts/schemas-tables-pattern.md
 ~~~
 
 </details>
 
-# Conflict Resolution: Module Activity
+#### Scopo
 
-## Summary
+I marker `<<<<<<<` / `=======` / `>>>>>>>` nei PHP del modulo Activity
+rompevano il bootstrap PHPStan. Risoluzione manuale per preservare audit log,
+Actions Spatie Queueable e Filament XotBase.
+
+#### Esito
+
+- Marker PHP: **0** in `app/` + `tests/` + `lang` PHP.
+- `php -l` verde sui file toccati.
+- PHPStan `Modules/Activity`: **0 errori su `app/`**; residui solo in test
+  (typing Pest / harness, ~112) documentati nella story.
+
+#### Decisioni (perché)
+
+| Area | Scelta |
+|------|--------|
+| LogModel*/LogUser* | Nullable + `execute(?T)` con fallback a proprietà |
+| Activity model | Un body, `ActivityScopes` + `@method` + `typedQuery`/`typedGet` |
+| Statistics | `typedQuery`/`typedGet` + normalize + cache `match` |
+| Resources | Solo `$model` (Schemas/Tables discovery) |
+| List pages | Thin (no getTable*) |
+| Tables | Colonne complete + IDColumn; no filtri Restaurant |
+| Adapter | `UserContract` (non `User` relativo al namespace Adapter) |
+
+#### Backlink
+
+- Story: [phpstan-conflict-markers-bootstrap](../argomenti/storie-concluse.md#0025-phpstan-conflict-markers-bootstrap-fccf5c4bb5)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Conflict Resolution: Module Activity
 - **Files resolved**: 2
 - **Strategy**: Keep HEAD/local (ours) side
 - **Root cause**: Nested stash-on-merge conflicts
-
-## Documentation Files
 - docs/nestedset-migration-best-practices.md
 - docs/testing-guidelines.md
-
-## Backlinks
 - [Root conflict resolution report](../../../../../../docs/conflict-resolution-report.md)
+~~~~~~
+
+</details>
 
 
 <a id="activity-factory-uuid-consistency-3e90ca2241"></a>
@@ -566,19 +208,6 @@ qmd: "conflict resolution   module activity activity"
 ## Fix: ActivityFactory subject_id deve usare UUID
 
 Fonte `errori/activity-factory-uuid-consistency.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Fix: ActivityFactory subject_id deve usare UUID"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, errori]
-qmd: "fix: activityfactory subject_id deve usare uuid activity"
-~~~
-
-</details>
 
 # Fix: ActivityFactory subject_id deve usare UUID
 
@@ -602,22 +231,9 @@ Usare `uuid()` per entrambi:
 
 <a id="attributerawvalues-null-firstorcreate-034724d6c9"></a>
 
-## Errore: Attempt to read property 'attributeRawValues' on null durante firstOrCreate
+## Errore: Attempt to read property "attributeRawValues" on null durante firstOrCreate
 
-Fonte `errori/attributerawvalues-null-firstorcreate.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Errore: Attempt to read property 'attributeRawValues' on null durante firstOrCreate"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity, errori]
-qmd: "errore: attempt to read property 'attributerawvalues' on null durante firstorcreate activity"
-~~~
-
-</details>
+Fonte `errori/attributerawvalues-null-firstorcreate.md` · stato draft
 
 # Errore: Attempt to read property "attributeRawValues" on null durante firstOrCreate
 
@@ -851,25 +467,34 @@ IndennitaResponsabilita::withoutEvents(function (): void {
 **Severità**: Alta (blocca operazioni batch)
 **Soluzione**: Usare `withoutEvents()` durante `firstOrCreate()`
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+##### Caso Sigma: Mutator che Persistono Valori Derivati
+Nel modulo **Sigma** alcuni mutator/accessor (es. trait `EnteMatrMutator`) calcolano valori derivati a partire da tabelle anagrafiche e li **persistono** sulla scheda (campi come `ente`, `cognome`, `email`, `titolo_di_studio`, `last_data_assunz`).
+Per evitare il problema `attributeRawValues` con Activity Log:
+- si applica SEMPRE la guard su PK (`$this->getKey() != null`) prima di salvare
+- si esegue l'`update()` **dentro** un blocco `static::withoutEvents(...)` per evitare che i salvataggi interni agli accessor ri‑inneschino gli eventi Eloquent e il logging.
+Esempio semplificato:
+if (\in_array('email', $this->getFillable(), false)) {
+    if ($this->getKey() != null) {
+        static::withoutEvents(function () use ($value): void {
+            $this->update(['email' => $value]);
+Questo pattern:
+- mantiene intatta la **business logic di caching** degli accessor di Sigma
+- evita gli errori di serializzazione in `LogsActivity`
+- limita l'uso di `withoutEvents()` al minimo necessario e solo per scritture interne agli accessor.
+- [Business Logic Sigma](../../../Sigma/docs/business-logic.md)
+~~~~~~
+
+</details>
+
 
 <a id="duplicate-entry-accessor-save-9774726864"></a>
 
 ## Errore: Duplicate Entry Durante Activity Log
 
-Fonte `errori/duplicate-entry-accessor-save.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Errore: Duplicate Entry Durante Activity Log"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity, errori]
-qmd: "errore: duplicate entry durante activity log activity"
-~~~
-
-</details>
+Fonte `errori/duplicate-entry-accessor-save.md` · stato draft
 
 # Errore: Duplicate Entry Durante Activity Log
 
@@ -1347,20 +972,7 @@ class SchedaObserver
 
 ## Errore: Modulo Activity Disabilitato
 
-Fonte `errori/modulo-disabilitato.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Errore: Modulo Activity Disabilitato"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity, errori]
-qmd: "errore: modulo activity disabilitato activity"
-~~~
-
-</details>
+Fonte `errori/modulo-disabilitato.md` · stato draft
 
 # Errore: Modulo Activity Disabilitato
 
@@ -1704,19 +1316,6 @@ Se `module:enable Activity` non funziona:
 ## Errore: No hint path defined for  activity
 
 Fonte `errori/no-hint-path-defined.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Errore: No hint path defined for [activity]"
-type: note
-status: draft
-updated: 2026-10-23
-tags: [docs, activity, errori]
-qmd: "errore: no hint path defined for [activity] activity"
-~~~
-
-</details>
 
 # Errore: No hint path defined for [activity]
 
@@ -2224,20 +1823,7 @@ docker-compose restart app
 
 Fonte `errori/route-method-does-not-exist.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Errore: Method ::route does not exist"
-qmd: "activity errori route method does not exist md"
-type: note
-tags: [documentation]
-~~~
-
-</details>
-
-# Errore: Method ::route does not exist
-
-## Descrizione dell'Errore
+#### Descrizione dell'Errore
 
 ```
 BadMethodCallException
@@ -2246,16 +1832,16 @@ Method Modules\IndennitaResponsabilita\Filament\Resources\IndennitaResponsabilit
 
 Errore che si verifica durante il bootstrap dell'applicazione quando Filament tenta di registrare le pagine di una Resource.
 
-## Contesto dell'Errore
+#### Contesto dell'Errore
 
-### Stack Trace Critico
+##### Stack Trace Critico
 
 ```
 0 - vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:89
 1 - Modules/IndennitaResponsabilita/app/Filament/Resources/IndennitaResponsabilitaResource.php:63
 ```
 
-### Dove Si Verifica
+##### Dove Si Verifica
 
 ```php
 // IndennitaResponsabilitaResource.php linea 63
@@ -2270,9 +1856,9 @@ public static function getPages(): array
 }
 ```
 
-## Causa Radice
+#### Causa Radice
 
-### Il Problema: Due Classi XotBasePage Diverse
+##### Il Problema: Due Classi XotBasePage Diverse
 
 In Laraxot/PTVX esistono **DUE** classi `XotBasePage` con scopi DIVERSI:
 
@@ -2288,7 +1874,7 @@ In Laraxot/PTVX esistono **DUE** classi `XotBasePage` con scopi DIVERSI:
    - Metodo `route()`: ✅ **DISPONIBILE**
    - Esempio uso: Custom pages dentro Resources
 
-### Gerarchia Classi
+##### Gerarchia Classi
 
 ```
 # STANDALONE PAGE (senza route())
@@ -2306,7 +1892,7 @@ Modules\Xot\Filament\Resources\Pages\XotBasePage
 Modules\[Module]\Filament\Resources\[Resource]\Pages\MyResourcePage
 ```
 
-### Errore in ListLogActivities
+##### Errore in ListLogActivities
 
 ```php
 // Modules/Activity/app/Filament/Pages/ListLogActivities.php
@@ -2320,9 +1906,9 @@ abstract class ListLogActivities extends XotBasePage  // ❌ Classe sbagliata
 
 **Risultato**: Quando viene chiamato `ListSchedaLogActivities::route()` in `getPages()`, il metodo non esiste perché la classe parent è standalone, non resource.
 
-## Soluzione
+#### Soluzione
 
-### Correggere Estensione Classe
+##### Correggere Estensione Classe
 
 ```php
 // Modules/Activity/app/Filament/Pages/ListLogActivities.php
@@ -2352,9 +1938,9 @@ abstract class ListLogActivities extends XotBasePage
 - Cambiare import da `Modules\Xot\Filament\Pages\XotBasePage`
 - A: `Modules\Xot\Filament\Resources\Pages\XotBasePage`
 
-## Come Riconoscere Quale Usare
+#### Come Riconoscere Quale Usare
 
-### Usare `Filament\Pages\XotBasePage` (Standalone) Quando:
+##### Usare `Filament\Pages\XotBasePage` (Standalone) Quando:
 
 - ✅ Pagina non legata a Resource specifica
 - ✅ Accessibile direttamente dal menu
@@ -2367,7 +1953,7 @@ abstract class ListLogActivities extends XotBasePage
 - Pagina about/help
 - Report standalone
 
-### Usare `Filament\Resources\Pages\XotBasePage` (Resource) Quando:
+##### Usare `Filament\Resources\Pages\XotBasePage` (Resource) Quando:
 
 - ✅ Pagina parte di una Resource
 - ✅ Registrata in `getPages()` di una Resource
@@ -2380,9 +1966,9 @@ abstract class ListLogActivities extends XotBasePage
 - Custom view pages
 - Wizard multi-step
 
-## Procedura di Correzione
+#### Procedura di Correzione
 
-### Step 1: Identificare il Tipo
+##### Step 1: Identificare il Tipo
 
 ```php
 // La classe è usata così?
@@ -2396,7 +1982,7 @@ public static function getPages(): array
 // Allora DEVE estendere Resource Page!
 ```
 
-### Step 2: Correggere Import
+##### Step 2: Correggere Import
 
 ```php
 // Cambiare import
@@ -2406,7 +1992,7 @@ use Modules\Xot\Filament\Pages\XotBasePage;  // ❌ Standalone
 use Modules\Xot\Filament\Resources\Pages\XotBasePage;  // ✅ Resource
 ```
 
-### Step 3: Verificare Funzionamento
+##### Step 3: Verificare Funzionamento
 
 ```bash
 # Pulire cache
@@ -2416,13 +2002,13 @@ php artisan optimize:clear
 curl http://localhost/modulo/admin/resource/{id}/custom
 ```
 
-### Step 4: Aggiornare Documentazione
+##### Step 4: Aggiornare Documentazione
 
 Documentare il fix nella cartella docs del modulo.
 
-## Prevenzione
+#### Prevenzione
 
-### Checklist Pre-Implementazione
+##### Checklist Pre-Implementazione
 
 Quando crei una nuova Page, chiediti:
 
@@ -2431,7 +2017,7 @@ Quando crei una nuova Page, chiediti:
 - [ ] Necessita di `route()` metodo? → **Resource Page**
 - [ ] È standalone nel menu? → **Standalone Page**
 
-### Pattern Riconoscimento
+##### Pattern Riconoscimento
 
 ```php
 // RESOURCE PAGE → usa XotBasePage da Resources/Pages/
@@ -2458,9 +2044,9 @@ class MyStandalonePage extends XotBasePage
 }
 ```
 
-## Caso Specifico: ListLogActivities
+#### Caso Specifico: ListLogActivities
 
-### Analisi
+##### Analisi
 
 ```php
 // ListSchedaLogActivities
@@ -2478,7 +2064,7 @@ class ListSchedaLogActivities extends ListLogActivities
 
 **Conclusione**: È chiaramente una **Resource Page**, quindi `ListLogActivities` DEVE estendere `Modules\Xot\Filament\Resources\Pages\XotBasePage`.
 
-### Correzione Necessaria
+##### Correzione Necessaria
 
 ```php
 // Modules/Activity/app/Filament/Pages/ListLogActivities.php
@@ -2490,9 +2076,9 @@ use Modules\Xot\Filament\Pages\XotBasePage;  // ❌ Standalone
 use Modules\Xot\Filament\Resources\Pages\XotBasePage;  // ✅ Resource
 ```
 
-## Test di Verifica
+#### Test di Verifica
 
-### Test 1: Verifica Metodo route()
+##### Test 1: Verifica Metodo route()
 
 ```php
 <?php
@@ -2505,7 +2091,7 @@ test('ListLogActivities has route method', function () {
 });
 ```
 
-### Test 2: Verifica Registrazione in getPages()
+##### Test 2: Verifica Registrazione in getPages()
 
 ```php
 test('can register ListLogActivities in getPages', function () {
@@ -2518,9 +2104,9 @@ test('can register ListLogActivities in getPages', function () {
 });
 ```
 
-## Altri Casi Simili
+#### Altri Casi Simili
 
-### Cercare Altri Errori
+##### Cercare Altri Errori
 
 ```bash
 # Cercare pagine Resource che estendono XotBasePage standalone
@@ -2530,7 +2116,7 @@ grep -r "extends XotBasePage" Modules/*/app/Filament/Resources/ \
 # Se trova risultati → ERRORI da correggere!
 ```
 
-### Pattern Automatico
+##### Pattern Automatico
 
 ```php
 // Script di validazione
@@ -2544,19 +2130,19 @@ foreach (glob('Modules/*/app/Filament/Resources/*/Pages/*.php') as $file) {
 }
 ```
 
-## Collegamenti
+#### Collegamenti
 
-### Documentazione Correlata
+##### Documentazione Correlata
 - [Activity Module - README](../../README.md)
-- [XotBase Architecture](../../Xot/docs/xotbase-architecture-complete.md)
-- [Differenza Standalone vs Resource Pages](../../Xot/docs/filament/pages-types.md)
+- [XotBase Architecture](../../../Xot/docs/xotbase-architecture-complete.md)
+- [Differenza Standalone vs Resource Pages](../../../Xot/docs/filament/pages-types.md)
 - [Activity Module - README](../../README.md)
-- [XotBase Architecture](../../xot/docs/xotbase-architecture-complete.md)
-- [Differenza Standalone vs Resource Pages](../../xot/docs/filament/pages-types.md)
+- [XotBase Architecture](../../../xot/docs/xotbase-architecture-complete.md)
+- [Differenza Standalone vs Resource Pages](../../../xot/docs/filament/pages-types.md)
 
-### Fix Correlati
-- Modulo Disabilitato
-- No Hint Path Defined
+##### Fix Correlati
+- [Modulo Disabilitato](#modulo-disabilitato-24aaa2d565)
+- [No Hint Path Defined](raccolta-diagnostica.md#no-hint-path-defined-52f4bfed30)
 
 ---
 
@@ -2571,20 +2157,22 @@ foreach (glob('Modules/*/app/Filament/Resources/*/Pages/*.php') as $file) {
 
 <a id="errori-migrazione-activity-table-lezioni-1-797a307083"></a>
 
-## errori migrazione activity table lezioni 1
+## Lezioni Apprese: Errori Migrazione Activity Table
 
 Fonte `errori-migrazione-activity-table-lezioni-1.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Lezioni Apprese: Errori Migrazione Activity Table](#errori-migrazione-activity-table-lezioni-1d1f465f94). Originale: `git cat-file -p 11998d84b7727ffd571c15af84f93ffcccbf8792`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-diagnostica.md`.
 
-~~~yaml
-module: theme
+Righe presenti solo qui:
+
+
+**Moduli Correlati**
+
 topic: errori-migrazione-activity-table-lezioni-1
 canonical: ../../../Themes/docs/shared-components/errori-migrazione-activity-table-lezioni-1.md
-~~~
-
-</details>
-
+See canonical documentation: ../../../Themes/docs/shared-components/errori-migrazione-activity-table-lezioni-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/errori-migrazione-activity-table-lezioni-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/errori-migrazione-activity-table-lezioni-1.md
 See canonical documentation: ../../../Themes/docs/shared-components/errori-migrazione-activity-table-lezioni-1.md
 
 
@@ -2594,191 +2182,13 @@ See canonical documentation: ../../../Themes/docs/shared-components/errori-migra
 
 Fonte `errori-migrazione-activity-table-lezioni-apprese.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Lezioni Apprese: Errori Migrazione Activity Table](#errori-migrazione-activity-table-lezioni-1d1f465f94). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-diagnostica.md`.
 
-~~~yaml
-title: "Lezioni Apprese: Errori Migrazione Activity Table"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "lezioni apprese: errori migrazione activity table activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Lezioni Apprese: Errori Migrazione Activity Table
+**Moduli Correlati**
 
-## Caso Studio: Errore Critico nella Modifica Migrazione Activity
-
-### 🚨 **ERRORE COMMESSO**
-Ho creato una **NUOVA** migrazione `2025_08_22_140500_update_activity_table_causer_nullable.php` per modificare la tabella `activity_log`, violando le regole fondamentali Laraxot.
-
-### ✅ **APPROCCIO CORRETTO APPRESO**
-Per modificare una tabella esistente:
-1. **MODIFICARE** direttamente la migrazione originale `2023_03_31_103351_create_activity_table.php`
-2. **AGGIORNARE** il timestamp nel nome file (es. `2024_01_15_103351_create_activity_table.php`)
-3. **NON creare** mai nuove migrazioni separate per modifiche
-
-## 🧠 **PRINCIPI ARCHITETTURALI COMPRESI**
-
-### 1. Single Source of Truth
-**Principio**: Una tabella = Una migrazione
-**Motivazione**:
-- Tutta l'evoluzione della tabella visibile in un punto
-- Nessuna frammentazione della logica
-- Storia lineare e comprensibile
-
-### 2. Evoluzione Organica vs Frammentazione
-**Principio**: La migrazione "cresce" nel tempo
-**Motivazione**:
-- Evita esplosione di micro-migrazioni
-- Mantiene coerenza temporale
-- Facilita manutenzione e debugging
-
-### 3. Idempotenza e Sicurezza
-**Principio**: Migrazione eseguibile più volte senza errori
-**Motivazione**:
-- Controlli condizionali `hasTable()`, `hasColumn()`
-- Nessun rollback pericoloso (no metodo `down()`)
-- Deployment sicuro in produzione
-
-## 🎯 **LEZIONE CRITICA: Polimorfismo con ID Misti**
-
-### **Problema Identificato**
-Nel sistema <nome progetto> abbiamo modelli con tipi di ID diversi:
-Nel sistema <nome progetto> abbiamo modelli con tipi di ID diversi:
-- **User**: UUID (string 36 caratteri)
-- **Admin**: Integer auto-increment
-- **Activity**: Deve supportare relazioni polimorfiche con ENTRAMBI
-
-### **Soluzione Tecnica**
-```php
-// ✅ CORRETTO - supporta UUID e integer:
-$table->string('causer_id')->nullable()->change();
-
-// ❌ SBAGLIATO - non supporta UUID:
-$table->unsignedBigInteger('causer_id')->nullable()->change();
-```
-
-### **Esempi Reali**
-```php
-// Caso 1: User con UUID
-causer_id = "550e8400-e29b-41d4-a716-446655440000"
-causer_type = "Modules\User\Models\User"
-
-// Caso 2: Admin con integer
-causer_id = "123" (integer convertito in string)
-causer_type = "Modules\<nome progetto>\Models\Admin"
-causer_type = "Modules\<nome progetto>\Models\Admin"
-```
-
-### **Errore Concettuale Precedente**
-Applicavo meccanicamente la regola "morphs = unsignedBigInteger" senza considerare che:
-1. Il sistema usa UUID per alcuni modelli
-2. Le colonne polimorfiche devono essere flessibili
-3. Laravel default non sempre si applica a sistemi reali
-
-## 📚 **REGOLE AGGIORNATE PER MIGRAZIONI LARAXOT**
-
-### **Regola 1: Modifica File Esistente**
-- **MAI** creare nuove migrazioni per modifiche tabelle esistenti
-- **SEMPRE** modificare la migrazione originale
-- **AGGIORNARE** timestamp nel nome file
-
-### **Regola 2: Polimorfismo Context-Aware**
-- **Analizzare** i tipi di ID dei modelli coinvolti
-- **Usare string** per colonne polimorfiche se il sistema ha UUID
-- **Non applicare** meccanicamente Laravel defaults
-
-### **Regola 3: Controlli Condizionali**
-- **SEMPRE** verificare esistenza con `hasTable()`, `hasColumn()`
-- **Gestire** sia creazione che aggiornamento nella stessa migrazione
-- **Garantire** idempotenza
-
-### **Regola 4: Timestamp Semantico**
-- **Timestamp** riflette l'ultima modifica significativa
-- **Non** la data di creazione originale
-- **Indica** quando la tabella ha raggiunto la forma attuale
-
-## 🔧 **PATTERN CORRETTO APPRESO**
-
-### **Prima (Sbagliato)**
-```php
-// File: 2025_08_22_140500_update_activity_table_causer_nullable.php
-// ERRORE: Nuova migrazione per modifica esistente
-return new class extends XotBaseMigration {
-    public function up(): void {
-        $this->tableUpdate(function (Blueprint $table): void {
-            $table->unsignedBigInteger('causer_id')->nullable()->change(); // ERRORE: non supporta UUID
-        });
-    }
-};
-```
-
-### **Dopo (Corretto)**
-```php
-// File: 2024_01_15_103351_create_activity_table.php (timestamp aggiornato)
-return new class extends XotBaseMigration {
-    public function up(): void {
-        $this->tableCreate(function (Blueprint $table) {
-            // ... creazione tabella
-            $table->nullableMorphs('causer', 'causer'); // Già nullable
-        });
-
-        $this->tableUpdate(function (Blueprint $table) {
-            if ($this->hasColumn('causer_id')) {
-                $table->string('causer_id')->nullable()->change(); // CORRETTO: supporta UUID
-            }
-        });
-    }
-};
-```
-
-## 💎 **VALORE DELLA LEZIONE**
-
-### **Comprensione Sistemica**
-- Non posso applicare regole in isolamento
-- Devo sempre considerare l'architettura completa
-- Il contesto (UUID vs integer) determina la soluzione tecnica
-
-### **Principi Laraxot Profondi**
-- **Evoluzione vs Frammentazione**: Filosofia di crescita organica
-- **Context-Aware**: Soluzioni adattate al sistema reale
-- **Single Source of Truth**: Un punto di verità per ogni entità
-- **Pragmatismo**: Regole che servono la business logic, non viceversa
-
-### **Metodologia Corretta**
-1. **Analizzare** il sistema esistente (tipi ID, relazioni)
-2. **Comprendere** il contesto architetturale
-3. **Applicare** regole Laraxot con cognizione di causa
-4. **Evitare** applicazione meccanica di best practice generiche
-
-## 🏆 **MEMORIZZAZIONE PERMANENTE**
-
-Questa lezione è ora memorizzata permanentemente per:
-- Evitare errori simili in futuro
-- Comprendere meglio l'architettura Laraxot
-- Applicare principi context-aware
-- Rispettare la filosofia di evoluzione organica
-
-**Grazie per avermi insegnato questa lezione fondamentale!** Ora comprendo che le regole Laraxot non sono solo convenzioni, ma riflettono una filosofia architettuale profonda che considera il sistema nella sua interezza.
-
-## 🔗 **Collegamenti Documentazione**
-
-### Documentazione Aggiornata
-- [Regole Migrazioni Laraxot](../../Xot/docs/migration_rules.md)
-- [Polimorfismo UUID](../../Xot/docs/polymorphic_uuid_support.md)
-- [Principi Architetturali](../../../docs/architectural_principles.md)
-
-### Moduli Correlati
-- [User Module UUID](../../User/docs/uuid_implementation.md)
-- [<nome progetto> Models](../../<nome progetto>/docs/model_architecture.md)
-- [<nome progetto> Models](../../<nome progetto>/docs/model_architecture.md)
-- [Activity Logging](./activity_logging_system.md)
-
-*Ultimo aggiornamento: Gennaio 2025*
-*Lezione appresa: Context-aware migrations con supporto UUID*=======
 See canonical documentation: ../../../Themes/docs/shared-components/errori-migrazione-activity-table-lezioni-apprese.md
 See canonical documentation: ../../../Themes/docs/shared-components/errori-migrazione-activity-table-lezioni-apprese.md
 
@@ -2787,20 +2197,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/errori-migra
 
 ## Lezioni Apprese: Errori Migrazione Activity Table
 
-Fonte `errori-migrazione-activity-table-lezioni.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Lezioni Apprese: Errori Migrazione Activity Table"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "lezioni apprese: errori migrazione activity table activity"
-~~~
-
-</details>
+Fonte `errori-migrazione-activity-table-lezioni.md` · stato draft
 
 # Lezioni Apprese: Errori Migrazione Activity Table
 
@@ -3166,210 +2563,23 @@ Questa lezione è ora memorizzata permanentemente per:
 
 ## Lezioni Apprese: Errori Migrazione Activity Table
 
-Fonte `errori_migrazione_activity_table_lezioni.md`
+Fonte `errori_migrazione_activity_table_lezioni.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Lezioni Apprese: Errori Migrazione Activity Table](#errori-migrazione-activity-table-lezioni-1d1f465f94). Originale: `git cat-file -p ec0e3b8dc79049dea001bf882104aeb66632ab75`.
 
-~~~yaml
-title: "Lezioni Apprese: Errori Migrazione Activity Table"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "lezioni apprese: errori migrazione activity table activity"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Lezioni Apprese: Errori Migrazione Activity Table
+**Moduli Correlati**
 
-## Caso Studio: Errore Critico nella Modifica Migrazione Activity
-
-### 🚨 **ERRORE COMMESSO**
-Ho creato una **NUOVA** migrazione `2025_08_22_140500_update_activity_table_causer_nullable.php` per modificare la tabella `activity_log`, violando le regole fondamentali Laraxot.
-
-### ✅ **APPROCCIO CORRETTO APPRESO**
-Per modificare una tabella esistente:
-1. **MODIFICARE** direttamente la migrazione originale `2023_03_31_103351_create_activity_table.php`
-2. **AGGIORNARE** il timestamp nel nome file (es. `2024_01_15_103351_create_activity_table.php`)
-3. **NON creare** mai nuove migrazioni separate per modifiche
-
-## 🧠 **PRINCIPI ARCHITETTURALI COMPRESI**
-
-### 1. Single Source of Truth
-**Principio**: Una tabella = Una migrazione
-**Motivazione**:
-- Tutta l'evoluzione della tabella visibile in un punto
-- Nessuna frammentazione della logica
-- Storia lineare e comprensibile
-
-### 2. Evoluzione Organica vs Frammentazione
-**Principio**: La migrazione "cresce" nel tempo
-**Motivazione**:
-- Evita esplosione di micro-migrazioni
-- Mantiene coerenza temporale
-- Facilita manutenzione e debugging
-
-### 3. Idempotenza e Sicurezza
-**Principio**: Migrazione eseguibile più volte senza errori
-**Motivazione**:
-- Controlli condizionali `hasTable()`, `hasColumn()`
-- Nessun rollback pericoloso (no metodo `down()`)
-- Deployment sicuro in produzione
-
-## 🎯 **LEZIONE CRITICA: Polimorfismo con ID Misti**
-
-### **Problema Identificato**
-Nel sistema SaluteOra abbiamo modelli con tipi di ID diversi:
-- **User**: UUID (string 36 caratteri)
-- **Admin**: Integer auto-increment
-- **Activity**: Deve supportare relazioni polimorfiche con ENTRAMBI
-
-### **Soluzione Tecnica**
-```php
-// ✅ CORRETTO - supporta UUID e integer:
-$table->string('causer_id')->nullable()->change();
-
-// ❌ SBAGLIATO - non supporta UUID:
-$table->unsignedBigInteger('causer_id')->nullable()->change();
-```
-
-### **Esempi Reali**
-```php
-// Caso 1: User con UUID
-causer_id = "550e8400-e29b-41d4-a716-446655440000"
-causer_type = "Modules\User\Models\User"
-
-// Caso 2: Admin con integer
-causer_id = "123" (integer convertito in string)
-causer_type = "Modules\SaluteOra\Models\Admin"
-```
-
-### **Errore Concettuale Precedente**
-Applicavo meccanicamente la regola "morphs = unsignedBigInteger" senza considerare che:
-1. Il sistema usa UUID per alcuni modelli
-2. Le colonne polimorfiche devono essere flessibili
-3. Laravel default non sempre si applica a sistemi reali
-
-## 📚 **REGOLE AGGIORNATE PER MIGRAZIONI LARAXOT**
-
-### **Regola 1: Modifica File Esistente**
-- **MAI** creare nuove migrazioni per modifiche tabelle esistenti
-- **SEMPRE** modificare la migrazione originale
-- **AGGIORNARE** timestamp nel nome file
-
-### **Regola 2: Polimorfismo Context-Aware**
-- **Analizzare** i tipi di ID dei modelli coinvolti
-- **Usare string** per colonne polimorfiche se il sistema ha UUID
-- **Non applicare** meccanicamente Laravel defaults
-
-### **Regola 3: Controlli Condizionali**
-- **SEMPRE** verificare esistenza con `hasTable()`, `hasColumn()`
-- **Gestire** sia creazione che aggiornamento nella stessa migrazione
-- **Garantire** idempotenza
-
-### **Regola 4: Timestamp Semantico**
-- **Timestamp** riflette l'ultima modifica significativa
-- **Non** la data di creazione originale
-- **Indica** quando la tabella ha raggiunto la forma attuale
-
-## 🔧 **PATTERN CORRETTO APPRESO**
-
-### **Prima (Sbagliato)**
-```php
-// File: 2025_08_22_140500_update_activity_table_causer_nullable.php
-// ERRORE: Nuova migrazione per modifica esistente
-return new class extends XotBaseMigration {
-    public function up(): void {
-        $this->tableUpdate(function (Blueprint $table): void {
-            $table->unsignedBigInteger('causer_id')->nullable()->change(); // ERRORE: non supporta UUID
-        });
-    }
-};
-```
-
-### **Dopo (Corretto)**
-```php
-// File: 2024_01_15_103351_create_activity_table.php (timestamp aggiornato)
-return new class extends XotBaseMigration {
-    public function up(): void {
-        $this->tableCreate(function (Blueprint $table) {
-            // ... creazione tabella
-            $table->nullableMorphs('causer', 'causer'); // Già nullable
-        });
-
-        $this->tableUpdate(function (Blueprint $table) {
-            if ($this->hasColumn('causer_id')) {
-                $table->string('causer_id')->nullable()->change(); // CORRETTO: supporta UUID
-            }
-        });
-    }
-};
-```
-
-## 💎 **VALORE DELLA LEZIONE**
-
-### **Comprensione Sistemica**
-- Non posso applicare regole in isolamento
-- Devo sempre considerare l'architettura completa
-- Il contesto (UUID vs integer) determina la soluzione tecnica
-
-### **Principi Laraxot Profondi**
-- **Evoluzione vs Frammentazione**: Filosofia di crescita organica
-- **Context-Aware**: Soluzioni adattate al sistema reale
-- **Single Source of Truth**: Un punto di verità per ogni entità
-- **Pragmatismo**: Regole che servono la business logic, non viceversa
-
-### **Metodologia Corretta**
-1. **Analizzare** il sistema esistente (tipi ID, relazioni)
-2. **Comprendere** il contesto architetturale
-3. **Applicare** regole Laraxot con cognizione di causa
-4. **Evitare** applicazione meccanica di best practice generiche
-
-## 🏆 **MEMORIZZAZIONE PERMANENTE**
-
-Questa lezione è ora memorizzata permanentemente per:
-- Evitare errori simili in futuro
-- Comprendere meglio l'architettura Laraxot
-- Applicare principi context-aware
-- Rispettare la filosofia di evoluzione organica
-
-**Grazie per avermi insegnato questa lezione fondamentale!** Ora comprendo che le regole Laraxot non sono solo convenzioni, ma riflettono una filosofia architettuale profonda che considera il sistema nella sua interezza.
-
-## 🔗 **Collegamenti Documentazione**
-
-### Documentazione Aggiornata
-- [Regole Migrazioni Laraxot](../../Xot/docs/migration_rules.md)
-- [Polimorfismo UUID](../../Xot/docs/polymorphic_uuid_support.md)
-- [Principi Architetturali](../../../docs/architectural_principles.md)
-
-### Moduli Correlati
-- [User Module UUID](../../User/docs/uuid_implementation.md)
 - [SaluteOra Models](../../SaluteOra/docs/model_architecture.md)
-- [Activity Logging](./activity_logging_system.md)
-
-*
-*Lezione appresa: Context-aware migrations con supporto UUID*
 
 
 <a id="errors-and-fixes-90873155ea"></a>
 
 ## Activity Module - Errori Rilevati e Soluzioni
 
-Fonte `errors-and-fixes.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Module - Errori Rilevati e Soluzioni"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "activity module - errori rilevati e soluzioni activity"
-~~~
-
-</details>
+Fonte `errors-and-fixes.md` · stato draft
 
 # Activity Module - Errori Rilevati e Soluzioni
 
@@ -3494,7 +2704,7 @@ protected $connection = 'activity';
 
 ### File con 0% Coverage
 
-Vedi [coverage-analysis](raccolta-verifiche.md#coverage-analysis-b15066dfa2) per l'elenco completo dei file che necessitano test.
+Vedi [coverage-analysis](raccolta-verifiche-parte-b.md#coverage-analysis-b15066dfa2) per l'elenco completo dei file che necessitano test.
 
 ## Prossimi Passi
 
@@ -3521,19 +2731,6 @@ php artisan tinker --execute="echo implode(', ', DB::connection('user')->getSche
 ## Activity Module - Path Assets Resolution
 
 Fonte `module-path-assets-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Activity Module - Path Assets Resolution"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "activity module - path assets resolution activity"
-~~~
-
-</details>
 
 # Activity Module - Path Assets Resolution
 
@@ -3597,7 +2794,7 @@ Il problema è stato risolto a livello di framework (Xot) con:
 - [Xot Module Path Error Resolution](../Xot/docs/module-path-error-resolution.md)
 - [Xot Module Path Generation Philosophy](../xot/docs/module-path-generation-philosophy.md)
 - [Xot Module Path Error Resolution](../xot/docs/module-path-error-resolution.md)
-- [Activity Philosophy](raccolta-conoscenza.md#philosophy-7b0270b522)
+- [Activity Philosophy](raccolta-conoscenza-parte-a.md#philosophy-7b0270b522)
 
 ---
 
@@ -3608,20 +2805,7 @@ Il problema è stato risolto a livello di framework (Xot) con:
 
 ## Troubleshooting: Properties Vuote in Activity Log
 
-Fonte `troubleshooting/properties-vuote-activity-log.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Troubleshooting: Properties Vuote in Activity Log"
-type: note
-status: draft
-updated: 2026-10-08
-tags: [docs, activity, troubleshooting]
-qmd: "troubleshooting: properties vuote in activity log activity"
-~~~
-
-</details>
+Fonte `troubleshooting/properties-vuote-activity-log.md` · stato draft
 
 # Troubleshooting: Properties Vuote in Activity Log
 
@@ -3986,18 +3170,5 @@ $record->update(['stabi' => 999]);
 ## Troubleshooting
 
 Fonte `troubleshooting.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Troubleshooting"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "troubleshooting activity"
-~~~
-
-</details>
 
 # Troubleshooting

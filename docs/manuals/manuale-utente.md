@@ -1,158 +1,142 @@
 ---
 title: "Manuale utente — Pannello Activity"
-type: user-manual
+document_type: guide
 status: active
 module: Activity
-updated: 2026-12-01
+created: 2026-11-23
+updated: 2026-12-28
 qmd: "manuale utente activity pannello admin"
 ---
 
 # Manuale utente — Pannello Activity
 
-Questo manuale descrive il pannello di amministrazione del modulo **Activity**, raggiungibile su `/activity/admin`. Ogni screenshot è una cattura reale della pagina, fatta il 2026-11-25 su un'istanza di prova isolata con database vuoto (nessun dato reale). Le liste mostrano «Nessun risultato» perché non ci sono righe: non sono stati inseriti dati di esempio.
+Questo manuale descrive il pannello del modulo **Activity**, su `/activity/admin`. Ogni schermata è una cattura reale, con
+data e rotta nella didascalia e la sua impronta in `screenshots.json`. I dati che si vedono sono inventati per la prova.
 
 ## Scopo
 
-Il pannello permette di consultare e gestire il registro delle attività (audit log), gli eventi archiviati dell'event sourcing e gli snapshot degli aggregati, e di controllare log applicativi e impostazioni del modulo.
+Activity registra chi ha fatto cosa: accessi, creazioni, modifiche e cancellazioni. Il pannello serve a ricostruire un
+fatto («chi ha eliminato questo contatto e quando?») e a leggere i log tecnici.
 
 ## Accesso
 
-Pagina di accesso: `/activity/admin/login`. Campi: **Email**, **Password**; opzione **Ricordami**; link **Hai smarrito la password?** (rotte `password-reset/request` e `password-reset/reset`).
+Pagina di accesso: `/activity/admin/login`. Campi **Email** e **Password** (il pulsante «Mostra password» la rende
+leggibile), casella **Ricordami** e link **Hai smarrito la password?**.
 
-![Accesso al pannello](assets/activity-admin-login.webp)
+![Pagina di accesso con i campi Email e Password, la casella Ricordami e il pulsante Accedi](assets/activity-admin-login.webp)
 
-Dopo l'accesso la barra laterale mostra due gruppi:
+*Figura: pagina di accesso al pannello — schermata reale del 28 dicembre 2026 (`/activity/admin/login`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
 
-- **Monitoraggio**: Log Viewer, Attività, Eventi Archiviati, Snapshot.
-- **Configurazione**: Impostazioni.
-
-Il link **Pannello principale** in fondo alla barra riporta al pannello generale. Le voci Attività, Eventi Archiviati e Snapshot mostrano un contatore di righe a fianco.
-
-Attori verificabili dal codice: l'accesso richiede un utente autenticato del pannello `activity` (middleware `Filament\Http\Middleware\Authenticate` in tutte le rotte). I permessi per singola risorsa non sono documentati in questo manuale perché non sono stati verificati.
+Il registro è automatico: chi usa l'applicazione non deve fare nulla. Chi può fare cosa è riassunto
+nell'[ingresso del modulo](index.md#chi-può-fare-cosa). Le schermate sono state prese con un utente `super-admin`; gli
+altri ruoli non sono stati provati.
 
 ## Dashboard
 
-Route: `/activity/admin`.
+Rotta: `/activity/admin`.
 
-![Dashboard](assets/activity-admin-dashboard.webp)
+![Dashboard con i riquadri Impostazioni, Attività, Eventi archiviati, Log di sistema e Snapshot](assets/activity-admin-dashboard.webp)
 
-Nella cattura la dashboard mostra solo il titolo «Dashboard» e nessun widget.
+*Figura: dashboard del pannello Activity — schermata reale del 28 dicembre 2026 (`/activity/admin`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
 
-## Attività (log delle attività)
+Un riquadro per ogni sezione a cui hai accesso. Le stesse voci sono nel menu: **Monitoraggio** e **Configurazione**.
 
-Route: `/activity/admin/activities`, nuova attività: `/activity/admin/activities/create`. Sorgente: `app/Filament/Resources/ActivityResource/`.
+## Attività
 
-### Lista
+Rotta: `/activity/admin/activities`.
 
-![Lista attività](assets/activity-admin-activities.webp)
+![Registro delle attività con descrizione, evento colorato, registro e data di creazione](assets/activity-admin-activities.webp)
 
-Colonne (da `Tables/ActivitiesTable.php`): **id**, **Log name**, **Description**, **Event**, **Data Creazione**, **Ultima Modifica**. Le colonne **subject_type**, **subject_id**, **causer_type**, **causer_id**, **properties** e **batch_uuid** sono nascoste di default e attivabili dal selettore colonne. Pulsanti: **Nuovo**, ricerca **Cerca**.
+*Figura: registro delle attività — schermata reale del 28 dicembre 2026 (`/activity/admin/activities`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
 
-### Nuovo Activity
+Il registro, dalla voce più recente. **Evento** è un'etichetta colorata: Creato, Aggiornato, Eliminato. Il trattino
+indica una voce senza evento, per esempio la consultazione di una pagina protetta.
 
-![Nuovo Activity](assets/activity-admin-activities-create.webp)
+Trovare un'attività:
 
-Campi (da `Schemas/ActivityForm.php` e `lang/it/activity_form.php`):
+1. scrivi una parola in **Cerca**, oppure premi **Filtra** e scegli il registro o l'evento;
+2. se ti servono autore, oggetto o identificativi, aggiungi le colonne dal pulsante a destra di «Filtra»;
+3. premi l'occhio per il dettaglio.
 
-| Campo | Obbligatorio | Vincoli |
-|---|---|---|
-| Nome log | sì | max 255 |
-| Descrizione | sì | max 255 |
-| Tipo soggetto | sì | max 255 |
-| ID soggetto | sì | numerico |
-| Tipo autore | no | max 255 |
-| ID autore | no | numerico |
-| Proprietà | no | coppie Chiave / Valore |
-| UUID batch | no | max 36 |
+Il registro è di sola lettura per tutti, super-admin compreso (`ActivityPolicy`): dal pannello non si creano, non si modificano e non si cancellano attività.
+
+### Dettaglio
+
+![Dettaglio di un'attività con registro, descrizione, tipo e identificativo dell'autore, data](assets/activity-admin-activity-view.webp)
+
+*Figura: dettaglio di un'attività — schermata reale del 28 dicembre 2026 (`/activity/admin/activities/{record}`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+Mostra autore e oggetto con tipo e identificativo, non con il nome.
+
+## Eventi archiviati
+
+Rotta: `/activity/admin/stored-events`.
+
+![Elenco degli eventi archiviati con classe dell'evento, proprietà e data](assets/activity-admin-stored-events.webp)
+
+*Figura: elenco degli eventi archiviati — schermata reale del 28 dicembre 2026 (`/activity/admin/stored-events`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
+
+Eventi tecnici salvati dall'applicazione, utili a chi fa diagnosi. UUID e versioni si attivano dal pulsante delle colonne.
 
 ## Snapshot
 
-Route: `/activity/admin/snapshots`, nuovo: `/activity/admin/snapshots/create`. Sorgente: `app/Filament/Resources/SnapshotResource/`.
+Rotta: `/activity/admin/snapshots`.
 
-### Lista
+![Elenco degli snapshot con UUID dell'aggregato, versione e data](assets/activity-admin-snapshots.webp)
 
-![Lista snapshot](assets/activity-admin-snapshots.webp)
+*Figura: elenco degli snapshot — schermata reale del 28 dicembre 2026 (`/activity/admin/snapshots`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
 
-Filtro **UUID Aggregato** (menu a tendina, valore iniziale «Tutti») con pulsanti **Applica filtri** e **Reimposta**. Colonne: **UUID Aggregato**, **Versione**, **Data Creazione**.
+Fotografie dello stato di un oggetto a una certa versione. Eventi e snapshot sono la storia tecnica: non eliminarli per
+«fare ordine».
 
-### Nuovo Snapshot
+## Log di sistema
 
-![Nuovo snapshot](assets/activity-admin-snapshots-create.webp)
-
-Campi (da `Schemas/SnapshotForm.php`): **Aggregate uuid** (obbligatorio), **Aggregate version** (obbligatorio), **State** (coppie Chiave / Valore). Pulsanti: **Salva**, **Salva & nuovo**, **Annulla**.
-
-## Eventi Archiviati (stored events)
-
-Route: `/activity/admin/stored-events`, nuovo: `/activity/admin/stored-events/create`. Sorgente: `app/Filament/Resources/StoredEventResource/`.
-
-### Lista
-
-![Lista eventi archiviati](assets/activity-admin-stored-events.webp)
-
-Colonne: **id**, **Event class**, **Aggregate uuid**, **Aggregate version**, **Event version**, **Event properties**, **Created at**.
-
-### Nuovo Stored Event
-
-![Nuovo stored event](assets/activity-admin-stored-events-create.webp)
-
-Campi (da `Schemas/StoredEventForm.php`): **Event class** (obbligatorio, max 255), **Event properties** (coppie Chiave / Valore), **Aggregate uuid** (max 36), **Aggregate version** (numerico), **Meta data** (testo libero), **Created at** (obbligatorio, data e ora).
-
-## Log Viewer
-
-Route: `/activity/admin/log-viewer`. Sorgente: `app/Filament/Pages/LogViewer.php`.
-
-![Log Viewer](assets/activity-admin-log-viewer.webp)
-
-- Colonna sinistra: elenco di file di log (nella prova `browser.log` e `laravel.log`).
-- Filtri: **Parte da leggere** (predefinito «Ultimi 256 KB»), **Livello** (predefinito «Tutti i livelli»), **Cerca nel testo** (filtra solo le voci mostrate).
-- Pulsanti: **Aggiorna**, **Download file**.
-- Avviso in pagina: i log possono contenere dati personali (email, telefoni) e altre informazioni riservate.
+Rotta: `/activity/admin/log-viewer`. A sinistra i file, a destra le voci dalla più recente. Puoi scegliere quanta parte
+del file leggere, il livello (errori, avvisi…) e cercare nel testo; **Aggiorna** rilegge, **Scarica il file** lo salva.
+Email, telefoni e token sono mascherati, ma il mascheramento va per schemi: tratta comunque i log come riservati. Per
+questo la pagina non è fotografata.
 
 ## Impostazioni
 
-Route: `/activity/admin/setting`. Sorgente: `app/Filament/Pages/SettingPage.php`, etichette in `lang/it/setting.php`.
+Rotta: `/activity/admin/setting` (solo `super-admin`).
 
-![Impostazioni](assets/activity-admin-setting.webp)
+![Impostazioni del registro: registrazione attiva, giorni di conservazione, nome del registro e soggetti cancellati](assets/activity-admin-setting.webp)
 
-| Voce | Valore nella prova | Cosa fa (come scritto in pagina) |
-|---|---|---|
-| Registra le attività | attivo | Se spento, nessuna attività viene scritta nel registro. Salvando, sostituisce `ACTIVITY_LOGGER_ENABLED`. |
-| Giorni di conservazione | 365 | Usato da `php artisan activitylog:clean`, che cancella le attività più vecchie. Il comando non è pianificato: parte solo se qualcuno lo lancia. |
-| Nome del registro predefinito | default | Usato quando `activity()` non indica un nome. Cambiarlo separa le nuove attività da quelle già registrate. |
-| Mostra i soggetti cancellati | disattivo | Mostra il soggetto di un'attività anche se il record è stato cancellato con soft delete. |
+*Figura: impostazioni del registro — schermata reale del 28 dicembre 2026 (`/activity/admin/setting`), istanza di prova con
+dati sintetici; manifesto `screenshots.json`.*
 
-Pulsante: **Salva**.
+| Campo | Cosa fa |
+|---|---|
+| Registra le attività | Spento: nessuna attività viene più scritta nel registro |
+| Giorni di conservazione | Ogni notte alle 04:15 le attività più vecchie vengono cancellate da sole (`laravel/routes/console.php`) |
+| Nome del registro predefinito | Usato quando il codice non ne indica uno; cambiarlo separa le voci nuove dalle vecchie |
+| Mostra i soggetti cancellati | Mostra il soggetto anche se il record è stato cancellato |
 
-## Difetti noti
+Abbassare i giorni di conservazione fa perdere per sempre le voci più vecchie alla prima pulizia.
 
-Ogni voce è verificata da screenshot o da codice letto.
+## Se qualcosa non va
 
-1. **Etichette in inglese non tradotte nei form e nelle liste di Eventi Archiviati e Snapshot.** Nelle schermate compaiono «Event class», «Aggregate uuid», «Aggregate version», «Event version», «Event properties», «Created at», «Meta data», «State», oltre a intestazioni di lista come «id», «Description», «Event», «Log name». Causa: i campi in `StoredEventForm.php` (righe 22-27), `SnapshotForm.php` (righe 20-26), `ActivitiesTable.php` (righe 31-48) non hanno una chiave di traduzione. **Non corretto**: richiede chiavi in più file di lingua, quindi è fuori dal perimetro di questa modifica.
-2. **Errore di tipo nel log di prova.** Nel `laravel.log` dell'istanza di prova compare una voce `ERROR` del 2026-11-25 23:11:14 (ora locale): `Filament\Support\generate_icon_html(): Argument #4 ($size) must be of type ?Filament\Support\Enums\IconSize, string given`, richiamata da `resources/views/vendor/filament/components/icon.blade.php`. Il timestamp coincide con la finestra della cattura (22:10-22:12 UTC), ma tutte le pagine catturate hanno risposto HTTP 200 e nessuna mostra un errore. La causa è un componente `<x-filament::icon>` che riceve `size` come stringa; il chiamante non è stato individuato nel codice del modulo. **Non corretto**: non è nel modulo Activity.
-3. **Dashboard vuota.** Nella cattura non compare alcun widget. Non è stato verificato se è atteso o se i widget non sono registrati in `app/Filament/Pages/Dashboard.php`.
-4. **Il manuale PDF precedente** (`manuale-utente.pdf`) non è aggiornato: non è stato rigenerato in questa modifica.
+Il registro risponde a «chi ha fatto cosa, e quando»: si consulta, non si corregge.
 
-Modifica applicata durante la verifica: le etichette del form Attività (`lang/it/activity_form.php`) mostravano le chiavi grezze («batch_uuid», «log_name», «subject_type», ecc.); ora sono in italiano («UUID batch», «Nome log», «Tipo soggetto», ecc.). Il form è nello screenshot «Nuovo Activity».
+- **Non trovo un'azione che so essere avvenuta**: togli i filtri e controlla il nome del registro. Se «Registra le attività»
+  era spento in quel periodo, l'azione non è stata scritta e non si può ricostruire.
+- **Le attività vecchie spariscono**: è la conservazione automatica. Per tenerle di più, alza i giorni prima che scadano.
+- **Non vedo «Log di sistema»**: di norma lo apre solo il super-admin (`log_viewer.access` in `config/config.php`). Non è un guasto.
 
-## Fonti verificabili
+## Tastiera, zoom e telefono
 
-- Route: `php artisan route:list --path=activity/admin`.
-- Pagine: `app/Filament/Pages/` (Dashboard, LogViewer, SettingPage, ListLogActivities).
-- Risorse e form: `app/Filament/Resources/` (ActivityResource, SnapshotResource, StoredEventResource).
-- Traduzioni: `lang/it/activity_form.php`, `lang/it/setting.php`.
-- Metadati di cattura degli screenshot: `docs/manuals/screenshots.json`. La cartella
-  `docs/manuals/assets/` **non esiste**: le immagini vanno aggiunte prima di citarla,
-  perche' un manuale senza figure non spiega niente a chi parte da zero.
+Il pannello deve potersi usare anche solo con **Tab** e **Invio** e con lo zoom del browser (Ctrl e +). Se un
+pulsante non si raggiunge o non si legge, segnala pagina e passo: è un difetto da correggere, non un tuo errore.
 
-## Riferimenti semantici per gli agenti AI (@see)
+## Riferimenti per gli agenti AI
 
-@see laravel/Modules/Activity/app/Filament/Pages/Dashboard.php
-@see laravel/Modules/Activity/app/Filament/Pages/LogViewer.php
-@see laravel/Modules/Activity/app/Filament/Pages/SettingPage.php
-@see laravel/Modules/Activity/app/Filament/Pages/ListLogActivities.php
-@see laravel/Modules/Activity/app/Filament/Resources/ActivityResource
-@see laravel/Modules/Activity/app/Filament/Resources/SnapshotResource
-@see laravel/Modules/Activity/app/Filament/Resources/StoredEventResource
-@see laravel/Modules/Activity/lang/it/activity_form.php
-@see laravel/Modules/Activity/lang/it/setting.php
-@see laravel/Modules/Activity/docs/manuals/screenshots.json
+@see laravel/Modules/Activity/app/Filament/Resources
+@see laravel/Modules/Activity/app/Filament/Pages
+@see laravel/Modules/Activity/app/Models/Policies/ActivityBasePolicy.php
+@see laravel/Modules/Activity/app/Models/Policies/ActivityPolicy.php

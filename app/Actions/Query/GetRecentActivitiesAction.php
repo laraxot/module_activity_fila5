@@ -12,9 +12,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Get the most recent activities.
  *
- * @see docs/contracts/get-recent-activities-action.md
+ * @see docs/contracts/query.md
  *
- * @contract docs/contracts/get-recent-activities-action.md
+ * @contract docs/contracts/query.md
  */
 class GetRecentActivitiesAction
 {

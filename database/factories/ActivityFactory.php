@@ -6,6 +6,7 @@ namespace Modules\Activity\Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Modules\Activity\Models\Activity;
+use Modules\User\Models\User;
 
 /**
  * @extends Factory<Activity>
@@ -25,7 +26,7 @@ class ActivityFactory extends Factory
         return [
             'log_name' => $this->faker->randomElement(['default', 'auth', 'system']),
             'description' => $this->faker->sentence(),
-            'subject_type' => $this->faker->randomElement(['Modules\User\Models\User', 'App\Models\Appointment']),
+            'subject_type' => User::class,
             // User model uses UUID; subject_id/causer_id are string(36) in activity_log
             'subject_id' => $this->faker->uuid(),
             'causer_type' => 'Modules\User\Models\User',

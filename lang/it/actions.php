@@ -12,7 +12,7 @@ return [
             'heading' => 'Storico Modifiche',
             'description' => 'Visualizza tutte le modifiche effettuate su questo record',
         ],
-        'view_all' => 'Visualizza Tutto',
+        'view_all' => 'Visualizza tutto',
         'close' => 'Chiudi',
         'messages' => [
             'no_activities' => 'Nessuna modifica registrata per questo record',
@@ -40,13 +40,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -54,13 +54,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Actions',
+            'label' => 'Crea actions',
         ],
         'edit' => [
-            'label' => 'Modifica Actions',
+            'label' => 'Modifica actions',
         ],
         'delete' => [
-            'label' => 'Elimina Actions',
+            'label' => 'Elimina actions',
         ],
     ],
 ];

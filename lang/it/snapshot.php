@@ -16,7 +16,7 @@ return [
     ],
     'fields' => [
         'model_type' => [
-            'label' => 'Tipo Modello',
+            'label' => 'Tipo modello',
             'help' => 'Classe del modello a cui appartiene lo snapshot',
             'tooltip' => '',
             'helper_text' => '',
@@ -37,7 +37,7 @@ return [
             'description' => '',
         ],
         'created_by_type' => [
-            'label' => 'Tipo Creatore',
+            'label' => 'Tipo creatore',
             'help' => 'Classe dell\'entità che ha creato lo snapshot',
             'tooltip' => '',
             'helper_text' => '',
@@ -69,19 +69,19 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Data Aggiornamento',
+            'label' => 'Data aggiornamento',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'aggregate_type' => [
-            'label' => 'Tipo Aggregato',
+            'label' => 'Tipo aggregato',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

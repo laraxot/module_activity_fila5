@@ -81,6 +81,9 @@ return [
         ],
     ],
     'filters' => [
+        'aggregate_uuid' => [
+            'label' => 'Aggregate',
+        ],
         'aggregate_type' => [
             'label' => 'Aggregate Type',
             'options' => [
@@ -101,4 +104,8 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
+    'table' => [
+        'empty_heading' => 'No snapshots',
+        'empty_description' => 'There are no snapshots to show: clear the active filters.',
+    ],
 ];

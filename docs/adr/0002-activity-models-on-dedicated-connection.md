@@ -69,7 +69,7 @@ Il codice distingue la configurazione del tenant dalla connessione dichiarata su
 
 ## Conferma
 
-Da `laravel/`, dopo aver verificato le connessioni secondo la [guida ai test](../../../../../docs/rules/eseguire-i-test-rule.md), eseguire `vendor/bin/pest --test-directory=Modules/Activity/tests Modules/Activity/tests/Unit`.
+Da `laravel/`, dopo aver verificato le connessioni secondo la [guida ai test](../../../../../docs/agenti-e-operazioni/rules/eseguire-i-test-rule.md), eseguire `vendor/bin/pest --test-directory=Modules/Activity/tests Modules/Activity/tests/Unit`.
 
 - [BaseModelTest](../../tests/Unit/BaseModelTest.php) verifica la connessione del modello base.
 - [PestExtendBootstrapTest](../../tests/Unit/Bootstrap/PestExtendBootstrapTest.php) verifica che `Activity`, `Snapshot` e `StoredEvent` dichiarino `activity` prima delle sostituzioni in ambiente di test.

@@ -4,20 +4,20 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'name' => 'Modifica Attività',
-        'plural' => 'Modifica Attività',
+        'name' => 'Modifica attività',
+        'plural' => 'Modifica attività',
         'group' => [
             'name' => 'Monitoraggio',
             'description' => 'Modifica delle attività di sistema',
         ],
-        'label' => 'Modifica Attività',
+        'label' => 'Modifica attività',
         'sort' => 65,
         'icon' => 'activity-edit-animated',
     ],
     'form' => [
-        'title' => 'Modifica Attività',
+        'title' => 'Modifica attività',
         'description' => 'Modifica i dettagli dell\'attività',
-        'save' => 'Salva Modifiche',
+        'save' => 'Salva modifiche',
         'cancel' => 'Annulla',
     ],
     'fields' => [
@@ -60,13 +60,13 @@ return [
     'plural_label' => 'Edit Activity (Plurale)',
     'actions' => [
         'create' => [
-            'label' => 'Crea Edit Activity',
+            'label' => 'Crea edit activity',
         ],
         'edit' => [
-            'label' => 'Modifica Edit Activity',
+            'label' => 'Modifica edit activity',
         ],
         'delete' => [
-            'label' => 'Elimina Edit Activity',
+            'label' => 'Elimina edit activity',
         ],
     ],
 ];

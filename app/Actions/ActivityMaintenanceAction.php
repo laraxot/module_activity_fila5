@@ -15,9 +15,9 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * Extracted from ActivityLogger to separate write and maintenance responsibilities.
  *
- * @see docs/contracts/activity-maintenance-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/activity-maintenance-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class ActivityMaintenanceAction
 {

@@ -30,9 +30,9 @@ use function Safe\preg_match;
  * mascheramento esplicitamente disattivato si torna a BinaryFileResponse
  * (lettura a blocchi dal disco, niente file intero in memoria né base64).
  *
- * @see docs/contracts/download-log-file-action.md
+ * @see docs/contracts/log.md
  *
- * @contract docs/contracts/download-log-file-action.md
+ * @contract docs/contracts/log.md
  */
 class DownloadLogFileAction
 {

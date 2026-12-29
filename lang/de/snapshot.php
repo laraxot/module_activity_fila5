@@ -7,7 +7,7 @@ return [
         'name' => 'Snapshot',
         'plural' => 'Snapshots',
         'group' => [
-            'name' => 'Monitoraggio',
+            'name' => 'Überwachung',
             'description' => 'Gestione degli snapshot di sistema',
         ],
         'label' => 'Snapshot',

@@ -24,9 +24,9 @@ use function Safe\filemtime;
  * Le voci sono mascherate (PII/segreti, {@see MaskLogPiiAction}) PRIMA di filtro e ricerca:
  * cercare un'email esatta non deve confermare la sua presenza nel file (oracolo).
  *
- * @see docs/contracts/build-log-viewer-state-action.md
+ * @see docs/contracts/log.md
  *
- * @contract docs/contracts/build-log-viewer-state-action.md
+ * @contract docs/contracts/log.md
  */
 class BuildLogViewerStateAction
 {

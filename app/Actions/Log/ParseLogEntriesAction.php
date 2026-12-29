@@ -20,9 +20,9 @@ use function Safe\preg_match;
  * Eventuali righe iniziali non riconosciute (per esempio una voce tagliata) formano una voce
  * "grezza" senza data ne' livello.
  *
- * @see docs/contracts/parse-log-entries-action.md
+ * @see docs/contracts/log.md
  *
- * @contract docs/contracts/parse-log-entries-action.md
+ * @contract docs/contracts/log.md
  */
 class ParseLogEntriesAction
 {

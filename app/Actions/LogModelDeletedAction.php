@@ -13,9 +13,9 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * Logs when a model is deleted using Queueable Actions
  *
- * @see docs/contracts/log-model-deleted-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/log-model-deleted-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class LogModelDeletedAction
 {

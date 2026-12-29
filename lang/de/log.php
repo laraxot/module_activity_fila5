@@ -7,7 +7,7 @@ return [
         'name' => 'Log',
         'plural' => 'Log',
         'group' => [
-            'name' => 'Monitoraggio',
+            'name' => 'Überwachung',
             'description' => 'Gestione dei log di sistema',
         ],
         'label' => 'Log',

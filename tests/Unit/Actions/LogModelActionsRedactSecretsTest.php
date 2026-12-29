@@ -16,7 +16,7 @@ uses(TestCase::class);
 
 /*
  * Il log attività non contiene mai password, remember_token né segreti 2FA del modello (RedactModelAttributesAction):
- * contratto docs/contracts/log-model-updated-action.md, invariante ACTIVITY-MODEL-LOG-INV-1.
+ * contratto docs/contracts/operazioni-generali.md, invariante ACTIVITY-MODEL-LOG-INV-1.
  */
 
 test('created, updated and deleted logs never carry passwords or tokens', function (string $action, string $fixture): void {

@@ -17,9 +17,9 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * Scopo: dashboard audit senza query ripetute; `typedQuery`/`typedGet` tengono il contratto tipizzato.
  *
- * @see docs/contracts/get-activity-statistics-action.md
+ * @see docs/contracts/query.md
  *
- * @contract docs/contracts/get-activity-statistics-action.md
+ * @contract docs/contracts/query.md
  */
 class GetActivityStatisticsAction
 {

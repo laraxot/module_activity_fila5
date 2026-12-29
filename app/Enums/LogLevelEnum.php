@@ -16,7 +16,7 @@ use Modules\Xot\Traits\EnumTrait;
  * mostrato nel filtro della pagina Log. Sostituisce la costante `BuildLogViewerStateAction::LEVELS` e la mappa
  * dei colori che stava nella vista.
  *
- * Etichetta e colore: Modules/Activity/lang/{locale}/log_level_enum.php.
+ * Etichetta, colore e icona: Modules/Activity/lang/{locale}/log_level_enum.php.
  */
 enum LogLevelEnum: string implements HasColor, HasIcon, HasLabel
 {

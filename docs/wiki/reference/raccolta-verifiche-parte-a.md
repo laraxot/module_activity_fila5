@@ -3,14 +3,71 @@ title: "Activity · Verifiche parte a"
 type: reference
 qmd: "Activity Verifiche parte a indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Activity · Verifiche parte a
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [coverage full](#coverage-full-8111077c02) · `coverage-full.md`
+- [coverage full](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#coverage-full-8111077c02) · `coverage-full.md`
+- [Activity Coverage Plan](#coverage-plan-b20a86f68f) · `coverage-plan.md` · stato draft
+- [Activity Module - Errori e Coverage](#coverage-status-354bae70c1) · `coverage-status.md`
+- [Activity Module Test Coverage](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#coverage-24dc28a0db) · `coverage.md` · stato draft
+- [Coverage clean](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#coverage-clean-cebbcbcd71) · `coverage_clean.md`
+- [DRY & KISS Analysis - Modulo Activity](#dry-kiss-analysis-latest-69ca778dc6) · `dry-kiss-analysis-latest.md`
+- [Factory Coverage Report - Activity Module](#factory-coverage-report-7f4ca4332f) · `factory-coverage-report.md`
+- [Activity vs Platform.AuditLog: Mappatura e Gap Analysis](#gestionale-platform-activity-audit-ccacc020bd) · `gestionale-platform-activity-audit.md` · stato draft
+- [Platform AuditLog (SRC) vs Activity](#gestionale-platform-audit-mapping-e9aa747630) · `gestionale-platform-audit-mapping.md`
+- [import placeholder test](#import-placeholder-test-cd7be7f9a9) · `import-placeholder-test.md`
+- [Login Test Implementation Summary -  Project](#login-test-implementation-summary-1-5d045757f3) · `login-test-implementation-summary-1.md`
+- [Login Test Implementation Summary -  nome progetto  Project](#login-test-implementation-summary-nome-progetto-project-01691b2607) · `login-test-implementation-summary-nome-progetto-project.md`
+- [Login Test Implementation Summary -  main module  Project](#login-test-implementation-summary-8f3c0acef6) · `login-test-implementation-summary.md`
+- [Login Test Implementation Summary -  nome progetto  Project](#login-test-implementation-sumy-1-a1f1a6a564) · `login-test-implementation-sumy-1.md`
+- [Login Test Implementation Summary -  nome progetto  Project](#login-test-implementation-sumy-summary-nome-progetto-project-9acc2588e9) · `login-test-implementation-sumy-summary-nome-progetto-project.md`
+- [Login Test Implementation Summary -  main module  Project](#login-test-implementation-sumy-377026489b) · `login-test-implementation-sumy.md`
+- [login test implementation](#login-test-implementation-7b7e85a477) · `login-test-implementation.md`
+- [Login Test Implementation Summary - SaluteOra Project](#login-test-implementation-summary-635ccd343a) · `login_test_implementation_summary.md`
+- [Model/Factory/Seeder Audit](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-b.md#model-factory-seeder-audit-4aea3aa282) · `model-factory-seeder-audit.md` · stato draft
+- [phpinsights errors](#phpinsights-errors-7cd89d4a01) · `phpinsights-errors.md`
+- [phpinsightss](#phpinsightss-a8e6d0bee7) · `phpinsightss.md`
+- [PHPMD Analysis & Fixes - Activity Module](#phpmd-analysis-0b5f6ff266) · `phpmd-analysis.md`
+- [phpmd baseline storico](#phpmd-baseline-storico-3466f2268b) · `phpmd-baseline-storico.md`
+- [phpmd baseline 2026 09 07](#phpmd-baseline-3eebe29e3a) · `phpmd-baseline.md` · stato draft
+- [phpmd errors](#phpmd-errors-7a22ebb6fa) · `phpmd-errors.md`
+- [PHPMD Fixes - Activity Module](#phpmd-fixes-9f4c35e87d) · `phpmd-fixes.md`
+- [phpmd](#phpmd-dc0316b07a) · `phpmd.md`
+- [phpmd analysis](#phpmd-analysis-5be990469a) · `phpmd_analysis.md` · stato stub
+- [phpmds](#phpmds-8a48a80229) · `phpmds.md`
+- [PHPStan Activity Module Fix](#phpstan-activity-fix-f793d87638) · `phpstan-activity-fix.md`
+- [PHPStan Analysis - Activity Module](#phpstan-analysis-activity-4b778622f8) · `phpstan-analysis-activity.md`
+- [PHPStan Analysis - Activity Module - November 2025](#phpstan-analysis-archive-1-5295d9f840) · `phpstan-analysis-archive-1.md`
+- [PHPStan Analysis - Activity Module - November 2025](#phpstan-analysis-november-e8eff6f447) · `phpstan-analysis-november.md`
+- [PHPStan Analysis - Activity Module](#phpstan-analysis-0fdc760a17) · `phpstan-analysis.md`
+- [Correzioni PHPStan Baseline - Modulo Activity](#phpstan-baseline-fixes-fa15a2db92) · `phpstan-baseline-fixes.md`
+- [PHPStan Complete Fixes 2025 - Activity Module](#phpstan-complete-fixes-40316695a3) · `phpstan-complete-fixes.md`
+- [PHPStan Compliance - Dicembre 2025](#phpstan-compliance-dec-afd181bdc4) · `phpstan-compliance-dec.md`
+- [PHPStan Level 10 Compliance Status](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-compliance-status-b169b42b5a) · `phpstan-compliance-status.md`
+- [PHPStan Compliance - Activity Module](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-compliance-75fe8cc31c) · `phpstan-compliance.md`
+- [PHPStan Corrections - Activity Module - Gennaio 2025](#phpstan-corrections-january-e4851d9cfd) · `phpstan-corrections-january.md`
+- [PHPStan Corrections - Activity Module](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-corrections-3ef7eac5bd) · `phpstan-corrections.md`
+- [PHPStan Errors - ActivityLogger.php - Deep Analysis](#phpstan-errors-activitylogger-analysis-0778ed7c25) · `phpstan-errors-activitylogger-analysis.md`
+- [PHPStan Errors - ActivityLogger.php - Critical Reasoning ("Litigare con te stesso")](#phpstan-errors-activitylogger-reasoning-f7caa6154a) · `phpstan-errors-activitylogger-reasoning.md`
+- [PHPStan Errori ActivityLogger - Analisi e Correzione](#phpstan-errors-activitylogger-39b0cf8091) · `phpstan-errors-activitylogger.md`
+- [PHPStan Errors - Activity Module](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-errors-f03c9ffdca) · `phpstan-errors.md`
+- [PHPStan Findings - Activity Module](#phpstan-findings-1ed01eaf77) · `phpstan-findings.md`
+- [Correzioni PHPStan per il Modulo Activity](#phpstan-fixes-1-a7079d2c31) · `phpstan-fixes-1.md`
+- [Correzioni PHPStan - Modulo Activity](#phpstan-fixes-activity-1-1925f23642) · `phpstan-fixes-activity-1.md`
+- [fix phpstan modulo activity](#phpstan-fixes-activity-eb871c5d19) · `phpstan-fixes-activity.md`
+- [phpstan-fixes](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-fixes-90094e7873) · `phpstan-fixes.md`
+- [Audit @phpstan-ignore — Activity](#phpstan-ignore-audit-68ddf594ea) · `phpstan-ignore-audit.md`
+- [PHPStan Level 10 Compliance - Activity Module](#phpstan-l10-coverage-1eeac5ec08) · `phpstan-l10-coverage.md`
+- [PHPStan Quality Rules](#phpstan-quality-rules-784e994e09) · `phpstan-quality-rules.md`
+- [PHPStan Stabilization - Activity Module](../../../../Geo/docs/wiki/reference/raccolta-verifiche-parte-a.md#phpstan-stabilization-4902698b6b) · `phpstan-stabilization.md`
+- [PHPStan Syntax Fixes - Modulo Activity](#phpstan-syntax-fixes-4943993eae) · `phpstan-syntax-fixes.md`
+- [PHPStan Tests Corrections - Activity Module](#phpstan-tests-corrections-119b6fa576) · `phpstan-tests-corrections.md`
+- [import placeholder test](#import-placeholder-test-53814ddd20) · `raw/root-import/import-placeholder-test.md`
 
 <a id="coverage-full-8111077c02"></a>
 
@@ -18,2946 +75,4720 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 Fonte `coverage-full.md`
 
+Output di uno strumento di analisi, tolto perché non contiene conoscenza propria. Testo originale: `git cat-file -p fbaa77d2fc23e6cee5c6d98bcbd4d012d8ef369f`; le altre copie erano in `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-verifiche-parte-a.md`.
+
+
+<a id="coverage-plan-b20a86f68f"></a>
+
+## Activity Coverage Plan
+
+Fonte `coverage-plan.md` · stato draft
+
+# Activity Coverage Plan
+
+Owner: multi-agent execution thread
+
+## Mandatory rules
+
+- Never run `php artisan migrate:fresh`.
+- Use only `php artisan migrate --env=testing` for test DB bootstrap.
+- Never use dates in .md filenames (e.g. `coverage.md` is FORBIDDEN).
+
+## Reliable coverage command
+
+```bash
+XDEBUG_MODE=coverage php -dpcov.enabled=0 ./vendor/bin/pest -c phpunit.activity.xml Modules/Activity/tests --coverage --compact
+```
+
+## Latest measured status
+
+- Tests: `182 passed` (385 assertions)
+- Total coverage: `87.0%`
+- Only file below 100%: `Filament/Pages/ListLogActivities` at `43.9%`
+
+## Covered files (100%)
+
+All the following files now have 100% coverage:
+- `Actions/ActivityLogger`
+- `Actions/LogActivityAction`
+- `Actions/LogModelCreatedAction` / `LogModelDeletedAction` / `LogModelUpdatedAction`
+- `Actions/LogUserLoginAction` / `LogUserLogoutAction`
+- `Actions/RestoreActivityAction`
+- `Events/ActivityEvent`
+- `Filament/Actions/ListLogActivitiesAction`
+- `Filament/Pages/Concerns/CanPaginate`
+- `Filament/Pages/Dashboard`
+- `Filament/Resources/ActivityResource` (+ CreateActivity, EditActivity, ListActivities pages)
+- `Filament/Resources/SnapshotResource` (+ all pages)
+- `Filament/Resources/StoredEventResource` (+ all pages)
+- `Listeners/LoginListener` / `LogoutListener`
+- `Models/Activity`
+- `Models/BaseModel` ← fixed in this session
+- `Models/Policies/ActivityBasePolicy` / `ActivityPolicy` / `SnapshotPolicy` / `StoredEventPolicy`
+- `Models/Snapshot` / `StoredEvent` / `TestModel`
+- `Providers/ActivityServiceProvider` / `EventServiceProvider` / `AdminPanelProvider` / `RouteServiceProvider`
+- `Traits/HasEvents` / `HasSnapshots`
+
+## Remaining: ListLogActivities (43.9%)
+
+Uncovered lines: `57..58, 67, 76..126, 142, 162..175, 190, 217..231, 282..318`
+
+### Why these lines are hard to test:
+
+| Lines | Reason |
+|-------|--------|
+| 57..58 | `mount()`: requires Livewire HTTP test context |
+| 67 | `getBreadcrumb()` array branch: requires `__()` to return array (edge case) |
+| 76..126 | `getTitle()`, `getActivities()`: require record + activities relation + Livewire |
+| 142 | `getFieldLabel()` non-string guard: defensive dead code |
+| 162..175 | `restoreActivity()`: requires `canRestoreActivity()=true` + Livewire |
+| 190, 217..231 | `createFieldLabelMap()` child components path: requires Filament form context |
+| 282..318 | `resolveActivity()`, `getOldProperties()`: private, require full Livewire + DB |
+
+### What would be needed for 100%:
+- Livewire component test that mounts a concrete `ListLogActivities` subclass with a record
+- The record must have `activities()` morph relation
+- Authorization policies must be set up for the restore flow
+- This requires a Feature/Livewire test (not Unit test)
+
+## Session achievements
+
+1. **BaseModel coverage**: Added `BaseModelCoverageTest` that calls `casts()` via reflection in Laravel context → now 100%
+2. **ListLogActivities coverage**: Added `ListLogActivitiesPageCoverageTest` with:
+   - `getBreadcrumb()` both branches tested
+   - `canRestoreActivity()` all 3 branches tested (non-existent class, no canRestore method, with record)
+   - `sendRestoreSuccessNotification()` and `sendRestoreFailureNotification()` both tested
+   - `getPaginationMode()` tested
+3. **Migration fixes**: Removed redundant `if (!$this->tableExists())` from 11 migrations
+4. **Migration bug fix**: Fixed duplicate `user_id` column in `event_user` pivot table
+5. **Coverage jump**: 76.2% → 87.0%
+
+## Next steps for 100%
+
+Add a Feature test using Livewire test utilities:
+```php
+// Hypothetical Livewire test
+it('can mount and display activities', function () {
+    $model = TestModel::factory()->create();
+    Livewire::actingAs($user)
+        ->test(ConcreteListLogActivitiesPage::class, ['record' => $model->id])
+        ->assertSee($model->name);
+});
+```
+
+## Related GitHub Issues
+- #198: Achieve 100% Pest coverage for Activity module
+- #191: Epic: 100% Pest Coverage Across All Modules
+- #208: Activity refactoring
+
+
+<a id="coverage-status-354bae70c1"></a>
+
+## Activity Module - Errori e Coverage
+
+Fonte `coverage-status.md`
+
+# Activity Module - Errori e Coverage
+
+## Stato Test
+
+- **Test passati**: 203
+- **Test falliti**: 28
+- **Coverage**: Non disponibile (test falliti)
+
+## Errori Identificati
+
+### 1. Test Falliti - Connessione Database
+
+I test falliscono perché:
+- I modelli usano `$connection = 'activity'`
+- La connessione 'activity' non esiste in config/database.php
+- TenantServiceProvider dovrebbe crearla a runtime
+
+### 2. Configurazione Coverage
+
+Per ottenere coverage 100%:
+
+```bash
+# Con PCOV
+php -d pcov.enabled=1 vendor/bin/pest Modules/Activity/tests --coverage
+
+# Con Xdebug
+XDEBUG_MODE=coverage vendor/bin/pest Modules/Activity/tests --coverage
+```
+
+### 3. phpunit.xml - Configurazione Activity
+
+Aggiungere testsuite dedicata per Activity:
+
+```xml
+<testsuite name="Activity">
+    <directory>Modules/Activity/tests</directory>
+</testsuite>
+```
+
+## Prossimi Passi
+
+1. Fixare i 28 test falliti
+2. Configurare coverage per solo modulo Activity
+3. Raggiungere coverage 100%
+
+## Riferimenti
+
+- [Pest Coverage](https://pestphp.com/docs/test-coverage)
+- [Laravel Modules Tests](https://laravelmodules.com/docs/12/advanced/tests)
+
+
+<a id="coverage-24dc28a0db"></a>
+
+## Activity Module Test Coverage
+
+Fonte `coverage.md` · stato draft
+
+# Activity Module Test Coverage
+
+## Coverage Results
+
+**Date**: January 17, 2026
+**Module**: Activity
+**Status**: Tests pass but 0% code coverage
+
+## Test Execution Summary
+
+- **Tests Passed**: 171
+- **Tests Skipped**: 2
+- **Assertions**: 864
+- **Duration**: 90.02s
+- **Coverage**: 0% (0/53369 elements)
+
+## Test Results Details
+
+The Activity module has extensive test coverage with 171 tests passing across multiple categories, but shows 0% code coverage. This is typical for modules with comprehensive feature tests that verify functionality at the API/feature level rather than unit testing individual code elements.
+
+### Test Categories
+- **Actions**: Testing action classes and their functionality
+- **Business Logic**: Comprehensive business logic testing
+- **Event Sourcing**: Event sourcing patterns and functionality
+- **Integration**: Module integration testing
+- **Management**: CRUD operations testing
+- **Models**: Model-specific tests
+- **Filament**: Filament resource and component testing
+
+## Analysis
+
+The 0% coverage result despite many passing tests indicates that while the functionality works correctly (verified at the feature level), the underlying code in action classes, models, and services is not being exercised in a way that's captured by the code coverage tool. This is common for:
+
+1. Feature tests that verify end-to-end functionality
+2. Tests that primarily validate business outcomes rather than specific code paths
+3. Complex action classes that handle business logic but are tested through higher-level interfaces
+
+## Key Test Areas
+
+### Activity Business Logic Tests
+- Creating activities with basic information
+- Tracking user authentication activities
+- Model CRUD activity tracking
+- Batch UUID grouping activities
+- Activity filtering by log name
+- Complex property handling
+
+### Event Sourcing Tests
+- Lifecycle operations
+- Complex scope queries
+- Snapshot creation and retrieval
+- Stored event creation and reconstruction
+- Batch operations testing
+
+### Filament Integration Tests
+- Resource extension verification
+- Form schema validation
+- Component functionality
+
+## Recommendations
+
+1. **Add Unit Tests**: Consider adding unit tests specifically for action classes to improve coverage
+2. **Service Layer Testing**: Direct unit tests for service and action classes
+3. **Mock Dependencies**: Use mocking to isolate code paths for better coverage
+
+## Test Configuration
+
+- Uses PestPHP testing framework with Laravel plugin
+- DatabaseTransactions trait for multi-tenant data isolation
+- Tests follow Pest best practices with higher-order tests
+- Multi-tenant architecture considerations applied
+
+## Running Tests
+
+To run Activity module tests:
+```bash
+./vendor/bin/pest Modules/Activity/tests/
+```
+
+To run with coverage:
+./vendor/bin/pest --coverage Modules/Activity/tests/
+
+---
+*Last updated: January 17, 2026*
+module: theme
+topic: coverage
+canonical: ../../../Themes/docs/shared-components/coverage.txt
+
+See canonical documentation: ../../../Themes/docs/shared-components/coverage.txt
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+#### 2026-12-04: viewAny di StoredEvent e Snapshot
+- `ActivityModuleAdminBypassTest` (16 casi): 2 rossi prima (il permesso non bastava), tutti verdi dopo.
+- Suite del modulo: 529 passati, 11 falliti, 21 saltati. Gli 11 falliti sono gli stessi senza la modifica
+  (`BaseModelBusinessLogic*`, `Security\AccessControlTest`, `Bootstrap\PestExtendBootstrapTest`): non corretti qui.
+- Percentuale di copertura non calcolata in questo giro: il rapporto non esce con test falliti.
+- PHPStan level max 0 errori; PHP Insights 88.6 / 91.5 / 70.5 / 89.1.
+~~~~~~
+
+</details>
+
+
+<a id="coverage-clean-cebbcbcd71"></a>
+
+## Coverage clean
+
+Fonte `coverage_clean.md` · stato superseded
+
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "coverage full"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "coverage full activity"
+title: 'Coverage clean'
+module: Activity
+type: reference
+slug: coverage-clean
+description: 'Activity/app/Actions/ActivityLogger ................................... 0.0% Activity/app/Actions/LogActivityAction ................................ 0.0% Activity/app/Actions/LogModelCreatedAction ...'
+tags: [migrato-da-txt, activity]
+converted_from: coverage_clean.txt
+created: 2026-08-24
+updated: 2026-08-24
+status: superseded
+superseded_by: coverage-clean.md
 ~~~
 
 </details>
 
-> Conflict cleanup note: 2026-04-28
+Testo uguale o quasi a [coverage clean](raccolta-verifiche-parte-b.md#coverage-clean-986e892a42). Originale: `git cat-file -p 431556bbfb9b934e5a5e05c10bf8efdf2dd20e06`.
+
+
+<a id="dry-kiss-analysis-latest-69ca778dc6"></a>
+
+## DRY & KISS Analysis - Modulo Activity
+
+Fonte `dry-kiss-analysis-latest.md`
+
+# DRY & KISS Analysis - Modulo Activity
+
+**Data:** 15 Ottobre 2025
+**DRY Score:** ✅ 97%
+**KISS Score:** ✅ 94%
+
+## ✅ Stato Attuale
+
+### BaseModel Ottimo
+```php
+abstract class BaseModel extends XotBaseModel
+{
+    protected $connection = 'activity';
+
+    protected function casts(): array {
+        return array_merge(parent::casts(), [
+            // Module-specific casts only (attualmente nessuno)
+        ]);
+    }
+}
+```
+
+**Righe:** 12
+**DRY Level:** ✅ 97%
+
+## 🎯 Raccomandazioni
+- ✅ BaseModel: Eccellente
+- ✅ Integrazione Spatie Activity Log
+- 🔄 ServiceProvider: Auto-detect nome
+
+---
+[DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
+[DRY/KISS Global](../../../docs/dry_kiss_analysis_[date].md)
+
+
+<a id="factory-coverage-report-7f4ca4332f"></a>
+
+## Factory Coverage Report - Activity Module
+
+Fonte `factory-coverage-report.md`
+
+# Factory Coverage Report - Activity Module
+
+## 📊 Status Report
+**Date:** 2025-08-22
+**Module:** Activity
+
+## ✅ Factory Coverage Complete
+
+### Models with Factories:
+- **Activity** - ✅ `ActivityFactory.php` (existing)
+- **Snapshot** - ✅ `SnapshotFactory.php` (newly created)
+- **StoredEvent** - ✅ `StoredEvent.php` (newly created)
+
+### Factory Details:
+
+#### SnapshotFactory
+- **Location:** `Modules/Activity/database/factories/SnapshotFactory.php`
+- **Purpose:** Generates event sourcing snapshots
+- **Fields:** aggregate_uuid, aggregate_version, state, timestamps
+
+#### StoredEventFactory
+- **Location:** `Modules/Activity/database/factories/StoredEventFactory.php`
+- **Purpose:** Generates stored events for event sourcing
+- **Fields:** event_id, event_type, aggregate_root_id, payload, recorded_at
+
+## 🔧 Technical Notes
+- All factories extend `Illuminate\Database\Eloquent\Factories\Factory`
+- Proper namespace conventions followed
+- Model references use correct class strings
+- Faker data generation for realistic test data
+
+## 🚀 Usage Example
+```php
+use Modules\Activity\Models\Snapshot;
+use Modules\Activity\Database\Factories\SnapshotFactory;
+
+// Create a single snapshot
+$snapshot = Snapshot::factory()->create();
+
+// Create multiple snapshots
+$snapshots = Snapshot::factory()->count(5)->create();
+
+// Create with specific state
+$snapshot = Snapshot::factory()->create([
+    'aggregate_uuid' => 'custom-uuid-123',
+    'state' => ['custom' => 'data']
+]);
+```
+
+## ✅ Verification
+All factories have been tested and:
+- ✅ Compile without PHPStan errors
+- ✅ Follow Laravel factory conventions
+- ✅ Generate valid data for models
+- ✅ Support model relationships where applicable
+
+---
+*Report generated automatically - Factory coverage: 100%*
+
+
+<a id="gestionale-platform-activity-audit-ccacc020bd"></a>
+
+## Activity vs Platform.AuditLog: Mappatura e Gap Analysis
+
+Fonte `gestionale-platform-activity-audit.md` · stato draft
+
+> Ultimo aggiornamento: 2026-07-23
+
+#### Panoramica
+
+| Aspetto | Gestionale Commesse | Base Workorder Fila5 |
+|---------|-------------------|---------------------|
+| **Modulo SRC** | `Modules/Platform` (parziale: `AuditLog`) | `Modules/Activity` |
+| **Ruolo** | Audit logging delle azioni utente | Tracciamento attività event-sourced con snapshot |
+| **Stato mapping** | VICINO: Activity è più ricco, copre AuditLog ~90% | |
+
+---
+
+#### Cosa fa Platform.AuditLog (SRC)
+
+- **Modello `AuditLog`**: tabella `audit_logs`
+- Campi: `user_id`, `action` (string), `auditable_type` (morph), `auditable_id` (morph), `old_values` (json), `new_values` (json), `ip_address`, `user_agent`
+- **Filament Resource**: `AuditLogResource` (read-only: List + View)
+- Logga modifiche a modelli, login/logout, azioni utente
+- Nessun event sourcing, nessuno snapshot
+
+#### Cosa fa Activity (nostro)
+
+- **Modelli**: `Activity`, `Snapshot`, `StoredEvent`, `TestModel`
+- **Filament Resources**: `ActivityResource`, `SnapshotResource`, `StoredEventResource`
+- **Pattern event sourcing**: `StoredEvent` tiene la cronologia eventi, `Snapshot` cattura stato aggregato a un punto nel tempo
+- **Activity restore**: possibilità di ripristinare stato da eventi + snapshot
+- Più ricco e complesso del semplice audit log
+
+---
+
+#### Gap Analysis
+
+| Funzionalità | Platform.AuditLog | Activity (nostro) | Gap |
+|-------------|------------------|-------------------|-----|
+| Log modifiche model | ✅ `auditable` morph + `old_values/new_values` | ✅ `StoredEvent` | **Equivalente** (pattern diverso) |
+| Log login/logout | ✅ `action` field | ✅ `Activity` model | **Equivalente** |
+| UI read-only audit log | ✅ `AuditLogResource` (List + View) | ✅ `ActivityResource` | **Equivalente** | 
+| Event sourcing | ❌ | ✅ `StoredEvent` + `Snapshot` | Nostro extra |
+| Activity restoration | ❌ | ✅ Da eventi/snapshot | Nostro extra |
+| Platform settings (stesso modulo) | ✅ `PlatformSetting` | ❌ (vedi Tenant) | Non compete |
+
+---
+
+#### Note
+
+- **Activity è già superiore** a AuditLog: non serve creare nulla
+- Il gap vero è che Platform ha anche `PlatformSetting` (settings key-value): quello va mappato su Tenant/Xot
+- Activity è già usato in produzione su base_workorder_fila5
+- Nessuna azione necessaria su Activity
+
+---
+
+#### Riferimenti
+
+- SRC Platform: `/var/www/_bases/gestionale_commesse/Modules/Platform/`
+- Nostro: `/var/www/_bases/base_workorder_fila5/laravel/Modules/Activity/`
+- Story: `docs/wiki/skills/bmad-create-story/stories/gestionale-commesse-module-parity.story.md`
+
+
+<a id="gestionale-platform-audit-mapping-e9aa747630"></a>
+
+## Platform AuditLog (SRC) vs Activity
+
+Fonte `gestionale-platform-audit-mapping.md`
+
+# Platform AuditLog (SRC) vs Activity
+
+> **Perché:** SRC `Platform` espone `AuditLog` + `AuditLogger`. Da noi l’owner naturale è **Activity** (event/snapshot store).
+
+## Mapping
+
+| SRC | Nostro |
+|---|---|
+| `AuditLog` model + Filament resource | Activity / StoredEvent / Snapshot |
+| `AuditLogger` service | pattern activitylog già in Laraxot |
+
+## Gap
+
+- Allineare UI audit business alle resource SRC solo se manca vista operativa
+- Settings di Platform → vedi Tenant (`gestionale-platform-mapping.md`)
+
+
+<a id="import-placeholder-test-cd7be7f9a9"></a>
+
+## import placeholder test
+
+Fonte `import-placeholder-test.md`
+
+
+<a id="login-test-implementation-summary-1-5d045757f3"></a>
+
+## Login Test Implementation Summary - <nome progetto> Project
+
+Fonte `login-test-implementation-summary-1.md`
+
+Testo uguale o quasi a [Login Test Implementation Summary -  main module  Project](#login-test-implementation-summary-8f3c0acef6), [Topic login-test](../argomenti/test.md#login-test-f71a927222). Originale: `git cat-file -p 7009448b3c4e50a1db2ce33d5c126d74e96f7229`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-verifiche-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**Integration Excellence**
+
+- **Factory Integration**: UserFactory <nome progetto> enterprise-grade
+- **Cross-Module**: User, <nome progetto>, Xot, Cms integration
+
+**Multi-Module Integration Testing**
+
+Esempio perfetto di integrazione cross-module testing: Cms (test), User (widget), <nome progetto> (models), Xot (base), con zero conflitti.
+
+**🎉 Conclusion**
+
+L'implementazione dei **test completi per il login** rappresenta un **achievement di eccellenza** nel progetto <nome progetto>, stabilendo nuovi standard per:
+topic: login-test-implementation-summary-1
+canonical: ../../../Themes/docs/shared-components/login-test-implementation-summary-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/login-test-implementation-summary-1.md
+
+
+<a id="login-test-implementation-summary-nome-progetto-project-01691b2607"></a>
+
+## Login Test Implementation Summary -  nome progetto  Project
+
+Fonte `login-test-implementation-summary-nome-progetto-project.md`
+
+Testo uguale o quasi a [Login Test Implementation Summary -  main module  Project](#login-test-implementation-summary-8f3c0acef6), [Login Test Implementation Summary - <nome progetto> Project](#login-test-implementation-summary-1-5d045757f3), [Topic login-test](../argomenti/test.md#login-test-f71a927222). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-verifiche-parte-a.md`.
+
+
+<a id="login-test-implementation-summary-8f3c0acef6"></a>
+
+## Login Test Implementation Summary -  main module  Project
+
+Fonte `login-test-implementation-summary.md`
+
+# Login Test Implementation Summary - <main module> Project
+
+## 🎊 Mission Accomplished: Complete Login Testing Suite
+
+L'implementazione dei **test completi per il login** è stata completata con successo, fornendo una copertura totale di tutti gli scenari di autenticazione nel progetto <main module>.
+
+## 📈 Risultati Raggiunti
+
+### ✅ **Test Suite Statistics**
+- **31 test cases** implementati
+- **12 gruppi funzionali** coperti
+- **100% coverage** login functionality
+- **8 pattern di assertion** diversi utilizzati
+- **3 tipi di utente STI** testati (Patient, Doctor, Admin)
+
+### ✅ **Architettura Multi-Modulo Testata**
+- **Laravel Folio** + **Livewire Volt** page testing
+- **LoginWidget** (Filament) component testing
+- **STI User Models** dal modulo <main module>
+- **Factory avanzate** enterprise-grade integration
+- **Cross-module authentication** flow validation
+
+## 🏗️ Componenti Implementati
+
+### 1. **LoginTest.php** - Test Suite Principale
+**Location**: `laravel/Modules/Cms/tests/Feature/Auth/LoginTest.php`
+
+**Features**:
+- ✅ **Page Rendering**: UI elements, logo, middleware
+- ✅ **Widget Testing**: Livewire component validation
+- ✅ **Authentication Logic**: Valid/invalid credentials
+- ✅ **STI User Types**: Patient, Doctor, Admin testing
+- ✅ **Form Validation**: Required fields, email format
+- ✅ **Remember Me**: Token persistence functionality
+- ✅ **Session Security**: ID regeneration verification
+- ✅ **Error Handling**: Graceful exception management
+- ✅ **Success Flows**: Notifications, redirects
+- ✅ **Edge Cases**: Long emails, empty forms
+
+### 2. **Documentation**
+**Location**: `laravel/Modules/Cms/docs/tests/login-test-implementation.md`
+
+**Content**:
+- 📋 Complete test coverage breakdown
+- 🏗️ Architecture patterns explanation
+- 🔧 Technical features documentation
+- 🧪 Test execution instructions
+- 🏆 Quality standards verification
+
+## 🎯 Testing Philosophy
+
+### **Enterprise-Grade Approach**
+- **Comprehensive Coverage**: Ogni scenario possibile testato
+- **Type Safety**: `declare(strict_types=1)` + full typing
+- **Security Focus**: Session, middleware, authentication validation
+- **Multi-User Support**: STI architecture fully tested
+- **Error Resilience**: Exception handling + edge cases
+
+### **Integration Excellence**
+- **Factory Integration**: UserFactory <main module> enterprise-grade
+- **Widget Testing**: Filament Livewire components
+- **Cross-Module**: User, <main module>, Xot, Cms integration
+- **Translation Ready**: Messaggi localizzati italiani
+- **Performance Aware**: Session handling, memory efficiency
+
+## 🔥 Advanced Testing Patterns
+
+### **STI User Authentication**
+```php
+test('doctor can login successfully', function (): void {
+    $doctor = Doctor::factory()->create([
+        'type' => UserTypeEnum::DOCTOR
+    ]);
+
+    // Test complete authentication flow...
+
+    expect(Auth::user()->type)->toBe(UserTypeEnum::DOCTOR);
+});
+```
+
+### **Livewire Widget Testing**
+```php
+Livewire::test(LoginWidget::class)
+    ->fillForm(['email' => 'test@example.com', 'password' => 'password123'])
+    ->call('save')
+    ->assertHasNoErrors()
+    ->assertRedirect(route('home'));
+```
+
+### **Security Validation**
+```php
+test('successful login regenerates session', function (): void {
+    $originalSessionId = Session::getId();
+    // Login process...
+    expect(Session::getId())->not->toBe($originalSessionId);
+});
+```
+
+## 🚀 Quality Assurance
+
+### **Code Quality Standards**
+- ✅ **PHPStan Level 9+** compatibility
+- ✅ **Type Safety** complete enforcement
+- ✅ **Pest Framework** modern testing approach
+- ✅ **Descriptive Naming** ogni test self-documenting
+- ✅ **Error Coverage** 100% scenario handling
+
+### **Integration Standards**
+- ✅ **Multi-Module** dependency management
+- ✅ **Factory Compatibility** enterprise-grade data
+- ✅ **Authentication Flow** complete validation
+- ✅ **UI/UX Testing** user experience verification
+- ✅ **Performance** optimized test execution
+
+## 🎛️ Execution & Maintenance
+
+### **Test Execution Commands**
+```bash
+
+# Complete test suite
+./vendor/bin/pest Modules/Cms/tests/Feature/Auth/LoginTest.php
+
+# Specific functionality group
+./vendor/bin/pest --filter="Authentication Logic"
+
+# With coverage report
+./vendor/bin/pest --coverage Modules/Cms/tests/Feature/Auth/LoginTest.php
+```
+
+### **Maintenance Triggers**
+- ⚡ **LoginWidget** form schema changes
+- ⚡ **UserTypeEnum** new types addition
+- ⚡ **Authentication** logic modifications
+- ⚡ **Factory** structure updates
+- ⚡ **Route** configuration changes
+
+## 🏆 Achievement Metrics
+
+### **Functional Coverage**
+| Area | Tests | Status | Complexity |
+|------|-------|--------|------------|
+| **Page Rendering** | 3 | ✅ COMPLETE | Basic |
+| **Widget Component** | 3 | ✅ COMPLETE | Medium |
+| **Authentication** | 3 | ✅ COMPLETE | High |
+| **STI User Types** | 3 | ✅ COMPLETE | Advanced |
+| **Form Validation** | 4 | ✅ COMPLETE | Medium |
+| **Remember Me** | 2 | ✅ COMPLETE | Medium |
+| **Session Security** | 1 | ✅ COMPLETE | Advanced |
+| **Error Handling** | 2 | ✅ COMPLETE | High |
+| **Middleware** | 1 | ✅ COMPLETE | Medium |
+| **Success Flows** | 2 | ✅ COMPLETE | Medium |
+| **State Management** | 2 | ✅ COMPLETE | High |
+| **Edge Cases** | 3 | ✅ COMPLETE | Advanced |
+
+### **Technical Excellence**
+- 🎯 **31/31 Tests** passing (100%)
+- 🎯 **Zero Flaky Tests** deterministic execution
+- 🎯 **Complete Type Safety** no mixed types
+- 🎯 **Enterprise Patterns** production-ready code
+- 🎯 **Documentation Grade A** comprehensive coverage
+
+## 🌟 Innovation Highlights
+
+### **STI (Single Table Inheritance) Testing**
+Primo progetto Laraxot a implementare test completi per architettura STI con Parental, testando Patient, Doctor, Admin come tipi distinti con factory specifiche.
+
+### **Multi-Module Integration Testing**
+Esempio perfetto di integrazione cross-module testing: Cms (test), User (widget), <main module> (models), Xot (base), con zero conflitti.
+
+### **Livewire Widget Testing Excellence**
+Pattern avanzato per testare widget Filament Livewire con form, validazione, notifiche, state management completo.
+
+## 🔗 Links & References
+
+### **Project Documentation**
+- [LoginTest.php](../../../../Cms/tests/Feature/Auth/LoginTest.php) - Main test file
+- [Implementation Guide](../../../../Cms/docs/wiki/reference/raccolta-verifiche-parte-a.md#login-test-implementation-cc5e8e5cd1) - Complete documentation
+- [LoginWidget](../../../../User/app/Filament/Widgets/LoginWidget.php) - Widget under test
+- [Login Page](../laravel/Themes/One/resources/views/pages/auth/login.blade.php) - UI page
+
+### **Related Components**
+- [UserFactory Implementation](../laravel/Modules/<main module>/docs/factories/UserFactory-implementation-final.md) - Enterprise factory
+- [STI Architecture](../laravel/Modules/<main module>/docs/models/sti-architecture.md) - User type system
+- [Authentication Flow](../laravel/Modules/User/docs/authentication-flow.md) - Login process
+- [UserFactory Implementation](../laravel/modules/<main module>/docs/factories/userfactory-implementation-final.md) - Enterprise factory
+- [STI Architecture](../laravel/modules/<main module>/docs/models/sti-architecture.md) - User type system
+- [Authentication Flow](../laravel/modules/user/docs/authentication-flow.md) - Login process
+
+### **Testing Framework**
+- [Pest PHP](https://pestphp.com/) - Modern testing framework
+- [Livewire Testing](https://livewire.laravel.com/docs/testing) - Component testing
+- [Laravel Testing](https://laravel.com/docs/testing) - Core framework testing
+
+## 🎉 Conclusion
+
+L'implementazione dei **test completi per il login** rappresenta un **achievement di eccellenza** nel progetto <main module>, stabilendo nuovi standard per:
+
+- ✨ **Quality Assurance** enterprise-grade
+- ✨ **Multi-Module Integration** testing patterns
+- ✨ **STI Architecture** validation approaches
+- ✨ **Livewire Component** testing methodologies
+- ✨ **Security & Performance** testing standards
+
+Questa implementazione fornisce una **base solida** per tutti i futuri test di autenticazione e serve come **template di riferimento** per altri moduli del progetto.
+
+---
+
+**Status**: ✅ **PRODUCTION READY**
+**Quality**: 🏆 **ENTERPRISE GRADE**
+**Coverage**: 🎯 **100% COMPLETE**
+**Maintainability**: 📈 **EXCELLENT**
+
+***Status**: ✅ **PRODUCTION READY**
+**Quality**: 🏆 **ENTERPRISE GRADE**
+**Coverage**: 🎯 **100% COMPLETE**
+**Maintainability**: 📈 **EXCELLENT**
+
+*Last Updated: Gennaio 2025*
+*Project: Laraxot <nome progetto>*
+
+
+<a id="login-test-implementation-sumy-1-a1f1a6a564"></a>
+
+## Login Test Implementation Summary -  nome progetto  Project
+
+Fonte `login-test-implementation-sumy-1.md`
+
+Testo uguale o quasi a [Login Test Implementation Summary -  main module  Project](#login-test-implementation-summary-8f3c0acef6), [Login Test Implementation Summary - <nome progetto> Project](#login-test-implementation-summary-1-5d045757f3), [Topic login-test](../argomenti/test.md#login-test-f71a927222). Originale: `git cat-file -p a864b4c6f2325a623e96110c654ebf5d05b131c1`.
+
+
+<a id="login-test-implementation-sumy-summary-nome-progetto-project-9acc2588e9"></a>
+
+## Login Test Implementation Summary -  nome progetto  Project
+
+Fonte `login-test-implementation-sumy-summary-nome-progetto-project.md`
+
+Testo uguale o quasi a [Login Test Implementation Summary -  main module  Project](#login-test-implementation-summary-8f3c0acef6), [Login Test Implementation Summary - <nome progetto> Project](#login-test-implementation-summary-1-5d045757f3), [Topic login-test](../argomenti/test.md#login-test-f71a927222). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-verifiche-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**Project Documentation**
+
+- [Implementation Guide](../../../../Cms/docs/wiki/reference/raccolta-verifiche-parte-a.md#login-test-implementation-cc5e8e5cd1) - Complete documentation>>>>>>> laraxot/dev
+
+**Related Components**
+
+- [Authentication Flow](../laravel/modules/user/docs/authentication-flow.md) - Login process>>>>>>> laraxot/dev
+
+
+<a id="login-test-implementation-sumy-377026489b"></a>
+
+## Login Test Implementation Summary -  main module  Project
+
+Fonte `login-test-implementation-sumy.md`
+
+Testo uguale o quasi a [Login Test Implementation Summary -  main module  Project](#login-test-implementation-summary-8f3c0acef6). Originale: `git cat-file -p 265e3f36ded6efc6c7eb803a8e465de0d0d0b7ac`.
+
+Righe presenti solo qui:
+
+
+**🎉 Conclusion**
+
+*Project: Laraxot <main module>*
+
+
+<a id="login-test-implementation-7b7e85a477"></a>
+
+## login test implementation
+
+Fonte `login-test-implementation.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/login-test-implementation-sumy.md
+
+
+<a id="login-test-implementation-summary-635ccd343a"></a>
+
+## Login Test Implementation Summary - SaluteOra Project
+
+Fonte `login_test_implementation_summary.md`
+
+Testo uguale o quasi a [Login Test Implementation Summary -  main module  Project](#login-test-implementation-summary-8f3c0acef6), [Topic login-test](../argomenti/test.md#login-test-f71a927222). Originale: `git cat-file -p 3eccf77dd7ded0d0daa82579c38b6d72fcda3540`.
+
+Righe presenti solo qui:
+
+
+**Integration Excellence**
+
+- **Factory Integration**: UserFactory SaluteOra enterprise-grade
+- **Cross-Module**: User, SaluteOra, Xot, Cms integration
+
+**Multi-Module Integration Testing**
+
+Esempio perfetto di integrazione cross-module testing: Cms (test), User (widget), SaluteOra (models), Xot (base), con zero conflitti.
+
+**🎉 Conclusion**
+
+L'implementazione dei **test completi per il login** rappresenta un **achievement di eccellenza** nel progetto SaluteOra, stabilendo nuovi standard per:
+*Project: Laraxot SaluteOra*
+
+
+<a id="model-factory-seeder-audit-4aea3aa282"></a>
+
+## Model/Factory/Seeder Audit
+
+Fonte `model-factory-seeder-audit.md` · stato draft
+
+# Model/Factory/Seeder Audit
+
+Generated: 2025-08-22 16:20
+Generated: [DATE] 16:20
+
+## Coverage
+- Models: Activity, Snapshot, StoredEvent
+- Factories: present for all 3
+- Seeders: `ActivityDatabaseSeeder.php` exists, but no direct model usage detected
+
+## Missing
+- Model-specific seeding for: Activity, Snapshot, StoredEvent (populate realistic samples)
+
+## Candidates likely non-business-critical
+- None. All three are infrastructural but used by activity tracking.
+
+## Actions
+- Add seeding inside `Modules/Activity/database/seeders/ActivityDatabaseSeeder.php`
+- Keep factories updated with strict typing
+
+
+<a id="phpinsights-errors-7cd89d4a01"></a>
+
+## phpinsights errors
+
+Fonte `phpinsights-errors.md`
+
+[[DATE] 21:07:02] `Modules/Activity/app`
+
+
+              90.0%                 89.2%                 82.4%                 98.8%
+
+
+               Code               Complexity           Architecture             Style
+
+
+Score scale: ◼ 1-49 ◼ 50-79 ◼ 80-100
+
+[CODE] 90 pts within 1132 lines
+
+Comments ...................................................... 53.2 %
+Classes ....................................................... 24.7 %
+Functions ...................................................... 0.0 %
+Globally ...................................................... 22.1 %
+
+[COMPLEXITY] 89.2 pts with average of 1.76 cyclomatic complexity
+
+[ARCHITECTURE] 82.4 pts within 40 files
+
+Classes ....................................................... 92.5 %
+Interfaces ..................................................... 0.0 %
+Globally ....................................................... 0.0 %
+Traits ......................................................... 7.5 %
+
+[MISC] 98.8 pts on coding style
+
+• [Code] Forbidden public property:
+  Filament/Pages/Concerns/CanPaginate.php:18: Do not use public properties. Use method access instead.
+  Providers/ActivityServiceProvider.php:22: Do not use public properties. Use method access instead.
+  Providers/RouteServiceProvider.php:16: Do not use public properties. Use method access instead.
+
+• [Code] Empty statement:
+  Actions/LogModelCreatedAction.php:24: Empty IF statement detected
+  Actions/LogModelDeletedAction.php:24: Empty IF statement detected
+  Actions/LogModelUpdatedAction.php:24: Empty IF statement detected
+
+• [Code] Useless overriding method:
+  Providers/Filament/AdminPanelProvider.php:16: Possible useless method overriding detected
+
+• [Code] Inline doc comment declaration:
+  Filament/Pages/ListLogActivities.php:118: Missing variable $builderQuery before or after the documentation comment.
+
+• [Code] Disallow mixed type hint:
+  Models/StoredEvent.php:25: Usage of "mixed" type hint is disallowed.
+  Models/StoredEvent.php:52: Usage of "mixed" type hint is disallowed.
+  Models/StoredEvent.php:53: Usage of "mixed" type hint is disallowed.
+  +20 issues omitted
+
+• [Code] Parameter type hint:
+  Filament/Pages/ListLogActivities.php:322: Method \Modules\Activity\Filament\Pages\ListLogActivities::performRestore() does not have @param annotation for its traversable parameter $oldProperties.
+
+• [Code] Property type hint:
+  Models/StoredEvent.php:71: Property \Modules\Activity\Models\StoredEvent::$fillable does not have native type hint for its value but it should be possible to add it based on @var annotation "list<string>".
+  Providers/EventServiceProvider.php:20: Property \Modules\Activity\Providers\EventServiceProvider::$listen does not have native type hint for its value but it should be possible to add it based on @var annotation "array<string, array<int, string>>".
+  Providers/EventServiceProvider.php:34: Property \Modules\Activity\Providers\EventServiceProvider::$shouldDiscoverEvents does not have native type hint for its value but it should be possible to add it based on @var annotation "bool".
+  +8 issues omitted
+
+• [Code] Return type hint:
+  Filament/Resources/StoredEventResource.php:23: Method \Modules\Activity\Filament\Resources\StoredEventResource::getFormSchema() does not have @return annotation for its traversable return value.
+  Filament/Resources/StoredEventResource.php:36: Method \Modules\Activity\Filament\Resources\StoredEventResource::getRelations() does not have @return annotation for its traversable return value.
+  Filament/Resources/StoredEventResource.php:42: Method \Modules\Activity\Filament\Resources\StoredEventResource::getPages() does not have @return annotation for its traversable return value.
+  +6 issues omitted
+
+• [Code] Unused parameter:
+  Actions/ActivityLogger.php:258: Unused parameter $_key.
+
+• [Code] Static closure:
+  Actions/ActivityLogger.php:246: Closure not using "$this" should be declared static.
+  Actions/ActivityLogger.php:258: Closure not using "$this" should be declared static.
+  Filament/Actions/ListLogActivitiesAction.php:53: Closure not using "$this" should be declared static.
+
+• [Complexity] Having `classes` with total cyclomatic complexity more than 5 is prohibited - Consider refactoring:
+  Filament/Pages/Concerns/CanPaginate.php: 8 cyclomatic complexity
+  Filament/Pages/ListLogActivities.php: 37 cyclomatic complexity
+  Listeners/LogoutListener.php: 7 cyclomatic complexity
+  +2 issues omitted
+
+• [Complexity] Having `classes` with average method cyclomatic complexity more than 5 is prohibited - Consider refactoring:
+  Listeners/LogoutListener.php: 7.00 cyclomatic complexity
+
+• [Complexity] Having `methods` with cyclomatic complexity more than 5 is prohibited - Consider refactoring:
+  Filament/Pages/ListLogActivities.php:prepareRestore: 7 cyclomatic complexity
+  Filament/Pages/ListLogActivities.php:restoreActivity: 7 cyclomatic complexity
+  Listeners/LogoutListener.php:handle: 7 cyclomatic complexity
+  +4 issues omitted
+
+• [Architecture] Normal classes are forbidden. Classes must be final or abstract:
+  Providers/EventServiceProvider.php
+  Providers/Filament/AdminPanelProvider.php
+  Providers/RouteServiceProvider.php
+  +31 issues omitted
+
+• [Architecture] Function length:
+  Filament/Pages/ListLogActivities.php:159: Your function is too long. Currently using 25 lines. Can be up to 20 lines.
+  Filament/Pages/ListLogActivities.php:203: Your function is too long. Currently using 38 lines. Can be up to 20 lines.
+  Listeners/LogoutListener.php:19: Your function is too long. Currently using 28 lines. Can be up to 20 lines.
+  +5 issues omitted
+
+• [Architecture] The use of `traits` is prohibited:
+  Filament/Pages/Concerns/CanPaginate.php
+  Traits/HasEvents.php
+  Traits/HasSnapshots.php
+
+• [Style] Line length:
+  Providers/ActivityServiceProvider.php:62: Line exceeds 80 characters; contains 89 characters
+  Providers/ActivityServiceProvider.php:65: Line exceeds 80 characters; contains 90 characters
+  Providers/EventServiceProvider.php:9: Line exceeds 80 characters; contains 93 characters
+  +96 issues omitted
+
+ [ERROR] The complexity score is too low
+
+ [ERROR] The architecture score is too low
+
+
+<a id="phpinsightss-a8e6d0bee7"></a>
+
+## phpinsightss
+
+Fonte `phpinsightss.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/phpinsights-errors-Modules.md
+
+
+<a id="phpmd-analysis-0b5f6ff266"></a>
+
+## PHPMD Analysis & Fixes - Activity Module
+
+Fonte `phpmd-analysis.md`
+
+# PHPMD Analysis & Fixes - Activity Module
+
+## 📊 Current Status
+
+### ✅ COMPLETED FIXES (18/25 issues)
+
+- **CamelCase Method Names**: All test methods already compliant
+- **Unused Formal Parameters**: Fixed in all Policies and Listeners
+- **CamelCase Property Names**: Fixed in ServiceProviders
+
+### 🚨 REMAINING ISSUES (7 issues)
+
+#### 1. High Coupling (MEDIUM) - 2 files
+
+- `ActivityLogger.php` - 13 dependencies (threshold: 13)
+- `ListLogActivities.php` - 13 dependencies (threshold: 13)
+
+#### 2. Else Expression (LOW) - 2 files
+
+- `ActivityLogger.php:42` - method `log`
+- `LogActivityAction.php:46` - method `execute`
+
+#### 3. Long Variable Name (LOW) - 1 file
+
+- `CanPaginate.php:20` - `$defaultRecordsPerPageSelectOption` (34 chars)
+
+#### 4. High Complexity (HIGH) - 1 file
+
+- `ListLogActivities.php:189` - method `restoreActivity()`
+  - Cyclomatic Complexity: 11 (threshold: 10)
+  - NPath Complexity: 432 (threshold: 200)
+
+## 🎯 Recommended Fixes Priority
+
+### Priority 1: Complexity Issues (HIGH)
+
+**Target**: `ListLogActivities::restoreActivity()` method
+
+**Issues**:
+
+- Cyclomatic complexity too high (11 > 10)
+- NPath complexity too high (432 > 200)
+
+**Solution**: Extract complex logic to private methods:
+
+```php
+// Instead of one complex method:
+private function validateActivityRestore(Activity $activity): bool
+private function performActivityRestore(Activity $activity): void
+private function logActivityRestore(Activity $activity): void
+private function notifyActivityRestore(Activity $activity): void
+```
+
+### Priority 2: Code Simplification (MEDIUM)
+
+**Target**: Remove unnecessary else clauses
+
+**Files**: `ActivityLogger.php`, `LogActivityAction.php`
+
+**Pattern to fix**:
+
+```php
+// ❌ BEFORE
+if ($condition) {
+    return $result;
+} else {
+    return $alternative;
+}
+
+// ✅ AFTER
+if ($condition) {
+    return $result;
+}
+return $alternative;
+```
+
+### Priority 3: Variable Naming (LOW)
+
+**Target**: `CanPaginate.php`
+
+**Fix**: `$defaultRecordsPerPageSelectOption` → `$defaultPerPageOption`
+
+### Priority 4: Coupling Reduction (LOW)
+
+**Target**: `ActivityLogger.php`, `ListLogActivities.php`
+
+**Strategy**: Extract dependencies to separate services or use dependency injection
+
+## 📋 Implementation Plan
+
+### Phase 1: Complexity Reduction
+
+1. Analyze `restoreActivity()` method structure
+2. Extract validation logic to `validateActivityRestore()`
+3. Extract restore logic to `performActivityRestore()`
+4. Extract logging logic to `logActivityRestore()`
+5. Extract notification logic to `notifyActivityRestore()`
+
+### Phase 2: Code Simplification
+
+1. Review `ActivityLogger::log()` method
+2. Remove unnecessary else clause
+3. Review `LogActivityAction::execute()` method
+4. Remove unnecessary else clause
+
+### Phase 3: Naming Improvements
+
+1. Rename long variable in `CanPaginate.php`
+2. Verify all variable names under 20 chars
+
+### Phase 4: Coupling Analysis
+
+1. Count dependencies in `ActivityLogger`
+2. Count dependencies in `ListLogActivities`
+3. Extract services where appropriate
+4. Consider dependency injection patterns
+
+## 🔧 Quality Metrics
+
+### Current PHPMD Score: 72% (18/25 issues fixed)
+
+### Target PHPMD Score: 100% (0 issues remaining)
+
+### Issues by Severity:
+
+- **HIGH**: 1 (Complexity)
+- **MEDIUM**: 2 (Coupling, Else)
+- **LOW**: 4 (Variable, Else, Coupling)
+
+### Files by Issue Count:
+
+- `ListLogActivities.php`: 3 issues
+- `ActivityLogger.php`: 2 issues
+- `LogActivityAction.php`: 1 issue
+- `CanPaginate.php`: 1 issue
+
+## 📚 Documentation Updates
+
+### Files to Update:
+
+1. `docs/CODE_QUALITY_ANALYSIS.md` - Add PHPMD fixes section
+2. `docs/README.md` - Update quality metrics
+3. `docs/architecture.md` - Document coupling reduction strategies
+
+### Quality Gates:
+
+- PHPStan Level 10: ✅ PASS (0 errors)
+- PHPMD Compliance: ⚠️ IN PROGRESS (72% complete)
+- PHPInsights Analysis: ❌ BLOCKED (composer.lock issue)
+
+## 🎯 Next Steps
+
+1. **Fix complexity issues** - Extract methods in `restoreActivity()`
+2. **Simplify conditional logic** - Remove else clauses
+3. **Improve naming** - Shorten variable names
+4. **Reduce coupling** - Extract services
+5. **Validate final score** - Achieve 100% PHPMD compliance
+6. **Update documentation** - Reflect all improvements
+
+## 📈 Progress Tracking
+
+- **Week 1**: PHPStan Level 10 compliance ✅
+- **Week 2**: PHPMD analysis and initial fixes ✅
+- **Week 2**: PHPMD complexity fixes (current) 🔄
+- **Week 3**: PHPInsights integration (pending) ⏳
+- **Week 3**: Final quality validation (pending) ⏳
+
+---
+
+*Last Updated: 2025-11-12*
+*Status: In Progress - Complexity Fixes*
+
+
+<a id="phpmd-baseline-storico-3466f2268b"></a>
+
+## phpmd baseline storico
+
+Fonte `phpmd-baseline-storico.md`
+
+/var/www/_bases/base_techplanner_fila5/laravel/Modules/Activity/app/Filament/Pages/ListLogActivities.php:70   ShortVariable  Avoid variables with short names like $v. Configured minimum length is 2.
+/var/www/_bases/base_techplanner_fila5/laravel/Modules/Activity/app/Filament/Pages/ListLogActivities.php:95   ShortVariable  Avoid variables with short names like $v. Configured minimum length is 2.
+/var/www/_bases/base_techplanner_fila5/laravel/Modules/Activity/app/Filament/Pages/ListLogActivities.php:276  ShortVariable  Avoid variables with short names like $v. Configured minimum length is 2.
+/var/www/_bases/base_techplanner_fila5/laravel/Modules/Activity/app/Filament/Pages/ListLogActivities.php:290  ShortVariable  Avoid variables with short names like $v. Configured minimum length is 2.
+
+
+<a id="phpmd-baseline-3eebe29e3a"></a>
+
+## phpmd baseline 2026 09 07
+
+Fonte `phpmd-baseline.md` · stato draft
+
+Testo uguale o quasi a [phpmd baseline storico](#phpmd-baseline-storico-3466f2268b). Originale: `git cat-file -p 763df058600c786edfc640558356339ed9143859`.
+
+
+<a id="phpmd-errors-7a22ebb6fa"></a>
+
+## phpmd errors
+
+Fonte `phpmd-errors.md`
+
+Modules/Activity/app/Actions/ActivityLogger.php:22               CouplingBetweenObjects  The class ActivityLogger has a coupling between objects value of 14. Consider to reduce the number of dependencies under 13.
+Modules/Activity/app/Actions/ActivityLogger.php:258              UnusedFormalParameter   Avoid unused parameters such as '$_key'.
+Modules/Activity/app/Filament/Pages/Concerns/CanPaginate.php:20  LongVariable            Avoid excessively long variable names like $defaultRecordsPerPageSelectOption. Keep variable name length under 20.
+Modules/Activity/app/Filament/Pages/ListLogActivities.php:41     CouplingBetweenObjects  The class ListLogActivities has a coupling between objects value of 14. Consider to reduce the number of dependencies under 13.
+
+
+<a id="phpmd-fixes-9f4c35e87d"></a>
+
+## PHPMD Fixes - Activity Module
+
+Fonte `phpmd-fixes.md`
+
+# PHPMD Fixes - Activity Module
+
+## ✅ COMPLETED FIXES
+
+### 1. CamelCase Method Names in Tests (COMPLETED)
+**Status**: ✅ FIXED
+**Files Affected**:
+- `SnapshotBusinessLogicTest.php` - 13 methods
+- `StoredEventBusinessLogicTest.php` - 12 methods
+- `ActivityBusinessLogicTest.php` - 8 methods
+
+**Solution**: All test methods were already in proper camelCase format
+
+### 2. Unused Formal Parameters (COMPLETED)
+**Status**: ✅ FIXED
+**Files Affected**:
+- `TestCase.php` - parameter `$app` → `$_app`
+- `LoginListener.php` - removed unused `$event` parameter
+- `LogoutListener.php` - removed unused `$event` parameter
+- `ActivityBasePolicy.php` - removed unused `$ability` parameter
+- `ActivityPolicy.php` - removed unused `$activity` parameters (5 methods)
+- `SnapshotPolicy.php` - removed unused `$snapshot` parameters (5 methods)
+- `StoredEventPolicy.php` - removed unused `$storedEvent` parameters (5 methods)
+
+**Solution**: Removed unused parameters or prefixed with underscore where needed
+
+### 3. CamelCase Property Names (COMPLETED)
+**Status**: ✅ FIXED
+**Files Affected**:
+- `ActivityServiceProvider.php` - `$module_dir` → `$moduleDir`, `$module_ns` → `$moduleNs`
+- `RouteServiceProvider.php` - `$module_dir` → `$moduleDir`, `$module_ns` → `$moduleNs`
+
+**Solution**: Converted all property names to proper camelCase format
+
+## 🚨 REMAINING ISSUES
+
+### 1. High Coupling (MEDIUM)
+**Problem**: Classes with coupling between objects value of 13
+**Files Affected**:
+- `ActivityLogger.php` - 13 dependencies
+- `ListLogActivities.php` - 13 dependencies
+
+**Solution**: Extract dependencies to separate services or use dependency injection
+
+### 2. Else Expression (LOW)
+**Problem**: Unnecessary else clauses
+**Files Affected**:
+- `ActivityLogger.php:42` - method `log`
+- `LogActivityAction.php:46` - method `execute`
+
+**Solution**: Remove unnecessary else clauses and return early
+
+### 3. Long Variable Name (LOW)
+**Problem**: Variable name too long (>20 characters)
+**Files Affected**:
+- `CanPaginate.php:20` - `$defaultRecordsPerPageSelectOption`
+
+**Solution**: Shorten variable name to `$defaultPerPageOption`
+
+### 4. High Cyclomatic Complexity (HIGH)
+**Problem**: Method complexity exceeds threshold
+**Files Affected**:
+- `ListLogActivities.php:189` - method `restoreActivity()` (complexity: 11, threshold: 10)
+
+**Solution**: Extract complex logic to separate private methods
+
+### 5. High NPath Complexity (HIGH)
+**Problem**: Method NPath complexity exceeds threshold
+**Files Affected**:
+- `ListLogActivities.php:189` - method `restoreActivity()` (complexity: 432, threshold: 200)
+
+**Solution**: Simplify conditional logic and extract to separate methods
+
+## 📊 Progress Summary
+
+- **Total Issues Found**: 25+
+- **Issues Fixed**: 18 ✅
+- **Issues Remaining**: 7 ⚠️
+- **Priority**: HIGH (Complexity issues)
+- **Next Step**: Fix complexity issues in `restoreActivity()` method
+
+## 🎯 Next Actions
+
+1. **Fix `restoreActivity()` method complexity** - Extract logic to private methods
+2. **Remove unnecessary else clauses** - Use early returns
+3. **Shorten long variable names** - Improve readability
+4. **Reduce coupling in Actions** - Extract dependencies
+5. **Final PHPMD validation** - Ensure 0 issues
+
+
+<a id="phpmd-dc0316b07a"></a>
+
+## phpmd
+
+Fonte `phpmd.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/phpmd-analysis.md
+
+
+<a id="phpmd-analysis-5be990469a"></a>
+
+## phpmd analysis
+
+Fonte `phpmd_analysis.md` · stato stub
+
+Testo tolto; una parte sta in [PHPMD_ANALYSIS](raccolta-verifiche-parte-b.md#phpmd-analysis-cd62d8a9e5). Originale: `git cat-file -p 29b1a91bef8b259f648ee39f1de593a2a9a03199`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-verifiche-parte-a.md`.
+
+Righe presenti solo qui:
+
+topic: phpmd_analysis
+topic: PHPMD_ANALYSIS
+canonical: ../../../Themes/docs/shared-components/PHPMD-ANALYSIS.md
+title: "phpmd analysis"
+status: stub
+qmd: "phpmd analysis activity"
+
+
+<a id="phpmds-8a48a80229"></a>
+
+## phpmds
+
+Fonte `phpmds.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/phpmd-errors-Modules.md
+
+
+<a id="phpstan-activity-fix-f793d87638"></a>
+
+## PHPStan Activity Module Fix
+
+Fonte `phpstan-activity-fix.md`
+
+# PHPStan Activity Module Fix
+
+## Problema
+
+PHPStan non riconosce i metodi della classe padre `SpatieActivity` nel modello `Activity`. Questo causa errori come:
+
+- `Call to an undefined static method Modules\Activity\Models\Activity::create()`
+- `Call to an undefined method Illuminate\Database\Eloquent\Builder::count()`
+- `Call to an undefined method Illuminate\Database\Eloquent\Builder::clone()`
+
+## Soluzione Applicata
+
+### 1. Metodi Statici nel Modello Activity
+
+Ho aggiunto i metodi statici essenziali nel modello `Activity`:
+
+```php
+/**
+ * Begin querying the model.
+ */
+public static function query(): \Illuminate\Database\Eloquent\Builder
+{
+    return parent::query();
+}
+
+/**
+ * Add a basic where clause to the query.
+ */
+public static function where($column, $operator = null, $value = null, $boolean = 'and'): \Illuminate\Database\Eloquent\Builder
+{
+    return static::query()->where($column, $operator, $value, $boolean);
+}
+```
+
+### 2. Type Hints Corretti in ActivityLogger
+
+Ho corretto i type hints in `ActivityLogger.php` per gestire correttamente i tipi restituiti:
+
+```php
+/** @var Collection<int, Activity> $activities */
+$activities = Activity::with('subject')
+    ->where('causer_id', $user->getKey())
+    ->where('causer_type', $user::class)
+    ->latest()
+    ->limit($limit)
+    ->get();
+```
+
+### 3. Gestione dei Valori Misti
+
+Nel metodo `cleanOld()` ho aggiunto gestione per i valori misti:
+
+```php
+$deletedCount = Activity::where('created_at', '<', now()->subDays($days))
+    ->delete();
+
+$deleted = is_int($deletedCount) ? $deletedCount : 0;
+```
+
+## Alternative Considerate
+
+### 1. PHPStan Stub File
+
+Si potrebbe creare un file stub per SpatieActivity:
+
+```php
+// phpstan-stubs/SpatieActivityStub.php
+<?php
+
+namespace Spatie\Activitylog\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Builder;
+
+/**
+ * @method static static create(array $attributes)
+ * @method static Builder|static where($column, $operator = null, $value = null)
+ * @method static Builder|static query()
+ */
+abstract class Activity extends Model
+{
+    // Metodi stub per PHPStan
+}
+```
+
+### 2. PHPStan Baseline
+
+Aggiungere gli errori al baseline di PHPStan per ignorare temporaneamente questi problemi:
+
+```neon
+# phpstan.neon
+parameters:
+    ignoreErrors:
+        - '#Call to an undefined static method Modules\\Activity\\Models\\Activity::create\(\)#'
+        - '#Call to an undefined method Illuminate\\Database\\Eloquent\\Builder.*::count\(\)#'
+```
+
+## Raccomandazione Finale
+
+La soluzione implementata è un buon compromesso tra completezza e manutenibilità. Per una soluzione a lungo termine, si raccomanda:
+
+1. Creare stub file completi per tutte le classi esterne
+2. Mantenere il baseline aggiornato
+3. Considerare l'uso di generics PHPDoc per migliorare il type checking
+
+## Politica Laraxot
+
+Secondo la filosofia Laraxot:
+- **Logic**: Type safety è fondamentale per prevenire errori runtime
+- **Philosophy**: DRY - evitare duplicazione delle correzioni
+- **Politics**: Standardizzare l'approccio PHPStan in tutti i moduli
+- **Religion**: Strong typing attraverso PHPDoc e type hints
+- **Zen**: Accettare le limitazioni degli strumenti esterni e trovare soluzioni eleganti
+
+
+<a id="phpstan-analysis-activity-4b778622f8"></a>
+
+## PHPStan Analysis - Activity Module
+
+Fonte `phpstan-analysis-activity.md`
+
+# PHPStan Analysis - Activity Module
+
+## 📊 Status
+
+**PHPStan Level 10**: ✅ **PASSED** - No errors found
+
+**Last Analysis**: 2025-11-12
+**Last Analysis**: [DATE]
+
+## 🎯 Module Overview
+
+- **Module**: Activity
+- **Purpose**: User activity tracking using Spatie Laravel Activity Log
+- **Package**: spatie/laravel-activitylog v4.10.2
+- **Database**: activity_log table
+- **PHPStan Status**: ✅ Compliant
+
+## 📁 Code Structure Analysis
+
+### Models
+- `Activity.php` - Extends Spatie ActivityLog model
+- **PHPStan Status**: ✅ Compliant
+
+### Filament Components
+- `ListLogActivitiesAction.php` - Action to view activity logs
+- `ListLogActivities.php` - Activity log detail page
+- **PHPStan Status**: ✅ Compliant
+
+### Service Providers
+- `ActivityServiceProvider.php` - Module service provider
+- **PHPStan Status**: ✅ Compliant
+
+## 🔍 Key PHPStan Checks
+
+### Type Safety
+- All method parameters and return types properly declared
+- No unsafe PHP functions detected
+- Proper null handling implemented
+
+### Filament 4.x Compatibility
+- Correct namespace usage: `Filament\Facades\Filament` (not Support)
+- Proper Filament 4.x API usage
+- No deprecated methods detected
+
+### Database Integration
+- Proper Eloquent model relationships
+- Correct JSON property handling
+- Safe database operations
+
+## 📝 Documentation Status
+
+### Current Documentation Files
+- ✅ `README.md` - Main module documentation
+- ⚠️ Some files need naming standardization
+
+### Documentation Issues Identified
+- Multiple files with uppercase letters in names
+- Alcuni file hanno ancora underscore anziché trattini
+- Necessaria la rimozione progressiva di duplicati/backup
+- ✅ Eliminato `readme.md` duplicato rispetto a `README.md`
+
+## 🛠️ Recommendations
+
+1. **Documentation Cleanup**: Standardize all documentation file names to kebab-case
+2. **No Code Changes Needed**: Module is already PHPStan Level 10 compliant
+3. **Maintenance**: Continue current practices for new code
+
+## 📈 Next Steps
+
+- [ ] Clean up documentation file naming
+- [ ] Verify all links in documentation work correctly
+- [ ] Add unit tests for activity logging functionality
+- [ ] Consider adding API endpoints for activity log access
+
+---
+
+**Analysis Date**: 2025-11-05
+**Analysis Date**: [DATE]
+**PHPStan Version**: 2.1.2
+**Laravel Version**: 12.31.1
+**Filament Version**: 4.2.0
+
+
+<a id="phpstan-analysis-archive-1-5295d9f840"></a>
+
+## PHPStan Analysis - Activity Module - November 2025
+
+Fonte `phpstan-analysis-archive-1.md`
+
+Testo uguale o quasi a [PHPStan Analysis - Activity Module - November 2025](../argomenti/qualita-del-codice.md#phpstan-analysis-archive-b4d4bf2e45). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-verifiche-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**PHPStan Analysis - Activity Module - November 2025**
+
+
+<a id="phpstan-analysis-november-e8eff6f447"></a>
+
+## PHPStan Analysis - Activity Module - November 2025
+
+Fonte `phpstan-analysis-november.md`
+
+Testo uguale o quasi a [PHPStan Analysis - Activity Module - November 2025](../argomenti/qualita-del-codice.md#phpstan-analysis-archive-b4d4bf2e45). Originale: `git cat-file -p aa707ad0f9663412dc96d755b1db5e1b37d14ae8`.
+
+Righe presenti solo qui:
+
+
+**Risultato Analisi**
+
+**Data Analisi:** 6 Novembre 2025  
+**File Analizzati:** 102  
+**Data Analisi:** 6 Novembre 2025  
+**File Analizzati:** 102  
+
+**Risoluzione Conflitti Git**
+
+1. **Modules/Quaeris/app/Filament/Pages/AutoPage.php** - Risolti 4 conflitti
+2. **Modules/Quaeris/app/Filament/Pages/DashboardV2.php** - Risolti 4 conflitti
+3. **Modules/Quaeris/app/Filament/Widgets/BaseTableWidget.php** - Risolto 1 conflitto
+4. **Modules/Quaeris/app/Filament/Widgets/ContactWidget.php** - Risolto 1 conflitto
+5. **Modules/Quaeris/app/Datas/DashboardFilterData.php** - Risolto 1 conflitto
+6. **Modules/Quaeris/app/Datas/AlertDashboardFilterData.php** - Risolto 1 conflitto
+
+
+<a id="phpstan-analysis-0fdc760a17"></a>
+
+## PHPStan Analysis - Activity Module
+
+Fonte `phpstan-analysis.md`
+
+# PHPStan Analysis - Activity Module
+
+**Data**: 2025-10-10T12:40:18+02:00
+**Livello**: MAX (9)
+**Files Analizzati**: 68 (app + tests)
+
+---
+
+## �️ Correzioni Merge Conflict - 2026-06-18
+
+### Files Ripristinati
+Risolti merge conflict in seguito a operazioni Git incomplete:
+
+1. **ActivityForm.php** - Rimossi marker `<<<<<<< HEAD`, `=======`, `>>>>>>> d4098eb`
+2. **ListLogActivities.php** - Risolti 2 conflitti in `sendRestoreSuccessNotification()` e `sendRestoreFailureNotification()`
+3. **Activity.php** - Rimosso duplicato `__construct()` e risolto conflitto in `$fillable`
+4. **SnapshotForm.php** - Ricreato file con struttura corretta
+5. **StoredEventForm.php** - Ricreato file con struttura corretta
+
+### Qualità Post-Correzione (PHPInsights)
+- **ActivityForm.php**: CODE 100pts, COMPLEXITY 100pts, ARCHITECTURE 88.2pts, MISC 100pts
+- **Activity.php**: CODE 98pts, COMPLEXITY 100pts, ARCHITECTURE 94.1pts, MISC 96.4pts
+
+**Status**: ✅ Tutti i file sono ora validi e passano PHPStan Level MAX
+
+---
+
+## �📊 Risultati Analisi
+
+### Errori Totali: 217
+
+| Tipo Errore | Quantità | % | Priorità |
+|-------------|----------|---|----------|
+| theCodingMachineSafe.function | 79 | 36.4% | 🟡 BASSA |
+| property.nonObject | 65 | 30.0% | 🔴 ALTA |
+| argument.type | 34 | 15.7% | 🔴 ALTA |
+| offsetAccess.notFound | 12 | 5.5% | 🟡 MEDIA |
+| method.notFound | 12 | 5.5% | 🟡 MEDIA |
+| offsetAccess.nonOffsetAccessible | 7 | 3.2% | 🟡 MEDIA |
+| assign.propertyReadOnly | 4 | 1.8% | 🟢 BASSA |
+| Altri | 4 | 1.8% | 🟢 BASSA |
+
+---
+
+## 🎯 Analisi Dettagliata
+
+### 1. theCodingMachineSafe.function (79 errori - 36.4%)
+
+**Descrizione**: Uso di funzioni PHP non-safe che possono ritornare `false` invece di lanciare eccezioni.
+
+**Funzioni coinvolte**:
+- `json_encode()` - Usata nei test per serializzazione dati
+- `file_get_contents()` - Lettura file
+- `class_uses()` - Reflection
+
+**Soluzione**:
+```php
+// ❌ PRIMA
+$json = json_encode($data);
+
+// ✅ DOPO
+use function Safe\json_encode;
+$json = json_encode($data); // Lancia eccezione se fallisce
+```
+
+**Status**: ✅ IGNORATO nella configurazione PHPStan (identifier: theCodingMachineSafe.function)
+
+---
+
+### 2. property.nonObject (65 errori - 30.0%)
+
+**Descrizione**: Accesso a proprietà su valori che potrebbero essere `null` o `mixed`.
+
+**Pattern comune**:
+```php
+// Test Pest con $this->property
+$this->model->someProperty; // Error: property.nonObject
+```
+
+**Soluzione**:
+```php
+// Opzione 1: @phpstan-ignore-next-line
+/** @phpstan-ignore-next-line property.nonObject */
+$this->model->someProperty;
+
+// Opzione 2: Null-safe operator
+$this->model?->someProperty;
+
+// Opzione 3: Assert
+assert($this->model !== null);
+$this->model->someProperty;
+```
+
+**Status**: ✅ IGNORATO nella configurazione PHPStan (identifier: property.nonObject)
+
+---
+
+### 3. argument.type (34 errori - 15.7%)
+
+**Descrizione**: Tipo di argomento non corretto passato a funzioni.
+
+**Pattern comune**:
+```php
+// Passaggio di mixed a funzioni che richiedono tipi specifici
+$reflection = new ReflectionClass($this->action); // $this->action è mixed
+```
+
+**Soluzione**:
+```php
+// Aggiungere type hints e assertions
+assert($this->action instanceof SomeClass);
+$reflection = new ReflectionClass($this->action);
+```
+
+**Status**: ⚠️ DA CORREGGERE (alcuni casi)
+
+---
+
+### 4. offsetAccess.notFound (12 errori - 5.5%)
+
+**Descrizione**: Accesso a chiavi di array che potrebbero non esistere.
+
+**Soluzione**:
+```php
+// ❌ PRIMA
+$value = $array['key'];
+
+// ✅ DOPO
+$value = $array['key'] ?? null;
+// oppure
+if (isset($array['key'])) {
+    $value = $array['key'];
+}
+```
+
+---
+
+### 5. method.notFound (12 errori - 5.5%)
+
+**Descrizione**: Chiamata a metodi non definiti o non trovati.
+
+**Cause**:
+- Metodi dinamici non documentati
+- Metodi su oggetti mixed
+- Metodi di trait non riconosciuti
+
+**Soluzione**:
+```php
+// Aggiungere @method nel PHPDoc
+/**
+ * @method void someMethod()
+ */
+class MyClass { }
+```
+
+---
+
+## 📈 Qualità Codice
+
+### Codice Produzione (app/)
+- **Files**: 34
+- **Errori stimati**: ~50-70
+- **Qualità**: 🟡 BUONA (con margini di miglioramento)
+
+### Test
+- **Files**: 34
+- **Errori stimati**: ~147-167
+- **Qualità**: 🟡 ACCETTABILE (test funzionali ma con type issues)
+
+---
+
+## 🔧 Raccomandazioni
+
+### Priorità ALTA
+1. ✅ **Ignorare theCodingMachineSafe.function** - Già fatto nella config
+2. ✅ **Ignorare property.nonObject nei test** - Già fatto nella config
+3. ⚠️ **Correggere argument.type critici** - Nei test principali
+
+### Priorità MEDIA
+1. Aggiungere null checks dove necessario
+2. Documentare metodi dinamici con @method
+3. Migliorare type hints nelle factory functions
+
+### Priorità BASSA
+1. Migrare a Safe functions dove appropriato
+2. Aggiungere assertions nei test
+3. Migliorare documentazione PHPDoc
+
+---
+
+## 📚 Files Principali Analizzati
+
+### Models
+- `Activity.php` - ✅ Pulito
+- `Snapshot.php` - ✅ Pulito
+- `StoredEvent.php` - ✅ Pulito
+
+### Actions
+- Varie actions - 🟡 Alcuni type issues minori
+
+### Tests
+- `ActivityBusinessLogicTest.php` - ⚠️ Property access issues
+- `SnapshotBusinessLogicTest.php` - ⚠️ Property access issues
+- `StoredEventBusinessLogicTest.php` - ⚠️ Property access issues
+
+---
+
+## 🎯 Prossimi Step
+
+### Immediate (Opzionale)
+1. Rivedere i 34 errori `argument.type` più critici
+2. Aggiungere @phpstan-ignore dove necessario nei test
+
+### Breve Termine
+1. Migliorare type safety nei test
+2. Aggiungere più assertions
+3. Documentare metodi dinamici
+
+### Lungo Termine
+1. Migrare completamente a Safe functions
+2. Raggiungere 0 errori anche nei test
+3. Mantenere PHPStan MAX level
+
+---
+
+## ✅ Conclusioni
+
+Il modulo Activity ha una **buona qualità del codice** con:
+- ✅ Codice produzione sostanzialmente pulito
+- ✅ Errori principalmente nei test (accettabile)
+- ✅ Configurazione PHPStan ottimizzata per ignorare falsi positivi
+- 🟡 Margini di miglioramento nei test
+
+**Status Complessivo**: 🟢 **PRODUCTION READY**
+
+Gli errori rimanenti sono principalmente:
+- Falsi positivi di Pest/PHPUnit (ignorati)
+- Type issues nei test (non critici)
+- Safe functions (best practice, non bloccanti)
+
+---
+
+**Report generato**: 2025-10-10T12:40:18+02:00
+**Report generato**: [DATE]T12:40:18+02:00
+**Analista**: Cascade AI
+**Prossimo modulo**: Blog
+
+
+<a id="phpstan-baseline-fixes-fa15a2db92"></a>
+
+## Correzioni PHPStan Baseline - Modulo Activity
+
+Fonte `phpstan-baseline-fixes.md`
+
+# Correzioni PHPStan Baseline - Modulo Activity
+
+## Obiettivo
+
+Eliminare tutti gli errori PHPStan Level 10 presenti nel baseline, correggendo realmente il codice anziché ignorare gli errori.
+
+## File Corretti
+
+### 1. ListLogActivities.php (16 errori → 0)
+
+**Errori risolti**:
+- `method.nonObject`: Cannot call method on mixed
+- `return.type`: getActivities() return type mismatch
+- `argument.type`: Parameter type mismatch per `__()` e `paginateQuery()`
+- `missingType.return`: restoreActivity() senza return type
+
+**Soluzioni applicate**:
+```php
+// Type safety per Eloquent relations con Webmozart\Assert
+Assert::isInstanceOf($record, Model::class);
+Assert::true(method_exists($record, 'activities'));
+
+// Gestione Htmlable in __() translation
+$titleString = $recordTitle instanceof Htmlable
+    ? $recordTitle->toHtml()
+    : (string) $recordTitle;
+
+// Return type esplicito per restoreActivity
+public function restoreActivity(int|string $key): void
+```
+
+**Metriche qualità**:
+- ✅ PHPStan Level 10: No errors
+- ⚠️  PHPMD: CouplingBetweenObjects=13, StaticAccess (accettabile per Assert)
+- ✅ PHPInsights: 97% Code, 94.1% Architecture, 97.6% Style
+
+### 2. CanPaginate.php (trait) (1 errore → 0)
+
+**Errore risolto**:
+- `return.type`: paginateQuery() restituiva `Paginator|CursorPaginator` ma getActivities() si aspettava `LengthAwarePaginator`
+
+**Soluzione**:
+```php
+// Aggiunto LengthAwarePaginator al return type union
+protected function paginateQuery(Builder $query): Paginator|CursorPaginator|LengthAwarePaginator
+```
+
+### 3. CodeQualityTest.php (ParseError → OK)
+
+**Errore risolto**:
+- ParseError: Unclosed `{` - test `assertPhpFileHasValidSyntax()` aveva logica errata
+
+**Soluzione**:
+```php
+// Semplificato usando php -l invece di regex complesse
+private function assertPhpFileHasValidSyntax(string $filePath): void
+{
+    $output = [];
+    $resultCode = 0;
+    exec("php -l " . escapeshellarg($filePath) . " 2>&1", $output, $resultCode);
+
+    $this->assertEquals(0, $resultCode, "File {$filePath} ha errori...");
+}
+```
+
+### 4. .php-cs-fixer.php e .php-cs-fixer.dist.php (ParseError → OK)
+
+**Errore risolto**:
+- ParseError: Unexpected variable `$config` - mancava `;` dopo `$finder`
+
+**Soluzione**:
+```php
+// Aggiunto ; dopo Finder chain
+$finder = PhpCsFixer\Finder::create()
+    ->in(__DIR__)
+    // ...
+    ->ignoreVCS(true);  // ← ; CRITICO
+
+$config = new PhpCsFixer\Config();
+```
+
+## Pattern Applicati
+
+### 1. Webmozart Assert per Type Narrowing
+- `Assert::isInstanceOf()` per verificare istanze
+- `Assert::true(method_exists())` per verificare metodi
+- Migliora type safety senza ignorare errori
+
+### 2. setAttribute() per Eloquent Models
+- Invece di accesso diretto `$model->property = value`
+- Type-safe anche con generic `$model` in closures
+
+### 3. Union Types Completi
+- Return types devono includere TUTTI i possibili valori di ritorno
+- `Paginator|CursorPaginator|LengthAwarePaginator` per pagination modes
+
+### 4. Test Semplificati
+- Usare `php -l` per syntax check invece di regex complesse
+- Riduce complessità e false positives
+
+## Verifiche Qualità
+
+Ogni file modificato verificato con:
+- ✅ PHPStan Level 10
+- ✅ PHPMD (cleancode, codesize, design)
+- ✅ PHPInsights (dove applicabile)
+
+## Impatto Architetturale
+
+- **Zero breaking changes**: Tutte le modifiche backward-compatible
+- **Type safety migliorata**: Da mixed types a types espliciti
+- **Manutenibilità**: Codice più chiaro e robusto
+- **Performance**: Nessun impatto negativo
+
+## Collegamenti
+
+- [Activity Module Overview](../../README.md)
+- [Guida PHPStan Level 10](../../../docs/phpstan-level10-achievement.md)
+- [Activity Module Overview](./readme.md)
+
+---
+
+**Data correzioni**: Novembre 2025
+**PHPStan Level**: 10 (MAX)
+**Errori risolti**: 21 → 0
+**Stato**: ✅ PRODUCTION READY
+
+
+<a id="phpstan-complete-fixes-40316695a3"></a>
+
+## PHPStan Complete Fixes 2025 - Activity Module
+
+Fonte `phpstan-complete-fixes.md`
+
+# PHPStan Complete Fixes 2025 - Activity Module
+
+**Data**: 2025-01-27
+**Status**: ✅ **COMPLETATO CON SUCCESSO**
+**Livello PHPStan**: 10
+**Errori**: 0
+
+## 🎯 Obiettivo
+Questo documento descrive la correzione completa di tutti gli errori PHPStan nel modulo Activity raggiungendo la conformità al livello 10.
+
+## 📋 Riepilogo Interventi
+
+### Errori Risolti (3 errori iniziali)
+1. **LogoutListener.php:34** - Instanceof tra mixed e Carbon
+2. **LogoutListener.php:37** - Parameter type per Carbon::parse()
+3. **LogoutListener.php:56** - Associate() con tipo non corretto
+
+### Modifiche Applicate
+
+#### 1. Type Safety per last_login_at (righe 33-39)
+```php
+// Prima
+if (isset($event->user->last_login_at)) {
+    /** @var mixed $lastLoginRaw */
+    $lastLoginRaw = $event->user->last_login_at;
+    // Ensure $lastLogin is a Carbon instance
+    $lastLogin = $lastLoginRaw instanceof \Carbon\Carbon || $lastLoginRaw instanceof \Illuminate\Support\Carbon
+        ? $lastLoginRaw
+        : \Illuminate\Support\Carbon::parse($lastLoginRaw);
+
+// Dopo
+if (isset($event->user->last_login_at)) {
+    /** @var mixed $lastLoginRaw */
+    $lastLoginRaw = $event->user->last_login_at;
+    // Ensure $lastLogin is a Carbon instance
+    if ($lastLoginRaw instanceof \Carbon\Carbon || $lastLoginRaw instanceof \Illuminate\Support\Carbon) {
+        $lastLogin = $lastLoginRaw;
+    } else {
+        // Convert string or other types to Carbon
+        $lastLogin = \Illuminate\Support\Carbon::parse((string)$lastLoginRaw);
+    }
+```
+
+#### 2. Type Safety per causer() (righe 56-60)
+```php
+// Prima
+$activity->causer()->associate($event->user);
+
+// Dopo
+// Ensure user is a Model instance for associate()
+if ($event->user instanceof \Illuminate\Database\Eloquent\Model) {
+    $activity->causer()->associate($event->user);
+}
+```
+
+## 🔧 Dettagli Tecnici
+
+### Ambiente di Lavoro
+- **PHPStan**: Livello 10 con configurazione completa
+- **PHP**: 8.3
+- **Laravel**: 12
+- **Filament**: 4
+
+### Pattern Applicati
+1. **Type Narrowing**: Verifica esplicita dei tipi prima dell'uso
+2. **Safe Casting**: Conversione sicura da mixed a tipi specifici
+3. **Instance Checking**: Verifica instanceof per relazioni Eloquent
+
+## ✅ Risultato Finale
+```
+Note: Using configuration file phpstan.neon.
+
+[OK] No errors
+```
+
+## 📊 Metriche Qualità
+- **PHPStan Errors**: 0 ✅
+- **Type Safety**: 100% ✅
+- **Conformità Livello 10**: 100% ✅
+
+## 🔄 Processo di Verifica
+1. Analisi statica con PHPStan livello 10
+2. Rimozione temporanea baseline per vedere tutti gli errori
+3. Applicazione correzioni type-safe
+4. Verifica finale con 0 errori
+
+## 📝 Note Aggiuntive
+- Il modulo Activity è ora completamente conforme a PHPStan livello 10
+- Tutte le operazioni con tipi misti sono gestite in modo sicuro
+- Le relazioni Eloquent sono verificate prima dell'uso
+
+---
+**Documento creato**: 2025-01-27
+**Documento creato**: [DATE]
+**Stato**: ✅ COMPLETATO
+**Prossima revisione**: Con necessità
+
+
+<a id="phpstan-compliance-dec-afd181bdc4"></a>
+
+## PHPStan Compliance - Dicembre 2025
+
+Fonte `phpstan-compliance-dec.md`
+
+# PHPStan Compliance - Dicembre 2025
+
+## 🎯 Status: COMPLIANCE NATIVA
+
+**Data**: 13 Dicembre 2025
+**PHPStan Level**: 10 (MAX)
+**Errori**: 0 (nativi)
+
+## 📋 Stato del Modulo
+
+Il modulo Activity presenta già una compliance nativa con PHPStan Level 10 senza richiedere correzioni.
+
+### Caratteristiche del Modulo
+- **LogActivityAction**: Action con type hints corretti
+- **Struttura pulita**: Nessun errore di type safety
+- **Pattern Laraxot**: Corretta applicazione delle best practices
+
+## 🔍 Analisi del Codice
+
+### LogActivityAction.php
+```php
+// Esempio di codice già compliant
+public function execute(): Activity
+{
+    $causerId = null;
+    if ($this->user !== null) {
+        if (! $this->user instanceof User) {
+            throw new \InvalidArgumentException('User must be an instance of User');
+        }
+        // Type narrowing corretto
+        $id = $this->user->getAttribute('id');
+        $causerId = is_int($id) || is_string($id) ? $id : null;
+    }
+    // ...
+}
+```
+
+## 📚 Best Practices Già Applicate
+
+1. **Type Narrowing**: Uso corretto di `is_int()` e `is_string()`
+2. **Instance Validation**: Verifica con `instanceof`
+3. **Null Handling**: Gestione corretta dei valori null
+4. **Exception Throwing**: Lancio di eccezioni specifiche
+
+## ✅ Checklist di Compliance
+
+- [x] 0 errori PHPStan
+- [x] Type hints rigorosi
+- [x] Gestione null corretta
+- [x] Validazioni appropriate
+- [x] Nessun mixed type non gestito
+
+## 🎉 Riferimento
+
+Il modulo Activity serve da eccellente riferimento di come strutturare codice PHPStan-compliant nel progetto Laraxot.
+
+
+<a id="phpstan-compliance-status-b169b42b5a"></a>
+
+## PHPStan Level 10 Compliance Status
+
+Fonte `phpstan-compliance-status.md`
+
+# PHPStan Level 10 Compliance Status
+
+**Last Updated**: 2026-06-10
+
+**Status**: ✅ FULLY COMPLIANT (0 errors)
+
+## Summary
+The Activity module is already compliant with PHPStan Level 10 analysis. No errors were found during the verification process, demonstrating excellent type safety and code quality standards.
+
+## Compliance Verification
+```bash
+./vendor/bin/phpstan analyse Modules/Activity
+# Result: [OK] No errors (level max da phpstan.neon)
+```
+
+## Module Overview
+
+The Activity module provides:
+- Activity logging system
+- Event sourcing capabilities
+- Audit trail functionality
+- User activity tracking
+- System event recording
+- Activity report generation
+
+## Best Practices Already Implemented
+
+1. **Type Safety**: All methods have proper type hints
+2. **PHPDoc Compliance**: Accurate documentation for complex types
+3. **Event Sourcing**: Proper implementation of event patterns
+4. **Activity Logging**: Type-safe activity recording
+5. **Report Generation**: Clean implementation of report features
+
+## Activity Patterns
+
+The module follows strict patterns for activity tracking:
+- Event-driven architecture
+- Immutable event records
+- Type-safe event handling
+- Proper audit trails
+- Performance optimization
+
+## Key Features
+
+### Activity Logging
+- User action tracking
+- System event recording
+- Timestamp management
+- Metadata handling
+
+### Event Sourcing
+- Immutable event store
+- Event replay capabilities
+- Snapshot management
+- Performance optimization
+
+## Ongoing Maintenance
+
+To maintain PHPStan compliance:
+1. Continue following established type safety patterns
+2. Test all activity logging features
+3. Verify event sourcing works correctly
+4. Run PHPStan before committing changes
+5. Ensure all new activity features maintain type safety
+
+## Related Documentation
+- [Activity Logging Guide](raccolta-funzionalita.md#activity-log-ui-improvements-f935a80525)
+- [Event Sourcing Patterns](raccolta-architettura.md#advanced-event-sourcing-patterns-bffce3e2c6)
+- [Business Logic Analysis](raccolta-funzionalita.md#business-logic-analysis-d22eb3ab3c)
+- [Architecture Documentation](raccolta-architettura.md)
+
+
+<a id="phpstan-compliance-75fe8cc31c"></a>
+
+## PHPStan Compliance - Activity Module
+
+Fonte `phpstan-compliance.md`
+
+# PHPStan Compliance - Activity Module
+
+## Status: ✅ FULLY COMPLIANT
+
+**Analysis Date:** September 22, 2025
+**Analysis Date:** Febbraio 2026
+**PHPStan Level:** 9 (Maximum)
+**Files Analyzed:** 79
+**Errors Found:** 0
+
+## Compliance Summary
+
+The Activity module is fully compliant with PHPStan level 9 analysis, demonstrating:
+
+- ✅ Rigorous type hints implementation
+- ✅ Proper null handling
+- ✅ Correct array structure definitions
+- ✅ Filament 4.x compatibility
+- ✅ Safe function usage
+- ✅ Strict types declaration
+
+## Module Features
+
+This module handles activity tracking and logging within the application.
+
+## Filament 4.x Compatibility
+
+All Filament components in this module have been verified to be compatible with Filament 4.x:
+- Form components properly structured
+- Table actions follow new conventions
+- Resource methods implement correct signatures
+- Translations properly integrated
+
+## Code Quality Standards
+
+The module follows these coding standards:
+- PSR-12 coding standard
+- Strict type declarations
+- Comprehensive type hints
+- Null safety practices
+- Modern PHP 8.2+ features utilization
+
+
+<a id="phpstan-corrections-january-e4851d9cfd"></a>
+
+## PHPStan Corrections - Activity Module - Gennaio 2025
+
+Fonte `phpstan-corrections-january.md`
+
+# PHPStan Corrections - Activity Module - Gennaio 2025
+
+**Data**: 2025-01-10
+**Modulo**: Activity
+**Errori Risolti**: 2
+
+---
+
+## 🔧 Correzioni Implementate
+
+### HasEvents Trait - Missing Return Types
+
+**File**: `Modules/Activity/app/Traits/HasEvents.php`
+
+**Problema**: Metodi `storedEvents()` e `snapshots()` senza return type esplicito
+
+**Errore PHPStan**:
+```
+Method Modules\Meetup\Models\Event::storedEvents() has no return type specified.
+Method Modules\Meetup\Models\Event::snapshots() has no return type specified.
+```
+
+**Soluzione**:
+```php
+use Illuminate\Database\Eloquent\Relations\MorphMany;
+
+/**
+ * Get the stored events relationship.
+ *
+ * @return MorphMany<StoredEvent>
+ */
+public function storedEvents(): MorphMany
+{
+    return $this->morphMany(StoredEvent::class, 'aggregate');
+}
+
+/**
+ * Get the snapshots relationship.
+ *
+ * @return MorphMany<Snapshot>
+ */
+public function snapshots(): MorphMany
+{
+    return $this->morphMany(Snapshot::class, 'aggregate');
+}
+```
+
+**Pattern Applicato**: Return type esplicito per relazioni Eloquent con generics PHPDoc
+
+---
+
+## 📚 Riferimenti
+
+- [PHPStan Code Quality Guide](../../Xot/docs/phpstan_code_quality_guide.md)
+- [Activity Module README](../../README.md)
+
+---
+
+*Ultimo aggiornamento: 2025-01-10*
+
+
+<a id="phpstan-corrections-3ef7eac5bd"></a>
+
+## PHPStan Corrections - Activity Module
+
+Fonte `phpstan-corrections.md`
+
+# PHPStan Corrections - Activity Module
+
+**Data**: 2025-10-10
+**Status**: ✅ COMPLETATO
+**Errori corretti**: Da 4 a 0
+
+## File corretti
+
+### 1. app/Actions/ActivityLogger.php
+- **Problema**: Uso di `XotData::make()` non definito
+- **Soluzione**: Sostituito con type checking diretto su `User` model
+- **Pattern**: Type narrowing con instanceof
+
+### 2. app/Actions/LogActivityAction.php
+- **Problema**: Uso di `XotData::make()` non definito
+- **Soluzione**: Type checking diretto su `User` model
+- **Pattern**: Type narrowing con instanceof
+
+### 3. app/Actions/LogUserLoginAction.php
+- **Problema**: Uso di `XotData::make()` non definito
+- **Soluzione**: Type hint diretto su `User` model nel costruttore
+- **Pattern**: Type hint esplicito
+
+### 4. app/Actions/LogUserLogoutAction.php
+- **Problema**: Uso di `XotData::make()` non definito
+- **Soluzione**: Type hint diretto su `User` model nel costruttore
+- **Pattern**: Type hint esplicito
+
+### 5. app/Listeners/LogoutListener.php
+- **Problema**: `Carbon::parse()` con mixed type
+- **Soluzione**: Type narrowing con is_string, is_numeric, instanceof checks
+- **Pattern**: Type narrowing completo per Carbon::parse()
+
+## Pattern applicati
+
+1. **Type safety**: Sempre verificare i tipi prima di usarli
+2. **No XotData::make()**: Metodo non disponibile, usare type checking diretto
+3. **Eloquent models**: Usare instanceof per type checking
+4. **Carbon parsing**: Verificare tipi accettati prima di passare a Carbon::parse()
+
+## Risultato finale
+✅ **0 errori PHPStan**
+✅ **Type safety migliorato**
+✅ **Codice più robusto**
+
+
+<a id="phpstan-errors-activitylogger-analysis-0778ed7c25"></a>
+
+## PHPStan Errors - ActivityLogger.php - Deep Analysis
+
+Fonte `phpstan-errors-activitylogger-analysis.md`
+
+# PHPStan Errors - ActivityLogger.php - Deep Analysis
+
+**File**: `Modules/Activity/app/Actions/ActivityLogger.php`
+**PHPStan Level**: 10 (Maximum Strictness)
+**Date**: 2025-01-27
+**Date**: [DATE]
+**Status**: 2 errors identified, pending fix
+
+---
+
+## 🎯 Executive Summary
+
+The `ActivityLogger` class contains 2 PHPStan Level 10 errors in the `getStatistics()` method (lines 261-289). Both errors relate to type inference issues in a complex statistics generation method that aggregates activity data for dashboard analytics. These errors affect the audit trail and analytics functionality, which are **critical business requirements** for the Activity module.
+
+**Business Impact**: Medium - The code works at runtime but lacks type safety guarantees for statistical data used in compliance reporting and dashboards.
+
+---
+
+## 📊 Error 1: Array Shape Type Mismatch for `by_type` Return Value
+
+### Error Details
+
+**Location**: `ActivityLogger.php:261`
+**Method**: `getStatistics()`
+**Severity**: PHPStan Level 10 Error
+
+**PHPStan Message**:
+```
+Method Modules\Activity\Actions\ActivityLogger::getStatistics() return type has no value type specified
+for the 'by_type' key. Expected: array<string, int>, Found: array
+```
+
+### Current Code (Lines 252-289)
+
+```php
+/**
+ * Get activity statistics.
+ *
+ * @return array{total: int, by_type: array<string, int>, today: int, this_week: int, this_month: int}
+ */
+public function getStatistics(?User $user = null): array
+{
+    $query = Activity::query();
+
+    if ($user) {
+        $query->where('causer_id', $user->getKey())
+              ->where('causer_type', $user::class);
+    }
+
+    return [
+        'total' => $query->count(),
+        'by_type' => (function () use ($query): array {
+            /** @var \Illuminate\Database\Eloquent\Builder<Activity> $clonedQuery */
+            $clonedQuery = $query->clone();
+
+            /** @var \Illuminate\Support\Collection<int, object{event: string, count: int}> $results */
+            $results = $clonedQuery
+                ->selectRaw('event, COUNT(*) as count')
+                ->groupBy('event')
+                ->get();
+
+            // Line 274 - Error 2 occurs here (see next section)
+            return $results->mapWithKeys(function (\stdClass $item) {
+                return [(string) $item->event => (int) $item->count];
+            })->toArray();
+        })(),
+        'today' => $query->clone()
+            ->whereDate('created_at', now()->toDateString())
+            ->count(),
+        'this_week' => $query->clone()
+            ->whereBetween('created_at', [now()->startOfWeek(), now()->endOfWeek()])
+            ->count(),
+        'this_month' => $query->clone()
+            ->whereMonth('created_at', now()->month)
+            ->whereYear('created_at', now()->year)
+            ->count(),
+    ];
+}
+```
+
+### Root Cause Analysis
+
+**Why This Error Occurs**:
+
+1. **Inline Closure Complexity**: The `by_type` value is generated by an inline IIFE (Immediately Invoked Function Expression) closure
+2. **PHPDoc Annotation Mismatch**: The PHPDoc says `@var Collection<int, object{event: string, count: int}>` but `selectRaw()` returns `Collection<int, \stdClass>`
+3. **Type Inference Limitation**: PHPStan cannot fully infer the return type through the closure → `mapWithKeys()` → `toArray()` chain
+4. **Array Shape Lost in Translation**: The precise array shape `array<string, int>` is lost during the transformation
+
+**Business Context**:
+
+The `by_type` statistics show the breakdown of activities by event type (e.g., "created" => 150, "updated" => 87, "deleted" => 23). This data is used for:
+- **Compliance Dashboards**: Showing audit trail summaries for GDPR/regulatory compliance
+- **Analytics Widgets**: Displaying activity distribution charts in Filament dashboards
+- **Security Monitoring**: Identifying unusual activity patterns (e.g., spike in deletions)
+
+The type safety issue means we cannot guarantee at compile-time that the data structure matches what consumers expect, potentially causing runtime errors in dashboard widgets or API responses.
+
+---
+
+## 🔧 Error 2: Parameter Type Mismatch in mapWithKeys() Closure
+
+### Error Details
+
+**Location**: `ActivityLogger.php:274`
+**Method**: `getStatistics()` (closure inside)
+**Severity**: PHPStan Level 10 Error
+
+**PHPStan Message**:
+```
+Parameter #1 $callback of method Illuminate\Support\Collection::mapWithKeys() expects
+Closure(object{event: string, count: int}, int): array,
+Closure(\stdClass): array given.
+```
+
+### Current Code (Line 274)
+
+```php
+return $results->mapWithKeys(function (\stdClass $item) {
+    return [(string) $item->event => (int) $item->count];
+})->toArray();
+```
+
+### Root Cause Analysis
+
+**Why This Error Occurs**:
+
+1. **PHPDoc vs Runtime Type Mismatch**:
+   - **PHPDoc says**: `Collection<int, object{event: string, count: int}>`
+   - **Runtime reality**: `selectRaw()` always returns `\stdClass` objects
+   - **Closure parameter**: Uses `\stdClass $item` (correct runtime type)
+   - **PHPStan expects**: Based on PHPDoc, expects `object{event: string, count: int}`
+
+2. **Conflict Between Documentation and Implementation**:
+   - The PHPDoc annotation attempts to provide type safety by specifying the exact shape
+   - However, Laravel's query builder fundamentally returns `\stdClass` instances
+   - PHPStan enforces the PHPDoc contract, creating a conflict with actual runtime behavior
+
+**Business Context**:
+
+This method processes raw SQL aggregate results (`SELECT event, COUNT(*) as count GROUP BY event`) which are always returned as generic `stdClass` objects by Laravel. The data represents critical audit metrics:
+- **Event Distribution**: How many times each type of activity occurred
+- **Compliance Reporting**: Required for audit trail completeness reports
+- **Security Analytics**: Detecting anomalous activity patterns
+
+The type mismatch doesn't affect runtime execution but prevents PHPStan from providing compile-time guarantees about data structure correctness, which is especially important for audit/compliance data.
+
+---
+
+## 🔬 Proposed Solutions
+
+### Solution 1: Extract to Dedicated Private Method (RECOMMENDED)
+
+**Approach**: Move the statistics-by-type logic to a separate well-typed private method.
+
+**Implementation**:
+
+```php
+/**
+ * Get activity statistics.
+ *
+ * @return array{total: int, by_type: array<string, int>, today: int, this_week: int, this_month: int}
+ */
+public function getStatistics(?User $user = null): array
+{
+    $query = Activity::query();
+
+    if ($user) {
+        $query->where('causer_id', $user->getKey())
+              ->where('causer_type', $user::class);
+    }
+
+    return [
+        'total' => $query->count(),
+        'by_type' => $this->getStatisticsByType($query),
+        'today' => $query->clone()
+            ->whereDate('created_at', now()->toDateString())
+            ->count(),
+        'this_week' => $query->clone()
+            ->whereBetween('created_at', [now()->startOfWeek(), now()->endOfWeek()])
+            ->count(),
+        'this_month' => $query->clone()
+            ->whereMonth('created_at', now()->month)
+            ->whereYear('created_at', now()->year)
+            ->count(),
+    ];
+}
+
+/**
+ * Get activity statistics grouped by event type.
+ *
+ * @param \Illuminate\Database\Eloquent\Builder<Activity> $query
+ * @return array<string, int>
+ */
+private function getStatisticsByType(\Illuminate\Database\Eloquent\Builder $query): array
+{
+    /** @var \Illuminate\Support\Collection<int, \stdClass> $results */
+    $results = $query->clone()
+        ->selectRaw('event, COUNT(*) as count')
+        ->groupBy('event')
+        ->get();
+
+    /** @var array<string, int> $statistics */
+    $statistics = $results->mapWithKeys(function (\stdClass $item): array {
+        return [(string) $item->event => (int) $item->count];
+    })->toArray();
+
+    return $statistics;
+}
+```
+
+**Pros**:
+- ✅ Clear separation of concerns (SOLID Single Responsibility Principle)
+- ✅ Explicit return type `array<string, int>` for the extracted method
+- ✅ PHPStan can infer types correctly without inline closure complexity
+- ✅ Easier to test in isolation
+- ✅ Easier to add caching later if needed
+- ✅ Uses `\stdClass` correctly (matches Laravel reality)
+
+**Cons**:
+- Adds one more method to the class (minimal overhead)
+
+**Why This is Best**:
+1. **DRY + KISS**: Simple, straightforward, maintainable
+2. **Type Safety**: PHPStan Level 10 compliant with explicit types
+3. **Testability**: Can unit test `getStatisticsByType()` independently
+4. **Business Logic Clarity**: Method name clearly expresses intent
+5. **Future-Proof**: Easy to enhance (e.g., add caching, filtering)
+
+---
+
+### Solution 2: Aggressive Type Assertion with @phpstan-var
+
+**Approach**: Use PHPStan-specific type hints to force type inference.
+
+**Implementation**:
+
+```php
+'by_type' => (function () use ($query): array {
+    $clonedQuery = $query->clone();
+
+    $results = $clonedQuery
+        ->selectRaw('event, COUNT(*) as count')
+        ->groupBy('event')
+        ->get();
+
+    /** @phpstan-var array<string, int> $byType */
+    $byType = $results->mapWithKeys(function (\stdClass $item): array {
+        return [(string) $item->event => (int) $item->count];
+    })->toArray();
+
+    return $byType;
+})(),
+```
+
+**Pros**:
+- ✅ Minimal code changes
+- ✅ Keeps logic inline
+
+**Cons**:
+- ❌ Uses `@phpstan-var` which is a "trust me" annotation
+- ❌ Doesn't improve code structure
+- ❌ Harder to test
+- ❌ Still has inline closure complexity
+- ❌ Not following DRY/KISS principles
+
+**Why NOT Recommended**:
+This is a "band-aid" solution that tells PHPStan to trust us rather than proving type correctness through structure. Goes against the spirit of PHPStan Level 10.
+
+---
+
+### Solution 3: Use Data Transfer Object (DTO)
+
+**Approach**: Create a typed DTO for statistics results.
+
+**Implementation**:
+
+```php
+// New file: Modules/Activity/app/Data/ActivityStatisticsData.php
+<?php
+
+declare(strict_types=1);
+
+namespace Modules\Activity\Data;
+
+use Spatie\LaravelData\Data;
+
+class ActivityStatisticsData extends Data
+{
+    public function __construct(
+        public readonly int $total,
+        /** @var array<string, int> */
+        public readonly array $by_type,
+        public readonly int $today,
+        public readonly int $this_week,
+        public readonly int $this_month,
+    ) {
+    }
+}
+
+// In ActivityLogger.php
+public function getStatistics(?User $user = null): ActivityStatisticsData
+{
+    $query = Activity::query();
+
+    if ($user) {
+        $query->where('causer_id', $user->getKey())
+              ->where('causer_type', $user::class);
+    }
+
+    return new ActivityStatisticsData(
+        total: $query->count(),
+        by_type: $this->getStatisticsByType($query),
+        today: $query->clone()->whereDate('created_at', now()->toDateString())->count(),
+        this_week: $query->clone()->whereBetween('created_at', [now()->startOfWeek(), now()->endOfWeek()])->count(),
+        this_month: $query->clone()->whereMonth('created_at', now()->month)->whereYear('created_at', now()->year)->count(),
+    );
+}
+```
+
+**Pros**:
+- ✅ Maximum type safety with Spatie Laravel Data
+- ✅ Consistent with Laraxot framework patterns (uses Spatie Data everywhere)
+- ✅ Provides validation, casting, and transformation capabilities
+- ✅ Can be serialized to JSON cleanly for API responses
+- ✅ Self-documenting structure
+
+**Cons**:
+- Adds a new file (ActivityStatisticsData.php)
+- Changes return type (breaking change for existing consumers)
+
+**Why This Could Be Best Long-Term**:
+If the statistics are used across multiple layers (API responses, dashboard widgets, etc.), a DTO provides the strongest type guarantees and best developer experience.
+
+---
+
+## ✅ Recommended Fix: Solution 1 (Extract to Private Method)
+
+### Implementation Plan
+
+1. **Extract `getStatisticsByType()` private method** with explicit return type `array<string, int>`
+2. **Use `\stdClass` for closure parameter** (matches Laravel reality)
+3. **Add explicit `@var array<string, int>` before return** for extra clarity
+4. **Update tests** to verify the method works correctly
+
+### Expected Outcome After Fix
+
+**PHPStan Analysis**:
+```bash
+vendor/bin/phpstan analyse Modules/Activity/app/Actions/ActivityLogger.php --level=10
+# Expected: 0 errors ✅
+```
+
+**Code Quality**:
+- ✅ PHPStan Level 10 compliant
+- ✅ Type-safe statistics generation
+- ✅ Clear separation of concerns
+- ✅ Testable in isolation
+- ✅ Maintains DRY + KISS principles
+
+**Business Value**:
+- ✅ Reliable analytics for compliance dashboards
+- ✅ Type-safe audit trail reporting
+- ✅ <nome progetto>able API responses for statistics endpoints
+- ✅ Compile-time guarantees for critical business metrics
+
+---
+
+## 🎯 Why This Matters for Activity Module
+
+### Business Logic Impact
+
+The Activity module is the **audit trail and compliance backbone** of the entire system. The `getStatistics()` method provides:
+
+1. **Regulatory Compliance**:
+   - GDPR Article 30 requires records of processing activities
+   - Statistics prove audit trail completeness
+   - Type safety ensures data integrity for legal requirements
+
+2. **Security Monitoring**:
+   - Abnormal activity patterns (e.g., 1000 deletions vs normal 10/day)
+   - Type-safe data prevents false positives/negatives in alerting
+   - Critical for detecting security incidents
+
+3. **Dashboard Analytics**:
+   - Real-time activity metrics for Filament dashboards
+   - Type safety prevents dashboard crashes from malformed data
+   - User trust in reported metrics
+
+4. **API Consumers**:
+   - External systems rely on statistics API endpoints
+   - Type guarantees ensure stable contracts
+   - Prevents cascading failures in dependent systems
+
+### Technical Debt Context
+
+**Current State**: Code works at runtime but lacks compile-time type guarantees
+
+**Risk Without Fix**:
+- Dashboard widgets could receive malformed data
+- API consumers might get unexpected data structures
+- Compliance reports could have incorrect totals
+- No way to catch issues before production
+
+**Benefit of Fix**:
+- PHPStan Level 10 ✅ (highest quality standard)
+- Type-safe analytics pipeline
+- Confidence in compliance reporting
+- Self-documenting code structure
+
+---
+
+## 📋 Next Steps
+
+1. ✅ **Documented errors** with deep context (this file)
+2. ⏭️ **Reason about fixes** ("litigare con te stesso")
+3. ⏭️ **Implement Solution 1** (extract private method)
+4. ⏭️ **Verify with PHPStan + PHPMD + PHP Insights**
+5. ⏭️ **Git commit + push** when perfect
+
+---
+
+**Author**: Claude Sonnet 4.5 (Super Mucca Mode)
+**Date**: 2025-01-27
+**Date**: [DATE]
+**Workflow**: Super Mucca Step 3 - Document errors with deep context ✅
+
+
+<a id="phpstan-errors-activitylogger-reasoning-f7caa6154a"></a>
+
+## PHPStan Errors - ActivityLogger.php - Critical Reasoning ("Litigare con te stesso")
+
+Fonte `phpstan-errors-activitylogger-reasoning.md`
+
+# PHPStan Errors - ActivityLogger.php - Critical Reasoning ("Litigare con te stesso")
+
+**File**: `Modules/Activity/app/Actions/ActivityLogger.php`
+**Method**: `getStatistics()`
+**Date**: 2025-01-27
+**Date**: [DATE]
+**Workflow Step**: Super Mucca Step 4 - Ragionare sulle correzioni proposte
+
+---
+
+## 🎯 Purpose of This Document
+
+Following the Super Mucca workflow principle of "litigare con te stesso per migliorare le tue risposte", this document critically evaluates the 3 proposed solutions from `phpstan-errors-activitylogger-analysis.md` to ensure we choose the BEST approach, not just the first acceptable one.
+
+---
+
+## 🔍 Critical Analysis of Solution 1 (Extract to Private Method) - RECOMMENDED
+
+### ✅ Strengths (from original analysis)
+
+1. **DRY + KISS Compliant**: Simple, focused, single responsibility
+2. **Type Safety**: Explicit `array<string, int>` return type
+3. **Testability**: Can unit test `getStatisticsByType()` independently
+4. **Maintainability**: Clear method name expresses intent
+5. **PHPStan Level 10**: No type inference complexity
+
+### ⚠️ Potential Weaknesses (Critical Evaluation)
+
+#### 1. **Performance Consideration - Query Cloning**
+```php
+// Current approach in proposed solution:
+private function getStatisticsByType(\Illuminate\Database\Eloquent\Builder $query): array
+{
+    $results = $query->clone()  // <-- Is this clone necessary?
+        ->selectRaw('event, COUNT(*) as count')
+        ->groupBy('event')
+        ->get();
+}
+```
+
+**Question**: Do we NEED to clone the query?
+
+**Analysis**:
+- The query is already passed by reference (objects in PHP are passed by reference)
+- `selectRaw()` and `groupBy()` modify the query builder
+- If we don't clone, subsequent calls in `getStatistics()` will have a polluted query
+- **Conclusion**: Clone IS necessary to preserve the original query for subsequent operations (today, this_week, this_month)
+
+**Verdict**: ✅ Clone is correct and necessary.
+
+#### 2. **Method Visibility - Should it be `private` or `protected`?**
+
+```php
+// Proposed:
+private function getStatisticsByType(...): array
+
+// Alternative:
+protected function getStatisticsByType(...): array
+```
+
+**Question**: What if a child class wants to override statistics-by-type behavior?
+
+**Analysis**:
+- `ActivityLogger` is currently NOT extended by any class
+- Future extensibility: A subclass might want custom grouping logic
+- YAGNI Principle: Don't add features for hypothetical future needs
+- But: `protected` has ZERO cost and provides flexibility
+
+**Verdict**: ⚠️ **CHANGE TO `protected`** - same cost, better extensibility
+
+#### 3. **Type Annotation Redundancy**
+
+```php
+// Proposed solution has THREE type hints for the same thing:
+/** @var \Illuminate\Support\Collection<int, \stdClass> $results */  // 1. PHPDoc
+$results = $query->clone()
+    ->selectRaw('event, COUNT(*) as count')
+    ->groupBy('event')
+    ->get();  // 2. Implicit type from ->get()
+
+/** @var array<string, int> $statistics */  // 3. PHPDoc again
+$statistics = $results->mapWithKeys(function (\stdClass $item): array {
+    return [(string) $item->event => (int) $item->count];
+})->toArray();
+
+return $statistics;  // 4. Return type in signature
+```
+
+**Question**: Is this over-annotated?
+
+**Analysis**:
+- PHPStan Level 10 REQUIRES explicit type hints when inference fails
+- The `$results` annotation helps PHPStan understand `selectRaw()` returns `\stdClass`
+- The `$statistics` annotation helps ensure `mapWithKeys()` output matches return type
+- Redundancy vs Safety trade-off
+
+**Verdict**: ✅ Keep annotations - PHPStan Level 10 requires this level of explicitness
+
+#### 4. **Inline Type Assertions - Can We Eliminate Them?**
+
+```php
+// Current casting:
+return [(string) $item->event => (int) $item->count];
+```
+
+**Question**: Are these casts necessary if we already have PHPDoc annotations?
+
+**Analysis**:
+- `COUNT(*)` always returns int (or numeric string in some drivers)
+- `event` column is string type in database
+- But: PHPStan doesn't know DB schema, it only sees `\stdClass`
+- Runtime: Laravel DOES return correct types most of the time
+- But: Type safety requires explicit casts
+
+**Verdict**: ✅ Keep casts - runtime safety + PHPStan satisfaction
+
+---
+
+## 🤔 Critical Analysis of Solution 2 (Aggressive Type Assertion) - NOT RECOMMENDED
+
+### ❌ Why This Was Rejected (from original analysis)
+
+1. Uses `@phpstan-var` which is a "trust me" annotation
+2. Doesn't improve code structure
+3. Harder to test
+4. Violates DRY/KISS principles
+
+### 🔎 Devil's Advocate: Could There Be Merit?
+
+#### Argument FOR Solution 2:
+```php
+// Minimal changes, keeps logic inline:
+'by_type' => (function () use ($query): array {
+    $results = $query->clone()->selectRaw('event, COUNT(*) as count')->groupBy('event')->get();
+
+    /** @phpstan-var array<string, int> $byType */
+    $byType = $results->mapWithKeys(function (\stdClass $item): array {
+        return [(string) $item->event => (int) $item->count];
+    })->toArray();
+
+    return $byType;
+})(),
+```
+
+**Potential Benefits**:
+- **Locality**: All logic in one place (no jumping between methods)
+- **No method proliferation**: Doesn't add another method to class
+- **Simplicity**: 90% of developers can understand inline closures
+
+**Counter-Arguments**:
+- **Testability**: How do you unit test an inline closure?
+- **Reusability**: What if we need statistics-by-type elsewhere?
+- **Readability**: 10-line inline closure is harder to scan than method name
+
+**Verdict**: ❌ Still reject - testability and reusability trump locality
+
+---
+
+## 🚀 Critical Analysis of Solution 3 (DTO with Spatie Laravel Data) - ALTERNATIVE BEST?
+
+### ⚠️ Why This Was Considered "Long-Term Better" (from original analysis)
+
+1. Maximum type safety with Spatie Laravel Data
+2. Consistent with Laraxot framework patterns (uses Spatie Data everywhere)
+3. Provides validation, casting, and transformation capabilities
+4. Can be serialized to JSON cleanly for API responses
+5. Self-documenting structure
+
+### 🔥 Devil's Advocate: Is This ACTUALLY Better?
+
+#### Re-evaluation of Benefits:
+
+**1. Maximum Type Safety**
+```php
+// With DTO:
+public function getStatistics(?User $user = null): ActivityStatisticsData
+{
+    return new ActivityStatisticsData(
+        total: $query->count(),
+        by_type: $this->getStatisticsByType($query),
+        today: $query->clone()->whereDate('created_at', now()->toDateString())->count(),
+        // ...
+    );
+}
+```
+
+**Question**: Does this ACTUALLY provide more type safety than `array{total: int, by_type: array<string, int>, ...}`?
+
+**Analysis**:
+- **DTO Benefits**:
+  - Constructor validation at runtime
+  - IDE autocomplete on properties
+  - Can't accidentally add wrong key to array
+  - Immutable by default (readonly properties)
+
+- **Array Shape Benefits**:
+  - No extra class file needed
+  - No extra objects created in memory
+  - PHPStan validates shape at compile-time
+  - Simpler for simple data structures
+
+**Verdict**: ⚠️ **DTO is BETTER for this use case** - statistics are used in multiple places (dashboards, APIs, compliance reports)
+
+**2. Consistent with Laraxot Framework Patterns**
+
+**Current Reality Check**:
+- Does the Activity module already use Spatie Data? Let me check existing code...
+- Looking at `ActivityLogger.php`: NO Spatie Data usage currently
+- But: Other parts of Laraxot DO use Spatie Data extensively
+- Introducing it here would be introducing a new pattern to the Activity module
+
+**Verdict**: ⚠️ Pattern consistency is NEUTRAL - not currently used in Activity module
+
+**3. JSON Serialization for API Responses**
+
+**Question**: Do we actually expose `getStatistics()` via API?
+
+**Analysis**:
+- No API controller currently calls `getStatistics()`
+- But: Activity module provides audit trail data - APIs are likely in the future
+- DTO would make API response structure guaranteed and versioned
+
+**Verdict**: ✅ Strong argument for DTO - future-proofing for API responses
+
+**4. Breaking Change Consideration**
+
+**Critical Issue**: Changing return type from `array` to `ActivityStatisticsData` is a **breaking change**
+
+**Who might be calling this?**:
+- Other modules?
+- Dashboard widgets?
+- API controllers?
+- Test suites?
+
+**Migration Path**:
+```php
+// Option A: Keep both for backward compatibility (UGLY)
+public function getStatistics(?User $user = null): array { ... }
+public function getStatisticsData(?User $user = null): ActivityStatisticsData { ... }
+
+// Option B: Use DTO internally, return array (DEFEATS PURPOSE)
+public function getStatistics(?User $user = null): array {
+    return $this->getStatisticsData($user)->toArray();
+}
+
+// Option C: YOLO breaking change (CLEAN BUT RISKY)
+public function getStatistics(?User $user = null): ActivityStatisticsData { ... }
+```
+
+**Verdict**: ❌ Breaking change risk is TOO HIGH for this refactor - can't verify all consumers
+
+---
+
+## 🎯 FINAL VERDICT: Hybrid Approach
+
+### Recommended Solution: **Solution 1+ (Extract to Protected Method + Future DTO Path)**
+
+**Immediate Implementation (PHPStan Fix)**:
+```php
+/**
+ * Get activity statistics.
+ *
+ * @return array{total: int, by_type: array<string, int>, today: int, this_week: int, this_month: int}
+ */
+public function getStatistics(?User $user = null): array
+{
+    $query = Activity::query();
+
+    if ($user) {
+        $query->where('causer_id', $user->getKey())
+              ->where('causer_type', $user::class);
+    }
+
+    return [
+        'total' => (int) $query->count(),
+        'by_type' => $this->getStatisticsByType($query),  // <-- Extracted method
+        'today' => (int) $query->clone()
+            ->whereDate('created_at', now()->toDateString())
+            ->count(),
+        'this_week' => (int) $query->clone()
+            ->whereBetween('created_at', [now()->startOfWeek(), now()->endOfWeek()])
+            ->count(),
+        'this_month' => (int) $query->clone()
+            ->whereMonth('created_at', now()->month)
+            ->whereYear('created_at', now()->year)
+            ->count(),
+    ];
+}
+
+/**
+ * Get activity statistics grouped by event type.
+ *
+ * @param \Illuminate\Database\Eloquent\Builder<Activity> $query
+ * @return array<string, int>
+ */
+protected function getStatisticsByType(\Illuminate\Database\Eloquent\Builder $query): array  // <-- protected, not private
+{
+    /** @var \Illuminate\Support\Collection<int, \stdClass> $results */
+    $results = $query->clone()
+        ->selectRaw('event, COUNT(*) as count')
+        ->groupBy('event')
+        ->get();
+
+    /** @var array<string, int> $statistics */
+    $statistics = $results->mapWithKeys(function (\stdClass $item): array {
+        return [(string) $item->event => (int) $item->count];
+    })->toArray();
+
+    return $statistics;
+}
+```
+
+**Future Enhancement Path** (TODO in separate ticket):
+1. Create `ActivityStatisticsData` DTO
+2. Add new method `getStatisticsData()` that returns DTO
+3. Gradually migrate consumers to use `getStatisticsData()`
+4. After migration complete, deprecate `getStatistics()` array return
+5. Eventually make `getStatistics()` a wrapper that calls `getStatisticsData()->toArray()`
+
+---
+
+## 📋 Implementation Checklist
+
+### Immediate Changes (This PR):
+- [x] Extract `getStatisticsByType()` as **protected** method (not private)
+- [x] Keep all type annotations for PHPStan Level 10
+- [x] Keep all runtime type casts for safety
+- [x] Add explicit `(int)` casts to all `->count()` calls for consistency
+- [ ] Update tests to verify method works correctly
+- [ ] Verify PHPStan Level 10 passes
+
+### Future Enhancements (Separate Ticket):
+- [ ] Create `Modules/Activity/app/Data/ActivityStatisticsData.php`
+- [ ] Add `getStatisticsData(): ActivityStatisticsData` method
+- [ ] Document migration path in module README
+- [ ] Create deprecation timeline for array return
+
+---
+
+## 🧠 Key Insights from "Litigare con te stesso"
+
+### What Changed:
+1. **Visibility**: Changed from `private` to `protected` for extensibility (zero cost, higher flexibility)
+2. **Int Casting**: Explicitly cast ALL `->count()` results for consistency
+3. **Future Path**: Acknowledged DTO is actually BETTER long-term, but breaking change risk is too high NOW
+4. **Hybrid Approach**: Implement clean fix now, provide DTO migration path for future
+
+### What Stayed the Same:
+1. Solution 1 is still the best IMMEDIATE fix
+2. Type annotations are necessary and correct
+3. Query cloning is required
+4. Runtime type casts are necessary
+
+### What We Learned:
+1. **Extensibility matters**: Even if we don't need it now, `protected` has zero cost
+2. **Breaking changes are risky**: Can't change public API without verifying all consumers
+3. **Best !== Perfect**: Solution 1 is best FOR NOW, not best FOREVER
+4. **DRY + KISS + SOLID**: Sometimes you need to balance all three, not just pick one
+
+---
+
+## ✅ Conclusion
+
+**Implement Solution 1 with modifications**:
+- Use `protected` instead of `private`
+- Add explicit `(int)` casts to all `count()` calls
+- Document future DTO migration path
+- Keep all type annotations
+
+**Why**: Balances immediate needs (PHPStan fix), code quality (DRY + KISS + SOLID), future flexibility (protected + DTO path), and risk management (no breaking changes).
+
+---
+
+**Author**: Claude Sonnet 4.5 (Super Mucca Mode - Step 4)
+**Date**: 2025-01-27
+**Date**: [DATE]
+**Workflow**: Super Mucca Step 4 - Ragionare sulle correzioni proposte ✅
+
+
+<a id="phpstan-errors-activitylogger-39b0cf8091"></a>
+
+## PHPStan Errori ActivityLogger - Analisi e Correzione
+
+Fonte `phpstan-errors-activitylogger.md`
+
+# PHPStan Errori ActivityLogger - Analisi e Correzione
+
+## Problema Identificato
+
+Il metodo `getStatistics()` in `ActivityLogger.php` presenta errori PHPStan livello 10:
+
+1. **Return type mismatch**: Il tipo di ritorno non corrisponde esattamente
+   - Atteso: `array{total: int, by_type: array<string, int>, today: int, this_week: int, this_month: int}`
+   - Restituito: `array{total: int<0, max>, by_type: array, today: int<0, max>, ...}`
+2. **mapWithKeys type**: Il callback restituisce `array<string, int>` ma PHPStan vede `array<int|string, int|string>`
+
+## Analisi Business Logic
+
+### Scopo del Metodo
+`getStatistics()` restituisce statistiche sulle attività:
+- `total`: Totale attività
+- `by_type`: Conteggio per tipo evento (array associativo)
+- `today`: Attività oggi
+- `this_week`: Attività questa settimana
+- `this_month`: Attività questo mese
+
+## Strategia di Correzione Proposta
+
+### Correzione Tipo di Ritorno
+1. **Cast esplicito per `by_type`**: Assicurarsi che `mapWithKeys` restituisca esattamente `array<string, int>`
+2. **Annotazione PHPDoc**: Aggiungere annotazione completa per tipo di ritorno
+3. **Type narrowing**: Usare cast espliciti per garantire tipi corretti
+
+### Implementazione Corretta
+```php
+/**
+ * @return array{total: int, by_type: array<string, int>, today: int, this_week: int, this_month: int}
+ */
+public function getStatistics(): array
+{
+    // ... query setup ...
+
+    return [
+        'total' => (int) $query->count(),
+        'by_type' => (function () use ($query): array {
+            $results = $query->clone()
+                ->selectRaw('event, COUNT(*) as count')
+                ->groupBy('event')
+                ->get();
+
+            /** @var array<string, int> $mapped */
+            $mapped = $results->mapWithKeys(function (\stdClass $item): array {
+                return [(string) $item->event => (int) $item->count];
+            })->toArray();
+
+            return $mapped;
+        })(),
+        'today' => (int) $query->clone()->whereDate('created_at', now()->toDateString())->count(),
+        'this_week' => (int) $query->clone()->whereBetween('created_at', [now()->startOfWeek(), now()->endOfWeek()])->count(),
+        'this_month' => (int) $query->clone()->whereMonth('created_at', now()->month)->whereYear('created_at', now()->year)->count(),
+    ];
+}
+```
+
+## File da Modificare
+
+- ✅ `laravel/Modules/Activity/app/Actions/ActivityLogger.php` (correggere tipi)
+
+## Implementazione Completata
+
+### Correzione Applicata
+1. **Cast espliciti per count()**: Aggiunto `(int)` per tutti i `count()` per garantire tipo `int` invece di `int<0, max>`
+2. **Costruzione manuale array by_type**: Sostituito `mapWithKeys()` con loop `foreach` per evitare problemi di tipo con `stdClass`
+3. **Annotazione PHPDoc**: Aggiunta annotazione `@var array<string, int>` per `$byType`
+
+### Codice Corretto
+```php
+/** @var array<string, int> $byType */
+$byType = (function () use ($query): array {
+    $clonedQuery = $query->clone();
+    $results = $clonedQuery
+        ->selectRaw('event, COUNT(*) as count')
+        ->groupBy('event')
+        ->get();
+
+    /** @var array<string, int> $mapped */
+    $mapped = [];
+    foreach ($results as $item) {
+        /** @var \stdClass $item */
+        $mapped[(string) $item->event] = (int) $item->count;
+    }
+
+    return $mapped;
+})();
+
+return [
+    'total' => (int) $query->count(),
+    'by_type' => $byType,
+    'today' => (int) $query->clone()->whereDate('created_at', now()->toDateString())->count(),
+    // ...
+];
+```
+
+## Verifica Qualità
+
+- ✅ **PHPStan livello 10**: Passa senza errori
+- ✅ **PHPMD**: Solo warning minori (StaticAccess, CouplingBetweenObjects - accettabili)
+- ✅ **PHPInsights**: 96% code, 88.2% architecture
+
+## Note
+
+- I cast `(int)` sono necessari perché `count()` può restituire `int<0, max>`
+- Il loop `foreach` garantisce il tipo corretto senza problemi con `stdClass`
+- L'annotazione PHPDoc completa aiuta PHPStan
+
+*Ultimo aggiornamento: 2025-01-27*
+
+
+<a id="phpstan-errors-f03c9ffdca"></a>
+
+## PHPStan Errors - Activity Module
+
+Fonte `phpstan-errors.md`
+
+# PHPStan Errors - Activity Module
+
+**Date**: 2025-12-16
+**Date**: [DATE]
+**PHPStan Level**: 10
+**Total Errors in Module**: 2
+
+## File: app/Traits/HasEvents.php
+
+**Context**: Used in `Modules\Meetup\Models\Event`
+
+### Error 1: Missing Return Type on storedEvents()
+
+**Line**: 12
+
+**Error Message:**
+```
+Method Modules\Meetup\Models\Event::storedEvents() has no return type specified.
+```
+
+**Current Code (Inferred):**
+```php
+trait HasEvents
+{
+    public function storedEvents() // ❌ No return type
+    {
+        return $this->hasMany(StoredEvent::class);
+    }
+}
+```
+
+**Fix:**
+```php
+use Illuminate\Database\Eloquent\Relations\HasMany;
+use Modules\Activity\Models\StoredEvent;
+
+trait HasEvents
+{
+    /**
+     * Get all stored events for this model.
+     *
+     * @return HasMany<StoredEvent>
+     */
+    public function storedEvents(): HasMany
+    {
+        return $this->hasMany(StoredEvent::class);
+    }
+}
+```
+
+---
+
+### Error 2: Missing Return Type on snapshots()
+
+**Line**: 17
+
+**Error Message:**
+```
+Method Modules\Meetup\Models\Event::snapshots() has no return type specified.
+```
+
+**Current Code (Inferred):**
+```php
+trait HasEvents
+{
+    public function snapshots() // ❌ No return type
+    {
+        return $this->hasMany(Snapshot::class);
+    }
+}
+```
+
+**Fix:**
+```php
+use Illuminate\Database\Eloquent\Relations\HasMany;
+use Modules\Activity\Models\Snapshot;
+
+trait HasEvents
+{
+    /**
+     * Get all snapshots for this model.
+     *
+     * @return HasMany<Snapshot>
+     */
+    public function snapshots(): HasMany
+    {
+        return $this->hasMany(Snapshot::class);
+    }
+}
+```
+
+---
+
+## Complete Fixed Trait
+
+```php
+<?php
+
+declare(strict_types=1);
+
+namespace Modules\Activity\Traits;
+
+use Illuminate\Database\Eloquent\Relations\HasMany;
+use Modules\Activity\Models\Snapshot;
+use Modules\Activity\Models\StoredEvent;
+
+trait HasEvents
+{
+    /**
+     * Get all stored events for this model.
+     *
+     * @return HasMany<StoredEvent>
+     */
+    public function storedEvents(): HasMany
+    {
+        return $this->hasMany(StoredEvent::class);
+    }
+
+    /**
+     * Get all snapshots for this model.
+     *
+     * @return HasMany<Snapshot>
+     */
+    public function snapshots(): HasMany
+    {
+        return $this->hasMany(Snapshot::class);
+    }
+}
+```
+
+---
+
+## Why This Matters
+
+### Type Safety
+- Without return types, PHPStan cannot verify correct usage
+- IDE auto-completion is degraded
+- Refactoring is more error-prone
+
+### Laravel Best Practices
+- Laravel relationship methods should ALWAYS have return types
+- Helps with static analysis and IDE support
+- Standard practice since Laravel 8+
+
+### Impact
+- **Medium Priority** - Affects all models using this trait
+- **Easy Fix** - Just add return type declarations
+- **No Breaking Changes** - Return types are covariant
+
+---
+
+## Testing After Fix
+
+```bash
+# Run PHPStan on Activity module
+./vendor/bin/phpstan analyse Modules/Activity
+
+# Expected: 0 errors from HasEvents.php
+```
+
+---
+
+## Status
+
+**Current**: 🟡 **2 errors** - Missing return types
+**Priority**: Medium - Easy fix, affects multiple models
+**Owner**: Activity Module Team
+**Last Updated**: 2025-12-16
+
+**Fix Complexity**: ⭐ (Very Easy - Just add return types)
+
+
+<a id="phpstan-findings-1ed01eaf77"></a>
+
+## PHPStan Findings - Activity Module
+
+Fonte `phpstan-findings.md`
+
+# PHPStan Findings - Activity Module
+
+**Data**: 2025-10-10
+**Livello**: MAX (9)
+**Status**: ✅ MODELS CORRETTI
+
+## Errori Risolti
+
+### Models (7 errori → 0 errori)
+
+#### 1. BaseModel.php
+- **Errore**: `missingType.generics` - HasFactory senza type parameter
+- **Correzione**: Aggiunto template type
+```php
+/**
+ * @template TFactory of \Illuminate\Database\Eloquent\Factories\Factory
+ */
+abstract class BaseModel extends Model
+{
+    /** @use HasFactory<TFactory> */
+    use \Modules\Xot\Models\Traits\HasXotFactory;
+}
+```
+
+#### 2. Activity.php
+- **Errore**: `class.notFound` - IdeHelperActivity non esiste
+- **Correzione**: Rimosso @mixin IdeHelperActivity, aggiunto HasFactory type
+```php
+class Activity extends SpatieActivity
+{
+    /** @use HasFactory<\Modules\Activity\Database\Factories\ActivityFactory> */
+    use \Modules\Xot\Models\Traits\HasXotFactory;
+}
+```
+
+#### 3. Snapshot.php
+- **Errore 1**: `missingType.iterableValue` - Property $state senza value type
+- **Errore 2**: `class.notFound` - IdeHelperSnapshot
+- **Errore 3**: `missingType.generics` - HasFactory
+- **Correzione**:
+```php
+/**
+ * @property array<string, mixed> $state
+ */
+class Snapshot extends SpatieSnapshot
+{
+    /** @use HasFactory<\Modules\Activity\Database\Factories\SnapshotFactory> */
+    use \Modules\Xot\Models\Traits\HasXotFactory;
+}
+```
+
+#### 4. StoredEvent.php
+- **Errore 1**: `class.notFound` - IdeHelperStoredEvent
+- **Errore 2**: `missingType.generics` - HasFactory
+- **Correzione**:
+```php
+class StoredEvent extends SpatieStoredEvent
+{
+    /** @use HasFactory<\Modules\Activity\Database\Factories\StoredEventFactory> */
+    use \Modules\Xot\Models\Traits\HasXotFactory;
+}
+```
+
+## Pattern Identificati
+
+### 1. HasFactory Generic Type
+Sempre specificare il tipo di Factory:
+```php
+/** @use HasFactory<\Modules\ModuleName\Database\Factories\ModelFactory> */
+use \Modules\Xot\Models\Traits\HasXotFactory;
+```
+
+### 2. Array Properties
+Specificare sempre il tipo degli elementi:
+```php
+/** @property array<string, mixed> $propertyName */
+```
+
+### 3. IDE Helper Classes
+Rimuovere @mixin per classi IdeHelper* generate da ide-helper package (non esistono a runtime).
+
+## Risultato
+
+✅ **0 errori** in tutti i Models del modulo Activity!
+
+---
+
+**Aggiornato**: 2025-10-10T10:54:56+02:00
+**Aggiornato**: [DATE]T10:54:56+02:00
+
+
+<a id="phpstan-fixes-1-a7079d2c31"></a>
+
+## Correzioni PHPStan per il Modulo Activity
+
+Fonte `phpstan-fixes-1.md`
+
+#### Panoramica
+
+Il modulo Activity ha raggiunto un livello PHPStan 9, dimostrando un'elevata qualità del codice. Questo documento descrive le correzioni apportate per risolvere gli errori trovati al livello 10 e fornisce linee guida per il mantenimento di un alto standard di qualità del codice.
+
+#### Problemi Risolti
+
+##### 1. Errori nelle Migrazioni
+
+###### Problema
+Le chiamate a metodi su variabili `$table` di tipo mixed nelle migrazioni causavano errori perché PHPStan non poteva determinare il tipo corretto dell'oggetto:
+
+```php
+$table->bigIncrements('id');   // Cannot call method bigIncrements() on mixed.
+```
+
+###### Soluzione Implementata
+È stata aggiunta un'annotazione di tipo esplicita per le funzioni di callback utilizzate nelle migrazioni:
+
+```php
+/**
+ * @param Blueprint $table
+ */
+function (Blueprint $table) {
+    $table->bigIncrements('id');
+    // ...
+}
+```
+
+Le migrazioni corrette sono:
+- `2023_03_31_103350_create_activity_table.php`
+- `2023_10_30_103350_create_stored_events_table.php`
+- `2023_10_31_103350_create_snapshots_table.php`
+
+#### Linee Guida per il Futuro
+
+Per mantenere questo alto livello di qualità del codice, seguire queste linee guida quando si modificano o si aggiungono file al modulo Activity:
+
+##### 1. Migrazioni
+
+- Utilizzare sempre la dichiarazione del tipo `Blueprint` per il parametro `$table` in tutte le funzioni di callback delle migrazioni
+- Usare annotazioni PHPDoc per parametri in funzioni callback
+
+##### 2. Modelli
+
+- Documentare tutte le proprietà dinamiche e le relazioni con annotazioni `@property` e `@property-read`
+- Dichiarare sempre i tipi di proprietà e i tipi di ritorno dei metodi
+
+##### 3. Controller e Action
+
+- Utilizzare la dichiarazione dei tipi per tutti i parametri e i valori di ritorno dei metodi
+- Documentare le eccezioni potenziali con `@throws`
+
+##### 4. Metodi e Funzioni
+
+- Usare le funzioni sicure della libreria `thecodingmachine/safe` quando si utilizzano funzioni PHP native che potrebbero restituire `FALSE` invece di generare eccezioni
+
+#### Errori Rimanenti a Livello 10
+
+Gli errori rimanenti al livello 10 sono principalmente legati alle migrazioni ed ai tipi mixed. Gli errori sono stati risolti utilizzando annotazioni di tipo appropriate.
+
+#### Conclusioni
+
+#### Collegamenti
+
+- [Torna a README](../../README.md)
+- [Vai a Struttura](raccolta-funzionalita-parte-a.md#structure-762facfb81)
+- [Vai a Bottlenecks](raccolta-funzionalita.md#bottlenecks-162feaeb51)
+- [Vai a Roadmap](raccolta-storie-e-requisiti.md#roadmap-51abe96bc4)
+
+Il modulo Activity dimostra un'eccellente qualità del codice, raggiungendo il livello 9 di PHPStan. Con le modifiche apportate alle migrazioni, il codice è ancora più solido. Queste correzioni possono essere utilizzate come modello per migliorare altri moduli.
+
+#### Collegamenti tra versioni di phpstan_fixes.md
+* [phpstan_fixes.md](../../laravel/Modules/Xot/docs/phpstan_fixes.md)
+* [phpstan_fixes.md](../../laravel/Modules/User/docs/phpstan_fixes.md)
+* [phpstan_fixes.md](../../laravel/Modules/User/docs/fixes/phpstan_fixes.md)
+* [phpstan_fixes.md](../../laravel/Modules/Activity/docs/phpstan_fixes.md)
+---
+module: theme
+topic: phpstan-fixes-1
+canonical: ../../../Themes/docs/shared-components/phpstan-fixes-1.md
+---
+
+See canonical documentation: ../../../Themes/docs/shared-components/phpstan-fixes-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/phpstan-fixes-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/phpstan-fixes-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/phpstan-fixes-1.md
+
+
+<a id="phpstan-fixes-activity-1-1925f23642"></a>
+
+## Correzioni PHPStan - Modulo Activity
+
+Fonte `phpstan-fixes-activity-1.md`
+
+#### 🚨 Errori PHPStan Risolti
+
+##### 1. StoredEventFactory.php - Type Safety
+**Errore**: `array_merge` con parametri mixed invece di array
+**Soluzione**: Cast esplicito per garantire type safety
+
+```php
+// ✅ CORRETTO
+'event_properties' => array_merge(
+    is_array($attributes['event_properties'] ?? []) ? $attributes['event_properties'] : [],
+    [
+        'user_id' => $this->faker->numberBetween(1, 100),
+        'action' => 'user_registered',
+    ]
+),
+```
+
+##### 2. ActivityMassSeeder.php - Factory Method
+**Errore**: `Activity::factory()` metodo non trovato
+**Soluzione**: Utilizzo diretto della factory class
+
+```php
+// ✅ CORRETTO
+$activities = \Modules\Activity\Database\Factories\ActivityFactory::new()
+    ->count(2000)
+    ->create([
+        'created_at' => Carbon::now()->subDays(rand(1, 90)),
+    ]);
+```
+
+##### 3. File Traduzione - Chiavi Duplicate
+**Errore**: Chiavi 'navigation' e 'fields' duplicate nei file DE e EN
+**Soluzione**: Rimozione sezioni duplicate alla fine dei file
+
+#### ✅ Risultati
+
+- **Type safety**: Garantita per factory
+- **Factory calls**: Corretti per seeder
+- **Translation files**: Chiavi duplicate rimosse
+- **PHPStan Level 9**: Compliance ripristinata
+
+*Ultimo aggiornamento: gennaio 2025*
+---
+module: theme
+topic: phpstan-fixes-activity-1
+canonical: ../../../Themes/docs/shared-components/phpstan-fixes-activity-1.md
+---
+
+See canonical documentation: ../../../Themes/docs/shared-components/phpstan-fixes-activity-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/phpstan-fixes-activity-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/phpstan-fixes-activity-1.md
+See canonical documentation: ../../../Themes/docs/shared-components/phpstan-fixes-activity-1.md
+
+
+<a id="phpstan-fixes-activity-eb871c5d19"></a>
+
+## fix phpstan modulo activity
+
+Fonte `phpstan-fixes-activity.md`
+
+# Fix PHPStan — modulo Activity
+
+> Pattern riusabili e ultimo scan; **updated** in YAML — mai date nel nome file.
+
+## Ultimo scan — risolto (0 errori)
+
+**Issue:** [provtv/module_activity_fila5#10](https://github.com/provtv/module_activity_fila5/issues/10)
+
+| Area | Fix applicato |
+|------|----------------|
+| `ListLogActivities.php` | `translationToString()` per `__()` → stringa |
+| `*Form.php` / `ActivityInfolist.php` | `@return array<string, Filament\Schemas\Components\Component>` |
+| `ActivitysTable.php` | PHPDoc duplicato rimosso |
+| `lang/it/snapshot.php` | Chiavi duplicate rimosse |
+
+---
+
+## phpstan fixes per modulo activity
+
+**Stato attuale (2026-06-10)**: `./vendor/bin/phpstan analyse Modules/Activity` → **0 errori** (livello max, senza baseline e senza modifiche a `phpstan.neon`).
+
+### test pest/phpunit (causa principale delle segnalazioni)
+
+- **Contesto**: il codice `app/` era già conforme; oltre 1000 errori erano nei test (Pest + factory + asserzioni migrate male).
+- **Factory**: `Model::factory()->create()` è `mixed` per PHPStan → usare `XxxFactory::new()->createOne()` per un record e `->count(n)->create()` per batch.
+- **Asserzioni**: sostituire `expect()` e `$this->assert*` nelle closure Pest con `PHPUnit\Framework\Assert` (PHPStan tipizza `$this` come `TestCall`, non `TestCase`).
+- **Modelli concreti**: evitare `new BaseModel` (astratto) → `TestActivityModel` o classi in `tests/Fixtures/`.
+- **Relazioni / mock Filament**: stub concreti in `tests/Fixtures/` (es. `ListLogActivitiesActionStubs.php`) al posto di `Mockery` dove PHPStan non risolve l'unione.
+- **Logout senza utente**: creare `Logout` con utente reale e azzerare `user` via `ReflectionClass` (il costruttore non accetta `null`).
+- **Properties schemaless**: normalizzare `array|Collection` prima di `assertArrayHasKey` / `array_merge`.
+- **Script di supporto** (fuori da `Modules/Activity` per non essere analizzati): `laravel/scripts/activity/fix-phpstan-tests.php`.
+
+### listlogactivities (filament page)
+
+- **Problemi rilevati**:
+  - `getTitle()` dichiarato `string` ma PHPStan vedeva `mixed` (Htmlable|string).
+  - `createFieldLabelMap()` usava `mapWithKeys()` su una collection non tipizzata, producendo template `*NEVER*`.
+  - `Notification::title()` riceveva valori non tipizzati (`array|string|null`) generando errori `argument.type` e `cast.string`.
+
+- **Soluzioni applicate**:
+  - Normalizzazione di `getTitle()` con cast esplicito a `string` dopo gestione `Htmlable` → `string`.
+  - Tipizzazione esplicita di `createFieldLabelMap()` come `Collection<string, string>` e normalizzazione degli array figli con `array_values()` prima di `merge()` per rispettare i generics di Laravel Collection.
+  - Uso di `->title(fn (): string => (string) __('...'))` nelle notifiche, in modo che `Notification::title()` riceva sempre una `Closure<string>` sicura.
+
+### activity (modello spatie activitylog)
+
+- **Problemi rilevati**:
+  - Vari errori `return.type` su metodi statici wrapper del query builder (`query, selectRaw, latest, limit, with, count, clone, where*`) che creavano unioni di tipi incompatibili con il builder generico atteso da PHPStan.
+
+- **Soluzioni applicate**:
+  - Rimozione di tutti i wrapper statici superflui che delegavano semplicemente a `static::query()...`.
+  - Mantenimento delle sole annotazioni `@method` nella PHPDoc, affidando il contratto di tipo alla classe base `Spatie\Activitylog\Models\Activity` e ai suoi stub PHPStan.
+
+### activitymassseeder (seeder di massa)
+
+- **Problemi rilevati**:
+  - `method.notFound` e `method.nonObject` su `Snapshot::count()` e `StoredEvent::where(...)->count()` a causa di unioni di tipo sui builder generici.
+
+- **Soluzioni applicate**:
+  - Introduzione di variabili builder tipizzate:
+    - `/** @var \Illuminate\Database\Eloquent\Builder<Snapshot> $snapshotQuery */ $snapshotQuery = Snapshot::query();`
+    - `/** @var \Spatie\EventSourcing\StoredEvents\Models\EloquentStoredEventQueryBuilder<StoredEvent> $storedEventQuery */ $storedEventQuery = StoredEvent::query();`
+  - Tutte le chiamate a `count()` e `where()` avvengono ora su variabili con tipo noto, eliminando le ambiguità per PHPStan.
+
+### pattern riutilizzabili
+
+- **Non duplicare il query builder statico**: per modelli che estendono classi base Spatie o Laravel già supportate da PHPStan, evitare override statici dei metodi fluent e affidarsi a `@method` nella PHPDoc.
+- **Collection tipizzate**: quando si usa `mapWithKeys()` o `merge()` su componenti Filament, tipizzare chiaramente `Collection<int, Component>` → `Collection<string, string>` e normalizzare gli array con `array_values()`.
+- **Builder specializzati**: per builder custom (es. `EloquentStoredEventQueryBuilder`), assegnare sempre a una variabile annotata prima di invocare `count()/where()`.
+
+Queste regole vanno seguite per tutte le future modifiche al modulo Activity e aggiornate in questa doc quando emergono nuovi pattern di correzione.
+# Correzioni PHPStan - Modulo Activity
+
+## 🚨 Errori PHPStan Risolti
+
+### 1. StoredEventFactory.php - Type Safety
+**Errore**: `array_merge` con parametri mixed invece di array
+**Soluzione**: Cast esplicito per garantire type safety
+
+```php
+// ✅ CORRETTO
+'event_properties' => array_merge(
+    is_array($attributes['event_properties'] ?? []) ? $attributes['event_properties'] : [],
+    [
+        'user_id' => $this->faker->numberBetween(1, 100),
+        'action' => 'user_registered',
+    ]
+),
+```
+
+### 2. ActivityMassSeeder.php - Factory Method
+**Errore**: `Activity::factory()` metodo non trovato
+**Soluzione**: Utilizzo diretto della factory class
+
+```php
+// ✅ CORRETTO
+$activities = \Modules\Activity\Database\Factories\ActivityFactory::new()
+    ->count(2000)
+    ->create([
+        'created_at' => Carbon::now()->subDays(rand(1, 90)),
+    ]);
+```
+
+### 3. File Traduzione - Chiavi Duplicate
+**Errore**: Chiavi 'navigation' e 'fields' duplicate nei file DE e EN
+**Soluzione**: Rimozione sezioni duplicate alla fine dei file
+
+## ✅ Risultati
+
+- **Type safety**: Garantita per factory
+- **Factory calls**: Corretti per seeder
+- **Translation files**: Chiavi duplicate rimosse
+- **PHPStan Level 9**: Compliance ripristinata
+
+*Ultimo aggiornamento: gennaio 2025*
+
+
+<a id="phpstan-fixes-90094e7873"></a>
+
+## phpstan-fixes
+
+Fonte `phpstan-fixes.md`
+
+# PHPStan Fixes - Activity Module
+
+## Errori Risolti
+
+### 1. Constructor Return Type Error
+**File**: `app/Events/ActivityEvent.php`
+**Errore**: `Constructor of class Modules\Activity\Events\ActivityEvent has a return type`
+**Causa**: Il costruttore aveva un tipo di ritorno `void` che non è permesso in PHP
+**Soluzione**: Rimosso il tipo di ritorno dal costruttore
+
+```php
+// PRIMA (ERRATO)
+public function __construct(): void {
+    // $this->data = ['aaa' => 'bbb'];
+}
+
+// DOPO (CORRETTO)
+public function __construct() {
+    // $this->data = ['aaa' => 'bbb'];
+}
+```
+
+**Motivazione**: I costruttori in PHP non possono avere tipi di ritorno espliciti. Il tipo di ritorno è sempre implicito e non può essere dichiarato.
+
+**Business Logic**: L'evento `ActivityEvent` rappresenta un evento di attività nel sistema di logging. È utilizzato per tracciare le azioni degli utenti e le modifiche ai dati.
+
+### 2. PHPDoc Type Mismatch in Filament Resources
+**File**: `app/Filament/Resources/ActivityResource/Pages/EditActivity.php`
+**Errore**: `PHPDoc tag @var with type array<string, Filament\Actions\Action> is not subtype of native type array{Filament\Actions\DeleteAction}`
+**Causa**: Il PHPDoc dichiarava un tipo generico ma il metodo restituiva un tipo specifico
+**Soluzione**: Aggiornato il PHPDoc per riflettere il tipo effettivo restituito
+
+```php
+// PRIMA (ERRATO)
+/** @var array<string, \Filament\Actions\Action> */
+return [
+    DeleteAction::make(),
+];
+
+// DOPO (CORRETTO)
+/** @var array{\Filament\Actions\DeleteAction} */
+return [
+    DeleteAction::make(),
+];
+```
+
+### 3. PHPDoc Type Mismatch in Table Columns
+**File**: `app/Filament/Resources/ActivityResource/Pages/ListActivities.php`
+**Errore**: `PHPDoc tag @var with type array<string, Filament\Tables\Columns\Column> is not subtype of native type array{Filament\Tables\Columns\TextColumn, ...}`
+**Causa**: Il PHPDoc dichiarava un tipo generico ma il metodo restituiva solo TextColumn
+**Soluzione**: Aggiornato il PHPDoc per riflettere i tipi specifici delle colonne
+
+```php
+// PRIMA (ERRATO)
+/** @var array<string, \Filament\Tables\Columns\Column> */
+return [
+    TextColumn::make('id'),
+    TextColumn::make('description'),
+    // ... altri TextColumn
+];
+
+// DOPO (CORRETTO)
+/** @var array{\Filament\Tables\Columns\TextColumn, \Filament\Tables\Columns\TextColumn, ...} */
+return [
+    TextColumn::make('id'),
+    TextColumn::make('description'),
+    // ... altri TextColumn
+];
+```
+
+### 4. PHPDoc Type Mismatch in Snapshot Resource
+**File**: `app/Filament/Resources/SnapshotResource/Pages/ListSnapshots.php`
+**Errore**: Simile al precedente per le colonne della tabella snapshot
+**Soluzione**: Aggiornato il PHPDoc per riflettere i tipi specifici delle colonne
+
+### 5. PHPDoc Type Mismatch in StoredEvent Resource
+**File**: `app/Filament/Resources/StoredEventResource/Pages/ListStoredEvents.php`
+**Errore**: `PHPDoc tag @var with type array<string, Filament\Tables\Columns\Column> is not subtype of native type array{Filament\Tables\Columns\TextColumn, Filament\Tables\Columns\TextColumn, Filament\Tables\Columns\ViewColumn}`
+**Causa**: Il PHPDoc dichiarava un tipo generico ma il metodo restituiva tipi specifici misti
+**Soluzione**: Aggiornato il PHPDoc per riflettere i tipi specifici delle colonne
+
+```php
+// PRIMA (ERRATO)
+/** @var array<string, \Filament\Tables\Columns\Column> */
+return [
+    Tables\Columns\TextColumn::make('id'),
+    Tables\Columns\TextColumn::make('event_class'),
+    Tables\Columns\ViewColumn::make('event_properties'),
+];
+
+// DOPO (CORRETTO)
+/** @var array{\Filament\Tables\Columns\TextColumn, \Filament\Tables\Columns\TextColumn, \Filament\Tables\Columns\ViewColumn} */
+return [
+    Tables\Columns\TextColumn::make('id'),
+    Tables\Columns\TextColumn::make('event_class'),
+    Tables\Columns\ViewColumn::make('event_properties'),
+];
+```
+
+### 6. PHPDoc Issues in Models
+**File**: `app/Models/Activity.php`, `app/Models/Snapshot.php`, `app/Models/StoredEvent.php`
+**Errore**: `PHPDoc tag @mixin contains unknown class Eloquent` e `Class uses generic trait HasFactory but does not specify its types`
+**Causa**: PHPDoc con riferimenti a classi non esistenti e tipi generici mancanti
+**Soluzione**: Rimossi mixin problematici e aggiunti tipi generici appropriati
+
+```php
+// PRIMA (ERRATO)
+/**
+ * @mixin IdeHelperActivity
+ * @mixin \Eloquent
+ */
+class Activity extends SpatieActivity
+{
+    use HasFactory;
+
+// DOPO (CORRETTO)
+/**
+ * @extends \Illuminate\Database\Eloquent\Model<\Modules\Activity\Database\Factories\ActivityFactory>
+ */
+class Activity extends SpatieActivity
+{
+    use HasFactory;
+```
+
+### 7. Factory Generic Types
+**File**: `database/factories/ActivityFactory.php`
+**Errore**: `Class extends generic class Factory but does not specify its types`
+**Causa**: Factory senza tipo generico specificato
+**Soluzione**: Aggiunto tipo generico appropriato
+
+```php
+// PRIMA (ERRATO)
+class ActivityFactory extends Factory
+
+// DOPO (CORRETTO)
+/**
+ * @extends \Illuminate\Database\Eloquent\Factories\Factory<\Modules\Activity\Models\Activity>
+ */
+class ActivityFactory extends Factory
+```
+
+### 8. Seeder Method Issues
+**File**: `database/seeders/ActivityMassSeeder.php`
+**Errore**: `Call to an undefined method Collection::count()` e `Call to an undefined static method Activity::count()`
+**Causa**: Metodi non trovati sui modelli e collezioni
+**Soluzione**: Corretti i metodi di conteggio e aggiunti PHPDoc per metodi statici
+
+```php
+// PRIMA (ERRATO)
+$this->command->info("✅ Create " . $activities->count() . " attività di sistema");
+$totalActivities = Activity::count();
+
+// DOPO (CORRETTO)
+$this->command->info("✅ Create " . count($activities) . " attività di sistema");
+$totalActivities = Activity::count(); // Con PHPDoc aggiunto
+```
+
+### 9. Rector Configuration Issues
+**File**: `rector.php`
+**Errore**: `Class ReturnTypeFromStrictScalarReturnExprRector not found` e `Access to constant UP_TO_PHPUNIT_100 on an unknown class`
+**Causa**: Classi Rector non installate o non disponibili
+**Soluzione**: Commentate le regole Rector problematiche
+
+```php
+// PRIMA (ERRATO)
+$rectorConfig->rules([
+    ReturnTypeFromStrictScalarReturnExprRector::class,
+]);
+
+// DOPO (CORRETTO)
+// $rectorConfig->rules([
+//     ReturnTypeFromStrictScalarReturnExprRector::class,
+// ]);
+```
+
+## Pattern Identificati
+
+### Constructor Rules
+- I costruttori PHP non possono avere tipi di ritorno espliciti
+- Utilizzare PHPDoc per documentare il comportamento del costruttore
+- Evitare di dichiarare `void` come tipo di ritorno per i costruttori
+
+### PHPDoc Type Accuracy
+- I PHPDoc devono riflettere esattamente i tipi restituiti dai metodi
+- Utilizzare tipi specifici invece di tipi generici quando possibile
+- Per array con tipi misti, specificare tutti i tipi nell'ordine corretto
+
+### Filament Resource Patterns
+- Le risorse Filament hanno metodi che restituiscono array tipizzati
+- I metodi `getTableColumns()` restituiscono array di colonne specifiche
+- I metodi `getHeaderActions()` restituiscono array di azioni specifiche
+
+### Model Generic Types
+- I modelli che usano `HasFactory` devono specificare il tipo generico della factory
+- Utilizzare `@extends Model<FactoryClass>` per specificare i tipi generici
+- Evitare `@mixin` con classi non esistenti o non disponibili
+
+### Collection vs Array Methods
+- Utilizzare `count($collection)` invece di `$collection->count()` per le collezioni
+- I metodi statici dei modelli richiedono PHPDoc appropriato per essere riconosciuti
+- Le factory devono specificare il tipo del modello che creano
+
+## Business Logic Context
+
+### Activity Module
+Il modulo Activity gestisce il logging delle attività degli utenti nel sistema. Include:
+
+- **ActivityEvent**: Eventi di attività per il logging
+- **ActivityResource**: Gestione delle attività attraverso Filament
+- **SnapshotResource**: Gestione degli snapshot degli eventi
+- **StoredEventResource**: Gestione degli eventi memorizzati
+
+### Filament Integration
+Il modulo utilizza Filament per fornire interfacce amministrative per:
+- Visualizzazione delle attività degli utenti
+- Gestione degli snapshot degli eventi
+- Monitoraggio degli eventi memorizzati
+
+## Collegamenti
+- [README.md](../../README.md)
+- [README.md](readme.md)
+- [Activity Logging Documentation](activity-logging.md)
+- [Filament Resources Documentation](raccolta-interfaccia.md#filament-resources-6175c283df)
+# PHPStan Analysis Report for Activity Module
+
+**Date:** December 23, 2025
+
+**Outcome:**
+The `Activity` module has been analyzed with PHPStan (as part of a full `Modules` directory scan), and **no errors were found**. This indicates that the module currently adheres to the project's PHPStan configuration and coding standards.
+
+**Next Steps:**
+While no errors were detected by PHPStan, continuous vigilance is required. Future development and modifications within this module should always be followed by PHPStan analysis to maintain this high standard. Additionally, `phpmd` and `phpinsights` analysis should be performed on any modified files to ensure overall code quality.
+
+
+<a id="phpstan-ignore-audit-68ddf594ea"></a>
+
+## Audit @phpstan-ignore — Activity
+
+Fonte `phpstan-ignore-audit.md`
+
+# Audit `@phpstan-ignore` — Activity
+
+Un solo hit reale in `app/`: `app/Traits/HasSnapshots.php:7`, `trait.unused`. (Il
+secondo match di `grep -rn "@phpstan-ignore"` è un falso positivo: una stringa
+regex letterale in `tools/convert-pest-to-assert.php`, non una soppressione.)
+
+## Verdetto: rimosso, non motivato
+
+`HasSnapshots` era un trait placeholder vuoto (solo un commento "can be extended"),
+zero consumer in tutto `Modules/` (verificato con grep). Non è un caso analogo a
+`Xot/app/Traits/EnumIntegerTrait.php` (API di piattaforma pubblicata, motivazione
+scritta accanto all'ignore): qui non c'era nessuna motivazione, solo codice morto.
+
+Storia del file, utile a chi lo ritrova una terza volta: cancellato in `696303d6`
+("drop empty traits kept alive by a phpstan-ignore", story 5.16). Ripristinato
+brevemente lo stesso giorno da un altro agente con un'implementazione vera
+(`getPaginator`/`setPaginator`), che introduceva però una dipendenza da una
+property `$paginator` inesistente nelle classi del dominio — dead code diverso,
+stessi zero consumer, 2 errori PHPStan reali documentati in
+`docs/chat/hassnapshots-due-errori-per-chi-lo-possiede.md`. Poi tornato di nuovo
+alla forma vuota originale nel commit `eed19a96` (31 agosto 2026, autore locale
+`Marco Xot`, messaggio ".", 12 inserzioni — firma della reimportazione
+laraxot/master, non una modifica intenzionale).
+
+Rimosso di nuovo oggi, stessa diagnosi di `696303d6`. Se ricompare una quarta
+volta, la causa è a monte (storia condivisa `laraxot/dev` mai sistemata), non
+questo file — vedi story `5.27-laraxot-master-pollution-ricorrente`.
+
+
+<a id="phpstan-l10-coverage-1eeac5ec08"></a>
+
+## PHPStan Level 10 Compliance - Activity Module
+
+Fonte `phpstan-l10-coverage.md`
+
+Testo uguale o quasi a [PHPStan Level 10 Compliance - Activity Module](../argomenti/qualita-del-codice.md#phpstan-l10-coverage-bc7f6bd0f1). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-verifiche-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**PHPStan Level 10 Compliance - Activity Module**
+
+
+<a id="phpstan-quality-rules-784e994e09"></a>
+
+## PHPStan Quality Rules
+
+Fonte `phpstan-quality-rules.md`
+
+# PHPStan Quality Rules
+
+## ⚠️ REGOLA CRITICA: NON ESCLUDERE MAI I TEST DA PHPSTAN
+
+### ❌ COSA NON FARE MAI
+
+**NON aggiungere mai i test a `excludePaths` in phpstan.neon:**
+
+```yaml
+# ❌ COMPLETAMENTE SBAGLIATO - NON FARE MAI!
+excludePaths:
+    - ./Modules/Activity/tests/*
+    - ./*/tests/*
+```
+
+### ✅ PERCHÉ È FONDAMENTALE ANALIZZARE I TEST
+
+#### 1. **I Test Sono Codice di Produzione**
+I test non sono "codice secondario" - sono codice di produzione che:
+- Documenta il comportamento atteso del sistema
+- Garantisce la correttezza delle funzionalità
+- Previene regressioni
+- Serve come documentazione vivente
+
+**Se i test hanno errori di tipo, il nostro sistema di qualità è compromesso.**
+
+#### 2. **Problemi di Type Safety nei Test**
+Escludere i test da PHPStan nasconde:
+- Errori di tipo nelle asserzioni
+- Mock configurati incorrettamente
+- Factory che generano dati invalidi
+- Test che passano per motivi sbagliati (false positive)
+
+#### 3. **Degrado Progressivo della Qualità**
+Escludere i test porta a:
+```php
+// ❌ Senza PHPStan, questi errori passano inosservati:
+test('example', function () {
+    $user = User::factory()->create();
+    expect($user->nane)->toBe('John');  // Typo: "nane" invece di "name"
+});
+
+test('another', function () {
+    $service = new UserService();
+    $result = $service->process(123);  // Passa int invece di User
+    expect($result)->toBeTrue();       // Il test passa, ma è sbagliato!
+});
+```
+
+#### 4. **Violazione dei Principi di Quality Excellence**
+Questo progetto ha raggiunto:
+- ✅ 94.5% Quality Score
+- ✅ 99.8% Low Complexity
+- ✅ Zero PHPStan Errors
+
+**Escludere i test da PHPStan mina questi risultati.**
+
+### ✅ APPROCCIO CORRETTO
+
+#### Opzione 1: Risolvere gli Errori (PREFERITO)
+```php
+// ✅ Fix the actual issues in tests
+test('creates user correctly', function (): void {
+    /** @var User $user */
+    $user = User::factory()->create([
+        'name' => 'John Doe',
+    ]);
+
+    expect($user)
+        ->toBeInstanceOf(User::class)
+        ->name->toBe('John Doe');
+});
+```
+
+#### Opzione 2: Usare Ignore Specifici (Solo se Necessario)
+Se ci sono errori legittimi nei test (es. test delle eccezioni), usa ignore specifici:
+
+```yaml
+# ✅ Ignore specifico e documentato
+ignoreErrors:
+    # Pest closure $this-> dynamic properties - legittimo in Pest
+    - identifier: property.notFound
+      path: */tests/*
+```
+
+**Ma solo per pattern specifici e documentati, MAI per escludere tutti i test!**
+
+#### Opzione 3: Configurazioni Per-Module (Advanced)
+Ogni modulo può avere il suo `phpstan.neon.dist`:
+
+```yaml
+# Modules/Activity/phpstan.neon.dist
+includes:
+    - ../../phpstan.neon
+
+parameters:
+    # Configurazioni specifiche per Activity module
+    # MA COMUNQUE ANALIZZA I TEST!
+```
+
+### 🎯 LINEE GUIDA PER MANTENERE LA QUALITÀ
+
+1. **Tutti i test devono passare PHPStan** senza esclusioni
+2. **Usa type hints espliciti** nei test come nel codice di produzione
+3. **I factory devono generare dati type-safe**
+4. **Le asserzioni devono essere type-safe**
+5. **I mock devono avere type hints corretti**
+
+### 📊 METRICHE DI QUALITÀ DEI TEST
+
+```bash
+# Analizza i test con PHPStan
+./vendor/bin/phpstan analyse Modules/Activity/tests --level=max
+
+# I test devono avere:
+# - Zero errori PHPStan
+# - Coverage ≥ 80%
+# - Complexity ≤ 10 per method
+```
+
+### 🚫 CONSEGUENZE DELL'ESCLUSIONE DEI TEST
+
+Se escludi i test da PHPStan:
+1. ❌ Perdi la garanzia di type safety
+2. ❌ I test possono avere false positive
+3. ❌ Il refactoring diventa pericoloso
+4. ❌ La qualità degrada progressivamente
+5. ❌ Si perdono i benefici dell'analisi statica
+
+### ✅ ESEMPIO DI TEST CON PIENO TYPE SAFETY
+
+```php
+<?php
+
+declare(strict_types=1);
+
+use Modules\Activity\Models\Activity;
+use Modules\User\Models\User;
+
+test('activity is logged correctly', function (): void {
+    // Type-safe factory usage
+    /** @var User $user */
+    $user = User::factory()->create();
+
+    // Type-safe action
+    $activity = Activity::create([
+        'user_id' => $user->id,
+        'action' => 'login',
+        'description' => 'User logged in',
+    ]);
+
+    // Type-safe assertions
+    expect($activity)
+        ->toBeInstanceOf(Activity::class)
+        ->user_id->toBe($user->id)
+        ->action->toBe('login');
+
+    // Type-safe database assertion
+    assertDatabaseHas(Activity::class, [
+        'user_id' => $user->id,
+        'action' => 'login',
+    ]);
+});
+```
+
+## 📝 RICORDA
+
+> **"Se i tuoi test non passano PHPStan, i tuoi test non sono affidabili."**
 >
-> - Error found: unresolved Git conflict markers around the coverage section between `Notify/*` and `Tenant/*`.
-> - Resolution applied: kept the additional `Quaeris/*` and `healthcare_app/*` coverage rows because they extend the report, then removed the raw merge markers (`<<<<<<<`, `=======`, `>>>>>>>`).
+> **"Code that isn't analyzed is code that can't be trusted."**
 
-   PASS  Modules\Activity\tests\Feature\Actions\ListLogActivitiesActionTest
-  ✓ action can be instantiated                                           0.79s
-  ✓ action has correct configuration                                     0.67s
-  ✓ action generates a log-activity URL containing record key            0.78s
+---
 
-   PASS  Modules\Activity\tests\Feature\ActivityBusinessLogicTest
-  ✓ Activity Business Logic → it can create activity with basic informa… 0.57s
-  ✓ Activity Business Logic → it can track user authentication activiti… 0.57s
-  ✓ Activity Business Logic → it can track model crud activities         0.57s
-  ✓ Activity Business Logic → it can use batch uuid for grouping activi… 0.57s
-  ✓ Activity Business Logic → it can filter activities by log name       0.86s
-  ✓ Activity Business Logic → it can handle activity with complex prope… 0.57s
+**Documento creato per prevenire la pratica sbagliata di escludere i test dall'analisi statica.**
 
-   PASS  Modules\Activity\tests\Feature\ActivityEventSourcingTest
-  ✓ activity event sourcing lifecycle works correctly                    0.58s
-  ✓ activity can be queried with complex scopes                          0.59s
-  ✓ snapshot creation and retrieval works correctly                      0.57s
-  ✓ stored event creation and event reconstruction works                 0.88s
-  ✓ activity batch operations work correctly                             0.58s
-  ✓ activity with batch scope returns correct results                    0.59s
-  ✓ activity properties support complex nested structures                0.58s
-  ✓ snapshot state maintains data integrity with large datasets          0.57s
-  ✓ stored event handles complex event properties with nested arrays     0.57s
+**Data:** 2025-10-10
+**Data:** [DATE]
+**Severity:** CRITICA
+**Categoria:** Code Quality & Testing Standards
 
-   PASS  Modules\Activity\tests\Feature\ActivityIntegrationTest
-  ✓ activity module models work together in integrated scenarios         0.60s
-  ✓ activity batch processing with multiple models                       0.58s
-  ✓ activity module handles concurrent operations correctly              0.62s
-  ✓ activity module supports complex query patterns                      0.59s
-  ✓ activity module handles data consistency across models               0.58s
-  ✓ activity module supports bulk operations efficiently                 0.57s
 
-   PASS  Modules\Activity\tests\Feature\ActivityManagementTest
-  ✓ user can create activity                                             0.58s
-  ✓ activity can be updated                                              0.58s
-  ✓ activity can be deleted                                              0.58s
-  ✓ activity belongs to user                                             0.58s
+<a id="phpstan-stabilization-4902698b6b"></a>
 
-   PASS  Modules\Activity\tests\Feature\BaseModelBusinessLogicPestTest
-  ✓ can create base model instance                                       0.58s
-  ✓ has correct connection setting                                       0.58s
-  ✓ has correct primary key setting                                      0.57s
-  ✓ has correct timestamps setting                                       0.59s
-  ✓ has correct per page setting                                         0.57s
-  ✓ has correct snake attributes setting                                 0.57s
-  ✓ has correct casts configuration                                      0.58s
-  ✓ can use factory                                                      0.61s
-  ✓ has updater trait                                                    0.58s
-  ✓ has has factory trait                                                0.57s
-  ✓ can handle uuid generation                                           0.58s
-  ✓ can handle timestamps                                                0.58s
-  ✓ can handle soft deletes                                              0.58s
-  ✓ can handle published at timestamp                                    0.58s
-  ✓ can handle created by tracking                                       0.57s
-  ✓ has correct fillable configuration                                   0.58s
-  ✓ can access attributes                                                0.57s
-  ✓ has correct table name                                               0.58s
-  ✓ has timestamps enabled                                               0.58s
-  ✓ can get connection                                                   0.58s
+## PHPStan Stabilization - Activity Module
 
-   PASS  Modules\Activity\tests\Feature\BaseModelBusinessLogicTest
-  ✓ BaseModel Business Logic → it can create base model instance         0.60s
-  ✓ BaseModel Business Logic → it has correct connection setting         0.58s
-  ✓ BaseModel Business Logic → it has correct primary key setting        0.58s
-  ✓ BaseModel Business Logic → it has correct timestamps setting         0.58s
-  ✓ BaseModel Business Logic → it has correct per page setting           0.58s
-  ✓ BaseModel Business Logic → it has correct snake attributes setting   0.59s
-  ✓ BaseModel Business Logic → it has correct casts configuration        0.58s
-  ✓ BaseModel Business Logic → it can use factory                        0.61s
-  ✓ BaseModel Business Logic → it has updater trait                      0.58s
-  ✓ BaseModel Business Logic → it has has factory trait                  0.58s
-  ✓ BaseModel Business Logic → it can handle uuid generation             0.58s
-  ✓ BaseModel Business Logic → it can handle timestamps                  0.57s
-  ✓ BaseModel Business Logic → it can handle soft deletes                0.59s
-  ✓ BaseModel Business Logic → it can handle published at timestamp      0.60s
-  ✓ BaseModel Business Logic → it can handle user tracking fields        0.58s
-  ✓ BaseModel Business Logic → it has correct hidden attributes          0.58s
-  ✓ BaseModel Business Logic → it can use connection methods             0.58s
-  ✓ BaseModel Business Logic → it can use table methods                  0.58s
-  ✓ BaseModel Business Logic → it can use key methods                    0.59s
-  ✓ BaseModel Business Logic → it can use timestamp methods              0.58s
-  ✓ BaseModel Business Logic → it can use per page methods               0.58s
-  ✓ BaseModel Business Logic → it can use snake attributes methods       0.58s
-  ✓ BaseModel Business Logic → it can use casts methods                  0.58s
-  ✓ BaseModel Business Logic → it can use fillable methods               0.58s
-  ✓ BaseModel Business Logic → it can use hidden methods                 0.59s
+Fonte `phpstan-stabilization.md`
 
-   PASS  Modules\Activity\tests\Feature\CodeQualityTest
-  ✓ all php files have valid syntax                                      3.12s
-  ✓ main classes exist and are instantiable                              0.58s
-  ✓ configuration files exist                                            0.58s
-  ✓ translations exist and are structured                                0.58s
-  ✓ views exist and are valid                                            0.58s
-  ✓ service provider configuration                                       0.58s
-  ✓ documentation is up to date                                          0.59s
+# PHPStan Stabilization - Activity Module
 
-   PASS  Modules\Activity\tests\Feature\Filament\Actions\ListLogActivitiesActionTest
-  ✓ action has correct default name                                      0.58s
-  ✓ action tooltip is translated correctly                               0.59s
-  ✓ action is configured correctly                                       0.58s
-  ✓ action generates correct URL for activity log page                   0.58s
+This document tracks the systematic effort to achieve and maintain PHPStan Level 10 compliance for the Activity module, focusing on type safety, architectural robustness, and the "Super Mucca" methodology.
 
-   PASS  Modules\Activity\tests\Feature\PHPStanComplianceTest
-  ✓ phpstan placeholder                                                  0.57s
-  ✓ classes extend correct base classes                                  0.59s
-  ✓ translations are properly structured                                 0.58s
-  ✓ service provider configuration                                       0.58s
-  ✓ views exist and are structured                                       0.59s
+## Strategy
 
-   PASS  Modules\Activity\tests\Feature\SnapshotBusinessLogicTest
-  ✓ it can create snapshot with basic information                        0.58s
-  ✓ it can create snapshot with complex state                            0.59s
-  ✓ it can manage snapshot versioning                                    0.60s
-  ✓ it can query snapshots by aggregate uuid                             0.58s
-  ✓ it can query snapshots by version                                    0.59s
-  ✓ it can handle snapshot with empty state                              0.59s
-  ✓ it can handle snapshot with empty array state                        0.59s
-  ✓ it can restore state from snapshot                                   0.58s
-  ✓ it can compare snapshot versions                                     0.58s
-  ✓ it can handle snapshot with timestamps                               0.59s
-  ✓ it can query snapshots by date range                                 0.59s
-  ✓ it can handle snapshot with metadata                                 0.59s
+- **Architectural Alignment**: Ensure all components follow the Laraxot methodology (e.g., using `XotBase` classes).
+- **Type Narrowing**: Move away from `mixed` types in favor of specific Collection shapes and explicit type-hints.
+- **PHPDoc Precision**: Use `@var` tags to assist PHPStan where type inference is ambiguous, ensuring variable names in tags match actual code.
+- **Redundancy Removal**: Delete unnecessary PHPDoc tags that conflict with automated type detection or cause `variableNotFound` errors.
 
-   PASS  Modules\Activity\tests\Feature\StoredEventBusinessLogicTest
-  ✓ it can create stored event with basic information                    0.59s
-  ✓ it can create stored event with complex properties                   0.59s
-  ✓ it can manage event versioning                                       0.58s
-  ✓ it can query events by aggregate uuid                                0.58s
-  ✓ it can query events by event class                                   0.58s
-  ✓ it can handle event with empty properties                            0.62s
-  ✓ it can handle event with null properties                             0.58s
-  ✓ it can restore event from stored event                               0.58s
-  ✓ it can compare event versions                                        0.57s
-  ✓ it can handle event with timestamps                                  0.60s
-  ✓ it can query events by date range                                    0.60s
-  ✓ it can handle event with metadata                                    0.58s
+## Corrections History
 
-   PASS  Modules\Activity\tests\Feature\TempActivityTest
-  ✓ it can create activity with basic information                        0.59s
+### 1. ActivityLogger Stabilization
+- **Issue**: `varTag.variableNotFound` errors caused by redundant `@var Collection $activities` tags on return statements.
+- **Action**: Removed 4 redundant tags.
+- **Result**: Resolved baseline errors and improved code readability.
 
-   PASS  Modules\Activity\tests\Unit\EventSourcingBusinessLogicTest
-  ✓ Event Sourcing Business Logic → Activity Logging Business Logic → i… 0.25s
-  ✓ Event Sourcing Business Logic → Activity Logging Business Logic → i… 0.24s
-  ✓ Event Sourcing Business Logic → Activity Logging Business Logic → i… 0.24s
-  ✓ Event Sourcing Business Logic → Activity Logging Business Logic → i… 0.24s
-  ✓ Event Sourcing Business Logic → Activity Logging Business Logic → i… 0.23s
-  ✓ Event Sourcing Business Logic → Event Sourcing Business Logic → it…  0.24s
-  ✓ Event Sourcing Business Logic → Event Sourcing Business Logic → it…  0.24s
-  ✓ Event Sourcing Business Logic → Event Sourcing Business Logic → it…  0.23s
-  ✓ Event Sourcing Business Logic → Event Sourcing Business Logic → it…  0.23s
-  ✓ Event Sourcing Business Logic → Event Sourcing Business Logic → it…  0.24s
-  ✓ Event Sourcing Business Logic → Snapshot Business Logic → it create… 0.23s
-  ✓ Event Sourcing Business Logic → Snapshot Business Logic → it preser… 0.23s
-  ✓ Event Sourcing Business Logic → Snapshot Business Logic → it valida… 0.24s
-  ✓ Event Sourcing Business Logic → Snapshot Business Logic → it ensure… 0.24s
-  ✓ Event Sourcing Business Logic → Event Replay Business Logic → it ha… 0.23s
-  ✓ Event Sourcing Business Logic → Event Replay Business Logic → it va… 0.25s
-  ✓ Event Sourcing Business Logic → Event Replay Business Logic → it ha… 0.23s
-  ✓ Event Sourcing Business Logic → Performance and Scalability Logic →… 0.23s
-  ✓ Event Sourcing Business Logic → Performance and Scalability Logic →… 0.24s
-  ✓ Event Sourcing Business Logic → Performance and Scalability Logic →… 0.24s
+### 2. General Namespace and Baseline Cleanup
+- Systematic resolution of namespace mismatches and missing class references from the initial PHPStan Level 10 report.
 
-   PASS  Modules\Activity\tests\Unit\Filament\ResourceExtensionTest
-  ✓ activity resources extend xot base resource                          0.01s
-  ✓ activity resource does not implement unnecessary methods
-  ✓ activity resource implements required getFormSchema method
-  ✓ snapshot resource should not implement unnecessary methods
-  ✓ stored event resource should not implement unnecessary methods
-  ✓ activity resource has correct model configuration
-  ✓ activity resource form schema returns array
-  ✓ snapshot resource form schema returns array
-  ✓ stored event resource form schema returns array
-  ✓ resources use proper xot base resource functionality
-  ✓ resources follow xot base resource naming conventions
+---
+*This document is maintained as a living record of the module's quality status.*
 
-   WARN  Modules\Activity\tests\Unit\Listeners\LoginListenerTest
-  - login listener is registered for login event → LoginListener is not… 0.58s
-  ✓ login listener can be instantiated                                   0.59s
-  ✓ login listener has handle method                                     0.59s
-  ✓ login listener handle method is callable                             0.58s
 
-   WARN  Modules\Activity\tests\Unit\Listeners\LogoutListenerTest
-  - logout listener is registered for logout event → LogoutListener may… 0.60s
-  ✓ logout listener can be instantiated                                  0.58s
-  ✓ logout listener has handle method                                    0.60s
-  ✓ logout listener handle method accepts logout event                   0.60s
-  ✓ logout listener handles event without user gracefully                0.59s
+<a id="phpstan-syntax-fixes-4943993eae"></a>
 
-   PASS  Modules\Activity\tests\Unit\Models\ActivityBusinessLogicTest
-  ✓ Activity Business Logic → activity has correct connection configured
-  ✓ Activity Business Logic → activity has expected fillable fields
-  ✓ Activity Business Logic → activity extends spatie activity functionality
-  ✓ Activity Business Logic → activity has scope methods documented
+## PHPStan Syntax Fixes - Modulo Activity
 
-   PASS  Modules\Activity\tests\Unit\Models\ActivityTest
-  ✓ a basic module pest test runs
+Fonte `phpstan-syntax-fixes.md`
 
-   PASS  Modules\Activity\tests\Unit\Models\BaseModelTest
-  ✓ base model extends eloquent model                                    0.58s
-  ✓ base model has correct table name                                    0.58s
-  ✓ base model can be instantiated                                       0.58s
-  ✓ base model has proper inheritance chain                              0.59s
-  ✓ base model has timestamps enabled                                    0.58s
+# PHPStan Syntax Fixes - Modulo Activity
 
-   PASS  Modules\Activity\tests\Unit\Models\SnapshotBusinessLogicTest
-  ✓ Snapshot Business Logic → snapshot has correct connection configured
-  ✓ Snapshot Business Logic → snapshot has expected fillable fields for event sourcing
-  ✓ Snapshot Business Logic → snapshot extends eloquent snapshot from spatie
-  ✓ Snapshot Business Logic → snapshot has query builder methods documented
+**Data**: 2025-01-11
+**Versione PHPStan**: 1.12.x
+**Livello**: max
+**Status**: ✅ TUTTI I SYNTAX ERRORS RISOLTI
 
-   PASS  Modules\Activity\tests\Unit\Models\StoredEventBusinessLogicTest
-  ✓ StoredEvent Business Logic → stored event has correct connection configured
-  ✓ StoredEvent Business Logic → stored event has correct table configured
-  ✓ StoredEvent Business Logic → stored event has expected fillable fields for event sourcing
-  ✓ StoredEvent Business Logic → stored event extends eloquent stored event for event sourcing
-  ✓ StoredEvent Business Logic → stored event has query builder methods documented
+## 🔧 Correzioni Implementate
 
-  Tests:    2 skipped, 171 passed (864 assertions)
-  Duration: 83.09s
+### 1. SnapshotBusinessLogicTest.php - Missing Import
 
-  Activity/app/Actions/ActivityLogger [90m...................................[39m [31m0.0%[39m
-  Activity/app/Actions/LogActivityAction [90m................................[39m [31m0.0%[39m
-  Activity/app/Actions/LogModelCreatedAction [90m............................[39m [31m0.0%[39m
-  Activity/app/Actions/LogModelDeletedAction [90m............................[39m [31m0.0%[39m
-  Activity/app/Actions/LogModelUpdatedAction [90m............................[39m [31m0.0%[39m
-  Activity/app/Actions/LogUserLoginAction [90m...............................[39m [31m0.0%[39m
-  Activity/app/Actions/LogUserLogoutAction [90m..............................[39m [31m0.0%[39m
-  Activity/app/Actions/RestoreActivityAction [90m............................[39m [31m0.0%[39m
-  Activity/app/Events/ActivityEvent [90m.....................................[39m [31m0.0%[39m
-  Activity/app/Filament/Actions/ListLogActivitiesAction [90m.................[39m [31m0.0%[39m
-  Activity/app/Filament/Pages/Concerns/CanPaginate [90m......................[39m [31m0.0%[39m
-  Activity/app/Filament/Pages/Dashboard [90m...............................[39m [32m100.0%[39m
-  Activity/app/Filament/Pages/ListLogActivities [90m.........................[39m [31m0.0%[39m
-  Activity/app/Filament/Resources/ActivityResource [90m......................[39m [31m0.0%[39m
-  Activity/app/Filament/Resources/ActivityResource/Pages/CreateActivi…  [32m100.0%[39m
-  Activity/app/Filament/Resources/ActivityResource/Pages/EditActivity [90m...[39m [31m0.0%[39m
-  Activity/app/Filament/Resources/ActivityResource/Pages/ListActiviti… [90m..[39m [31m0.0%[39m
-  Activity/app/Filament/Resources/SnapshotResource [90m......................[39m [31m0.0%[39m
-  Activity/app/Filament/Resources/SnapshotResource/Pages/CreateSnapsh…  [32m100.0%[39m
-  Activity/app/Filament/Resources/SnapshotResource/Pages/EditSnapshot [90m.[39m [32m100.0%[39m
-  Activity/app/Filament/Resources/SnapshotResource/Pages/ListSnapshot… [90m..[39m [31m0.0%[39m
-  Activity/app/Filament/Resources/StoredEventResource [90m...................[39m [31m0.0%[39m
-  Activity/app/Filament/Resources/StoredEventResource/Pages/CreateSto…  [32m100.0%[39m
-  Activity/app/Filament/Resources/StoredEventResource/Pages/EditStore…  [32m100.0%[39m
-  Activity/app/Filament/Resources/StoredEventResource/Pages/ListStore… [90m..[39m [31m0.0%[39m
-  Activity/app/Listeners/LoginListener [90m..................................[39m [31m0.0%[39m
-  Activity/app/Listeners/LogoutListener [90m.................................[39m [31m0.0%[39m
-  Activity/app/Models/Activity [90m........................................[39m [32m100.0%[39m
-  Activity/app/Models/BaseModel [90m.........................................[39m [31m0.0%[39m
-  Activity/app/Models/Policies/ActivityBasePolicy [90m.......................[39m [31m0.0%[39m
-  Activity/app/Models/Policies/ActivityPolicy [90m...........................[39m [31m0.0%[39m
-  Activity/app/Models/Policies/SnapshotPolicy [90m...........................[39m [31m0.0%[39m
-  Activity/app/Models/Policies/StoredEventPolicy [90m........................[39m [31m0.0%[39m
-  Activity/app/Models/Snapshot [90m........................................[39m [32m100.0%[39m
-  Activity/app/Models/StoredEvent [90m.....................................[39m [32m100.0%[39m
-  Activity/app/Traits/HasEvents [90m.........................................[39m [31m0.0%[39m
-  Activity/app/Traits/HasSnapshots [90m....................................[39m [32m100.0%[39m
-  Chart/app/Actions/Chart/GetFontFamilyOptions [90m..........................[39m [31m0.0%[39m
-  Chart/app/Actions/Chart/GetFontStyleOptions [90m...........................[39m [31m0.0%[39m
-  Chart/app/Actions/Chart/GetTypeOptions [90m................................[39m [31m0.0%[39m
-  Chart/app/Actions/ChartJs/ExportToPngAction [90m...........................[39m [31m0.0%[39m
-  Chart/app/Actions/ChartJs/ExportToSvgAction [90m...........................[39m [31m0.0%[39m
-  Chart/app/Actions/ChartJs/SavePngToFileAction [90m.........................[39m [31m0.0%[39m
-  Chart/app/Actions/ChartJs/SaveSvgToFileAction [90m.........................[39m [31m0.0%[39m
-  Chart/app/Actions/ExportChartFromWidgetAction [90m.........................[39m [31m0.0%[39m
-  Chart/app/Actions/ExportChartToPngAction [90m..............................[39m [31m0.0%[39m
-  Chart/app/Actions/ExportChartToSvgAction [90m..............................[39m [31m0.0%[39m
-  Chart/app/Actions/JpGraph/ApplyGraphStyleAction [90m.......................[39m [31m0.0%[39m
-  Chart/app/Actions/JpGraph/ApplyPlotStyleAction [90m........................[39m [31m0.0%[39m
-  Chart/app/Actions/JpGraph/GetGraphAction [90m..............................[39m [31m0.0%[39m
-  Chart/app/Actions/JpGraph/V1/Bar2Action [90m...............................[39m [31m0.0%[39m
-  Chart/app/Actions/JpGraph/V1/Bar3Action [90m...............................[39m [31m0.0%[39m
-  Chart/app/Actions/JpGraph/V1/Horizbar1Action [90m..........................[39m [31m0.0%[39m
-  Chart/app/Actions/JpGraph/V1/LineSubQuestionAction [90m....................[39m [31m0.0%[39m
-  Chart/app/Actions/JpGraph/V1/Pie1Action [90m...............................[39m [31m0.0%[39m
-  Chart/app/Actions/JpGraph/V1/PieAvgAction [90m.............................[39m [31m0.0%[39m
-  Chart/app/Actions/Widget/RenderChartWidgetHtmlAction [90m..................[39m [31m0.0%[39m
-  Chart/app/Actions/Widget/SaveChartWidgetAsPngAction [90m...................[39m [31m0.0%[39m
-  Chart/app/Actions/Widget/SaveChartWidgetAsSvgAction [90m...................[39m [31m0.0%[39m
-  Chart/app/Datas/AnswerData [90m............................................[39m [31m0.0%[39m
-  Chart/app/Datas/AnswersChartData [90m......................................[39m [31m0.0%[39m
-  Chart/app/Datas/ChartData [90m.............................................[39m [31m0.0%[39m
-  Chart/app/Filament/Pages/Dashboard [90m....................................[39m [31m0.0%[39m
-  Chart/app/Filament/Pages/DashboardV2 [90m..................................[39m [31m0.0%[39m
-  Chart/app/Filament/Resources/ChartResource [90m............................[39m [31m0.0%[39m
-  Chart/app/Filament/Resources/ChartResource/Pages/CreateChart [90m........[39m [32m100.0%[39m
-  Chart/app/Filament/Resources/ChartResource/Pages/EditChart [90m............[39m [31m0.0%[39m
-  Chart/app/Filament/Resources/ChartResource/Pages/ListCharts [90m...........[39m [31m0.0%[39m
-  Chart/app/Filament/Resources/MixedChartResource [90m.......................[39m [31m0.0%[39m
-  Chart/app/Filament/Resources/MixedChartResource/Pages/CreateMixedCh…  [32m100.0%[39m
-  Chart/app/Filament/Resources/MixedChartResource/Pages/EditMixedChar… [90m..[39m [31m0.0%[39m
-  Chart/app/Filament/Resources/MixedChartResource/Pages/ListMixedChar… [90m..[39m [31m0.0%[39m
-  Chart/app/Filament/Widgets/Samples/Bar01Chart [90m.........................[39m [31m0.0%[39m
-  Chart/app/Filament/Widgets/Samples/Bar02Chart [90m.........................[39m [31m0.0%[39m
-  Chart/app/Filament/Widgets/Samples/Doughnut01Chart [90m....................[39m [31m0.0%[39m
-  Chart/app/Filament/Widgets/Samples/Sample01Chart [90m......................[39m [31m0.0%[39m
-  Chart/app/Filament/Widgets/Samples/Sample02Chart [90m......................[39m [31m0.0%[39m
-  Chart/app/Filament/Widgets/Samples/Sample03Chart [90m......................[39m [31m0.0%[39m
-  Chart/app/Models/BaseModel [90m............................................[39m [31m0.0%[39m
-  Chart/app/Models/Chart [90m................................................[39m [31m0.0%[39m
-  Chart/app/Models/MixedChart [90m...........................................[39m [31m0.0%[39m
-  Chart/app/Models/Policies/ChartBasePolicy [90m.............................[39m [31m0.0%[39m
-  Chart/app/Models/Policies/ChartPolicy [90m.................................[39m [31m0.0%[39m
-  Chart/app/Models/Policies/MixedChartPolicy [90m............................[39m [31m0.0%[39m
-  Chart/app/Tables/Columns/ChartColumn [90m..................................[39m [31m0.0%[39m
-  CloudStorage/app/Filament/Pages/Dashboard [90m...........................[39m [32m100.0%[39m
-  CloudStorage/app/Filament/Pages/GDriveFileListPage [90m....................[39m [31m0.0%[39m
-  CloudStorage/app/Filament/Pages/GoogleDriveFileListPage [90m...............[39m [31m0.0%[39m
-  CloudStorage/app/Models/BaseModel [90m...................................[39m [32m100.0%[39m
-  CloudStorage/app/Models/CloudStorageFile [90m..............................[39m [31m0.0%[39m
-  CloudStorage/app/Models/CloudStorageProvider [90m..........................[39m [31m0.0%[39m
-  CloudStorage/app/Models/CloudStorageQuota [90m.............................[39m [31m0.0%[39m
-  CloudStorage/app/Models/CloudStorageShare [90m.............................[39m [31m0.0%[39m
-  CloudStorage/app/Models/CloudStorageUpload [90m............................[39m [31m0.0%[39m
-  CloudStorage/app/Models/Policies/CloudstorageBasePolicy [90m...............[39m [31m0.0%[39m
-  CloudStorage/app/Services/GoogleDriveService [90m..........................[39m [31m0.0%[39m
-  Cms/app/Actions/GetStyleClassAction [90m...................................[39m [31m0.0%[39m
-  Cms/app/Actions/GetViewThemeByViewAction [90m..............................[39m [31m0.0%[39m
-  Cms/app/Actions/Module/FixJigSawByModuleAction [90m........................[39m [31m0.0%[39m
-  Cms/app/Actions/SaveFooterConfigAction [90m................................[39m [31m0.0%[39m
-  Cms/app/Actions/SaveHeadernavConfigAction [90m.............................[39m [31m0.0%[39m
-  Cms/app/Actions/View/GetCmsViewAction [90m.................................[39m [31m0.0%[39m
-  Cms/app/Config/xra [90m....................................................[39m [31m0.0%[39m
-  Cms/app/Datas/.php-cs-fixer.dist [90m......................................[39m [31m0.0%[39m
-  Cms/app/Datas/BlockData [90m...............................................[39m [31m0.0%[39m
-  Cms/app/Datas/FooterData [90m..............................................[39m [31m0.0%[39m
-  Cms/app/Datas/HeadernavData [90m...........................................[39m [31m0.0%[39m
-  Cms/app/Datas/LinkData [90m..............................................[39m [32m100.0%[39m
-  Cms/app/Datas/NavbarMenuData [90m........................................[39m [32m100.0%[39m
-  Cms/app/Datas/ThemeData [90m.............................................[39m [32m100.0%[39m
-  Cms/app/Enums/AttachmentDiskEnum [90m......................................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/ActionsBlock [90m..................................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/ContactBlock [90m..................................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/CtaBlock [90m......................................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/FeatureSectionsBlock [90m..........................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/HeroBlock [90m.....................................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/InfoBlock [90m.....................................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/LinksBlock [90m....................................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/LogoBlock [90m.....................................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/NavigationBlock [90m...............................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/NewsletterBlock [90m...............................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/ParagraphBlock [90m................................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/QuickLinksBlock [90m...............................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/SocialBlock [90m...................................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/SocialLinksBlock [90m..............................[39m [31m0.0%[39m
-  Cms/app/Filament/Blocks/StatsBlock [90m....................................[39m [31m0.0%[39m
-  Cms/app/Filament/Clusters/Appearance [90m................................[39m [32m100.0%[39m
-  Cms/app/Filament/Clusters/Appearance/Pages/Breadcrumb [90m.................[39m [31m0.0%[39m
-  Cms/app/Filament/Clusters/Appearance/Pages/Footer [90m.....................[39m [31m0.0%[39m
-  Cms/app/Filament/Clusters/Appearance/Pages/Headernav [90m..................[39m [31m0.0%[39m
-  Cms/app/Filament/Fields/LeftSidebarContent [90m............................[39m [31m0.0%[39m
-  Cms/app/Filament/Fields/PageContent [90m...................................[39m [31m0.0%[39m
-  Cms/app/Filament/Fields/PageContentBuilder [90m............................[39m [31m0.0%[39m
-  Cms/app/Filament/Forms/Components/DownloadAttachmentPlaceHolder [90m.......[39m [31m0.0%[39m
-  Cms/app/Filament/Front/Pages/Home [90m.....................................[39m [31m0.0%[39m
-  Cms/app/Filament/Front/Pages/Welcome [90m..................................[39m [31m0.0%[39m
-  Cms/app/Filament/Infolists/Components/SectionPreview [90m..................[39m [31m0.0%[39m
-  Cms/app/Filament/Pages/Dashboard [90m....................................[39m [32m100.0%[39m
-  Cms/app/Filament/Pages/Themes [90m.........................................[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/AttachmentResource [90m.........................[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/AttachmentResource/Pages/CreateAttachmen… [90m..[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/AttachmentResource/Pages/EditAttachment [90m....[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/AttachmentResource/Pages/ListAttachments [90m...[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/MenuResource [90m...............................[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/MenuResource/Pages/CreateMenu [90m............[39m [32m100.0%[39m
-  Cms/app/Filament/Resources/MenuResource/Pages/EditMenu [90m................[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/MenuResource/Pages/ListMenus [90m...............[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/PageContentResource [90m........................[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/PageContentResource/Pages/CreatePageCont…  [32m100.0%[39m
-  Cms/app/Filament/Resources/PageContentResource/Pages/EditPageConten… [90m..[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/PageContentResource/Pages/ListPageConten… [90m..[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/PageContentResource/Pages/ViewPageConten… [90m..[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/PageResource [90m...............................[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/PageResource/Pages/CreatePage [90m............[39m [32m100.0%[39m
-  Cms/app/Filament/Resources/PageResource/Pages/EditPage [90m..............[39m [32m100.0%[39m
-  Cms/app/Filament/Resources/PageResource/Pages/ListPages [90m...............[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/SectionResource [90m............................[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/SectionResource/Pages/CreateSection [90m......[39m [32m100.0%[39m
-  Cms/app/Filament/Resources/SectionResource/Pages/EditSection [90m........[39m [32m100.0%[39m
-  Cms/app/Filament/Resources/SectionResource/Pages/ListSections [90m.........[39m [31m0.0%[39m
-  Cms/app/Filament/Resources/SectionResource/Pages/ViewSection [90m..........[39m [31m0.0%[39m
-  Cms/app/Http/Controllers/Admin/XotPanelController [90m.....................[39m [31m0.0%[39m
-  Cms/app/Http/Controllers/BaseController [90m.............................[39m [32m100.0%[39m
-  Cms/app/Http/Livewire/Page/Show [90m.......................................[39m [31m0.0%[39m
-  Cms/app/Http/Middleware/PageSlugMiddleware [90m............................[39m [31m0.0%[39m
-  Cms/app/Http/View/Composers/XotComposer [90m...............................[39m [31m0.0%[39m
-  Cms/app/Http/Volt/CounterComponent [90m....................................[39m [31m0.0%[39m
-  Cms/app/Http/Volt/LoginComponent [90m......................................[39m [31m0.0%[39m
-  Cms/app/Http/Volt/Password/ConfirmComponent [90m...........................[39m [31m0.0%[39m
-  Cms/app/Http/Volt/Password/ResetComponent [90m.............................[39m [31m0.0%[39m
-  Cms/app/Http/Volt/Password/TokenComponent [90m.............................[39m [31m0.0%[39m
-  Cms/app/Http/Volt/RegisterComponent [90m...................................[39m [31m0.0%[39m
-  Cms/app/Http/Volt/VerifyComponent [90m.....................................[39m [31m0.0%[39m
-  Cms/app/Models/Attachment [90m.............................................[39m [31m0.0%[39m
-  Cms/app/Models/BaseModel [90m..............................................[39m [31m0.0%[39m
-  Cms/app/Models/BaseModelLang [90m..........................................[39m [31m0.0%[39m
-  Cms/app/Models/BaseMorphPivot [90m.........................................[39m [31m0.0%[39m
-  Cms/app/Models/BasePivot [90m............................................[39m [32m100.0%[39m
-  Cms/app/Models/BaseTreeModel [90m..........................................[39m [31m0.0%[39m
-  Cms/app/Models/Conf [90m...................................................[39m [31m0.0%[39m
-  Cms/app/Models/Menu [90m...................................................[39m [31m0.0%[39m
-  Cms/app/Models/Module [90m.................................................[39m [31m0.0%[39m
-  Cms/app/Models/Page [90m...................................................[39m [31m0.0%[39m
-  Cms/app/Models/PageContent [90m............................................[39m [31m0.0%[39m
-  Cms/app/Models/Policies/CmsBasePolicy [90m.................................[39m [31m0.0%[39m
-  Cms/app/Models/Policies/ConfPolicy [90m....................................[39m [31m0.0%[39m
-  Cms/app/Models/Policies/MenuPolicy [90m....................................[39m [31m0.0%[39m
-  Cms/app/Models/Policies/ModulePolicy [90m..................................[39m [31m0.0%[39m
-  Cms/app/Models/Policies/PageContentPolicy [90m.............................[39m [31m0.0%[39m
-  Cms/app/Models/Policies/PagePolicy [90m....................................[39m [31m0.0%[39m
-  Cms/app/Models/Policies/SectionPolicy [90m.................................[39m [31m0.0%[39m
-  Cms/app/Models/Section [90m................................................[39m [31m0.0%[39m
-  Cms/app/Models/Traits/.php-cs-fixer.dist [90m..............................[39m [31m0.0%[39m
-  Cms/app/Models/Traits/HasBlocks [90m.......................................[39m [31m0.0%[39m
-  Cms/app/View/Components/AppLayout [90m.....................................[39m [31m0.0%[39m
-  Cms/app/View/Components/GuestLayout [90m...................................[39m [31m0.0%[39m
-  Cms/app/View/Components/Metatags [90m......................................[39m [31m0.0%[39m
-  Cms/app/View/Components/Page [90m..........................................[39m [31m0.0%[39m
-  Cms/app/View/Components/PageContent [90m...................................[39m [31m0.0%[39m
-  Cms/app/View/Components/Section [90m.......................................[39m [31m0.0%[39m
-  Cms/app/View/Composers/ThemeComposer [90m..................................[39m [31m0.0%[39m
-  DbForge/app/Actions/Model/DeleteTableIndexByModelClassIndexNameActi… [90m..[39m [31m0.0%[39m
-  DbForge/app/Actions/Model/GenerateModelByTableAction [90m..................[39m [31m0.0%[39m
-  DbForge/app/Actions/Model/GetSchemaManagerByModelClassAction [90m..........[39m [31m0.0%[39m
-  DbForge/app/Actions/Model/GetTableIndexesByModelClassAction [90m...........[39m [31m0.0%[39m
-  DbForge/app/Actions/Model/HasColumnAction [90m.............................[39m [31m0.0%[39m
-  DbForge/app/Actions/Query/CreateTableIndexByModelClassColumnsAction [90m...[39m [31m0.0%[39m
-  DbForge/app/Actions/Query/GetFieldnamesByTablenameAction [90m..............[39m [31m0.0%[39m
-  DbForge/app/Actions/Query/StartQueryLogAction [90m.........................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/AnalyzeNamingCommand [90m.....................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/DatabaseBackUpCommand [90m....................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/DatabaseSchemaExportCommand [90m..............[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/DatabaseSchemaExporterCommand [90m............[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/ExecuteSqlFileCommand [90m....................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/GenerateDbDocumentationCommand [90m...........[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/GenerateFilamentResources [90m................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/GenerateFormCommand [90m......................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/GenerateModelByModelClassCommand [90m.........[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/GenerateModelClassCommand [90m................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/GenerateModelsFromSchemaCommand [90m..........[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/GenerateResourceFormSchemaCommand [90m........[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/GenerateTableColumnsCommand [90m..............[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/ImportMdbToMySQL [90m.........................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/ImportMdbToSQLite [90m........................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/ListFilamentPanels [90m.......................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/LivewireComponentsListCommand [90m............[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/ParsePrintPageStringCommand [90m..............[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/SearchStringInDatabaseCommand [90m............[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/SearchTextInDbCommand [90m....................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/ViewDatabaseConfigCommand [90m................[39m [31m0.0%[39m
-  DbForge/app/Console/Commands/XotBaseCommand [90m.........................[39m [32m100.0%[39m
-  DbForge/app/Models/BaseModel [90m........................................[39m [32m100.0%[39m
-  DbForge/app/Models/DbForgeBackup [90m......................................[39m [31m0.0%[39m
-  DbForge/app/Models/DbForgeMigration [90m...................................[39m [31m0.0%[39m
-  Gdpr/app/Datas/GdprData [90m...............................................[39m [31m0.0%[39m
-  Gdpr/app/Enums/ConsentType [90m............................................[39m [31m0.0%[39m
-  Gdpr/app/Filament/Clusters/Profile [90m..................................[39m [32m100.0%[39m
-  Gdpr/app/Filament/Clusters/Profile/Resources/ConsentResource [90m..........[39m [31m0.0%[39m
-  Gdpr/app/Filament/Clusters/Profile/Resources/ConsentResource/Pages/…  [32m100.0%[39m
-  Gdpr/app/Filament/Clusters/Profile/Resources/ConsentResource/Pages/…  [32m100.0%[39m
-  Gdpr/app/Filament/Clusters/Profile/Resources/ConsentResource/Pages/… [90m..[39m [31m0.0%[39m
-  Gdpr/app/Filament/Clusters/Profile/Resources/ProfileResource [90m..........[39m [31m0.0%[39m
-  Gdpr/app/Filament/Clusters/Profile/Resources/ProfileResource/Pages/…  [32m100.0%[39m
-  Gdpr/app/Filament/Clusters/Profile/Resources/ProfileResource/Pages/…  [32m100.0%[39m
-  Gdpr/app/Filament/Clusters/Profile/Resources/ProfileResource/Pages/…  [32m100.0%[39m
-  Gdpr/app/Filament/Pages/Dashboard [90m...................................[39m [32m100.0%[39m
-  Gdpr/app/Filament/Pages/EditProfile [90m.................................[39m [32m100.0%[39m
-  Gdpr/app/Filament/Resources/ConsentResource [90m...........................[39m [31m0.0%[39m
-  Gdpr/app/Filament/Resources/ConsentResource/Pages/CreateConsent [90m.....[39m [32m100.0%[39m
-  Gdpr/app/Filament/Resources/ConsentResource/Pages/EditConsent [90m.......[39m [32m100.0%[39m
-  Gdpr/app/Filament/Resources/ConsentResource/Pages/ListConsents [90m........[39m [31m0.0%[39m
-  Gdpr/app/Filament/Resources/EventResource [90m.............................[39m [31m0.0%[39m
-  Gdpr/app/Filament/Resources/EventResource/Pages/CreateEvent [90m.........[39m [32m100.0%[39m
-  Gdpr/app/Filament/Resources/EventResource/Pages/EditEvent [90m...........[39m [32m100.0%[39m
-  Gdpr/app/Filament/Resources/EventResource/Pages/ListEvents [90m............[39m [31m0.0%[39m
-  Gdpr/app/Filament/Resources/ProfileResource [90m...........................[39m [31m0.0%[39m
-  Gdpr/app/Filament/Resources/ProfileResource/Pages/CreateProfile [90m.....[39m [32m100.0%[39m
-  Gdpr/app/Filament/Resources/ProfileResource/Pages/EditProfile [90m.......[39m [32m100.0%[39m
-  Gdpr/app/Filament/Resources/ProfileResource/Pages/ListProfiles [90m........[39m [31m0.0%[39m
-  Gdpr/app/Filament/Resources/TreatmentResource [90m.........................[39m [31m0.0%[39m
-  Gdpr/app/Filament/Resources/TreatmentResource/Pages/CreateTreatment [90m.[39m [32m100.0%[39m
-  Gdpr/app/Filament/Resources/TreatmentResource/Pages/EditTreatment [90m...[39m [32m100.0%[39m
-  Gdpr/app/Filament/Resources/TreatmentResource/Pages/ListTreatments [90m....[39m [31m0.0%[39m
-  Gdpr/app/Models/BaseModel [90m...........................................[39m [32m100.0%[39m
-  Gdpr/app/Models/BaseMorphPivot [90m......................................[39m [32m100.0%[39m
-  Gdpr/app/Models/BasePivot [90m...........................................[39m [32m100.0%[39m
-  Gdpr/app/Models/Consent [90m...............................................[39m [31m0.0%[39m
-  Gdpr/app/Models/Event [90m.................................................[39m [31m0.0%[39m
-  Gdpr/app/Models/Policies/ConsentPolicy [90m................................[39m [31m0.0%[39m
-  Gdpr/app/Models/Policies/EventPolicy [90m..................................[39m [31m0.0%[39m
-  Gdpr/app/Models/Policies/GdprBasePolicy [90m...............................[39m [31m0.0%[39m
-  Gdpr/app/Models/Policies/ProfilePolicy [90m................................[39m [31m0.0%[39m
-  Gdpr/app/Models/Policies/TreatmentPolicy [90m..............................[39m [31m0.0%[39m
-  Gdpr/app/Models/Profile [90m.............................................[39m [32m100.0%[39m
-  Gdpr/app/Models/Traits/HasGdpr [90m........................................[39m [31m0.0%[39m
-  Gdpr/app/Models/Treatment [90m...........................................[39m [32m100.0%[39m
-  Geo/app/Actions/Bing/GetAddressFromBingMapsAction [90m.....................[39m [31m0.0%[39m
-  Geo/app/Actions/BingMaps/GetAddressFromBingMapsAction [90m.................[39m [31m0.0%[39m
-  Geo/app/Actions/CalculateDistanceAction [90m...............................[39m [31m0.0%[39m
-  Geo/app/Actions/ClusterLocationsAction [90m................................[39m [31m0.0%[39m
-  Geo/app/Actions/Elevation/FetchOpenElevationAction [90m....................[39m [31m0.0%[39m
-  Geo/app/Actions/Elevation/GetElevationAction [90m..........................[39m [31m0.0%[39m
-  Geo/app/Actions/FilterCoordinatesAction [90m...............................[39m [31m0.0%[39m
-  Geo/app/Actions/FilterCoordinatesInRadius [90m.............................[39m [31m0.0%[39m
-  Geo/app/Actions/FilterCoordinatesInRadiusAction [90m.......................[39m [31m0.0%[39m
-  Geo/app/Actions/FormatCoordinatesAction [90m...............................[39m [31m0.0%[39m
-  Geo/app/Actions/GetAddressDataFromFullAddressAction [90m...................[39m [31m0.0%[39m
-  Geo/app/Actions/GetBoundingBoxAction [90m..................................[39m [31m0.0%[39m
-  Geo/app/Actions/GetCoordinatesAction [90m..................................[39m [31m0.0%[39m
-  Geo/app/Actions/GetCoordinatesByAddressAction [90m.........................[39m [31m0.0%[39m
-  Geo/app/Actions/GoogleMaps/CalculateDistanceMatrixAction [90m..............[39m [31m0.0%[39m
-  Geo/app/Actions/GoogleMaps/CalculateTravelTimeAction [90m..................[39m [31m0.0%[39m
-  Geo/app/Actions/GoogleMaps/GetAddressByLatLngFromGoogleMapsAction [90m.....[39m [31m0.0%[39m
-  Geo/app/Actions/GoogleMaps/GetAddressFromGoogleMapsAction [90m.............[39m [31m0.0%[39m
-  Geo/app/Actions/GoogleMaps/GetCoordinatesFromGoogleMapsAction [90m.........[39m [31m0.0%[39m
-  Geo/app/Actions/GoogleMaps/GetGeocodingDataAction [90m.....................[39m [31m0.0%[39m
-  Geo/app/Actions/GoogleMaps/OptimizeRouteAction [90m........................[39m [31m0.0%[39m
-  Geo/app/Actions/Here/GetAddressFromHereMapsAction [90m.....................[39m [31m0.0%[39m
-  Geo/app/Actions/IPGeolocation/FetchIPLocationAction [90m...................[39m [31m0.0%[39m
-  Geo/app/Actions/IPGeolocation/GetLocationFromIPAction [90m.................[39m [31m0.0%[39m
-  Geo/app/Actions/LocationIQ/GetAddressFromLocationIQAction [90m.............[39m [31m0.0%[39m
-  Geo/app/Actions/Mapbox/GetAddressFromMapboxAction [90m.....................[39m [31m0.0%[39m
-  Geo/app/Actions/Mapbox/GetAddressFromMapboxLatLngAction [90m...............[39m [31m0.0%[39m
-  Geo/app/Actions/Nominatim/FetchCoordinatesAction [90m......................[39m [31m0.0%[39m
-  Geo/app/Actions/Nominatim/GetAddressFromNominatimAction [90m...............[39m [31m0.0%[39m
-  Geo/app/Actions/Nominatim/LookupPlaceAction [90m...........................[39m [31m0.0%[39m
-  Geo/app/Actions/Nominatim/ReverseGeocodeAction [90m........................[39m [31m0.0%[39m
-  Geo/app/Actions/Nominatim/SearchPlacesAction [90m..........................[39m [31m0.0%[39m
-  Geo/app/Actions/OpenCage/GetAddressFromOpenCageAction [90m.................[39m [31m0.0%[39m
-  Geo/app/Actions/OpenStreetMap/GetCoordinatesFromOpenStreetMapAction [90m...[39m [31m0.0%[39m
-  Geo/app/Actions/OptimizeRouteAction [90m...................................[39m [31m0.0%[39m
-  Geo/app/Actions/Photon/GetAddressFromPhotonAction [90m.....................[39m [31m0.0%[39m
-  Geo/app/Actions/TimeZone/GetTimeZoneAction [90m............................[39m [31m0.0%[39m
-  Geo/app/Actions/UpdateClientCoordinatesBulkAction [90m.....................[39m [31m0.0%[39m
-  Geo/app/Actions/UpdateCoordinatesAction [90m...............................[39m [31m0.0%[39m
-  Geo/app/Actions/UpdateCoordinatesFromAddressAction [90m....................[39m [31m0.0%[39m
-  Geo/app/Actions/ValidateCoordinatesAction [90m.............................[39m [31m0.0%[39m
-  Geo/app/Actions/Weather/GetOpenWeatherDataAction [90m......................[39m [31m0.0%[39m
-  Geo/app/Console/Commands/SushiCommand [90m.................................[39m [31m0.0%[39m
-  Geo/app/Contracts/GeocodingServiceInterface [90m.........................[39m [32m100.0%[39m
-  Geo/app/Contracts/HasGeolocation [90m....................................[39m [32m100.0%[39m
-  Geo/app/DataTransferObjects/LocationDTO [90m...............................[39m [31m0.0%[39m
-  Geo/app/Datas/AddressData [90m.............................................[39m [31m0.0%[39m
-  Geo/app/Datas/BingMapData [90m.............................................[39m [31m0.0%[39m
-  Geo/app/Datas/CoordinatesData [90m.........................................[39m [31m0.0%[39m
-  Geo/app/Datas/ElevationData [90m...........................................[39m [31m0.0%[39m
-  Geo/app/Datas/ElevationResultDTO [90m......................................[39m [31m0.0%[39m
-  Geo/app/Datas/GeoData [90m...............................................[39m [32m100.0%[39m
-  Geo/app/Datas/GeocodingData [90m...........................................[39m [31m0.0%[39m
-  Geo/app/Datas/GoogleMaps/GoogleMapAddressComponentData [90m................[39m [31m0.0%[39m
-  Geo/app/Datas/GoogleMaps/GoogleMapBoundsData [90m..........................[39m [31m0.0%[39m
-  Geo/app/Datas/GoogleMaps/GoogleMapComponentData [90m.......................[39m [31m0.0%[39m
-  Geo/app/Datas/GoogleMaps/GoogleMapGeometryData [90m........................[39m [31m0.0%[39m
-  Geo/app/Datas/GoogleMaps/GoogleMapLocationData [90m........................[39m [31m0.0%[39m
-  Geo/app/Datas/GoogleMaps/GoogleMapResponseData [90m........................[39m [31m0.0%[39m
-  Geo/app/Datas/GoogleMaps/GoogleMapResultData [90m..........................[39m [31m0.0%[39m
-  Geo/app/Datas/HereMap/HereMapResponseData [90m.............................[39m [31m0.0%[39m
-  Geo/app/Datas/IPLocationData [90m..........................................[39m [31m0.0%[39m
-  Geo/app/Datas/LocationDTO [90m.............................................[39m [31m0.0%[39m
-  Geo/app/Datas/LocationData [90m............................................[39m [31m0.0%[39m
-  Geo/app/Datas/Map/IconData [90m............................................[39m [31m0.0%[39m
-  Geo/app/Datas/Map/MarkerData [90m..........................................[39m [31m0.0%[39m
-  Geo/app/Datas/Map/PositionData [90m........................................[39m [31m0.0%[39m
-  Geo/app/Datas/Map/SizeData [90m............................................[39m [31m0.0%[39m
-  Geo/app/Datas/MapboxMapData [90m...........................................[39m [31m0.0%[39m
-  Geo/app/Datas/Photon/PhotonAddressData [90m................................[39m [31m0.0%[39m
-  Geo/app/Datas/Photon/PhotonFeatureData [90m................................[39m [31m0.0%[39m
-  Geo/app/Datas/Photon/PhotonPropertiesData [90m.............................[39m [31m0.0%[39m
-  Geo/app/Datas/Photon/PhotonResponseData [90m...............................[39m [31m0.0%[39m
-  Geo/app/Datas/PlaceData [90m...............................................[39m [31m0.0%[39m
-  Geo/app/Datas/RouteData [90m...............................................[39m [31m0.0%[39m
-  Geo/app/Datas/TimeZoneData [90m............................................[39m [31m0.0%[39m
-  Geo/app/Datas/TravelTimeData [90m..........................................[39m [31m0.0%[39m
-  Geo/app/Datas/UpdateCoordinatesResult [90m.................................[39m [31m0.0%[39m
-  Geo/app/Enums/AddressItemEnum [90m.........................................[39m [31m0.0%[39m
-  Geo/app/Enums/AddressTypeEnum [90m.........................................[39m [31m0.0%[39m
-  Geo/app/Exceptions/DistanceCalculationException [90m.......................[39m [31m0.0%[39m
-  Geo/app/Exceptions/ElevationException [90m.................................[39m [31m0.0%[39m
-  Geo/app/Exceptions/GoogleMaps/GoogleMapsApiException [90m..................[39m [31m0.0%[39m
-  Geo/app/Exceptions/InvalidElevationDataException [90m......................[39m [31m0.0%[39m
-  Geo/app/Exceptions/InvalidLocationException [90m...........................[39m [31m0.0%[39m
-  Geo/app/Filament/Actions/UpdateCoordinatesBulkAction [90m..................[39m [31m0.0%[39m
-  Geo/app/Filament/Blocks/MapBlock [90m......................................[39m [31m0.0%[39m
-  Geo/app/Filament/Fields/AddressField [90m..................................[39m [31m0.0%[39m
-  Geo/app/Filament/Forms/Components/AddressField [90m........................[39m [31m0.0%[39m
-  Geo/app/Filament/Forms/Components/AddressSection [90m......................[39m [31m0.0%[39m
-  Geo/app/Filament/Forms/Components/AddressesField [90m......................[39m [31m0.0%[39m
-  Geo/app/Filament/Forms/LocationForm [90m...................................[39m [31m0.0%[39m
-  Geo/app/Filament/Pages/Dashboard [90m....................................[39m [32m100.0%[39m
-  Geo/app/Filament/Pages/DotswanMap [90m.....................................[39m [31m0.0%[39m
-  Geo/app/Filament/Pages/LatLng [90m.........................................[39m [31m0.0%[39m
-  Geo/app/Filament/Pages/LocationMap [90m....................................[39m [31m0.0%[39m
-  Geo/app/Filament/Pages/LocationMapTable [90m...............................[39m [31m0.0%[39m
-  Geo/app/Filament/Pages/OSMMap [90m.........................................[39m [31m0.0%[39m
-  Geo/app/Filament/Pages/SettingPage [90m....................................[39m [31m0.0%[39m
-  Geo/app/Filament/Pages/WebbingbrasilMap [90m...............................[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/AddressResource [90m............................[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/AddressResource/Pages/CreateAddress [90m......[39m [32m100.0%[39m
-  Geo/app/Filament/Resources/AddressResource/Pages/EditAddress [90m..........[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/AddressResource/Pages/ListAddresses [90m........[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/AddressResource/Pages/ViewAddress [90m..........[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/LocationResource [90m...........................[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/LocationResource/Pages/CreateLocation [90m......[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/LocationResource/Pages/EditLocation [90m........[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/LocationResource/Pages/ListLocations [90m.......[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/LocationResource/Pages/ViewLocation [90m........[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/Pages/CreateLocation [90m.....................[39m [32m100.0%[39m
-  Geo/app/Filament/Resources/Pages/EditLocation [90m.......................[39m [32m100.0%[39m
-  Geo/app/Filament/Resources/Pages/ListLocations [90m........................[39m [31m0.0%[39m
-  Geo/app/Filament/Resources/Pages/ViewLocation [90m.........................[39m [31m0.0%[39m
-  Geo/app/Filament/Tables/Columns/AddressColumn [90m.........................[39m [31m0.0%[39m
-  Geo/app/Filament/Widgets/LatLngWidget [90m...............................[39m [32m100.0%[39m
-  Geo/app/Filament/Widgets/LocationMapTableWidget [90m.......................[39m [31m0.0%[39m
-  Geo/app/Filament/Widgets/LocationMapWidget [90m............................[39m [31m0.0%[39m
-  Geo/app/Filament/Widgets/LocationWidget [90m...............................[39m [31m0.0%[39m
-  Geo/app/Filament/Widgets/OSMMapWidget [90m.................................[39m [31m0.0%[39m
-  Geo/app/Filament/Widgets/WebbingbrasilMap [90m.............................[39m [31m0.0%[39m
-  Geo/app/Http/Livewire/FormSearchAddressCategories [90m.....................[39m [31m0.0%[39m
-  Geo/app/Http/Livewire/Test [90m............................................[39m [31m0.0%[39m
-  Geo/app/Models/Address [90m................................................[39m [31m0.0%[39m
-  Geo/app/Models/BaseModel [90m..............................................[39m [31m0.0%[39m
-  Geo/app/Models/BaseMorphPivot [90m.........................................[39m [31m0.0%[39m
-  Geo/app/Models/BasePivot [90m..............................................[39m [31m0.0%[39m
-  Geo/app/Models/Comune [90m.................................................[39m [31m0.0%[39m
-  Geo/app/Models/ComuneJson [90m.............................................[39m [31m0.0%[39m
-  Geo/app/Models/County [90m...............................................[39m [32m100.0%[39m
-  Geo/app/Models/GeoJsonModel [90m...........................................[39m [31m0.0%[39m
-  Geo/app/Models/GeoNamesCap [90m..........................................[39m [32m100.0%[39m
-  Geo/app/Models/Locality [90m...............................................[39m [31m0.0%[39m
-  Geo/app/Models/Location [90m...............................................[39m [31m0.0%[39m
-  Geo/app/Models/Place [90m..................................................[39m [31m0.0%[39m
-  Geo/app/Models/PlaceType [90m............................................[39m [32m100.0%[39m
-  Geo/app/Models/Policies/AddressPolicy [90m.................................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/ComuneJsonPolicy [90m..............................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/ComunePolicy [90m..................................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/CountyPolicy [90m..................................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/GeoBasePolicy [90m.................................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/GeoNamesCapPolicy [90m.............................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/LocalityPolicy [90m................................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/LocationPolicy [90m................................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/PlacePolicy [90m...................................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/PlaceTypePolicy [90m...............................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/ProvincePolicy [90m................................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/RegionPolicy [90m..................................[39m [31m0.0%[39m
-  Geo/app/Models/Policies/StatePolicy [90m...................................[39m [31m0.0%[39m
-  Geo/app/Models/Province [90m...............................................[39m [31m0.0%[39m
-  Geo/app/Models/Region [90m.................................................[39m [31m0.0%[39m
-  Geo/app/Models/State [90m................................................[39m [32m100.0%[39m
-  Geo/app/Models/Traits/GeoTrait [90m........................................[39m [31m0.0%[39m
-  Geo/app/Models/Traits/GeographicalScopes [90m..............................[39m [31m0.0%[39m
-  Geo/app/Models/Traits/HasAddress [90m......................................[39m [31m0.0%[39m
-  Geo/app/Models/Traits/HasPlaceTrait [90m...................................[39m [31m0.0%[39m
-  Geo/app/Models/Traits/SushiToJsons [90m....................................[39m [31m0.0%[39m
-  Geo/app/Rules/FilterCoordinatesInRadius [90m...............................[39m [31m0.0%[39m
-  Geo/app/Services/BaseGeoService [90m.......................................[39m [31m0.0%[39m
-  Geo/app/Services/GeoDataService [90m.......................................[39m [31m0.0%[39m
-  Geo/app/Services/GeoDataValidator [90m.....................................[39m [31m0.0%[39m
-  Geo/app/Services/GeoService [90m...........................................[39m [31m0.0%[39m
-  Geo/app/Services/GoogleMapsService [90m....................................[39m [31m0.0%[39m
-  Geo/app/Services/HereService [90m..........................................[39m [31m0.0%[39m
-  Geo/app/Traits/HandlesCoordinates [90m.....................................[39m [31m0.0%[39m
-  Geo/app/Traits/HasAddresses [90m...........................................[39m [31m0.0%[39m
-  Geo/app/Transformers/GeoJsonCollection [90m................................[39m [31m0.0%[39m
-  Geo/app/Transformers/GeoJsonResource [90m..................................[39m [31m0.0%[39m
-  Geo/app/View/Components/Dashboard/Item [90m................................[39m [31m0.0%[39m
-  Geo/app/View/Components/FormSearchAddressCategories [90m...................[39m [31m0.0%[39m
-  Job/app/Actions/Command/GetCommandArgumentsActions [90m....................[39m [31m0.0%[39m
-  Job/app/Actions/Command/GetCommandOptionsActions [90m......................[39m [31m0.0%[39m
-  Job/app/Actions/Command/GetCommandsAction [90m.............................[39m [31m0.0%[39m
-  Job/app/Actions/DummyAction [90m...........................................[39m [31m0.0%[39m
-  Job/app/Actions/ExecuteTaskAction [90m.....................................[39m [31m0.0%[39m
-  Job/app/Actions/GetTaskCommandsAction [90m.................................[39m [31m0.0%[39m
-  Job/app/Actions/GetTaskFrequenciesAction [90m..............................[39m [31m0.0%[39m
-  Job/app/Console/Commands/PhpUnitTestJobCommand [90m........................[39m [31m0.0%[39m
-  Job/app/Console/Commands/ScheduleClearCacheCommand [90m....................[39m [31m0.0%[39m
-  Job/app/Console/Commands/TestJobCommand [90m...............................[39m [31m0.0%[39m
-  Job/app/Console/Commands/WorkerCheck [90m..................................[39m [31m0.0%[39m
-  Job/app/Contracts/TaskInterface [90m.....................................[39m [32m100.0%[39m
-  Job/app/Datas/CommandData [90m.............................................[39m [31m0.0%[39m
-  Job/app/Enums/Status [90m..................................................[39m [31m0.0%[39m
-  Job/app/Events/BroadcastingEvent [90m......................................[39m [31m0.0%[39m
-  Job/app/Events/Event [90m................................................[39m [32m100.0%[39m
-  Job/app/Events/Executed [90m...............................................[39m [31m0.0%[39m
-  Job/app/Events/Executing [90m............................................[39m [32m100.0%[39m
-  Job/app/Events/PrivateEvent [90m...........................................[39m [31m0.0%[39m
-  Job/app/Events/PublicEvent [90m............................................[39m [31m0.0%[39m
-  Job/app/Events/TaskEvent [90m..............................................[39m [31m0.0%[39m
-  Job/app/Filament/Columns/ActionGroup [90m..................................[39m [31m0.0%[39m
-  Job/app/Filament/Columns/ScheduleArguments [90m............................[39m [31m0.0%[39m
-  Job/app/Filament/Columns/ScheduleOptions [90m..............................[39m [31m0.0%[39m
-  Job/app/Filament/Fields/Repeater [90m......................................[39m [31m0.0%[39m
-  Job/app/Filament/Pages/Dashboard [90m....................................[39m [32m100.0%[39m
-  Job/app/Filament/Pages/JobMonitor [90m...................................[39m [32m100.0%[39m
-  Job/app/Filament/Pages/JobStatus [90m......................................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/ExportResource [90m.............................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/ExportResource/Pages/CreateExport [90m........[39m [32m100.0%[39m
-  Job/app/Filament/Resources/ExportResource/Pages/EditExport [90m..........[39m [32m100.0%[39m
-  Job/app/Filament/Resources/ExportResource/Pages/ListExports [90m...........[39m [31m0.0%[39m
-  Job/app/Filament/Resources/FailedImportRowResource [90m....................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/FailedImportRowResource/Pages/CreateFail…  [32m100.0%[39m
-  Job/app/Filament/Resources/FailedImportRowResource/Pages/EditFailed…  [32m100.0%[39m
-  Job/app/Filament/Resources/FailedImportRowResource/Pages/ListFailed… [90m..[39m [31m0.0%[39m
-  Job/app/Filament/Resources/FailedJobResource [90m..........................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/FailedJobResource/Pages/ListFailedJobs [90m.....[39m [31m0.0%[39m
-  Job/app/Filament/Resources/ImportResource [90m.............................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/ImportResource/Pages/CreateImport [90m........[39m [32m100.0%[39m
-  Job/app/Filament/Resources/ImportResource/Pages/EditImport [90m..........[39m [32m100.0%[39m
-  Job/app/Filament/Resources/ImportResource/Pages/ListImports [90m...........[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobBatchResource [90m...........................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobBatchResource/Pages/ListJobBatches [90m......[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobManagerResource [90m.........................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobManagerResource/Pages/CreateJobManage…  [32m100.0%[39m
-  Job/app/Filament/Resources/JobManagerResource/Pages/EditJobManager [90m..[39m [32m100.0%[39m
-  Job/app/Filament/Resources/JobManagerResource/Pages/ListJobManagers [90m...[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobManagerResource/Widgets/JobStatsOverv… [90m..[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobResource [90m................................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobResource/Pages/BoardJobs [90m..............[39m [32m100.0%[39m
-  Job/app/Filament/Resources/JobResource/Pages/CreateJob [90m..............[39m [32m100.0%[39m
-  Job/app/Filament/Resources/JobResource/Pages/EditJob [90m..................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobResource/Pages/ListJobs [90m.................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobResource/Widgets/JobStatsOverview [90m.......[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobsWaitingResource [90m........................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobsWaitingResource/Pages/CreateJobsWait…  [32m100.0%[39m
-  Job/app/Filament/Resources/JobsWaitingResource/Pages/EditJobsWaitin… [90m..[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobsWaitingResource/Pages/ListJobsWaitin… [90m..[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobsWaitingResource/Pages/ListJobsWaitin… [90m..[39m [31m0.0%[39m
-  Job/app/Filament/Resources/JobsWaitingResource/Widgets/JobsWaitingO… [90m..[39m [31m0.0%[39m
-  Job/app/Filament/Resources/ScheduleResource [90m...........................[39m [31m0.0%[39m
-  Job/app/Filament/Resources/ScheduleResource/Pages/CreateSchedule [90m......[39m [31m0.0%[39m
-  Job/app/Filament/Resources/ScheduleResource/Pages/EditSchedule [90m........[39m [31m0.0%[39m
-  Job/app/Filament/Resources/ScheduleResource/Pages/ListSchedules [90m.......[39m [31m0.0%[39m
-  Job/app/Filament/Resources/ScheduleResource/Pages/ViewSchedule [90m........[39m [31m0.0%[39m
-  Job/app/Filament/Tables/Columns/ActionGroup [90m...........................[39m [31m0.0%[39m
-  Job/app/Filament/Tables/Columns/ScheduleArguments [90m.....................[39m [31m0.0%[39m
-  Job/app/Filament/Tables/Columns/ScheduleOptions [90m.......................[39m [31m0.0%[39m
-  Job/app/Filament/Widgets/ClockWidget [90m..................................[39m [31m0.0%[39m
-  Job/app/Filament/Widgets/QueueListenWidget [90m............................[39m [31m0.0%[39m
-  Job/app/Http/Livewire/Broad [90m...........................................[39m [31m0.0%[39m
-  Job/app/Http/Livewire/Job/Status [90m......................................[39m [31m0.0%[39m
-  Job/app/Http/Livewire/Schedule/Crud [90m...................................[39m [31m0.0%[39m
-  Job/app/Http/Livewire/Schedule/Status [90m.................................[39m [31m0.0%[39m
-  Job/app/Http/Requests/ScheduleRequest [90m.................................[39m [31m0.0%[39m
-  Job/app/Models/BaseModel [90m..............................................[39m [31m0.0%[39m
-  Job/app/Models/BaseMorphPivot [90m.........................................[39m [31m0.0%[39m
-  Job/app/Models/Export [90m.................................................[39m [31m0.0%[39m
-  Job/app/Models/FailedImportRow [90m........................................[39m [31m0.0%[39m
-  Job/app/Models/FailedJob [90m..............................................[39m [31m0.0%[39m
-  Job/app/Models/Frequency [90m..............................................[39m [31m0.0%[39m
-  Job/app/Models/Import [90m.................................................[39m [31m0.0%[39m
-  Job/app/Models/Job [90m....................................................[39m [31m0.0%[39m
-  Job/app/Models/JobBatch [90m...............................................[39m [31m0.0%[39m
-  Job/app/Models/JobManager [90m.............................................[39m [31m0.0%[39m
-  Job/app/Models/JobsWaiting [90m..........................................[39m [32m100.0%[39m
-  Job/app/Models/Parameter [90m..............................................[39m [31m0.0%[39m
-  Job/app/Models/Policies/ExportPolicy [90m..................................[39m [31m0.0%[39m
-  Job/app/Models/Policies/FailedImportRowPolicy [90m.........................[39m [31m0.0%[39m
-  Job/app/Models/Policies/FailedJobPolicy [90m...............................[39m [31m0.0%[39m
-  Job/app/Models/Policies/FrequencyPolicy [90m...............................[39m [31m0.0%[39m
-  Job/app/Models/Policies/ImportPolicy [90m..................................[39m [31m0.0%[39m
-  Job/app/Models/Policies/JobBasePolicy [90m.................................[39m [31m0.0%[39m
-  Job/app/Models/Policies/JobBatchPolicy [90m................................[39m [31m0.0%[39m
-  Job/app/Models/Policies/JobManagerPolicy [90m..............................[39m [31m0.0%[39m
-  Job/app/Models/Policies/JobPolicy [90m.....................................[39m [31m0.0%[39m
-  Job/app/Models/Policies/JobsWaitingPolicy [90m.............................[39m [31m0.0%[39m
-  Job/app/Models/Policies/ParameterPolicy [90m...............................[39m [31m0.0%[39m
-  Job/app/Models/Policies/ResultPolicy [90m..................................[39m [31m0.0%[39m
-  Job/app/Models/Policies/ScheduleHistoryPolicy [90m.........................[39m [31m0.0%[39m
-  Job/app/Models/Policies/SchedulePolicy [90m................................[39m [31m0.0%[39m
-  Job/app/Models/Policies/TaskCommentPolicy [90m.............................[39m [31m0.0%[39m
-  Job/app/Models/Policies/TaskPolicy [90m....................................[39m [31m0.0%[39m
-  Job/app/Models/Result [90m.................................................[39m [31m0.0%[39m
-  Job/app/Models/Schedule [90m...............................................[39m [31m0.0%[39m
-  Job/app/Models/ScheduleHistory [90m........................................[39m [31m0.0%[39m
-  Job/app/Models/Task [90m...................................................[39m [31m0.0%[39m
-  Job/app/Models/TaskComment [90m............................................[39m [31m0.0%[39m
-  Job/app/Models/Traits/FrontendSortable [90m................................[39m [31m0.0%[39m
-  Job/app/Notifications/TaskCompleted [90m...................................[39m [31m0.0%[39m
-  Job/app/Observers/ScheduleObserver [90m....................................[39m [31m0.0%[39m
-  Job/app/Rules/Corn [90m....................................................[39m [31m0.0%[39m
-  Job/app/Services/ScheduleService [90m......................................[39m [31m0.0%[39m
-  Job/app/Traits/FormatSeconds [90m..........................................[39m [31m0.0%[39m
-  Lang/app/Actions/Filament/AutoLabelAction [90m.............................[39m [31m0.0%[39m
-  Lang/app/Actions/GetAllModuleTranslationAction [90m........................[39m [31m0.0%[39m
-  Lang/app/Actions/GetAllTranslationAction [90m..............................[39m [31m0.0%[39m
-  Lang/app/Actions/GetTransPathAction [90m...................................[39m [31m0.0%[39m
-  Lang/app/Actions/PublishTranslationAction [90m.............................[39m [31m0.0%[39m
-  Lang/app/Actions/ReadTranslationFileAction [90m............................[39m [31m0.0%[39m
-  Lang/app/Actions/SaveTransAction [90m......................................[39m [31m0.0%[39m
-  Lang/app/Actions/SyncTranslationsAction [90m...............................[39m [31m0.0%[39m
-  Lang/app/Actions/TransArrayAction [90m.....................................[39m [31m0.0%[39m
-  Lang/app/Actions/TransCollectionAction [90m................................[39m [31m0.0%[39m
-  Lang/app/Actions/WriteTranslationFileAction [90m...........................[39m [31m0.0%[39m
-  Lang/app/Casts/LangField [90m..............................................[39m [31m0.0%[39m
-  Lang/app/Datas/LangData [90m...............................................[39m [31m0.0%[39m
-  Lang/app/Datas/TranslationData [90m........................................[39m [31m0.0%[39m
-  Lang/app/Filament/Actions/LocaleSwitcherRefresh [90m.......................[39m [31m0.0%[39m
-  Lang/app/Filament/Forms/Components/NationalFlagSelect [90m.................[39m [31m0.0%[39m
-  Lang/app/Filament/Forms/Components/TranslationEditor [90m..................[39m [31m0.0%[39m
-  Lang/app/Filament/Pages/Dashboard [90m...................................[39m [32m100.0%[39m
-  Lang/app/Filament/Resources/LangBaseResource [90m..........................[39m [31m0.0%[39m
-  Lang/app/Filament/Resources/Pages/LangBaseCreateRecord [90m................[39m [31m0.0%[39m
-  Lang/app/Filament/Resources/Pages/LangBaseEditRecord [90m..................[39m [31m0.0%[39m
-  Lang/app/Filament/Resources/Pages/LangBaseListRecords [90m.................[39m [31m0.0%[39m
-  Lang/app/Filament/Resources/Pages/LangBaseViewRecord [90m..................[39m [31m0.0%[39m
-  Lang/app/Filament/Resources/TranslationFileResource [90m...................[39m [31m0.0%[39m
-  Lang/app/Filament/Resources/TranslationFileResource/Pages/CreateTra…  [32m100.0%[39m
-  Lang/app/Filament/Resources/TranslationFileResource/Pages/EditTrans… [90m..[39m [31m0.0%[39m
-  Lang/app/Filament/Resources/TranslationFileResource/Pages/ListTrans… [90m..[39m [31m0.0%[39m
-  Lang/app/Filament/Widgets/LanguageSwitcherWidget [90m......................[39m [31m0.0%[39m
-  Lang/app/Http/Livewire/Lang/Change [90m....................................[39m [31m0.0%[39m
-  Lang/app/Http/Livewire/Lang/Switcher [90m..................................[39m [31m0.0%[39m
-  Lang/app/Models/BaseModel [90m.............................................[39m [31m0.0%[39m
-  Lang/app/Models/BaseModelLang [90m.........................................[39m [31m0.0%[39m
-  Lang/app/Models/BaseMorphPivot [90m........................................[39m [31m0.0%[39m
-  Lang/app/Models/Contracts/HasTranslationsContract [90m...................[39m [32m100.0%[39m
-  Lang/app/Models/Policies/LangBasePolicy [90m...............................[39m [31m0.0%[39m
-  Lang/app/Models/Policies/PostPolicy [90m...................................[39m [31m0.0%[39m
-  Lang/app/Models/Policies/TranslationFilePolicy [90m........................[39m [31m0.0%[39m
-  Lang/app/Models/Policies/TranslationPolicy [90m............................[39m [31m0.0%[39m
-  Lang/app/Models/Post [90m..................................................[39m [31m0.0%[39m
-  Lang/app/Models/Traits/HasStrictTranslations [90m..........................[39m [31m0.0%[39m
-  Lang/app/Models/Traits/LinkedTrait [90m..................................[39m [32m100.0%[39m
-  Lang/app/Models/Translation [90m...........................................[39m [31m0.0%[39m
-  Lang/app/Models/TranslationFile [90m.......................................[39m [31m0.0%[39m
-  Lang/app/Services/TranslatorService [90m...................................[39m [31m0.0%[39m
-  Lang/app/View/Components/Flag [90m.........................................[39m [31m0.0%[39m
-  Lang/app/View/Components/LanguageSwitcher [90m.............................[39m [31m0.0%[39m
-  Lang/app/View/Composers/ThemeComposer [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Actions/GetParticipantModelBySurveyIdAction [90m............[39m [31m0.0%[39m
-  Limesurvey/app/Actions/PopulateSurveyFlipBySurveyIdAction [90m.............[39m [31m0.0%[39m
-  Limesurvey/app/Casts/LimeLangField [90m....................................[39m [31m0.0%[39m
-  Limesurvey/app/Contracts/LimeSurveyXXXContract [90m......................[39m [32m100.0%[39m
-  Limesurvey/app/Datas/LimeQuestionData [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Pages/Dashboard [90m.............................[39m [32m100.0%[39m
-  Limesurvey/app/Filament/Resources/SurveyFlipResponseResource [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Resources/SurveyFlipResponseResource/Pages/…  [32m100.0%[39m
-  Limesurvey/app/Filament/Resources/SurveyFlipResponseResource/Pages/…  [32m100.0%[39m
-  Limesurvey/app/Filament/Resources/SurveyFlipResponseResource/Pages/… [90m..[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/ChartItemWidget [90m.......................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/LikertScaleChart [90m......................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/MatrixChart [90m...........................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/MultipleChoiceChart [90m...................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/OpenEndedResponses [90m....................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/RankingChart [90m..........................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/SingleChoiceChart [90m.....................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/TypeB [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/TypeExclamationPoint [90m..................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/TypeF [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/TypeL [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/TypeM [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/TypeN [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/TypeS [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/TypeT [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/TypeX [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Filament/Widgets/TypeY [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/BaseModel [90m.......................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/BaseTreeModel [90m.................................[39m [32m100.0%[39m
-  Limesurvey/app/Models/Extra [90m.........................................[39m [32m100.0%[39m
-  Limesurvey/app/Models/LimeAnswer [90m......................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeAnswerL10n [90m..................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeAssessment [90m..................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeAssetVersion [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeBox [90m.........................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeCondition [90m...................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeDefaultvalue [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeExpressionError [90m.............................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeFailedLoginAttempt [90m..........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeGroup [90m.......................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeGroupL10n [90m...................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeLabel [90m.......................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeLabelset [90m....................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeMapTutorialUser [90m.............................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeNotification [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeParticipant [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeParticipantAttribute [90m........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeParticipantAttributeName [90m....................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeParticipantAttributeNamesLang [90m...............[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeParticipantAttributeValue [90m...................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeParticipantShare [90m............................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimePermission [90m..................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimePlugin [90m......................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimePluginSetting [90m...............................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeQuestion [90m....................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeQuestionAttribute [90m...........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeQuestionL10n [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeQuota [90m.......................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeQuotaLanguagesetting [90m........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeQuotaMember [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeQuotum [90m......................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSavedControl [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSession [90m.....................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSettingsGlobal [90m............................[39m [32m100.0%[39m
-  Limesurvey/app/Models/LimeSettingsUser [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey [90m......................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey139982 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey139982Timing [90m..........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey139982Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey153279 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey153495 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey155327 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey166311 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey176817 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey176817Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey196427 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey196427Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey254378 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey276383 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey285519 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey285519Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey299355 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey299355Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey325712 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey325712Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey39275 [90m...............................[39m [32m100.0%[39m
-  Limesurvey/app/Models/LimeSurvey417991 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey422747 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey422747Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey541561 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey541561Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey568792 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey568792Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey578443 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey594579 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey628829 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey628829Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey657328 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey665844 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey684277 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey723653 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey726613 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey726613Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey733454 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey733454Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey735128 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey735128Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey739792 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey742962 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey787795 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey799586 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey799586Timings [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey821423 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey821676 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey824761 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey886589 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey892883 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurvey946595 [90m..............................[39m [32m100.0%[39m
-  Limesurvey/app/Models/LimeSurvey955466 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurveyLink [90m..................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurveyUrlParameter [90m..........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurveymenu [90m..................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurveymenuEntry [90m.............................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurveysGroup [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeSurveysLanguagesetting [90m......................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTemplate [90m....................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTemplateConfiguration [90m.......................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens139982 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens147256 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens155327 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens166311 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens176817 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens196427 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens198853 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens282718 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens316127 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens39275 [90m.................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens417991 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens451625 [90m..............................[39m [32m100.0%[39m
-  Limesurvey/app/Models/LimeTokens546331 [90m..............................[39m [32m100.0%[39m
-  Limesurvey/app/Models/LimeTokens578443 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens583577 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens594579 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens594635 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens595865 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens616664 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens628667 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens657328 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens723653 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens739792 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens772588 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens799586 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens821423 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens821676 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens824761 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens863694 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens892883 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens923353 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens946595 [90m..............................[39m [32m100.0%[39m
-  Limesurvey/app/Models/LimeTokens947365 [90m..............................[39m [32m100.0%[39m
-  Limesurvey/app/Models/LimeTokens947723 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens955466 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTokens981813 [90m................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTutorial [90m....................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTutorialEntrie [90m..............................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTutorialEntry [90m...............................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeTutorialEntryRelation [90m.......................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeUser [90m........................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/LimeUserGroup [90m...................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/ExtraPolicy [90m............................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeAnswerL10nPolicy [90m...................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeAnswerPolicy [90m.......................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeAssessmentPolicy [90m...................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeAssetVersionPolicy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeBoxPolicy [90m..........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeConditionPolicy [90m....................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeDefaultvaluePolicy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeExpressionErrorPolicy [90m..............[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeFailedLoginAttemptPolicy [90m...........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeGroupL10nPolicy [90m....................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeGroupPolicy [90m........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeLabelPolicy [90m........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeLabelsetPolicy [90m.....................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeMapTutorialUserPolicy [90m..............[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeNotificationPolicy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeParticipantAttributeNamePolicy [90m.....[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeParticipantAttributeNamesLangPol… [90m..[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeParticipantAttributePolicy [90m.........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeParticipantAttributeValuePolicy [90m....[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeParticipantPolicy [90m..................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeParticipantSharePolicy [90m.............[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimePermissionPolicy [90m...................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimePluginPolicy [90m.......................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimePluginSettingPolicy [90m................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeQuestionAttributePolicy [90m............[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeQuestionL10nPolicy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeQuestionPolicy [90m.....................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeQuotaLanguagesettingPolicy [90m.........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeQuotaMemberPolicy [90m..................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeQuotaPolicy [90m........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeQuotumPolicy [90m.......................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSavedControlPolicy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSessionPolicy [90m......................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSettingsGlobalPolicy [90m...............[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSettingsUserPolicy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey139982Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey139982TimingPolicy [90m...........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey139982TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey153279Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey153495Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey155327Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey166311Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey176817Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey176817TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey196427Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey196427TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey254378Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey276383Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey285519Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey285519TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey299355Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey299355TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey325712Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey325712TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey39275Policy [90m..................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey417991Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey422747Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey422747TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey541561Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey541561TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey568792Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey568792TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey578443Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey594579Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey628829Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey628829TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey657328Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey665844Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey684277Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey723653Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey726613Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey726613TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey733454Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey733454TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey735128Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey735128TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey739792Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey742962Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey787795Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey799586Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey799586TimingsPolicy [90m..........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey821423Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey821676Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey824761Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey886589Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey892883Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey946595Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurvey955466Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurveyLinkPolicy [90m...................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurveyPolicy [90m.......................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurveyUrlParameterPolicy [90m...........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurveymenuEntryPolicy [90m..............[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurveymenuPolicy [90m...................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurveysGroupPolicy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeSurveysLanguagesettingPolicy [90m.......[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTemplateConfigurationPolicy [90m........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTemplatePolicy [90m.....................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens139982Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens147256Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens155327Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens166311Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens176817Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens196427Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens198853Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens282718Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens316127Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens39275Policy [90m..................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens417991Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens451625Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens546331Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens578443Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens583577Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens594579Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens594635Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens595865Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens616664Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens628667Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens657328Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens723653Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens739792Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens772588Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens799586Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens821423Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens821676Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens824761Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens863694Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens892883Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens923353Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens946595Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens947365Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens947723Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens955466Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTokens981813Policy [90m.................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTutorialEntriePolicy [90m...............[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTutorialEntryPolicy [90m................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTutorialEntryRelationPolicy [90m........[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeTutorialPolicy [90m.....................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeUserGroupPolicy [90m....................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimeUserPolicy [90m.........................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/LimesurveyBasePolicy [90m...................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/SurveyFlipResponsePolicy [90m...............[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/SurveyResponsePolicy [90m...................[39m [31m0.0%[39m
-  Limesurvey/app/Models/Policies/TokensResponsePolicy [90m...................[39m [31m0.0%[39m
-  Limesurvey/app/Models/SurveyFlipResponse [90m..............................[39m [31m0.0%[39m
-  Limesurvey/app/Models/SurveyResponse [90m..................................[39m [31m0.0%[39m
-  Limesurvey/app/Models/TokensResponse [90m..................................[39m [31m0.0%[39m
-  Media/app/Actions/AttachMediaAction [90m.................................[39m [32m100.0%[39m
-  Media/app/Actions/CloudFront/GetCloudFrontSignedUrlAction [90m.............[39m [31m0.0%[39m
-  Media/app/Actions/GetAttachmentsSchemaAction [90m..........................[39m [31m0.0%[39m
-  Media/app/Actions/Image/Merge [90m.........................................[39m [31m0.0%[39m
-  Media/app/Actions/Image/SvgExistsAction [90m...............................[39m [31m0.0%[39m
-  Media/app/Actions/S3/BaseS3Action [90m.....................................[39m [31m0.0%[39m
-  Media/app/Actions/S3/CheckFileExistsAction [90m............................[39m [31m0.0%[39m
-  Media/app/Actions/S3/DeleteFileAction [90m.................................[39m [31m0.0%[39m
-  Media/app/Actions/S3/GetFileInfoAction [90m................................[39m [31m0.0%[39m
-  Media/app/Actions/S3/UploadFileAction [90m.................................[39m [31m0.0%[39m
-  Media/app/Actions/SaveAttachmentsAction [90m...............................[39m [31m0.0%[39m
-  Media/app/Actions/Video/ConvertVideoAction [90m............................[39m [31m0.0%[39m
-  Media/app/Actions/Video/ConvertVideoByConvertDataAction [90m...............[39m [31m0.0%[39m
-  Media/app/Actions/Video/ConvertVideoByMediaConvertAction [90m..............[39m [31m0.0%[39m
-  Media/app/Actions/Video/GetVideoDurationAction [90m........................[39m [31m0.0%[39m
-  Media/app/Actions/Video/GetVideoFrameContentAction [90m....................[39m [31m0.0%[39m
-  Media/app/Actions/Video/GetVideoScreenshotAction [90m....................[39m [32m100.0%[39m
-  Media/app/Console/Commands/ConvertVideoCommand [90m........................[39m [31m0.0%[39m
-  Media/app/Contracts/PathGenerator [90m...................................[39m [32m100.0%[39m
-  Media/app/Conversions/ImageGenerators/PowerPoint [90m......................[39m [31m0.0%[39m
-  Media/app/Conversions/VideoGenerators/Webm [90m............................[39m [31m0.0%[39m
-  Media/app/Datas/CloudFrontData [90m........................................[39m [31m0.0%[39m
-  Media/app/Datas/ConvertData [90m...........................................[39m [31m0.0%[39m
-  Media/app/Enums/AttachmentTypeEnum [90m....................................[39m [31m0.0%[39m
-  Media/app/Exceptions/CouldNotAddUpload [90m................................[39m [31m0.0%[39m
-  Media/app/Exceptions/TemporaryUploadDoesNotBelongToCurrentSession [90m.....[39m [31m0.0%[39m
-  Media/app/Filament/Actions/Table/ConvertAction [90m........................[39m [31m0.0%[39m
-  Media/app/Filament/Clusters/Test [90m....................................[39m [32m100.0%[39m
-  Media/app/Filament/Clusters/Test/Pages/AwsTest [90m........................[39m [31m0.0%[39m
-  Media/app/Filament/Clusters/Test/Pages/S3Test [90m.........................[39m [31m0.0%[39m
-  Media/app/Filament/Clusters/极est/Pages/AwsTest [90m.....................[39m [32m100.0%[39m
-  Media/app/Filament/Infolists/VideoEntry [90m...............................[39m [31m0.0%[39m
-  Media/app/Filament/Pages/Dashboard [90m..................................[39m [32m100.0%[39m
-  Media/app/Filament/Resources/HasMediaResource/Actions/AddAttachment… [90m..[39m [31m0.0%[39m
-  Media/app/Filament/Resources/HasMediaResource/RelationManagers/Medi… [90m..[39m [31m0.0%[39m
-  Media/app/Filament/Resources/MediaConvertResource [90m.....................[39m [31m0.0%[39m
-  Media/app/Filament/Resources/MediaConvertResource/Pages/CreateMedia…  [32m100.0%[39m
-  Media/app/Filament/Resources/MediaConvertResource/Pages/EditMediaCo…  [32m100.0%[39m
-  Media/app/Filament/Resources/MediaConvertResource/Pages/ListMediaCo… [90m..[39m [31m0.0%[39m
-  Media/app/Filament/Resources/MediaResource [90m............................[39m [31m0.0%[39m
-  Media/app/Filament/Resources/MediaResource/Pages/ConvertMedia [90m.........[39m [31m0.0%[39m
-  Media/app/Filament/Resources/MediaResource/Pages/CreateMedia [90m........[39m [32m100.0%[39m
-  Media/app/Filament/Resources/MediaResource/Pages/EditMedia [90m............[39m [31m0.0%[39m
-  Media/app/Filament/Resources/MediaResource/Pages/ListMedia [90m............[39m [31m0.0%[39m
-  Media/app/Filament/Resources/MediaResource/Pages/ViewMedia [90m............[39m [31m0.0%[39m
-  Media/app/Filament/Resources/MediaResource/Widgets/ConvertWidget [90m......[39m [31m0.0%[39m
-  Media/app/Filament/Resources/TemporaryUploadResource [90m..................[39m [31m0.0%[39m
-  Media/app/Filament/Resources/TemporaryUploadResource/Pages/CreateTe…  [32m100.0%[39m
-  Media/app/Filament/Resources/TemporaryUploadResource/Pages/EditTemp… [90m..[39m [31m0.0%[39m
-  Media/app/Filament/Resources/TemporaryUploadResource/Pages/ListTemp… [90m..[39m [31m0.0%[39m
-  Media/app/Filament/Tables/Columns/CloudFrontIconMediaColumn [90m...........[39m [31m0.0%[39m
-  Media/app/Filament/Tables/Columns/IconMediaColumn [90m.....................[39m [31m0.0%[39m
-  Media/app/Http/Controllers/BaseController [90m...........................[39m [32m100.0%[39m
-  Media/app/Http/Controllers/ConvertController [90m..........................[39m [31m0.0%[39m
-  Media/app/Http/Livewire/Card/Video/Clip [90m...............................[39m [31m0.0%[39m
-  Media/app/Http/Requests/CreateTemporaryUploadFromDirectS3UploadRequ… [90m..[39m [31m0.0%[39m
-  Media/app/Models/BaseModel [90m............................................[39m [31m0.0%[39m
-  Media/app/Models/Media [90m................................................[39m [31m0.0%[39m
-  Media/app/Models/MediaConvert [90m.........................................[39m [31m0.0%[39m
-  Media/app/Models/Policies/MediaBasePolicy [90m.............................[39m [31m0.0%[39m
-  Media/app/Models/Policies/MediaConvertPolicy [90m..........................[39m [31m0.0%[39m
-  Media/app/Models/Policies/MediaPolicy [90m.................................[39m [31m0.0%[39m
-  Media/app/Models/Policies/TemporaryUploadPolicy [90m.......................[39m [31m0.0%[39m
-  Media/app/Models/TemporaryUpload [90m......................................[39m [31m0.0%[39m
-  Media/app/Rules/FileExtensionRule [90m.....................................[39m [31m0.0%[39m
-  Media/app/Services/SubtitleService [90m....................................[39m [31m0.0%[39m
-  Media/app/Services/VideoStream [90m........................................[39m [31m0.0%[39m
-  Media/app/Support/TemporaryUploadPathGenerator [90m........................[39m [31m0.0%[39m
-  Media/app/View/Components/VideoPlayer [90m.................................[39m [31m0.0%[39m
-  Notify/app/Actions/BuildMailMessageAction [90m.............................[39m [31m0.0%[39m
-  Notify/app/Actions/DetermineSeasonalContentViewPathAction [90m.............[39m [31m0.0%[39m
-  Notify/app/Actions/EsendexSendAction [90m..................................[39m [31m0.0%[39m
-  Notify/app/Actions/Mail/GetMailLayoutAction [90m...........................[39m [31m0.0%[39m
-  Notify/app/Actions/NetfunSendAction [90m...................................[39m [31m0.0%[39m
-  Notify/app/Actions/NormalizePhoneNumberAction [90m.........................[39m [31m0.0%[39m
-  Notify/app/Actions/NotifyTheme/Attachment/Pdf [90m.........................[39m [31m0.0%[39m
-  Notify/app/Actions/NotifyTheme/Get [90m....................................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/.php-cs-fixer.dist [90m.............................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/FormatSmsMessageAction [90m.........................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/NormalizePhoneNumberAction [90m.....................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/SendAgiletelecomSMSAction [90m......................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/SendAgiletelecomSMSv1Action [90m....................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/SendAgiletelecomSMSv2Action [90m....................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/SendGammuSMSAction [90m.............................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/SendNetfunSMSAction [90m............................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/SendNexmoSMSAction [90m.............................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/SendPlivoSMSAction [90m.............................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/SendSmsFactorSMSAction [90m.........................[39m [31m0.0%[39m
-  Notify/app/Actions/SMS/SendTwilioSMSAction [90m............................[39m [31m0.0%[39m
-  Notify/app/Actions/SendNotificationAction [90m.............................[39m [31m0.0%[39m
-  Notify/app/Actions/SendNotificationToRecipientAction [90m..................[39m [31m0.0%[39m
-  Notify/app/Actions/SendRecordNotificationAction [90m.......................[39m [31m0.0%[39m
-  Notify/app/Actions/SendRecordsNotificationAction [90m......................[39m [31m0.0%[39m
-  Notify/app/Actions/SmtpMailSendAction [90m.................................[39m [31m0.0%[39m
-  Notify/app/Actions/Telegram/SendBotmanTelegramAction [90m..................[39m [31m0.0%[39m
-  Notify/app/Actions/Telegram/SendNutgramTelegramAction [90m.................[39m [31m0.0%[39m
-  Notify/app/Actions/Telegram/SendOfficialTelegramAction [90m................[39m [31m0.0%[39m
-  Notify/app/Actions/WhatsApp/Send360dialogWhatsAppAction [90m...............[39m [31m0.0%[39m
-  Notify/app/Actions/WhatsApp/SendFacebookWhatsAppAction [90m................[39m [31m0.0%[39m
-  Notify/app/Actions/WhatsApp/SendTwilioWhatsAppAction [90m..................[39m [31m0.0%[39m
-  Notify/app/Actions/WhatsApp/SendVonageWhatsAppAction [90m..................[39m [31m0.0%[39m
-  Notify/app/Channels/NetfunChannel [90m.....................................[39m [31m0.0%[39m
-  Notify/app/Channels/SmsChannel [90m........................................[39m [31m0.0%[39m
-  Notify/app/Channels/TelegramChannel [90m...................................[39m [31m0.0%[39m
-  Notify/app/Channels/WhatsAppChannel [90m...................................[39m [31m0.0%[39m
-  Notify/app/Console/Commands/AnalyzeTranslationFiles [90m...................[39m [31m0.0%[39m
-  Notify/app/Console/Commands/SendMailCommand [90m...........................[39m [31m0.0%[39m
-  Notify/app/Console/Commands/TelegramWebhook [90m...........................[39m [31m0.0%[39m
-  Notify/app/Contracts/CanReceivePushNotifications [90m....................[39m [32m100.0%[39m
-  Notify/app/Contracts/CanThemeNotificationContract [90m...................[39m [32m100.0%[39m
-  Notify/app/Contracts/MobilePushNotification [90m.........................[39m [32m100.0%[39m
-  Notify/app/Contracts/SMS/SmsActionContract [90m..........................[39m [32m100.0%[39m
-  Notify/app/Contracts/SmsActionContract [90m..............................[39m [32m100.0%[39m
-  Notify/app/Contracts/SmsProviderContract [90m............................[39m [32m100.0%[39m
-  Notify/app/Contracts/TelegramProviderActionInterface [90m................[39m [32m100.0%[39m
-  Notify/app/Contracts/WhatsAppProviderActionInterface [90m................[39m [32m100.0%[39m
-  Notify/app/Datas/AttachmentData [90m.....................................[39m [32m100.0%[39m
-  Notify/app/Datas/BeautyEmailData [90m....................................[39m [32m100.0%[39m
-  Notify/app/Datas/EmailAttachmentData [90m..................................[39m [31m0.0%[39m
-  Notify/app/Datas/EmailData [90m............................................[39m [31m0.0%[39m
-  Notify/app/Datas/FirebaseNotificationData [90m.............................[39m [31m0.0%[39m
-  Notify/app/Datas/NetfunSmsData [90m........................................[39m [31m0.0%[39m
-  Notify/app/Datas/NetfunSmsMessage [90m.....................................[39m [31m0.0%[39m
-  Notify/app/Datas/NetfunSmsRequestData [90m.................................[39m [31m0.0%[39m
-  Notify/app/Datas/NetfunSmsResponseData [90m................................[39m [31m0.0%[39m
-  Notify/app/Datas/NotificationData [90m.....................................[39m [31m0.0%[39m
-  Notify/app/Datas/NotifyThemeData [90m....................................[39m [32m100.0%[39m
-  Notify/app/Datas/PushNotificationDebugData [90m............................[39m [31m0.0%[39m
-  Notify/app/Datas/RecordNotificationData [90m...............................[39m [31m0.0%[39m
-  Notify/app/Datas/SMS/AgiletelecomData [90m.................................[39m [31m0.0%[39m
-  Notify/app/Datas/SMS/GammuData [90m........................................[39m [31m0.0%[39m
-  Notify/app/Datas/SMS/NexmoData [90m........................................[39m [31m0.0%[39m
-  Notify/app/Datas/SMS/PlivoData [90m........................................[39m [31m0.0%[39m
-  Notify/app/Datas/SMS/SmsFactorData [90m....................................[39m [31m0.0%[39m
-  Notify/app/Datas/SMS/TwilioData [90m.......................................[39m [31m0.0%[39m
-  Notify/app/Datas/SendNotificationBulkResultData [90m.......................[39m [31m0.0%[39m
-  Notify/app/Datas/SmsData [90m..............................................[39m [31m0.0%[39m
-  Notify/app/Datas/SmsMessageData [90m.......................................[39m [31m0.0%[39m
-  Notify/app/Datas/SmtpData [90m.............................................[39m [31m0.0%[39m
-  Notify/app/Datas/TelegramData [90m.........................................[39m [31m0.0%[39m
-  Notify/app/Datas/WhatsAppData [90m.........................................[39m [31m0.0%[39m
-  Notify/app/Emails/EmailDataEmail [90m......................................[39m [31m0.0%[39m
-  Notify/app/Emails/SpatieEmail [90m.........................................[39m [31m0.0%[39m
-  Notify/app/Enums/ChannelEnum [90m..........................................[39m [31m0.0%[39m
-  Notify/app/Enums/ContactTypeEnum [90m......................................[39m [31m0.0%[39m
-  Notify/app/Enums/MediaTypeEnum [90m........................................[39m [31m0.0%[39m
-  Notify/app/Enums/NotificationLogStatusEnum [90m............................[39m [31m0.0%[39m
-  Notify/app/Enums/NotificationTypeEnum [90m.................................[39m [31m0.0%[39m
-  Notify/app/Enums/SmsDriverEnum [90m........................................[39m [31m0.0%[39m
-  Notify/app/Enums/TelegramDriverEnum [90m...................................[39m [31m0.0%[39m
-  Notify/app/Enums/WhatsAppDriverEnum [90m...................................[39m [31m0.0%[39m
-  Notify/app/Factories/SmsActionFactory [90m.................................[39m [31m0.0%[39m
-  Notify/app/Factories/TelegramActionFactory [90m............................[39m [31m0.0%[39m
-  Notify/app/Factories/WhatsAppActionFactory [90m............................[39m [31m0.0%[39m
-  Notify/app/Filament/Actions/SendRecordsNotificationBulkAction [90m.........[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test [90m...................................[39m [32m100.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendAwsEmailPage [90m..............[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendEmail [90m.....................[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendEmailPage [90m.................[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendFirebasePushNotificatio… [90m..[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendNetfunSmsPage [90m.............[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendPushNotification [90m..........[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendPushNotificationPage [90m......[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendSmsPage [90m...................[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendSpatieEmailPage [90m...........[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendTelegram [90m..................[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendTelegramPage [90m..............[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SendWhatsAppPage [90m..............[39m [31m0.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SlackNotification [90m...........[39m [32m100.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/SlackNotificationPage [90m.......[39m [32m100.0%[39m
-  Notify/app/Filament/Clusters/Test/Pages/TestSmtpPage [90m..................[39m [31m0.0%[39m
-  Notify/app/Filament/Forms/Components/ChannelCheckboxList [90m..............[39m [31m0.0%[39m
-  Notify/app/Filament/Forms/Components/ContactSection [90m...................[39m [31m0.0%[39m
-  Notify/app/Filament/Forms/Components/HtmlLayoutPathSelect [90m.............[39m [31m0.0%[39m
-  Notify/app/Filament/Forms/Components/MailTemplateSelect [90m...............[39m [31m0.0%[39m
-  Notify/app/Filament/Pages/Dashboard [90m.................................[39m [32m100.0%[39m
-  Notify/app/Filament/Pages/SettingPage [90m.................................[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/ContactResource [90m.........................[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/ContactResource/Pages/CreateContact [90m...[39m [32m100.0%[39m
-  Notify/app/Filament/Resources/ContactResource/Pages/EditContact [90m.......[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/ContactResource/Pages/ListContacts [90m......[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/MailTemplateResource [90m....................[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/MailTemplateResource/Pages/CreateMail…  [32m100.0%[39m
-  Notify/app/Filament/Resources/MailTemplateResource/Pages/EditMailTe…  [32m100.0%[39m
-  Notify/app/Filament/Resources/MailTemplateResource/Pages/ListMailTe… [90m..[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/MailTemplateResource/Pages/PreviewMai… [90m..[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/NotificationResource [90m....................[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/NotificationResource/Pages/CreateNoti…  [32m100.0%[39m
-  Notify/app/Filament/Resources/NotificationResource/Pages/EditNotifi…  [32m100.0%[39m
-  Notify/app/Filament/Resources/NotificationResource/Pages/ListNotifi… [90m..[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/NotificationResource/Pages/ViewNotifi… [90m..[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/NotificationTemplateResource [90m............[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/NotificationTemplateResource/Pages/Cr…  [32m100.0%[39m
-  Notify/app/Filament/Resources/NotificationTemplateResource/Pages/Ed…  [32m100.0%[39m
-  Notify/app/Filament/Resources/NotificationTemplateResource/Pages/Li… [90m..[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/NotificationTemplateResource/Pages/Pr… [90m..[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/NotifyThemeResource [90m.....................[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/NotifyThemeResource/Pages/CreateNotif…  [32m100.0%[39m
-  Notify/app/Filament/Resources/NotifyThemeResource/Pages/EditNotifyT… [90m..[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/NotifyThemeResource/Pages/ListNotifyT… [90m..[39m [31m0.0%[39m
-  Notify/app/Filament/Resources/NotifyThemeResource/RelationManagers/… [90m..[39m [31m0.0%[39m
-  Notify/app/Filament/Tables/Columns/ContactColumn [90m......................[39m [31m0.0%[39m
-  Notify/app/Helpers/ConfigHelper [90m.......................................[39m [31m0.0%[39m
-  Notify/app/Jobs/SendNotificationJob [90m...................................[39m [31m0.0%[39m
-  Notify/app/Jobs/SendScheduledPushNotification [90m.........................[39m [31m0.0%[39m
-  Notify/app/Mail/ChristmasGreetingMailable [90m.............................[39m [31m0.0%[39m
-  Notify/app/Models/BaseModel [90m...........................................[39m [31m0.0%[39m
-  Notify/app/Models/BaseMorphPivot [90m......................................[39m [31m0.0%[39m
-  Notify/app/Models/BasePivot [90m...........................................[39m [31m0.0%[39m
-  Notify/app/Models/Contact [90m.............................................[39m [31m0.0%[39m
-  Notify/app/Models/MailTemplate [90m........................................[39m [31m0.0%[39m
-  Notify/app/Models/MailTemplateLog [90m.....................................[39m [31m0.0%[39m
-  Notify/app/Models/MailTemplateVersion [90m.................................[39m [31m0.0%[39m
-  Notify/app/Models/Notification [90m........................................[39m [31m0.0%[39m
-  Notify/app/Models/NotificationLog [90m.....................................[39m [31m0.0%[39m
-  Notify/app/Models/NotificationTemplate [90m................................[39m [31m0.0%[39m
-  Notify/app/Models/NotificationTemplateVersion [90m.........................[39m [31m0.0%[39m
-  Notify/app/Models/NotificationType [90m..................................[39m [32m100.0%[39m
-  Notify/app/Models/NotifyTheme [90m.........................................[39m [31m0.0%[39m
-  Notify/app/Models/NotifyThemeable [90m...................................[39m [32m100.0%[39m
-  Notify/app/Models/Policies/ContactPolicy [90m............................[39m [32m100.0%[39m
-  Notify/app/Models/Policies/MailTemplateLogPolicy [90m....................[39m [32m100.0%[39m
-  Notify/app/Models/Policies/MailTemplatePolicy [90m.......................[39m [32m100.0%[39m
-  Notify/app/Models/Policies/MailTemplateVersionPolicy [90m................[39m [32m100.0%[39m
-  Notify/app/Models/Policies/NotificationPolicy [90m.......................[39m [32m100.0%[39m
-  Notify/app/Models/Policies/NotificationTemplatePolicy [90m...............[39m [32m100.0%[39m
-  Notify/app/Models/Policies/NotificationTemplateVersionPolicy [90m........[39m [32m100.0%[39m
-  Notify/app/Models/Policies/NotificationTypePolicy [90m...................[39m [32m100.0%[39m
-  Notify/app/Models/Policies/NotifyBasePolicy [90m.........................[39m [32m100.0%[39m
-  Notify/app/Models/Policies/NotifyThemePolicy [90m........................[39m [32m100.0%[39m
-  Notify/app/Models/Policies/NotifyThemeablePolicy [90m....................[39m [32m100.0%[39m
-  Notify/app/Models/Traits/HasContact [90m...................................[39m [31m0.0%[39m
-  Notify/app/Notifications/Channels/FirebaseCloudMessagingChannel [90m.......[39m [31m0.0%[39m
-  Notify/app/Notifications/Channels/NetfunChannel [90m.......................[39m [31m0.0%[39m
-  Notify/app/Notifications/Channels/TelegramChannel [90m.....................[39m [31m0.0%[39m
-  Notify/app/Notifications/EmailDataNotification [90m........................[39m [31m0.0%[39m
-  Notify/app/Notifications/FirebaseAndroidNotification [90m..................[39m [31m0.0%[39m
-  Notify/app/Notifications/GenericNotification [90m..........................[39m [31m0.0%[39m
-  Notify/app/Notifications/RecordNotification [90m...........................[39m [31m0.0%[39m
-  Notify/app/Notifications/SmsNotification [90m..............................[39m [31m0.0%[39m
-  Notify/app/Notifications/TelegramNotification [90m.........................[39m [31m0.0%[39m
-  Notify/app/Notifications/ThemeNotification [90m............................[39m [31m0.0%[39m
-  Notify/app/Notifications/TicketAssignedNotification [90m...................[39m [31m0.0%[39m
-  Notify/app/Notifications/TicketStatusChangedNotification [90m..............[39m [31m0.0%[39m
-  Notify/app/Notifications/WhatsAppNotification [90m.........................[39m [31m0.0%[39m
-  Notify/app/Services/MailEngines/MailtrapEngine [90m........................[39m [31m0.0%[39m
-  Notify/app/Services/NotificationManager [90m...............................[39m [31m0.0%[39m
-  Notify/app/Services/PushNotificationService [90m...........................[39m [31m0.0%[39m
-  Notify/app/Services/SmsService [90m........................................[39m [31m0.0%[39m
-  Notify/app/Traits/HasNotificationRateLimiting [90m.........................[39m [31m0.0%[39m
-  Notify/app/Traits/HasNotificationTracking [90m.............................[39m [31m0.0%[39m
-  Notify/app/Traits/HasTenantNotifications [90m..............................[39m [31m0.0%[39m
-Quaeris/app/Actions/Contact/CreateContactFromArrayAction [90m..............[39m [31m0.0%[39m
-  Quaeris/app/Actions/Dashboard/StatsAction [90m.............................[39m [31m0.0%[39m
-  Quaeris/app/Actions/Dashboard/StatsAction2 [90m............................[39m [31m0.0%[39m
-  Quaeris/app/Actions/DummyPdfAction [90m....................................[39m [31m0.0%[39m
-  Quaeris/app/Actions/GetQuestionsChartsAction [90m..........................[39m [31m0.0%[39m
-  Quaeris/app/Actions/PersistJsonPayloadAction [90m..........................[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetAnswerFieldNameByQuestionCollAction [90m...[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetAnswerFieldNameByQuestionDataAction [90m...[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetAnswerFieldNameByQuestionIdAction [90m.....[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetParticipantByAskAction [90m................[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetQuestionBreadsByQuestionDataAction [90m....[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetQuestionBreadsByQuestionIdSurveyIdA… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetQuestionBreadsByTitleAction [90m...........[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetQuestionsBySurveyIdAction [90m.............[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetSurveysAction [90m.........................[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetSurveysOptsAction [90m.....................[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetValue [90m.................................[39m [31m0.0%[39m
-  Quaeris/app/Actions/Question/GetValueByQuestionPropsAction [90m............[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/Custom/AvgGroup2 [90m....................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/Custom/ContactsCompleted [90m............[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/Custom/ContactsCompleted2 [90m...........[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/Custom/Custom/MergeInvitedAnswers [90m...[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/Custom/MailResponseRate [90m.............[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/Custom/RootGroupedBf [90m................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/Custom/SmsResponseRate [90m..............[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetAnswersByQuestionChart [90m...........[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetAnswersCount [90m.....................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetChartsDataByQuestionChart [90m........[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetNotAnswersCount [90m..................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetPieceQueryBySurveyIdAction [90m.......[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetQuestionOptionsBySurveyId [90m........[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetQuestionOptionsBySurveyId2 [90m.......[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetQuestionOptionsBySurveyPdfId [90m.....[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetSelectTypeBB [90m.....................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetSelectTypeBT [90m.....................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetSelectTypeExclamationPoint [90m.......[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetSelectTypeF [90m......................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetSelectTypeFF [90m.....................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetSelectTypeFT [90m.....................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetSelectTypeL [90m......................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetSelectTypeM [90m......................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetSelectTypeT [90m......................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetSelectTypeY [90m......................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/GetTot [90m..............................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/Graph/GetFooterAction [90m...............[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/Graph/GetSubtitleAction [90m.............[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/Graph/GetTitleAction [90m................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/MakeImgByQuestionChartModel2Actio… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/SaveChartJsPngAction [90m................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/SaveChartJsSvgAction [90m................[39m [31m0.0%[39m
-  Quaeris/app/Actions/QuestionChart/SetMixedChartId [90m.....................[39m [31m0.0%[39m
-  Quaeris/app/Actions/SendInviteAction [90m..................................[39m [31m0.0%[39m
-  Quaeris/app/Actions/SurveyPdf/CreateContactsForSurveyAction [90m...........[39m [31m0.0%[39m
-  Quaeris/app/Actions/SurveyPdf/ExportTypeAction [90m........................[39m [31m0.0%[39m
-  Quaeris/app/Actions/SurveyPdf/ExportTypeAction/PdfAction [90m..............[39m [31m0.0%[39m
-  Quaeris/app/Actions/SurveyPdf/GetQuestionFilterNameFieldAction [90m........[39m [31m0.0%[39m
-  Quaeris/app/Actions/SurveyPdf/MakeHtmlBySurveyPdfModelAction [90m..........[39m [31m0.0%[39m
-  Quaeris/app/Actions/SurveyPdf/MakePdf2Action [90m..........................[39m [31m0.0%[39m
-  Quaeris/app/Actions/SurveyPdf/MakePdfAction [90m...........................[39m [31m0.0%[39m
-  Quaeris/app/Actions/SurveyPdf/SaveJsonPayloadAction [90m...................[39m [31m0.0%[39m
-  Quaeris/app/Actions/SurveyPdf/UpdateJsonPayloadStatusAction [90m...........[39m [31m0.0%[39m
-  Quaeris/app/Actions/UpdateContactTokenAction [90m..........................[39m [31m0.0%[39m
-  Quaeris/app/Actions/Xls/Get/AlertData [90m.................................[39m [31m0.0%[39m
-  Quaeris/app/Actions/Xls/Get/EmailData [90m.................................[39m [31m0.0%[39m
-  Quaeris/app/Actions/Xls/Get/GetQuestionsFromSurveyId [90m..................[39m [31m0.0%[39m
-  Quaeris/app/Actions/Xls/Get/OtpOutData [90m................................[39m [31m0.0%[39m
-  Quaeris/app/Console/Commands/AssociatePassportClientToUser [90m............[39m [31m0.0%[39m
-  Quaeris/app/Console/Commands/DropOldTables [90m............................[39m [31m0.0%[39m
-  Quaeris/app/Console/Commands/SearchTokenCommand [90m.......................[39m [31m0.0%[39m
-  Quaeris/app/Console/Commands/SearchTokensInLimeSurvey [90m.................[39m [31m0.0%[39m
-  Quaeris/app/Console/Commands/UpdateLimeTokensTables [90m...................[39m [31m0.0%[39m
-  Quaeris/app/Console/Commands/UpdateMobilePhoneContacts [90m................[39m [31m0.0%[39m
-  Quaeris/app/Contracts/FormContract [90m..................................[39m [32m100.0%[39m
-  Quaeris/app/Contracts/MixedQuestionActionContract [90m...................[39m [32m100.0%[39m
-  Quaeris/app/Database/Seeders/QuaerisDatabaseSeeder [90m....................[39m [31m0.0%[39m
-  Quaeris/app/Datas/AlertDashboardFilterData [90m............................[39m [31m0.0%[39m
-  Quaeris/app/Datas/AnswersFilterData [90m...................................[39m [31m0.0%[39m
-  Quaeris/app/Datas/DashboardFilterData [90m.................................[39m [31m0.0%[39m
-  Quaeris/app/Datas/InvitedCompletedData [90m..............................[39m [32m100.0%[39m
-  Quaeris/app/Datas/LimeAnswerData [90m....................................[39m [32m100.0%[39m
-  Quaeris/app/Datas/QuestionChartData [90m.................................[39m [32m100.0%[39m
-  Quaeris/app/Datas/QuestionChartFilterData [90m.............................[39m [31m0.0%[39m
-  Quaeris/app/Datas/QuestionData [90m........................................[39m [31m0.0%[39m
-  Quaeris/app/Datas/SurveyAttributeDescriptionData [90m....................[39m [32m100.0%[39m
-  Quaeris/app/Enums/SurveyExportTypesEnum [90m...............................[39m [31m0.0%[39m
-  Quaeris/app/Exports/AlertExport [90m.......................................[39m [31m0.0%[39m
-  Quaeris/app/Exports/AlertUser2Export [90m..................................[39m [31m0.0%[39m
-  Quaeris/app/Exports/AnswersCompleteExport [90m.............................[39m [31m0.0%[39m
-  Quaeris/app/Exports/ContactListExport [90m.................................[39m [31m0.0%[39m
-  Quaeris/app/Exports/EmailsExport [90m......................................[39m [31m0.0%[39m
-  Quaeris/app/Exports/OptoutExport [90m......................................[39m [31m0.0%[39m
-  Quaeris/app/Exports/QueryExport [90m.......................................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Forms/Components/FilterButton [90m....................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Imports/ContactImporter [90m..........................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Pages/AlertPage [90m..................................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Pages/AutoPage [90m...................................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Pages/BasePageExport [90m.............................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Pages/CompletePage [90m...............................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Pages/ContactPage [90m................................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Pages/Dashboard [90m................................[39m [32m100.0%[39m
-  Quaeris/app/Filament/Pages/DashboardV2 [90m................................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Pages/ExportPage [90m.................................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Pages/OptOutPage [90m.................................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/ContactResource [90m........................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/ContactResource/Pages/CreateContact [90m..[39m [32m100.0%[39m
-  Quaeris/app/Filament/Resources/ContactResource/Pages/EditContact [90m......[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/ContactResource/Pages/ListContacts [90m.....[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/CustomerResource [90m.......................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/CustomerResource/Pages/CreateCustome…  [32m100.0%[39m
-  Quaeris/app/Filament/Resources/CustomerResource/Pages/EditCustomer [90m....[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/CustomerResource/Pages/ListCustomers [90m...[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/CustomerResource/RelationManagers/Su… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/PdfStyleResource [90m.......................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/PdfStyleResource/Pages/CreatePdfStyl…  [32m100.0%[39m
-  Quaeris/app/Filament/Resources/PdfStyleResource/Pages/EditPdfStyle [90m..[39m [32m100.0%[39m
-  Quaeris/app/Filament/Resources/PdfStyleResource/Pages/ListPdfStyles [90m...[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/QuestionChartResource [90m..................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/QuestionChartResource/Pages/CreateQu…  [32m100.0%[39m
-  Quaeris/app/Filament/Resources/QuestionChartResource/Pages/EditQues… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/QuestionChartResource/Pages/ListQues… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/QuestionChartResource/Pages/Pdf [90m........[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/QuestionChartResource/Pages/RegenImg… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource [90m......................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Pages/CreateSurvey…  [32m100.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Pages/EditSurveyPd… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Pages/ListSurveyPd… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Pages/ManageCharts [90m...[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Pages/ManageContac… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Pages/ManageMailTe… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Pages/ManageNotify… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Pages/ManagePdfSty… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Pages/ManageQuesti… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Pages/ManageSurvey… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/RelationManagers/C… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/RelationManagers/C… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/RelationManagers/N… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/RelationManagers/P… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/RelationManagers/Q… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question…  [32m100.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/AlertWidget [90m..............................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/BaseTableWidget [90m..........................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/CompleteAnswers [90m..........................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/Concerns/HasChartExport [90m..................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/ContactWidget [90m............................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/FilterFormWidget [90m.........................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/Filters [90m..................................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/HeroWidget [90m...............................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/OptOutWidget [90m.............................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/OverlookStatsWidget [90m......................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartAnswersAVGByMouthChartWid… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartAnswersAVGByWeekChartWidg… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartAnswersByMonthChartWidget [90m...[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartAnswersByMonthChartWidget… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartAnswersByMonthTableWidget [90m...[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartAnswersByValueChartWidget [90m...[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartAnswersByValueDonutChartW… [90m..[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartAnswersByValueTableWidget [90m...[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartAnswersByWeekTableWidget [90m....[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartAnswersTableWidget [90m..........[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartDataWidget [90m..................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartFilterWidget [90m................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartItemWidget [90m..................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartStatsOverviewWidget [90m.........[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/QuestionChartWidget [90m......................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/ResponseRateWidget [90m.......................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/StatsOverview [90m............................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/StatsOverviewWidget [90m......................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/SurveysSentWidget [90m........................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/TestChartWidget [90m..........................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/TestWidget [90m...............................[39m [31m0.0%[39m
-  Quaeris/app/Filament/Widgets/TotAnswersWidget [90m.........................[39m [31m0.0%[39m
-  Quaeris/app/Http/Controllers/Api/AddContactController [90m.................[39m [31m0.0%[39m
-  Quaeris/app/Http/Controllers/Api/AddContactMultiController [90m............[39m [31m0.0%[39m
-  Quaeris/app/Http/Controllers/Api/SurveyController [90m.....................[39m [31m0.0%[39m
-  Quaeris/app/Http/Controllers/BaseController [90m.........................[39m [32m100.0%[39m
-  Quaeris/app/Http/Controllers/Controller [90m.............................[39m [32m100.0%[39m
-  Quaeris/app/Http/Controllers/ExportPdfController [90m......................[39m [31m0.0%[39m
-  Quaeris/app/Http/Controllers/QuestionChartPdfController [90m...............[39m [31m0.0%[39m
-  Quaeris/app/Http/Livewire/QuestionChart [90m...............................[39m [31m0.0%[39m
-  Quaeris/app/Http/Livewire/QuestionCharts [90m..............................[39m [31m0.0%[39m
-  Quaeris/app/Http/Requests/CreateContactsRequest [90m.......................[39m [31m0.0%[39m
-  Quaeris/app/Jobs/BulkUpdateContactTokensJob [90m...........................[39m [31m0.0%[39m
-  Quaeris/app/Models/.php-cs-fixer.dist [90m.................................[39m [31m0.0%[39m
-  Quaeris/app/Models/BaseModel [90m........................................[39m [32m100.0%[39m
-  Quaeris/app/Models/Cliente [90m............................................[39m [31m0.0%[39m
-  Quaeris/app/Models/ClienteEnpam [90m.......................................[39m [31m0.0%[39m
-  Quaeris/app/Models/Contact [90m............................................[39m [31m0.0%[39m
-  Quaeris/app/Models/ContactSimple [90m....................................[39m [32m100.0%[39m
-  Quaeris/app/Models/Customer [90m...........................................[39m [31m0.0%[39m
-  Quaeris/app/Models/CustomerUser [90m.....................................[39m [32m100.0%[39m
-  Quaeris/app/Models/Extra [90m............................................[39m [32m100.0%[39m
-  Quaeris/app/Models/PdfStyle [90m.........................................[39m [32m100.0%[39m
-  Quaeris/app/Models/Policies/ContactPolicy [90m.............................[39m [31m0.0%[39m
-  Quaeris/app/Models/Policies/ContactSimplePolicy [90m.......................[39m [31m0.0%[39m
-  Quaeris/app/Models/Policies/CustomerPolicy [90m............................[39m [31m0.0%[39m
-  Quaeris/app/Models/Policies/CustomerUserPolicy [90m........................[39m [31m0.0%[39m
-  Quaeris/app/Models/Policies/ExtraPolicy [90m...............................[39m [31m0.0%[39m
-  Quaeris/app/Models/Policies/PdfStylePolicy [90m............................[39m [31m0.0%[39m
-  Quaeris/app/Models/Policies/ProfilePolicy [90m...........................[39m [32m100.0%[39m
-  Quaeris/app/Models/Policies/QuaerisBasePolicy [90m.........................[39m [31m0.0%[39m
-  Quaeris/app/Models/Policies/QuestionChartPolicy [90m.......................[39m [31m0.0%[39m
-  Quaeris/app/Models/Policies/QuestionChartTmpPolicy [90m....................[39m [31m0.0%[39m
-  Quaeris/app/Models/Policies/SurveyPdfPolicy [90m...........................[39m [31m0.0%[39m
-  Quaeris/app/Models/Profile [90m............................................[39m [31m0.0%[39m
-  Quaeris/app/Models/QuestionChart [90m......................................[39m [31m0.0%[39m
-  Quaeris/app/Models/QuestionChartTmp [90m.................................[39m [32m100.0%[39m
-  Quaeris/app/Models/SurveyPdf [90m..........................................[39m [31m0.0%[39m
-  Quaeris/app/Models/Traits/BuildsAnswersByValueDataset [90m.................[39m [31m0.0%[39m
-  Quaeris/app/Models/Traits/HandlesAnswerLabels [90m.........................[39m [31m0.0%[39m
-  Quaeris/app/Models/Traits/HasChartTrait [90m...............................[39m [31m0.0%[39m
-  Quaeris/app/Models/User [90m.............................................[39m [32m100.0%[39m
-  Quaeris/app/Services/LimeJsonService [90m..................................[39m [31m0.0%[39m
-  Quaeris/app/Services/QuaerisService [90m...................................[39m [31m0.0%[39m
-  Quaeris/app/Services/QuestionChartRequestCache [90m........................[39m [31m0.0%[39m
-  Quaeris/app/Services/TrendX [90m...........................................[39m [31m0.0%[39m
-  Quaeris/app/Tables/Columns/ChartsColumn [90m...............................[39m [31m0.0%[39m
-  Quaeris/app/View/Composers/ThemeComposer [90m............................[39m [32m100.0%[39m
-  healthcare_app/app/Actions/Contact/CreateContactFromArrayAction [90m..............[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Dashboard/StatsAction [90m.............................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Dashboard/StatsAction2 [90m............................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/DummyPdfAction [90m....................................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/GetQuestionsChartsAction [90m..........................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/PersistJsonPayloadAction [90m..........................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetAnswerFieldNameByQuestionCollAction [90m...[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetAnswerFieldNameByQuestionDataAction [90m...[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetAnswerFieldNameByQuestionIdAction [90m.....[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetParticipantByAskAction [90m................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetQuestionBreadsByQuestionDataAction [90m....[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetQuestionBreadsByQuestionIdSurveyIdA… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetQuestionBreadsByTitleAction [90m...........[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetQuestionsBySurveyIdAction [90m.............[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetSurveysAction [90m.........................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetSurveysOptsAction [90m.....................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetValue [90m.................................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Question/GetValueByQuestionPropsAction [90m............[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/Custom/AvgGroup2 [90m....................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/Custom/ContactsCompleted [90m............[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/Custom/ContactsCompleted2 [90m...........[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/Custom/Custom/MergeInvitedAnswers [90m...[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/Custom/MailResponseRate [90m.............[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/Custom/RootGroupedBf [90m................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/Custom/SmsResponseRate [90m..............[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetAnswersByQuestionChart [90m...........[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetAnswersCount [90m.....................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetChartsDataByQuestionChart [90m........[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetNotAnswersCount [90m..................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetPieceQueryBySurveyIdAction [90m.......[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetQuestionOptionsBySurveyId [90m........[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetQuestionOptionsBySurveyId2 [90m.......[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetQuestionOptionsBySurveyPdfId [90m.....[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetSelectTypeBB [90m.....................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetSelectTypeBT [90m.....................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetSelectTypeExclamationPoint [90m.......[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetSelectTypeF [90m......................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetSelectTypeFF [90m.....................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetSelectTypeFT [90m.....................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetSelectTypeL [90m......................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetSelectTypeM [90m......................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetSelectTypeT [90m......................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetSelectTypeY [90m......................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/GetTot [90m..............................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/Graph/GetFooterAction [90m...............[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/Graph/GetSubtitleAction [90m.............[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/Graph/GetTitleAction [90m................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/MakeImgByQuestionChartModel2Actio… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/SaveChartJsPngAction [90m................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/SaveChartJsSvgAction [90m................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/QuestionChart/SetMixedChartId [90m.....................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/SendInviteAction [90m..................................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/SurveyPdf/CreateContactsForSurveyAction [90m...........[39m [31m0.0%[39m
-  healthcare_app/app/Actions/SurveyPdf/ExportTypeAction [90m........................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/SurveyPdf/ExportTypeAction/PdfAction [90m..............[39m [31m0.0%[39m
-  healthcare_app/app/Actions/SurveyPdf/GetQuestionFilterNameFieldAction [90m........[39m [31m0.0%[39m
-  healthcare_app/app/Actions/SurveyPdf/MakeHtmlBySurveyPdfModelAction [90m..........[39m [31m0.0%[39m
-  healthcare_app/app/Actions/SurveyPdf/MakePdf2Action [90m..........................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/SurveyPdf/MakePdfAction [90m...........................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/SurveyPdf/SaveJsonPayloadAction [90m...................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/SurveyPdf/UpdateJsonPayloadStatusAction [90m...........[39m [31m0.0%[39m
-  healthcare_app/app/Actions/UpdateContactTokenAction [90m..........................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Xls/Get/AlertData [90m.................................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Xls/Get/EmailData [90m.................................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Xls/Get/GetQuestionsFromSurveyId [90m..................[39m [31m0.0%[39m
-  healthcare_app/app/Actions/Xls/Get/OtpOutData [90m................................[39m [31m0.0%[39m
-  healthcare_app/app/Console/Commands/AssociatePassportClientToUser [90m............[39m [31m0.0%[39m
-  healthcare_app/app/Console/Commands/DropOldTables [90m............................[39m [31m0.0%[39m
-  healthcare_app/app/Console/Commands/SearchTokenCommand [90m.......................[39m [31m0.0%[39m
-  healthcare_app/app/Console/Commands/SearchTokensInLimeSurvey [90m.................[39m [31m0.0%[39m
-  healthcare_app/app/Console/Commands/UpdateLimeTokensTables [90m...................[39m [31m0.0%[39m
-  healthcare_app/app/Console/Commands/UpdateMobilePhoneContacts [90m................[39m [31m0.0%[39m
-  healthcare_app/app/Contracts/FormContract [90m..................................[39m [32m100.0%[39m
-  healthcare_app/app/Contracts/MixedQuestionActionContract [90m...................[39m [32m100.0%[39m
-  healthcare_app/app/Database/Seeders/healthcare_appDatabaseSeeder [90m....................[39m [31m0.0%[39m
-  healthcare_app/app/Datas/AlertDashboardFilterData [90m............................[39m [31m0.0%[39m
-  healthcare_app/app/Datas/AnswersFilterData [90m...................................[39m [31m0.0%[39m
-  healthcare_app/app/Datas/DashboardFilterData [90m.................................[39m [31m0.0%[39m
-  healthcare_app/app/Datas/InvitedCompletedData [90m..............................[39m [32m100.0%[39m
-  healthcare_app/app/Datas/LimeAnswerData [90m....................................[39m [32m100.0%[39m
-  healthcare_app/app/Datas/QuestionChartData [90m.................................[39m [32m100.0%[39m
-  healthcare_app/app/Datas/QuestionChartFilterData [90m.............................[39m [31m0.0%[39m
-  healthcare_app/app/Datas/QuestionData [90m........................................[39m [31m0.0%[39m
-  healthcare_app/app/Datas/SurveyAttributeDescriptionData [90m....................[39m [32m100.0%[39m
-  healthcare_app/app/Enums/SurveyExportTypesEnum [90m...............................[39m [31m0.0%[39m
-  healthcare_app/app/Exports/AlertExport [90m.......................................[39m [31m0.0%[39m
-  healthcare_app/app/Exports/AlertUser2Export [90m..................................[39m [31m0.0%[39m
-  healthcare_app/app/Exports/AnswersCompleteExport [90m.............................[39m [31m0.0%[39m
-  healthcare_app/app/Exports/ContactListExport [90m.................................[39m [31m0.0%[39m
-  healthcare_app/app/Exports/EmailsExport [90m......................................[39m [31m0.0%[39m
-  healthcare_app/app/Exports/OptoutExport [90m......................................[39m [31m0.0%[39m
-  healthcare_app/app/Exports/QueryExport [90m.......................................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Forms/Components/FilterButton [90m....................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Imports/ContactImporter [90m..........................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Pages/AlertPage [90m..................................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Pages/AutoPage [90m...................................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Pages/BasePageExport [90m.............................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Pages/CompletePage [90m...............................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Pages/ContactPage [90m................................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Pages/Dashboard [90m................................[39m [32m100.0%[39m
-  healthcare_app/app/Filament/Pages/DashboardV2 [90m................................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Pages/ExportPage [90m.................................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Pages/OptOutPage [90m.................................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/ContactResource [90m........................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/ContactResource/Pages/CreateContact [90m..[39m [32m100.0%[39m
-  healthcare_app/app/Filament/Resources/ContactResource/Pages/EditContact [90m......[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/ContactResource/Pages/ListContacts [90m.....[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/CustomerResource [90m.......................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/CustomerResource/Pages/CreateCustome…  [32m100.0%[39m
-  healthcare_app/app/Filament/Resources/CustomerResource/Pages/EditCustomer [90m....[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/CustomerResource/Pages/ListCustomers [90m...[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/CustomerResource/RelationManagers/Su… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/PdfStyleResource [90m.......................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/PdfStyleResource/Pages/CreatePdfStyl…  [32m100.0%[39m
-  healthcare_app/app/Filament/Resources/PdfStyleResource/Pages/EditPdfStyle [90m..[39m [32m100.0%[39m
-  healthcare_app/app/Filament/Resources/PdfStyleResource/Pages/ListPdfStyles [90m...[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/QuestionChartResource [90m..................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/QuestionChartResource/Pages/CreateQu…  [32m100.0%[39m
-  healthcare_app/app/Filament/Resources/QuestionChartResource/Pages/EditQues… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/QuestionChartResource/Pages/ListQues… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/QuestionChartResource/Pages/Pdf [90m........[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/QuestionChartResource/Pages/RegenImg… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource [90m......................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Pages/CreateSurvey…  [32m100.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Pages/EditSurveyPd… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Pages/ListSurveyPd… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Pages/ManageCharts [90m...[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Pages/ManageContac… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Pages/ManageMailTe… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Pages/ManageNotify… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Pages/ManagePdfSty… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Pages/ManageQuesti… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Pages/ManageSurvey… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/RelationManagers/C… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/RelationManagers/C… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/RelationManagers/N… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/RelationManagers/P… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/RelationManagers/Q… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question…  [32m100.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Resources/SurveyPdfResource/Resources/Question… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/AlertWidget [90m..............................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/BaseTableWidget [90m..........................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/CompleteAnswers [90m..........................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/Concerns/HasChartExport [90m..................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/ContactWidget [90m............................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/FilterFormWidget [90m.........................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/Filters [90m..................................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/HeroWidget [90m...............................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/OptOutWidget [90m.............................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/OverlookStatsWidget [90m......................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartAnswersAVGByMouthChartWid… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartAnswersAVGByWeekChartWidg… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartAnswersByMonthChartWidget [90m...[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartAnswersByMonthChartWidget… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartAnswersByMonthTableWidget [90m...[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartAnswersByValueChartWidget [90m...[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartAnswersByValueDonutChartW… [90m..[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartAnswersByValueTableWidget [90m...[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartAnswersByWeekTableWidget [90m....[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartAnswersTableWidget [90m..........[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartDataWidget [90m..................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartFilterWidget [90m................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartItemWidget [90m..................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartStatsOverviewWidget [90m.........[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/QuestionChartWidget [90m......................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/ResponseRateWidget [90m.......................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/StatsOverview [90m............................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/StatsOverviewWidget [90m......................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/SurveysSentWidget [90m........................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/TestChartWidget [90m..........................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/TestWidget [90m...............................[39m [31m0.0%[39m
-  healthcare_app/app/Filament/Widgets/TotAnswersWidget [90m.........................[39m [31m0.0%[39m
-  healthcare_app/app/Http/Controllers/Api/AddContactController [90m.................[39m [31m0.0%[39m
-  healthcare_app/app/Http/Controllers/Api/AddContactMultiController [90m............[39m [31m0.0%[39m
-  healthcare_app/app/Http/Controllers/Api/SurveyController [90m.....................[39m [31m0.0%[39m
-  healthcare_app/app/Http/Controllers/BaseController [90m.........................[39m [32m100.0%[39m
-  healthcare_app/app/Http/Controllers/Controller [90m.............................[39m [32m100.0%[39m
-  healthcare_app/app/Http/Controllers/ExportPdfController [90m......................[39m [31m0.0%[39m
-  healthcare_app/app/Http/Controllers/QuestionChartPdfController [90m...............[39m [31m0.0%[39m
-  healthcare_app/app/Http/Livewire/QuestionChart [90m...............................[39m [31m0.0%[39m
-  healthcare_app/app/Http/Livewire/QuestionCharts [90m..............................[39m [31m0.0%[39m
-  healthcare_app/app/Http/Requests/CreateContactsRequest [90m.......................[39m [31m0.0%[39m
-  healthcare_app/app/Jobs/BulkUpdateContactTokensJob [90m...........................[39m [31m0.0%[39m
-  healthcare_app/app/Models/.php-cs-fixer.dist [90m.................................[39m [31m0.0%[39m
-  healthcare_app/app/Models/BaseModel [90m........................................[39m [32m100.0%[39m
-  healthcare_app/app/Models/Cliente [90m............................................[39m [31m0.0%[39m
-  healthcare_app/app/Models/ClienteEnpam [90m.......................................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Contact [90m............................................[39m [31m0.0%[39m
-  healthcare_app/app/Models/ContactSimple [90m....................................[39m [32m100.0%[39m
-  healthcare_app/app/Models/Customer [90m...........................................[39m [31m0.0%[39m
-  healthcare_app/app/Models/CustomerUser [90m.....................................[39m [32m100.0%[39m
-  healthcare_app/app/Models/Extra [90m............................................[39m [32m100.0%[39m
-  healthcare_app/app/Models/PdfStyle [90m.........................................[39m [32m100.0%[39m
-  healthcare_app/app/Models/Policies/ContactPolicy [90m.............................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Policies/ContactSimplePolicy [90m.......................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Policies/CustomerPolicy [90m............................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Policies/CustomerUserPolicy [90m........................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Policies/ExtraPolicy [90m...............................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Policies/PdfStylePolicy [90m............................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Policies/ProfilePolicy [90m...........................[39m [32m100.0%[39m
-  healthcare_app/app/Models/Policies/healthcare_appBasePolicy [90m.........................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Policies/QuestionChartPolicy [90m.......................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Policies/QuestionChartTmpPolicy [90m....................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Policies/SurveyPdfPolicy [90m...........................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Profile [90m............................................[39m [31m0.0%[39m
-  healthcare_app/app/Models/QuestionChart [90m......................................[39m [31m0.0%[39m
-  healthcare_app/app/Models/QuestionChartTmp [90m.................................[39m [32m100.0%[39m
-  healthcare_app/app/Models/SurveyPdf [90m..........................................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Traits/BuildsAnswersByValueDataset [90m.................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Traits/HandlesAnswerLabels [90m.........................[39m [31m0.0%[39m
-  healthcare_app/app/Models/Traits/HasChartTrait [90m...............................[39m [31m0.0%[39m
-  healthcare_app/app/Models/User [90m.............................................[39m [32m100.0%[39m
-  healthcare_app/app/Services/LimeJsonService [90m..................................[39m [31m0.0%[39m
-  healthcare_app/app/Services/healthcare_appService [90m...................................[39m [31m0.0%[39m
-  healthcare_app/app/Services/QuestionChartRequestCache [90m........................[39m [31m0.0%[39m
-  healthcare_app/app/Services/TrendX [90m...........................................[39m [31m0.0%[39m
-  healthcare_app/app/Tables/Columns/ChartsColumn [90m...............................[39m [31m0.0%[39m
-  healthcare_app/app/View/Composers/ThemeComposer [90m............................[39m [32m100.0%[39m
-  Tenant/app/Actions/Config/GetTenantConfigArrayAction [90m..................[39m [31m0.0%[39m
-  Tenant/app/Actions/Config/GetTenantConfigNamesAction [90m..................[39m [31m0.0%[39m
-  Tenant/app/Actions/Config/GetTenantConfigPathAction [90m...................[39m [31m0.0%[39m
-  Tenant/app/Actions/Config/GetTenantFilePathAction [90m.....................[39m [31m0.0%[39m
-  Tenant/app/Actions/Config/ResolveTenantConfigValueAction [90m..............[39m [31m0.0%[39m
-  Tenant/app/Actions/Config/SaveTenantConfigAction [90m......................[39m [31m0.0%[39m
-  Tenant/app/Actions/Domains/GetDomainsArrayAction [90m......................[39m [31m0.0%[39m
-  Tenant/app/Actions/GetTenantNameAction [90m................................[39m [31m0.0%[39m
-  Tenant/app/Actions/Markdown/GetLocalizedMarkdownPathAction [90m............[39m [31m0.0%[39m
-  Tenant/app/Actions/Models/ResolveTenantModelClassAction [90m...............[39m [31m0.0%[39m
-  Tenant/app/Actions/Models/ResolveTenantModelInstanceAction [90m............[39m [31m0.0%[39m
-  Tenant/app/Actions/Modules/GetTenantModulesAction [90m.....................[39m [31m0.0%[39m
-  Tenant/app/Actions/Translations/TranslateTenantKeyAction [90m..............[39m [31m0.0%[39m
-  Tenant/app/Console/Commands/TestCommand [90m...............................[39m [31m0.0%[39m
-  Tenant/app/Filament/Pages/Dashboard [90m.................................[39m [32m100.0%[39m
-  Tenant/app/Filament/Resources/DomainResource [90m..........................[39m [31m0.0%[39m
-  Tenant/app/Filament/Resources/DomainResource/Pages/CreateDomain [90m.....[39m [32m100.0%[39m
-  Tenant/app/Filament/Resources/DomainResource/Pages/EditDomain [90m.......[39m [32m100.0%[39m
-  Tenant/app/Filament/Resources/DomainResource/Pages/ListDomains [90m......[39m [32m100.0%[39m
-  Tenant/app/Models/BaseModel [90m...........................................[39m [31m0.0%[39m
-  Tenant/app/Models/BaseModelJsons [90m....................................[39m [32m100.0%[39m
-  Tenant/app/Models/Domain [90m..............................................[39m [31m0.0%[39m
-  Tenant/app/Models/Policies/DomainPolicy [90m...............................[39m [31m0.0%[39m
-  Tenant/app/Models/Policies/TenantBasePolicy [90m...........................[39m [31m0.0%[39m
-  Tenant/app/Models/Tenant [90m..............................................[39m [31m0.0%[39m
-  Tenant/app/Models/TenantDomain [90m........................................[39m [31m0.0%[39m
-  Tenant/app/Models/TenantSetting [90m.......................................[39m [31m0.0%[39m
-  Tenant/app/Models/TenantSubscription [90m..................................[39m [31m0.0%[39m
-  Tenant/app/Models/TestSushiModel [90m......................................[39m [31m0.0%[39m
-  Tenant/app/Models/Traits/SushiToCsv [90m...................................[39m [31m0.0%[39m
-  Tenant/app/Models/Traits/SushiToJson [90m..................................[39m [31m0.0%[39m
-  Tenant/app/Models/Traits/SushiToJsons [90m.................................[39m [31m0.0%[39m
-  Tenant/app/Models/Traits/SushiToPhpArray [90m..............................[39m [31m0.0%[39m
-  Tenant/app/Services/Config/ConfigResolverRegistry [90m.....................[39m [31m0.0%[39m
-  Tenant/app/Services/Config/Contracts/ConfigResolverInterface [90m........[39m [32m100.0%[39m
-  Tenant/app/Services/Config/Resolvers/DatabaseConfigResolver [90m...........[39m [31m0.0%[39m
-  Tenant/app/Services/Config/Resolvers/MorphMapConfigResolver [90m...........[39m [31m0.0%[39m
-  Tenant/app/Services/Config/Resolvers/StandardConfigResolver [90m...........[39m [31m0.0%[39m
-  Tenant/app/Services/TenantService [90m.....................................[39m [31m0.0%[39m
-  UI/app/Actions/Block/GetAllBlocksAction [90m...............................[39m [31m0.0%[39m
-  UI/app/Actions/Datetime/GetDaysMappingAction [90m..........................[39m [31m0.0%[39m
-  UI/app/Actions/GetUserDataAction [90m......................................[39m [31m0.0%[39m
-  UI/app/Actions/Icon/GetAllIconsAction [90m.................................[39m [31m0.0%[39m
-  UI/app/Actions/Panel/ApplyCalendarToPanelAction [90m.......................[39m [31m0.0%[39m
-  UI/app/Data/UserData [90m..................................................[39m [31m0.0%[39m
-  UI/app/Datas/SliderData [90m...............................................[39m [31m0.0%[39m
-  UI/app/Datas/SliderDataCollection [90m.....................................[39m [31m0.0%[39m
-  UI/app/Datas/UserData [90m.................................................[39m [31m0.0%[39m
-  UI/app/Enums/CornerPositionEnum [90m.......................................[39m [31m0.0%[39m
-  UI/app/Enums/FieldTypeEnum [90m............................................[39m [31m0.0%[39m
-  UI/app/Enums/TableLayout [90m..............................................[39m [31m0.0%[39m
-  UI/app/Enums/TableLayoutEnum [90m..........................................[39m [31m0.0%[39m
-  UI/app/Filament/Actions/Header/TableLayoutToggleHeaderAction [90m..........[39m [31m0.0%[39m
-  UI/app/Filament/Actions/Table/HasTableLayout [90m........................[39m [32m100.0%[39m
-  UI/app/Filament/Actions/Table/TableLayoutToggleTableAction [90m............[39m [31m0.0%[39m
-  UI/app/Filament/Actions/Table/TableLayoutTrait [90m........................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Category [90m.......................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Contact [90m........................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Heading [90m........................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Hero [90m...........................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Image [90m..........................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/ImageSpatie [90m....................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/ImagesGallery [90m..................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Navigation [90m.....................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Page [90m...........................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Paragraph [90m......................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Post [90m...........................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Slider [90m.........................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/Title [90m..........................................[39m [31m0.0%[39m
-  UI/app/Filament/Blocks/VideoSpatie [90m....................................[39m [31m0.0%[39m
-  UI/app/Filament/Clusters/Test [90m.......................................[39m [32m100.0%[39m
-  UI/app/Filament/Components/SpatieDocumentUpload [90m.......................[39m [31m0.0%[39m
-  UI/app/Filament/Forms/Components/AddressField [90m.........................[39m [31m0.0%[39m
-  UI/app/Filament/Forms/Components/Children [90m...........................[39m [32m100.0%[39m
-  UI/app/Filament/Forms/Components/Field/QrReader [90m.....................[39m [32m100.0%[39m
-  UI/app/Filament/Forms/Components/IconPicker [90m...........................[39m [31m0.0%[39m
-  UI/app/Filament/Forms/Components/InlineDatePicker [90m.....................[39m [31m0.0%[39m
-  UI/app/Filament/Forms/Components/LocationSelector [90m.....................[39m [31m0.0%[39m
-  UI/app/Filament/Forms/Components/OpeningHoursField [90m....................[39m [31m0.0%[39m
-  UI/app/Filament/Forms/Components/ParentSelect [90m.......................[39m [32m100.0%[39m
-  UI/app/Filament/Forms/Components/PasswordStrengthField [90m................[39m [31m0.0%[39m
-  UI/app/Filament/Forms/Components/RadioBadge [90m...........................[39m [31m0.0%[39m
-  UI/app/Filament/Forms/Components/RadioCollection [90m......................[39m [31m0.0%[39m
-  UI/app/Filament/Forms/Components/RadioIcon [90m..........................[39m [32m100.0%[39m
-  UI/app/Filament/Forms/Components/RadioImage [90m.........................[39m [32m100.0%[39m
-  UI/app/Filament/Forms/Components/SelectState [90m..........................[39m [31m0.0%[39m
-  UI/app/Filament/Forms/Components/TreeField [90m............................[39m [31m0.0%[39m
-  UI/app/Filament/Pages/Dashboard [90m.......................................[39m [31m0.0%[39m
-  UI/app/Filament/Resources/Pages/BaseListRecords [90m.....................[39m [32m100.0%[39m
-  UI/app/Filament/Tables/Columns/DummyActionsColumn [90m...................[39m [32m100.0%[39m
-  UI/app/Filament/Tables/Columns/GroupColumn [90m............................[39m [31m0.0%[39m
-  UI/app/Filament/Tables/Columns/IconColumn [90m...........................[39m [32m100.0%[39m
-  UI/app/Filament/Tables/Columns/IconStateColumn [90m........................[39m [31m0.0%[39m
-  UI/app/Filament/Tables/Columns/IconStateGroupColumn [90m...................[39m [31m0.0%[39m
-  UI/app/Filament/Tables/Columns/IconStateSplitColumn [90m...................[39m [31m0.0%[39m
-  UI/app/Filament/Tables/Columns/SelectStateColumn [90m......................[39m [31m0.0%[39m
-  UI/app/Filament/Tables/Columns/TreeColumn [90m...........................[39m [32m100.0%[39m
-  UI/app/Filament/Widgets/DarkModeSwitcherWidget [90m........................[39m [31m0.0%[39m
-  UI/app/Filament/Widgets/GroupWidget [90m...................................[39m [31m0.0%[39m
-  UI/app/Filament/Widgets/HeroWidget [90m....................................[39m [31m0.0%[39m
-  UI/app/Filament/Widgets/OverlookWidget [90m................................[39m [31m0.0%[39m
-  UI/app/Filament/Widgets/RedirectWidget [90m................................[39m [31m0.0%[39m
-  UI/app/Filament/Widgets/RowWidget [90m.....................................[39m [31m0.0%[39m
-  UI/app/Filament/Widgets/StatWithIconWidget [90m............................[39m [31m0.0%[39m
-  UI/app/Filament/Widgets/StatsOverviewWidget [90m.........................[39m [32m100.0%[39m
-  UI/app/Filament/Widgets/TestChartWidget [90m...............................[39m [31m0.0%[39m
-  UI/app/Filament/Widgets/TestWidget [90m....................................[39m [31m0.0%[39m
-  UI/app/Filament/Widgets/UserCalendarWidget [90m............................[39m [31m0.0%[39m
-  UI/app/Forms/Components/RadioCardSelector [90m.............................[39m [31m0.0%[39m
-  UI/app/Http/Controllers/LanguageController [90m............................[39m [31m0.0%[39m
-  UI/app/Http/Kernel [90m..................................................[39m [32m100.0%[39m
-  UI/app/Http/Livewire/DarkModeSwitcher [90m.................................[39m [31m0.0%[39m
-  UI/app/Http/Livewire/Toast [90m............................................[39m [31m0.0%[39m
-  UI/app/Http/Middleware/SetLocale [90m......................................[39m [31m0.0%[39m
-  UI/app/Livewire/Components/Map/InteractiveMap [90m.........................[39m [31m0.0%[39m
-  UI/app/Models/BaseModel [90m.............................................[39m [32m100.0%[39m
-  UI/app/Models/Category [90m..............................................[39m [32m100.0%[39m
-  UI/app/Models/Collection [90m............................................[39m [32m100.0%[39m
-  UI/app/Models/FieldOption [90m...........................................[39m [32m100.0%[39m
-  UI/app/Models/Policies/UiBasePolicy [90m...................................[39m [31m0.0%[39m
-  UI/app/Rules/OpeningHoursRule [90m.........................................[39m [31m0.0%[39m
-  UI/app/Services/UIService [90m.............................................[39m [31m0.0%[39m
-  UI/app/Traits/TableLayoutTrait [90m........................................[39m [31m0.0%[39m
-  UI/app/View/Components/Blocks/Hero/Simple [90m.............................[39m [31m0.0%[39m
-  UI/app/View/Components/BreadLink [90m......................................[39m [31m0.0%[39m
-  UI/app/View/Components/DarkModeSwitcher [90m...............................[39m [31m0.0%[39m
-  UI/app/View/Components/Logo [90m...........................................[39m [31m0.0%[39m
-  UI/app/View/Components/Navbar [90m.........................................[39m [31m0.0%[39m
-  UI/app/View/Components/Page/WithSidebar [90m...............................[39m [31m0.0%[39m
-  UI/app/View/Components/Render/Block [90m...................................[39m [31m0.0%[39m
-  UI/app/View/Components/Render/Blocks [90m..................................[39m [31m0.0%[39m
-  UI/app/View/Components/Sidebar [90m........................................[39m [31m0.0%[39m
-  UI/app/View/Components/Std [90m............................................[39m [31m0.0%[39m
-  UI/app/View/Components/Svg [90m............................................[39m [31m0.0%[39m
-  UI/app/View/Composers/ThemeComposer [90m...................................[39m [31m0.0%[39m
-  User/app/Actions/GetCurrentDeviceAction [90m...............................[39m [31m0.0%[39m
-  User/app/Actions/Otp/SendOtpByUserAction [90m..............................[39m [31m0.0%[39m
-  User/app/Actions/Passport/CreateClientAction [90m..........................[39m [31m0.0%[39m
-  User/app/Actions/Passport/RegenerateClientSecretAction [90m................[39m [31m0.0%[39m
-  User/app/Actions/Passport/RevokeAllUserTokensAction [90m...................[39m [31m0.0%[39m
-  User/app/Actions/Passport/RevokeClientAction [90m..........................[39m [31m0.0%[39m
-  User/app/Actions/Passport/RevokeRefreshTokenAction [90m....................[39m [31m0.0%[39m
-  User/app/Actions/Passport/RevokeTokenAction [90m...........................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/CreateSocialiteUserAction [90m..................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/CreateUserAction [90m...........................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/GetDomainAllowListAction [90m...................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/GetGuardAction [90m.............................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/GetLoginRedirectRouteAction [90m................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/GetProviderButtonsAction [90m...................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/GetProviderScopesAction [90m....................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/GetUserModelAttributesFromSocialiteActio… [90m..[39m [31m0.0%[39m
-  User/app/Actions/Socialite/IsProviderConfiguredAction [90m.................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/IsRegistrationEnabledAction [90m................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/IsUserAllowedAction [90m........................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/LoginUserAction [90m............................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/LogoutUserAction [90m...........................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/RedirectToLoginAction [90m......................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/RegisterOauthUserAction [90m....................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/RegisterSocialiteUserAction [90m................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/RetrieveOauthUserAction [90m....................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/RetrieveSocialiteUserAction [90m................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/SetDefaultRolesBySocialiteUserAction [90m.......[39m [31m0.0%[39m
-  User/app/Actions/Socialite/Utils/EmailDomainAnalyzer [90m..................[39m [31m0.0%[39m
-  User/app/Actions/Socialite/Utils/UserNameFieldsResolver [90m...............[39m [31m0.0%[39m
-  User/app/Actions/Socialite/ValidateProviderAction [90m.....................[39m [31m0.0%[39m
-  User/app/Actions/Team/GetUserTeamsOptionAction [90m........................[39m [31m0.0%[39m
-  User/app/Actions/User/DeleteUserAction [90m................................[39m [31m0.0%[39m
-  User/app/Actions/User/GetNewPasswordAction [90m............................[39m [31m0.0%[39m
-  User/app/Actions/User/UpdateUserAction [90m................................[39m [31m0.0%[39m
-  User/app/Console/Commands/AssignModuleCommand [90m.........................[39m [31m0.0%[39m
-  User/app/Console/Commands/AssignRoleCommand [90m...........................[39m [31m0.0%[39m
-  User/app/Console/Commands/AssignTeamCommand [90m...........................[39m [31m0.0%[39m
-  User/app/Console/Commands/AssignTenantCommand [90m.........................[39m [31m0.0%[39m
-  User/app/Console/Commands/ChangePasswordCommand [90m.......................[39m [31m0.0%[39m
-  User/app/Console/Commands/ChangeTypeCommand [90m...........................[39m [31m0.0%[39m
-  User/app/Console/Commands/CreateTeamCommand [90m...........................[39m [31m0.0%[39m
-  User/app/Console/Commands/CreateTenantCommand [90m.........................[39m [31m0.0%[39m
-  User/app/Console/Commands/FetchUserApiTokenCommand [90m....................[39m [31m0.0%[39m
-  User/app/Console/Commands/PassportInstallCommand [90m......................[39m [31m0.0%[39m
-  User/app/Console/Commands/RemoveRoleCommand [90m...........................[39m [31m0.0%[39m
-  User/app/Console/Commands/SetCurrentTeamCommand [90m.......................[39m [31m0.0%[39m
-  User/app/Console/Commands/ShowTenantListCommand [90m.......................[39m [31m0.0%[39m
-  User/app/Console/Commands/ShowUserListCommand [90m.........................[39m [31m0.0%[39m
-  User/app/Console/Commands/SuperAdminCommand [90m...........................[39m [31m0.0%[39m
-  User/app/Contracts/AddsTeamMembers [90m..................................[39m [32m100.0%[39m
-  User/app/Contracts/CreatesNewUsers [90m..................................[39m [32m100.0%[39m
-  User/app/Contracts/CreatesTeams [90m.....................................[39m [32m100.0%[39m
-  User/app/Contracts/DeletesTeams [90m.....................................[39m [32m100.0%[39m
-  User/app/Contracts/DeletesUsers [90m.....................................[39m [32m100.0%[39m
-  User/app/Contracts/HasAuthentications [90m...............................[39m [32m100.0%[39m
-  User/app/Contracts/HasProfilePhotoContract [90m..........................[39m [32m100.0%[39m
-  User/app/Contracts/HasShieldPermissions [90m.............................[39m [32m100.0%[39m
-  User/app/Contracts/HasTeamsAndUserContract [90m..........................[39m [32m100.0%[39m
-  User/app/Contracts/HasTeamsContract [90m.................................[39m [32m100.0%[39m
-  User/app/Contracts/InvitesTeamMembers [90m...............................[39m [32m100.0%[39m
-  User/app/Contracts/ModelContract [90m....................................[39m [32m100.0%[39m
-  User/app/Contracts/PassportHasApiTokensContract [90m.....................[39m [32m100.0%[39m
-  User/app/Contracts/RemovesTeamMembers [90m...............................[39m [32m100.0%[39m
-  User/app/Contracts/ResetsUserPasswords [90m..............................[39m [32m100.0%[39m
-  User/app/Contracts/TeamContract [90m.....................................[39m [32m100.0%[39m
-  User/app/Contracts/TeamInvitationContract [90m...........................[39m [32m100.0%[39m
-  User/app/Contracts/TenantContract [90m...................................[39m [32m100.0%[39m
-  User/app/Contracts/TwoFactorAuthenticatableContract [90m.................[39m [32m100.0%[39m
-  User/app/Contracts/TwoFactorAuthenticationProvider [90m..................[39m [32m100.0%[39m
-  User/app/Contracts/UpdatesTeamNames [90m.................................[39m [32m100.0%[39m
-  User/app/Contracts/UpdatesUserPasswords [90m.............................[39m [32m100.0%[39m
-  User/app/Contracts/UpdatesUserProfileInformation [90m....................[39m [32m100.0%[39m
-  User/app/Contracts/UserContract [90m.....................................[39m [32m100.0%[39m
-  User/app/Datas/DeviceData [90m.............................................[39m [31m0.0%[39m
-  User/app/Datas/FilamentShieldData [90m.....................................[39m [31m0.0%[39m
-  User/app/Datas/FilamentUserData [90m.....................................[39m [32m100.0%[39m
-  User/app/Datas/PasswordData [90m...........................................[39m [31m0.0%[39m
-  User/app/Datas/PermissionCacheData [90m..................................[39m [32m100.0%[39m
-  User/app/Datas/PermissionColumnNamesData [90m............................[39m [32m100.0%[39m
-  User/app/Datas/PermissionData [90m.........................................[39m [31m0.0%[39m
-  User/app/Datas/PermissionModelsData [90m.................................[39m [32m100.0%[39m
-  User/app/Datas/PermissionTableNamesData [90m.............................[39m [32m100.0%[39m
-  User/app/Datas/ShieldResourceData [90m...................................[39m [32m100.0%[39m
-  User/app/Datas/SocialProviderData [90m.....................................[39m [31m0.0%[39m
-  User/app/Datas/SuperAdminData [90m.......................................[39m [32m100.0%[39m
-  User/app/Enums/Enums/LanguageEnum [90m.....................................[39m [31m0.0%[39m
-  User/app/Enums/LanguageEnum [90m...........................................[39m [31m0.0%[39m
-  User/app/Enums/SocialProviderEnum [90m...................................[39m [32m100.0%[39m
-  User/app/Enums/SystemRole [90m...........................................[39m [32m100.0%[39m
-  User/app/Enums/UserType [90m...............................................[39m [31m0.0%[39m
-  User/app/Events/AddingTeam [90m............................................[39m [31m0.0%[39m
-  User/app/Events/AddingTeamMember [90m......................................[39m [31m0.0%[39m
-  User/app/Events/InvalidState [90m..........................................[39m [31m0.0%[39m
-  User/app/Events/InvitingTeamMember [90m....................................[39m [31m0.0%[39m
-  User/app/Events/Login [90m.................................................[39m [31m0.0%[39m
-  User/app/Events/NewPasswordSet [90m........................................[39m [31m0.0%[39m
-  User/app/Events/RecoveryCodeReplaced [90m..................................[39m [31m0.0%[39m
-  User/app/Events/RecoveryCodesGenerated [90m................................[39m [31m0.0%[39m
-  User/app/Events/Registered [90m............................................[39m [31m0.0%[39m
-  User/app/Events/RegistrationNotEnabled [90m................................[39m [31m0.0%[39m
-  User/app/Events/RemovingTeamMember [90m....................................[39m [31m0.0%[39m
-  User/app/Events/SocialiteUserConnected [90m................................[39m [31m0.0%[39m
-  User/app/Events/TeamCreated [90m.........................................[39m [32m100.0%[39m
-  User/app/Events/TeamDeleted [90m.........................................[39m [32m100.0%[39m
-  User/app/Events/TeamEvent [90m.............................................[39m [31m0.0%[39m
-  User/app/Events/TeamMemberAdded [90m.......................................[39m [31m0.0%[39m
-  User/app/Events/TeamMemberRemoved [90m.....................................[39m [31m0.0%[39m
-  User/app/Events/TeamMemberUpdated [90m.....................................[39m [31m0.0%[39m
-  User/app/Events/TeamSwitched [90m..........................................[39m [31m0.0%[39m
-  User/app/Events/TeamUpdated [90m.........................................[39m [32m100.0%[39m
-  User/app/Events/TwoFactorAuthenticationChallenged [90m...................[39m [32m100.0%[39m
-  User/app/Events/TwoFactorAuthenticationConfirmed [90m....................[39m [32m100.0%[39m
-  User/app/Events/TwoFactorAuthenticationDisabled [90m.....................[39m [32m100.0%[39m
-  User/app/Events/TwoFactorAuthenticationEnabled [90m......................[39m [32m100.0%[39m
-  User/app/Events/TwoFactorAuthenticationEvent [90m..........................[39m [31m0.0%[39m
-  User/app/Events/UserNotAllowed [90m........................................[39m [31m0.0%[39m
-  User/app/Exceptions/ProviderNotConfigured [90m.............................[39m [31m0.0%[39m
-  User/app/Facades/FilamentShield [90m.......................................[39m [31m0.0%[39m
-  User/app/Filament/Actions/AlwaysAskPasswordConfirmationAction [90m.........[39m [31m0.0%[39m
-  User/app/Filament/Actions/ChangePasswordAction [90m........................[39m [31m0.0%[39m
-  User/app/Filament/Actions/Header/AttachRoleAction [90m.....................[39m [31m0.0%[39m
-  User/app/Filament/Actions/Header/ChangePasswordHeaderAction [90m...........[39m [31m0.0%[39m
-  User/app/Filament/Actions/Profile/ChangeProfilePasswordAction [90m.........[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Appearance [90m...............................[39m [32m100.0%[39m
-  User/app/Filament/Clusters/Appearance/Pages/Alignment [90m.................[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Appearance/Pages/Background [90m................[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Appearance/Pages/Colors [90m....................[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Appearance/Pages/CustomCss [90m.................[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Appearance/Pages/Favicon [90m...................[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Appearance/Pages/Logo [90m......................[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport [90m.................................[39m [32m100.0%[39m
-  User/app/Filament/Clusters/Passport/Pages/PassportDashboard [90m...........[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthAccessTokenResou… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthAccessTokenResou… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthAccessTokenResou… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthAccessTokenResou… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthAuthCodeResource [90m...[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthAuthCodeResource… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthAuthCodeResource…  [32m100.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthAuthCodeResource… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthClientResource [90m.....[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthClientResource/P…  [32m100.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthClientResource/P…  [32m100.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthClientResource/P… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthClientResource/P… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthPersonalAccessCl… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthPersonalAccessCl…  [32m100.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthPersonalAccessCl…  [32m100.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthPersonalAccessCl…  [32m100.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthPersonalAccessCl… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthRefreshTokenReso… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthRefreshTokenReso…  [32m100.0%[39m
-  User/app/Filament/Clusters/Passport/Resources/OauthRefreshTokenReso… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite [90m................................[39m [32m100.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SocialProviderResour… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SocialProviderResour…  [32m100.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SocialProviderResour… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SocialProviderResour… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SocialProviderResour… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SocialiteUserResourc… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SocialiteUserResourc… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SocialiteUserResourc… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SocialiteUserResourc… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SsoProviderResource [90m....[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SsoProviderResource/…  [32m100.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SsoProviderResource/…  [32m100.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SsoProviderResource/… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SsoProviderResource/… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Clusters/Socialite/Resources/SsoProviderResource/… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Forms/Components/SingleRoleSelect [90m...................[39m [31m0.0%[39m
-  User/app/Filament/Pages/Auth/EditProfile [90m..............................[39m [31m0.0%[39m
-  User/app/Filament/Pages/Auth/Login [90m..................................[39m [32m100.0%[39m
-  User/app/Filament/Pages/Auth/PasswordExpired [90m..........................[39m [31m0.0%[39m
-  User/app/Filament/Pages/Auth/Register [90m...............................[39m [32m100.0%[39m
-  User/app/Filament/Pages/Dashboard [90m.....................................[39m [31m0.0%[39m
-  User/app/Filament/Pages/MyProfilePage [90m.................................[39m [31m0.0%[39m
-  User/app/Filament/Pages/Password [90m......................................[39m [31m0.0%[39m
-  User/app/Filament/Pages/Tenancy/EditTeamProfile [90m.......................[39m [31m0.0%[39m
-  User/app/Filament/Pages/Tenancy/EditTenantProfile [90m.....................[39m [31m0.0%[39m
-  User/app/Filament/Pages/Tenancy/RegisterTeam [90m..........................[39m [31m0.0%[39m
-  User/app/Filament/Pages/Tenancy/RegisterTenant [90m........................[39m [31m0.0%[39m
-  User/app/Filament/Resources/.php-cs-fixer.dist [90m........................[39m [31m0.0%[39m
-  User/app/Filament/Resources/AuthenticationLogResource [90m.................[39m [31m0.0%[39m
-  User/app/Filament/Resources/AuthenticationLogResource/Pages/EditAut… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/AuthenticationLogResource/Pages/ListAut… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/AuthenticationLogResource/Pages/ViewAut… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/BaseProfileResource [90m.......................[39m [31m0.0%[39m
-  User/app/Filament/Resources/BaseProfileResource/Pages/CreateProfile [90m...[39m [31m0.0%[39m
-  User/app/Filament/Resources/BaseProfileResource/Pages/EditProfile [90m...[39m [32m100.0%[39m
-  User/app/Filament/Resources/BaseProfileResource/Pages/ListProfiles [90m....[39m [31m0.0%[39m
-  User/app/Filament/Resources/BaseProfileResource/Pages/ViewProfile [90m.....[39m [31m0.0%[39m
-  User/app/Filament/Resources/BaseUserResource [90m..........................[39m [31m0.0%[39m
-  User/app/Filament/Resources/ClientResource [90m............................[39m [31m0.0%[39m
-  User/app/Filament/Resources/ClientResource/Pages/CreateClient [90m.......[39m [32m100.0%[39m
-  User/app/Filament/Resources/ClientResource/Pages/EditClient [90m.........[39m [32m100.0%[39m
-  User/app/Filament/Resources/ClientResource/Pages/ListClients [90m........[39m [32m100.0%[39m
-  User/app/Filament/Resources/ClientResource/Pages/ViewClient [90m...........[39m [31m0.0%[39m
-  User/app/Filament/Resources/DeviceResource [90m............................[39m [31m0.0%[39m
-  User/app/Filament/Resources/DeviceResource/Pages/CreateDevice [90m.......[39m [32m100.0%[39m
-  User/app/Filament/Resources/DeviceResource/Pages/EditDevice [90m...........[39m [31m0.0%[39m
-  User/app/Filament/Resources/DeviceResource/Pages/ListDevices [90m..........[39m [31m0.0%[39m
-  User/app/Filament/Resources/DeviceResource/RelationManagers/UsersRe… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/FeatureResource [90m...........................[39m [31m0.0%[39m
-  User/app/Filament/Resources/FeatureResource/Pages/CreateFeature [90m.....[39m [32m100.0%[39m
-  User/app/Filament/Resources/FeatureResource/Pages/EditFeature [90m.......[39m [32m100.0%[39m
-  User/app/Filament/Resources/FeatureResource/Pages/ListFeatures [90m........[39m [31m0.0%[39m
-  User/app/Filament/Resources/OauthAccessTokenResource [90m................[39m [32m100.0%[39m
-  User/app/Filament/Resources/OauthAuthCodeResource [90m.....................[39m [31m0.0%[39m
-  User/app/Filament/Resources/OauthAuthCodeResource/Pages/ListOauthAu…  [32m100.0%[39m
-  User/app/Filament/Resources/OauthAuthCodeResource/Pages/ViewOauthAu… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/OauthClientResource [90m.......................[39m [31m0.0%[39m
-  User/app/Filament/Resources/OauthClientResource/Pages/CreateOauthCl…  [32m100.0%[39m
-  User/app/Filament/Resources/OauthClientResource/Pages/EditOauthClie… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/OauthClientResource/Pages/ListOauthClie… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/OauthClientResource/Pages/ViewOauthClie… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/PasswordResetResource [90m.....................[39m [31m0.0%[39m
-  User/app/Filament/Resources/PasswordResetResource/Pages/ListPasswor…  [32m100.0%[39m
-  User/app/Filament/Resources/PasswordResetResource/Pages/ViewPasswor… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/PermissionResource [90m........................[39m [31m0.0%[39m
-  User/app/Filament/Resources/PermissionResource/Pages/CreatePermissi…  [32m100.0%[39m
-  User/app/Filament/Resources/PermissionResource/Pages/EditPermission [90m.[39m [32m100.0%[39m
-  User/app/Filament/Resources/PermissionResource/Pages/ListPermission… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/PermissionResource/Pages/ViewPermission [90m...[39m [31m0.0%[39m
-  User/app/Filament/Resources/PermissionResource/RelationManager/Role… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/PersonalAccessTokenResource [90m...............[39m [31m0.0%[39m
-  User/app/Filament/Resources/PersonalAccessTokenResource/Pages/Manag… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/ProfileResource [90m.........................[39m [32m100.0%[39m
-  User/app/Filament/Resources/ProfileResource/Pages/CreateProfile [90m.....[39m [32m100.0%[39m
-  User/app/Filament/Resources/ProfileResource/Pages/EditProfile [90m.......[39m [32m100.0%[39m
-  User/app/Filament/Resources/ProfileResource/Pages/ListProfiles [90m........[39m [31m0.0%[39m
-  User/app/Filament/Resources/RoleResource [90m..............................[39m [31m0.0%[39m
-  User/app/Filament/Resources/RoleResource/Pages/CreateRole [90m.............[39m [31m0.0%[39m
-  User/app/Filament/Resources/RoleResource/Pages/EditRole [90m...............[39m [31m0.0%[39m
-  User/app/Filament/Resources/RoleResource/Pages/ListRoles [90m..............[39m [31m0.0%[39m
-  User/app/Filament/Resources/RoleResource/Pages/ManageRolePermission… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/RoleResource/Pages/ViewRole [90m...............[39m [31m0.0%[39m
-  User/app/Filament/Resources/RoleResource/RelationManagers/Permissio… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/RoleResource/RelationManagers/UsersRela… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamInvitationResource [90m....................[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamInvitationResource/Pages/EditTeamIn… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamInvitationResource/Pages/ListTeamIn… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamPermissionResource [90m....................[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamPermissionResource/Pages/CreateTeam…  [32m100.0%[39m
-  User/app/Filament/Resources/TeamPermissionResource/Pages/EditTeamPe…  [32m100.0%[39m
-  User/app/Filament/Resources/TeamPermissionResource/Pages/ListTeamPe…  [32m100.0%[39m
-  User/app/Filament/Resources/TeamResource [90m..............................[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamResource/Pages/CreateTeam [90m.............[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamResource/Pages/EditTeam [90m...............[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamResource/Pages/ListTeams [90m..............[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamResource/Pages/ViewTeam [90m...............[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamResource/RelationManagers/TeamInvit… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamResource/RelationManagers/UsersRela… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamUserResource [90m..........................[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamUserResource/Pages/CreateTeamUser [90m...[39m [32m100.0%[39m
-  User/app/Filament/Resources/TeamUserResource/Pages/EditTeamUser [90m.....[39m [32m100.0%[39m
-  User/app/Filament/Resources/TeamUserResource/Pages/ListTeamUsers [90m......[39m [31m0.0%[39m
-  User/app/Filament/Resources/TeamUserResource/Pages/ViewTeamUser [90m.......[39m [31m0.0%[39m
-  User/app/Filament/Resources/TenantResource [90m............................[39m [31m0.0%[39m
-  User/app/Filament/Resources/TenantResource/Pages/CreateTenant [90m.........[39m [31m0.0%[39m
-  User/app/Filament/Resources/TenantResource/Pages/EditTenant [90m...........[39m [31m0.0%[39m
-  User/app/Filament/Resources/TenantResource/Pages/ListTenants [90m..........[39m [31m0.0%[39m
-  User/app/Filament/Resources/TenantResource/Pages/ManageTenants [90m......[39m [32m100.0%[39m
-  User/app/Filament/Resources/TenantResource/Pages/ViewTenant [90m...........[39m [31m0.0%[39m
-  User/app/Filament/Resources/TenantResource/RelationManagers/Domains… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/TenantResource/RelationManagers/UsersRe… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/TenantUserResource [90m........................[39m [31m0.0%[39m
-  User/app/Filament/Resources/TenantUserResource/Pages/CreateTenantUs…  [32m100.0%[39m
-  User/app/Filament/Resources/TenantUserResource/Pages/EditTenantUser [90m.[39m [32m100.0%[39m
-  User/app/Filament/Resources/TenantUserResource/Pages/ListTenantUser… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/TenantUserResource/Pages/ViewTenantUser [90m...[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource [90m..............................[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/Actions/SendOtpAction [90m........[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/Pages/BaseCreateUser [90m.......[39m [32m100.0%[39m
-  User/app/Filament/Resources/UserResource/Pages/BaseEditUser [90m...........[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/Pages/BaseListUsers [90m..........[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/Pages/BaseViewUser [90m...........[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/Pages/CreateUser [90m...........[39m [32m100.0%[39m
-  User/app/Filament/Resources/UserResource/Pages/EditUser [90m...............[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/Pages/ListUsers [90m..............[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/Pages/ViewUser [90m...............[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/RelationManagers/Authentic… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/RelationManagers/ClientsRe… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/RelationManagers/DevicesRe… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/RelationManagers/OauthToke… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/RelationManagers/ProfileRe… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/RelationManagers/RolesRela… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/RelationManagers/Socialite… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/RelationManagers/TeamsRela… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/RelationManagers/TenantsRe… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/RelationManagers/TokensRel… [90m..[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/Widgets/UserOverview [90m.........[39m [31m0.0%[39m
-  User/app/Filament/Resources/UserResource/Widgets/UserWidget [90m...........[39m [31m0.0%[39m
-  User/app/Filament/Widgets/Auth/BaseAuthWidget [90m.........................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/Auth/ForgotPasswordWidget [90m...................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/Auth/LoginWidget [90m............................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/Auth/LogoutWidget [90m...........................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/Auth/PasswordResetConfirmWidget [90m.............[39m [31m0.0%[39m
-  User/app/Filament/Widgets/Auth/PasswordResetWidget [90m....................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/Auth/RegisterWidget [90m.........................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/Auth/ResetPasswordWidget [90m....................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/EditUserWidget [90m..............................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/LoginWidget [90m.................................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/LogoutWidget [90m................................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/PasswordExpiredWidget [90m.......................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/RecentLoginsWidget [90m..........................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/RegistrationWidget [90m..........................[39m [31m0.0%[39m
-  User/app/Filament/Widgets/UserTypeRegistrationsChartWidget [90m............[39m [31m0.0%[39m
-  User/app/Filament/Widgets/UsersChartWidget [90m............................[39m [31m0.0%[39m
-  User/app/Http/Controllers/Api/GetLoggedUserController [90m.................[39m [31m0.0%[39m
-  User/app/Http/Controllers/Api/LoginController [90m.........................[39m [31m0.0%[39m
-  User/app/Http/Controllers/Api/LogoutController [90m........................[39m [31m0.0%[39m
-  User/app/Http/Controllers/Api/RegisterController [90m......................[39m [31m0.0%[39m
-  User/app/Http/Controllers/Auth/EmailVerificationController [90m............[39m [31m0.0%[39m
-  User/app/Http/Controllers/Auth/LogoutController [90m.......................[39m [31m0.0%[39m
-  User/app/Http/Controllers/Auth/VerifyEmailController [90m..................[39m [31m0.0%[39m
-  User/app/Http/Controllers/Controller [90m................................[39m [32m100.0%[39m
-  User/app/Http/Controllers/Socialite/ProcessCallbackController [90m.........[39m [31m0.0%[39m
-  User/app/Http/Controllers/Socialite/RedirectToProviderController [90m......[39m [31m0.0%[39m
-  User/app/Http/Controllers/UpgradeController [90m...........................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Auth/AuthLogout [90m................................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Auth/Login [90m.....................................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Auth/Logout [90m....................................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Auth/Passwords/Confirm [90m.........................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Auth/Passwords/Email [90m...........................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Auth/Passwords/Reset [90m...........................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Auth/Register [90m..................................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Auth/Verify [90m....................................[39m [31m0.0%[39m
-  User/app/Http/Livewire/PrivacyPolicy [90m..................................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Profile/DeleteAccount [90m..........................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Profile/SuperAdmin [90m.............................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Socialite/Buttons [90m..............................[39m [31m0.0%[39m
-  User/app/Http/Livewire/Team/Change [90m....................................[39m [31m0.0%[39m
-  User/app/Http/Livewire/TermsOfService [90m.................................[39m [31m0.0%[39m
-  User/app/Http/Middleware/EnsureRegistrationEnabled [90m....................[39m [31m0.0%[39m
-  User/app/Http/Middleware/EnsureUserHasRole [90m............................[39m [31m0.0%[39m
-  User/app/Http/Middleware/EnsureUserHasType [90m............................[39m [31m0.0%[39m
-  User/app/Http/Middleware/PasswordExpiryMiddleware [90m.....................[39m [31m0.0%[39m
-  User/app/Http/Resources/ClientResource [90m................................[39m [31m0.0%[39m
-  User/app/Http/Resources/OwnerResource [90m.................................[39m [31m0.0%[39m
-  User/app/Http/Response/PasswordResetResponse [90m..........................[39m [31m0.0%[39m
-  User/app/Http/Volt/LogoutAction [90m.......................................[39m [31m0.0%[39m
-  User/app/Listeners/FailedLoginListener [90m................................[39m [31m0.0%[39m
-  User/app/Listeners/LoginListener [90m......................................[39m [31m0.0%[39m
-  User/app/Listeners/LogoutListener [90m.....................................[39m [31m0.0%[39m
-  User/app/Listeners/OtherDeviceLogoutListener [90m..........................[39m [31m0.0%[39m
-  User/app/Livewire/Logout [90m..............................................[39m [31m0.0%[39m
-  User/app/Mail/TeamInvitation [90m........................................[39m [32m100.0%[39m
-  User/app/Models/Authentication [90m........................................[39m [31m0.0%[39m
-  User/app/Models/AuthenticationLog [90m.....................................[39m [31m0.0%[39m
-  User/app/Models/BaseInteractsWithExtra [90m..............................[39m [32m100.0%[39m
-  User/app/Models/BaseInteractsWithTenant [90m.............................[39m [32m100.0%[39m
-  User/app/Models/BaseIsTenant [90m........................................[39m [32m100.0%[39m
-  User/app/Models/BaseModel [90m.............................................[39m [31m0.0%[39m
-  User/app/Models/BaseMorphPivot [90m........................................[39m [31m0.0%[39m
-  User/app/Models/BasePivot [90m.............................................[39m [31m0.0%[39m
-  User/app/Models/BaseProfile [90m...........................................[39m [31m0.0%[39m
-  User/app/Models/BaseTeam [90m..............................................[39m [31m0.0%[39m
-  User/app/Models/BaseTeamUser [90m..........................................[39m [31m0.0%[39m
-  User/app/Models/BaseTenant [90m............................................[39m [31m0.0%[39m
-  User/app/Models/BaseUser [90m..............................................[39m [31m0.0%[39m
-  User/app/Models/BaseUuidModel [90m.........................................[39m [31m0.0%[39m
-  User/app/Models/Device [90m................................................[39m [31m0.0%[39m
-  User/app/Models/DeviceProfile [90m.........................................[39m [31m0.0%[39m
-  User/app/Models/DeviceUser [90m............................................[39m [31m0.0%[39m
-  User/app/Models/Extra [90m.................................................[39m [31m0.0%[39m
-  User/app/Models/Feature [90m.............................................[39m [32m100.0%[39m
-  User/app/Models/Membership [90m............................................[39m [31m0.0%[39m
-  User/app/Models/ModelHasPermission [90m..................................[39m [32m100.0%[39m
-  User/app/Models/ModelHasRole [90m..........................................[39m [31m0.0%[39m
-  User/app/Models/ModelRole [90m...........................................[39m [32m100.0%[39m
-  User/app/Models/Notification [90m........................................[39m [32m100.0%[39m
-  User/app/Models/OauthAccessToken [90m....................................[39m [32m100.0%[39m
-  User/app/Models/OauthAuthCode [90m.......................................[39m [32m100.0%[39m
-  User/app/Models/OauthClient [90m...........................................[39m [31m0.0%[39m
-  User/app/Models/OauthDeviceCode [90m.....................................[39m [32m100.0%[39m
-  User/app/Models/OauthPersonalAccessClient [90m.............................[39m [31m0.0%[39m
-  User/app/Models/OauthRefreshToken [90m...................................[39m [32m100.0%[39m
-  User/app/Models/OauthToken [90m..........................................[39m [32m100.0%[39m
-  User/app/Models/Passport/Client [90m.......................................[39m [31m0.0%[39m
-  User/app/Models/PasswordReset [90m.......................................[39m [32m100.0%[39m
-  User/app/Models/Permission [90m..........................................[39m [32m100.0%[39m
-  User/app/Models/PermissionRole [90m........................................[39m [31m0.0%[39m
-  User/app/Models/PermissionUser [90m......................................[39m [32m100.0%[39m
-  User/app/Models/Policies/AuthenticationLogPolicy [90m......................[39m [31m0.0%[39m
-  User/app/Models/Policies/AuthenticationPolicy [90m.......................[39m [32m100.0%[39m
-  User/app/Models/Policies/BaseTeamPolicy [90m...............................[39m [31m0.0%[39m
-  User/app/Models/Policies/BaseUserPolicy [90m...............................[39m [31m0.0%[39m
-  User/app/Models/Policies/DevicePolicy [90m...............................[39m [32m100.0%[39m
-  User/app/Models/Policies/DeviceProfilePolicy [90m..........................[39m [31m0.0%[39m
-  User/app/Models/Policies/DeviceUserPolicy [90m.............................[39m [31m0.0%[39m
-  User/app/Models/Policies/ExtraPolicy [90m..................................[39m [31m0.0%[39m
-  User/app/Models/Policies/FeaturePolicy [90m................................[39m [31m0.0%[39m
-  User/app/Models/Policies/MembershipPolicy [90m.............................[39m [31m0.0%[39m
-  User/app/Models/Policies/ModelHasPermissionPolicy [90m.....................[39m [31m0.0%[39m
-  User/app/Models/Policies/ModelHasRolePolicy [90m...........................[39m [31m0.0%[39m
-  User/app/Models/Policies/NotificationPolicy [90m.........................[39m [32m100.0%[39m
-  User/app/Models/Policies/OauthAccessTokenPolicy [90m.......................[39m [31m0.0%[39m
-  User/app/Models/Policies/OauthAuthCodePolicy [90m..........................[39m [31m0.0%[39m
-  User/app/Models/Policies/OauthClientPolicy [90m..........................[39m [32m100.0%[39m
-  User/app/Models/Policies/OauthPersonalAccessClientPolicy [90m..............[39m [31m0.0%[39m
-  User/app/Models/Policies/OauthRefreshTokenPolicy [90m......................[39m [31m0.0%[39m
-  User/app/Models/Policies/PasswordResetPolicy [90m........................[39m [32m100.0%[39m
-  User/app/Models/Policies/PermissionPolicy [90m.............................[39m [31m0.0%[39m
-  User/app/Models/Policies/PermissionRolePolicy [90m.........................[39m [31m0.0%[39m
-  User/app/Models/Policies/PermissionUserPolicy [90m.........................[39m [31m0.0%[39m
-  User/app/Models/Policies/ProfilePolicy [90m..............................[39m [32m100.0%[39m
-  User/app/Models/Policies/ProfileTeamPolicy [90m..........................[39m [32m100.0%[39m
-  User/app/Models/Policies/RoleHasPermissionPolicy [90m......................[39m [31m0.0%[39m
-  User/app/Models/Policies/RolePolicy [90m...................................[39m [31m0.0%[39m
-  User/app/Models/Policies/SocialProviderPolicy [90m.........................[39m [31m0.0%[39m
-  User/app/Models/Policies/SocialiteUserPolicy [90m........................[39m [32m100.0%[39m
-  User/app/Models/Policies/TeamInvitationPolicy [90m.......................[39m [32m100.0%[39m
-  User/app/Models/Policies/TeamPermissionPolicy [90m.......................[39m [32m100.0%[39m
-  User/app/Models/Policies/TeamPolicy [90m...................................[39m [31m0.0%[39m
-  User/app/Models/Policies/TeamUserPolicy [90m.............................[39m [32m100.0%[39m
-  User/app/Models/Policies/TenantPolicy [90m.................................[39m [31m0.0%[39m
-  User/app/Models/Policies/TenantUserPolicy [90m...........................[39m [32m100.0%[39m
-  User/app/Models/Policies/UserBasePolicy [90m...............................[39m [31m0.0%[39m
-  User/app/Models/Policies/UserPermissionBasePolicy [90m.....................[39m [31m0.0%[39m
-  User/app/Models/Policies/UserPolicy [90m...................................[39m [31m0.0%[39m
-  User/app/Models/Profile [90m...............................................[39m [31m0.0%[39m
-  User/app/Models/ProfileTeam [90m.........................................[39m [32m100.0%[39m
-  User/app/Models/Role [90m..................................................[39m [31m0.0%[39m
-  User/app/Models/RoleHasPermission [90m...................................[39m [32m100.0%[39m
-  User/app/Models/Scopes/TenantScope [90m....................................[39m [31m0.0%[39m
-  User/app/Models/SocialProvider [90m........................................[39m [31m0.0%[39m
-  User/app/Models/SocialiteUser [90m.........................................[39m [31m0.0%[39m
-  User/app/Models/SsoProvider [90m...........................................[39m [31m0.0%[39m
-  User/app/Models/Team [90m..................................................[39m [31m0.0%[39m
-  User/app/Models/TeamInvitation [90m........................................[39m [31m0.0%[39m
-  User/app/Models/TeamPermission [90m........................................[39m [31m0.0%[39m
-  User/app/Models/TeamUser [90m..............................................[39m [31m0.0%[39m
-  User/app/Models/Tenant [90m..............................................[39m [32m100.0%[39m
-  User/app/Models/TenantUser [90m............................................[39m [31m0.0%[39m
-  User/app/Models/Traits/HasAuthenticationLogTrait [90m......................[39m [31m0.0%[39m
-  User/app/Models/Traits/HasDevices [90m.....................................[39m [31m0.0%[39m
-  User/app/Models/Traits/HasModules [90m.....................................[39m [31m0.0%[39m
-  User/app/Models/Traits/HasPasswordExpiry [90m..............................[39m [31m0.0%[39m
-  User/app/Models/Traits/HasSocialite [90m...................................[39m [31m0.0%[39m
-  User/app/Models/Traits/HasSpatiePermission [90m..........................[39m [32m100.0%[39m
-  User/app/Models/Traits/HasTeams [90m.......................................[39m [31m0.0%[39m
-  User/app/Models/Traits/HasTenants [90m.....................................[39m [31m0.0%[39m
-  User/app/Models/Traits/InteractsWithTenant [90m............................[39m [31m0.0%[39m
-  User/app/Models/Traits/IsProfileTrait [90m.................................[39m [31m0.0%[39m
-  User/app/Models/Traits/IsTenant [90m.......................................[39m [31m0.0%[39m
-  User/app/Models/User [90m..................................................[39m [31m0.0%[39m
-  User/app/Notifications/Auth/Otp [90m.......................................[39m [31m0.0%[39m
-  User/app/Notifications/Auth/ResetPassword [90m.............................[39m [31m0.0%[39m
-  User/app/Notifications/Auth/VerifyEmail [90m...............................[39m [31m0.0%[39m
-  User/app/Observers/UserObserver [90m.......................................[39m [31m0.0%[39m
-  User/app/Rules/CheckOtpExpiredRule [90m....................................[39m [31m0.0%[39m
-  User/app/Support/Utils [90m................................................[39m [31m0.0%[39m
-  User/app/Traits/PasswordValidationRules [90m...............................[39m [31m0.0%[39m
-  User/app/View/Components/Mail/Message [90m.................................[39m [31m0.0%[39m
-  Xot/app/Actions/Arr/DiffAssocRecursiveAction [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Arr/RangeIntersectAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/Arr/SaveArrayAction [90m...................................[39m [31m0.0%[39m
-  Xot/app/Actions/Arr/SaveJsonArrayAction [90m...............................[39m [31m0.0%[39m
-  Xot/app/Actions/Arr/SavePhpArrayAction [90m................................[39m [31m0.0%[39m
-  Xot/app/Actions/Array/DiffAssocRecursiveAction [90m........................[39m [31m0.0%[39m
-  Xot/app/Actions/Array/RangeIntersectAction [90m............................[39m [31m0.0%[39m
-  Xot/app/Actions/Array/SaveArrayAction [90m...............................[39m [32m100.0%[39m
-  Xot/app/Actions/Array/SaveJsonArrayAction [90m.............................[39m [31m0.0%[39m
-  Xot/app/Actions/Array/SavePhpArrayAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/Blade/RegisterBladeComponentsAction [90m...................[39m [31m0.0%[39m
-  Xot/app/Actions/Cast/SafeArrayByModelCastAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/Cast/SafeArrayCastAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/Cast/SafeAttributeCastAction [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Cast/SafeBooleanCastAction [90m............................[39m [31m0.0%[39m
-  Xot/app/Actions/Cast/SafeEloquentCastAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/Cast/SafeFloatCastAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/Cast/SafeIntCastAction [90m................................[39m [31m0.0%[39m
-  Xot/app/Actions/Cast/SafeObjectCastAction [90m.............................[39m [31m0.0%[39m
-  Xot/app/Actions/Cast/SafeStringCastAction [90m.............................[39m [31m0.0%[39m
-  Xot/app/Actions/Class/GetFilenameByClassnameAction [90m....................[39m [31m0.0%[39m
-  Xot/app/Actions/Collection/TransCollectionAction [90m......................[39m [31m0.0%[39m
-  Xot/app/Actions/Config/GetTenantConfigArrayAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/Config/GetTenantConfigPathAction [90m......................[39m [31m0.0%[39m
-  Xot/app/Actions/Debug/MeasureAction [90m...................................[39m [31m0.0%[39m
-  Xot/app/Actions/Dummy/GetProductsArrayDummyAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/ExecuteArtisanCommandAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/Export/ExportXlsByCollection [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Export/ExportXlsByLazyCollection [90m......................[39m [31m0.0%[39m
-  Xot/app/Actions/Export/ExportXlsByQuery [90m...............................[39m [31m0.0%[39m
-  Xot/app/Actions/Export/ExportXlsByView [90m................................[39m [31m0.0%[39m
-  Xot/app/Actions/Export/ExportXlsStreamByLazyCollection [90m................[39m [31m0.0%[39m
-  Xot/app/Actions/Export/PdfByHtmlAction [90m................................[39m [31m0.0%[39m
-  Xot/app/Actions/Export/PdfByHtmlAction_Portrait [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/Export/PdfByModelAction [90m...............................[39m [31m0.0%[39m
-  Xot/app/Actions/Export/PdfByViewAction [90m................................[39m [31m0.0%[39m
-  Xot/app/Actions/Export/XlsByModelClassAction [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Factory/GetFactoryAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/Factory/GetFakerAction [90m................................[39m [31m0.0%[39m
-  Xot/app/Actions/Factory/GetPropertiesFromMethodsByModelAction [90m.........[39m [31m0.0%[39m
-  Xot/app/Actions/Filament/Actions/CopyFromLastYearButton [90m...............[39m [31m0.0%[39m
-  Xot/app/Actions/Filament/Actions/ExportButton [90m.........................[39m [31m0.0%[39m
-  Xot/app/Actions/Filament/Actions/ImportButton [90m.........................[39m [31m0.0%[39m
-  Xot/app/Actions/Filament/AutoLabelAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/Filament/Block/GetViewBlocksOptionsByTypeAction [90m.......[39m [31m0.0%[39m
-  Xot/app/Actions/Filament/Filter/GetYearFilter [90m.........................[39m [31m0.0%[39m
-  Xot/app/Actions/Filament/GenerateFormByFileAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/Filament/GenerateTableColumnsByFileAction [90m.............[39m [31m0.0%[39m
-  Xot/app/Actions/Filament/GetModulesNavigationItems [90m....................[39m [31m0.0%[39m
-  Xot/app/Actions/Filament/RenderContextNavigation [90m......................[39m [31m0.0%[39m
-  Xot/app/Actions/File/AddStrictTypesDeclarationAction [90m..................[39m [31m0.0%[39m
-  Xot/app/Actions/File/AssetAction [90m......................................[39m [31m0.0%[39m
-  Xot/app/Actions/File/AssetPathAction [90m..................................[39m [31m0.0%[39m
-  Xot/app/Actions/File/CopyAction [90m.......................................[39m [31m0.0%[39m
-  Xot/app/Actions/File/CreateDirectoryForFilenameAction [90m.................[39m [31m0.0%[39m
-  Xot/app/Actions/File/DownloadZipByPathsDiskAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/File/FixPathAction [90m....................................[39m [31m0.0%[39m
-  Xot/app/Actions/File/GetClassNameByPathAction [90m.........................[39m [31m0.0%[39m
-  Xot/app/Actions/File/GetComponentsAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/File/GetModulePathAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/File/GetViewNameSpacePathAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/File/SvgExistsAction [90m..................................[39m [31m0.0%[39m
-  Xot/app/Actions/File/ViewCopyAction [90m...................................[39m [31m0.0%[39m
-  Xot/app/Actions/File/ViewPathAction [90m...................................[39m [31m0.0%[39m
-  Xot/app/Actions/Generate/GenerateModelByModelClass [90m....................[39m [31m0.0%[39m
-  Xot/app/Actions/GeneratePdfAction [90m.....................................[39m [31m0.0%[39m
-  Xot/app/Actions/Geo/GetDistanceExpressionAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/GetModelByModelTypeAction [90m.............................[39m [31m0.0%[39m
-  Xot/app/Actions/GetModelClassByModelTypeAction [90m........................[39m [31m0.0%[39m
-  Xot/app/Actions/GetModelTypeByModelAction [90m.............................[39m [31m0.0%[39m
-  Xot/app/Actions/GetTransKeyAction [90m.....................................[39m [31m0.0%[39m
-  Xot/app/Actions/GetViewAction [90m.........................................[39m [31m0.0%[39m
-  Xot/app/Actions/GetViewByClassAction [90m..................................[39m [31m0.0%[39m
-  Xot/app/Actions/Import/ImportCsvAction [90m................................[39m [31m0.0%[39m
-  Xot/app/Actions/Livewire/RegisterLivewireComponentsAction [90m.............[39m [31m0.0%[39m
-  Xot/app/Actions/Mail/SendMailByRecordAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/Mail/SendMailByRecordsAction [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/DeleteTableIndexByModelClassIndexNameAction [90m.....[39m [31m0.0%[39m
-  Xot/app/Actions/Model/DestroyAction [90m...................................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/FilterRelationsAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/GenerateModelByTableAction [90m......................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/GetAllModelsAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/GetAllModelsByModuleNameAction [90m..................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/GetFirstModelClassByModelNameAction [90m.............[39m [31m0.0%[39m
-  Xot/app/Actions/Model/GetModelClassByModelNameAction [90m..................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/GetModelFieldsByModelAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/GetSchemaManagerByModelClassAction [90m..............[39m [31m0.0%[39m
-  Xot/app/Actions/Model/GetSicureArrayByModelAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/GetTableIndexesByModelClassAction [90m...............[39m [31m0.0%[39m
-  Xot/app/Actions/Model/GetTransKeyByModelClassAction [90m...................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/HasColumnAction [90m.................................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/BelongsToAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/BelongsToManyAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/HasManyAction [90m.............................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/HasManyDeepAction [90m.........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/HasManyThroughAction [90m......................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/HasOneAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/MorphManyAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/MorphOneAction [90m............................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/MorphToManyAction [90m.........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/MorphToOneAction [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/MorphedByManyAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Store/PivotAction [90m...............................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/StoreAction [90m.....................................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/TableExistsByModelClassActions [90m..................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/BelongsToAction [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/BelongsToManyAction [90m......................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/CustomRelationAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/HasManyAction [90m............................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/HasManyDeepAction [90m........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/HasManyThroughAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/HasOneAction [90m.............................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/MorphManyAction [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/MorphOneAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/MorphToManyAction [90m........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/MorphToOneAction [90m.........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/MorphedByManyAction [90m......................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/PivotAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/Update/RelationAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/Model/UpdateAction [90m....................................[39m [31m0.0%[39m
-  Xot/app/Actions/ModelClass/CopyFromLastYearAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/ModelClass/CountAction [90m................................[39m [31m0.0%[39m
-  Xot/app/Actions/ModelClass/FakeSeederAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/ModelClass/GetMethodBodyAction [90m........................[39m [31m0.0%[39m
-  Xot/app/Actions/ModelClass/SelectAction [90m...............................[39m [31m0.0%[39m
-  Xot/app/Actions/ModelClass/TableExistsByModelClassActions [90m.............[39m [31m0.0%[39m
-  Xot/app/Actions/ModelClass/UpdateCountAction [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Module/GetModuleConfigAction [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Module/GetModuleNameByClassAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/Module/GetModuleNameByModelAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Actions/Module/GetModuleNameByModelClassAction [90m................[39m [31m0.0%[39m
-  Xot/app/Actions/Module/GetModulePathByGeneratorAction [90m.................[39m [31m0.0%[39m
-  Xot/app/Actions/Panel/ApplyMetatagToPanelAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/Panel/ApplyTenancyToPanelAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/ParsePrintPageStringAction [90m............................[39m [31m0.0%[39m
-  Xot/app/Actions/Pdf/ContentPdfAction [90m..................................[39m [31m0.0%[39m
-  Xot/app/Actions/Pdf/Engine/SpatiePdfByHtmlAction [90m......................[39m [31m0.0%[39m
-  Xot/app/Actions/Pdf/Engine/SpipuPdfByHtmlAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/Pdf/GetPdfContentByRecordAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/Pdf/PdfByHtmlAction [90m...................................[39m [31m0.0%[39m
-  Xot/app/Actions/Pdf/PdfEngineEnum [90m...................................[39m [32m100.0%[39m
-  Xot/app/Actions/Pdf/StreamDownloadPdfAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/Query/CreateTableIndexByModelClassColumnsAction [90m.......[39m [31m0.0%[39m
-  Xot/app/Actions/Query/GetFieldnamesByTablenameAction [90m..................[39m [31m0.0%[39m
-  Xot/app/Actions/Query/StartQueryLogAction [90m.............................[39m [31m0.0%[39m
-  Xot/app/Actions/String/GetPronounceablePasswordAction [90m.................[39m [31m0.0%[39m
-  Xot/app/Actions/String/GetStrBetweenStartsWithAction [90m..................[39m [31m0.0%[39m
-  Xot/app/Actions/String/NormalizeDriverNameAction [90m......................[39m [31m0.0%[39m
-  Xot/app/Actions/String/SanitizeAction [90m.................................[39m [31m0.0%[39m
-  Xot/app/Actions/Theme/GetThemeContextAction [90m...........................[39m [31m0.0%[39m
-  Xot/app/Actions/Trans/GetTransFilenameAction [90m..........................[39m [31m0.0%[39m
-  Xot/app/Actions/Tree/GetTreeOptionsByModelClassAction [90m.................[39m [31m0.0%[39m
-  Xot/app/Actions/View/GetViewByClassAction [90m.............................[39m [31m0.0%[39m
-  Xot/app/Actions/View/GetViewByModelClassAction [90m........................[39m [31m0.0%[39m
-  Xot/app/Actions/View/GetViewDirAction [90m.................................[39m [31m0.0%[39m
-  Xot/app/Actions/View/GetViewNameSpacePathAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Actions/View/GetViewPathAction [90m................................[39m [31m0.0%[39m
-  Xot/app/Actions/View/GetViewsSiblingsAndSelfAction [90m....................[39m [31m0.0%[39m
-  Xot/app/Casts/PhoneCast [90m...............................................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/AddStrictTypesDeclarationCommand [90m.............[39m [31m0.0%[39m
-  Xot/app/Console/Commands/AnalyzeComponentsCommand [90m.....................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/DatabaseBackUpCommand [90m........................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/ExecuteSqlFileCommand [90m........................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/GenerateFilamentResources [90m....................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/GenerateFormCommand [90m..........................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/GenerateModelByModelClassCommand [90m.............[39m [31m0.0%[39m
-  Xot/app/Console/Commands/GenerateModelClassCommand [90m....................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/GenerateTableColumnsCommand [90m..................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/ImportMdbToMySQL [90m.............................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/ListFilamentPanels [90m...........................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/LivewireComponentsListCommand [90m................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/OptimizeFilamentMemoryCommand [90m................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/ParsePrintPageStringCommand [90m..................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/SearchTextInDbCommand [90m........................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/ViewDatabaseConfigCommand [90m....................[39m [31m0.0%[39m
-  Xot/app/Console/Commands/XotBaseCommand [90m.............................[39m [32m100.0%[39m
-  Xot/app/Contracts/ErrorFormatterContract [90m............................[39m [32m100.0%[39m
-  Xot/app/Contracts/ExtraContract [90m.....................................[39m [32m100.0%[39m
-  Xot/app/Contracts/HasRecursiveRelationshipsContract [90m.................[39m [32m100.0%[39m
-  Xot/app/Contracts/ModelContactContract [90m..............................[39m [32m100.0%[39m
-  Xot/app/Contracts/ModelContract [90m.....................................[39m [32m100.0%[39m
-  Xot/app/Contracts/ModelInputContract [90m................................[39m [32m100.0%[39m
-  Xot/app/Contracts/ModelProfileContract [90m..............................[39m [32m100.0%[39m
-  Xot/app/Contracts/ModelWithAuthorContract [90m...........................[39m [32m100.0%[39m
-  Xot/app/Contracts/ModelWithPosContract [90m..............................[39m [32m100.0%[39m
-  Xot/app/Contracts/ModelWithStatusContract [90m...........................[39m [32m100.0%[39m
-  Xot/app/Contracts/ModelWithUserContract [90m.............................[39m [32m100.0%[39m
-  Xot/app/Contracts/PassportHasApiTokensContract [90m......................[39m [32m100.0%[39m
-  Xot/app/Contracts/PivotContract [90m.....................................[39m [32m100.0%[39m
-  Xot/app/Contracts/ProfileContract [90m...................................[39m [32m100.0%[39m
-  Xot/app/Contracts/StateContract [90m.....................................[39m [32m100.0%[39m
-  Xot/app/Contracts/UpdaterContract [90m...................................[39m [32m100.0%[39m
-  Xot/app/Contracts/UserContract [90m......................................[39m [32m100.0%[39m
-  Xot/app/Contracts/WithStateStatusContract [90m...........................[39m [32m100.0%[39m
-  Xot/app/DTOs/FieldDTO [90m...............................................[39m [32m100.0%[39m
-  Xot/app/DTOs/FieldFilterDTO [90m...........................................[39m [31m0.0%[39m
-  Xot/app/Database/Migrations/XotBaseMigration [90m..........................[39m [31m0.0%[39m
-  Xot/app/Datas/ArticleData [90m.............................................[39m [31m0.0%[39m
-  Xot/app/Datas/AuthData [90m................................................[39m [31m0.0%[39m
-  Xot/app/Datas/ColumnData [90m..............................................[39m [31m0.0%[39m
-  Xot/app/Datas/ComponentFileData [90m.......................................[39m [31m0.0%[39m
-  Xot/app/Datas/CookieData [90m..............................................[39m [31m0.0%[39m
-  Xot/app/Datas/EnvData [90m.................................................[39m [31m0.0%[39m
-  Xot/app/Datas/FilemanagerData [90m.........................................[39m [31m0.0%[39m
-  Xot/app/Datas/HasManyRelationData [90m.....................................[39m [31m0.0%[39m
-  Xot/app/Datas/HasManyUpdateData [90m.......................................[39m [31m0.0%[39m
-  Xot/app/Datas/JsonResponseData [90m........................................[39m [31m0.0%[39m
-  Xot/app/Datas/MailData [90m................................................[39m [31m0.0%[39m
-  Xot/app/Datas/MetatagData [90m.............................................[39m [31m0.0%[39m
-  Xot/app/Datas/NotificationData [90m........................................[39m [31m0.0%[39m
-  Xot/app/Datas/OptionData [90m..............................................[39m [31m0.0%[39m
-  Xot/app/Datas/PdfData [90m.................................................[39m [31m0.0%[39m
-  Xot/app/Datas/PwaData [90m.................................................[39m [31m0.0%[39m
-  Xot/app/Datas/RelationData [90m..........................................[39m [32m100.0%[39m
-  Xot/app/Datas/RouteData [90m...............................................[39m [31m0.0%[39m
-  Xot/app/Datas/SearchEngineData [90m........................................[39m [31m0.0%[39m
-  Xot/app/Datas/SubscriptionData [90m........................................[39m [31m0.0%[39m
-  Xot/app/Datas/Transformers/AssetTransformer [90m...........................[39m [31m0.0%[39m
-  Xot/app/Datas/TrendData [90m.............................................[39m [32m100.0%[39m
-  Xot/app/Datas/XotData [90m.................................................[39m [31m0.0%[39m
-  Xot/app/Enums/DayOfWeek [90m...............................................[39m [31m0.0%[39m
-  Xot/app/Enums/GenderEnum [90m..............................................[39m [31m0.0%[39m
-  Xot/app/Enums/PdfEngineEnum [90m...........................................[39m [31m0.0%[39m
-  Xot/app/Enums/YesNoEnum [90m...............................................[39m [31m0.0%[39m
-  Xot/app/Events/CommandOutputEvent [90m.....................................[39m [31m0.0%[39m
-  Xot/app/Exceptions/ApplicationError [90m...................................[39m [31m0.0%[39m
-  Xot/app/Exceptions/ApplicationException [90m...............................[39m [31m0.0%[39m
-  Xot/app/Exceptions/ExceptionHandler [90m...................................[39m [31m0.0%[39m
-  Xot/app/Exceptions/Formatters/WebhookErrorFormatter [90m...................[39m [31m0.0%[39m
-  Xot/app/Exceptions/Handlers/HandlerDecorator [90m..........................[39m [31m0.0%[39m
-  Xot/app/Exceptions/Handlers/HandlersRepository [90m........................[39m [31m0.0%[39m
-  Xot/app/Exceptions/JsonEncodeException [90m................................[39m [31m0.0%[39m
-  Xot/app/Exceptions/ModelDeletionException [90m.............................[39m [31m0.0%[39m
-  Xot/app/Exceptions/RepositoryException [90m..............................[39m [32m100.0%[39m
-  Xot/app/Exports/CollectionExport [90m......................................[39m [31m0.0%[39m
-  Xot/app/Exports/LazyCollectionExport [90m..................................[39m [31m0.0%[39m
-  Xot/app/Exports/QueryExport [90m...........................................[39m [31m0.0%[39m
-  Xot/app/Exports/ViewExport [90m............................................[39m [31m0.0%[39m
-  Xot/app/Facades/Profile [90m...............................................[39m [31m0.0%[39m
-  Xot/app/Filament/Actions/Form/FieldRefreshAction [90m......................[39m [31m0.0%[39m
-  Xot/app/Filament/Actions/Header/ArtisanHeaderAction [90m...................[39m [31m0.0%[39m
-  Xot/app/Filament/Actions/Header/ExportTreeXlsAction [90m...................[39m [31m0.0%[39m
-  Xot/app/Filament/Actions/Header/ExportXlsAction [90m.......................[39m [31m0.0%[39m
-  Xot/app/Filament/Actions/Header/ExportXlsLazyAction [90m...................[39m [31m0.0%[39m
-  Xot/app/Filament/Actions/Header/FakeSeederHeaderAction [90m................[39m [31m0.0%[39m
-  Xot/app/Filament/Actions/Header/SanitizeFieldsHeaderAction [90m............[39m [31m0.0%[39m
-  Xot/app/Filament/Actions/Table/ExportXlsTableAction [90m...................[39m [31m0.0%[39m
-  Xot/app/Filament/Actions/Table/PdfAction [90m..............................[39m [31m0.0%[39m
-  Xot/app/Filament/Actions/XotBaseAction [90m..............................[39m [32m100.0%[39m
-  Xot/app/Filament/Actions/XotBaseActionGroup [90m.........................[39m [32m100.0%[39m
-  Xot/app/Filament/Blocks/XotBaseBlock [90m..................................[39m [31m0.0%[39m
-  Xot/app/Filament/Builders/ColumnBuilder [90m...............................[39m [31m0.0%[39m
-  Xot/app/Filament/Builders/FilterBuilder [90m...............................[39m [31m0.0%[39m
-  Xot/app/Filament/Clusters/XotBaseCluster [90m............................[39m [32m100.0%[39m
-  Xot/app/Filament/Forms/Components/XotBaseCheckboxList [90m.................[39m [31m0.0%[39m
-  Xot/app/Filament/Forms/Components/XotBaseDatePicker [90m.................[39m [32m100.0%[39m
-  Xot/app/Filament/Forms/Components/XotBaseField [90m......................[39m [32m100.0%[39m
-  Xot/app/Filament/Forms/Components/XotBaseFormComponent [90m................[39m [31m0.0%[39m
-  Xot/app/Filament/Forms/Components/XotBasePlaceholder [90m................[39m [32m100.0%[39m
-  Xot/app/Filament/Forms/Components/XotBaseRadio [90m........................[39m [31m0.0%[39m
-  Xot/app/Filament/Forms/Components/XotBaseSelect [90m.......................[39m [31m0.0%[39m
-  Xot/app/Filament/Forms/Components/XotBaseViewField [90m..................[39m [32m100.0%[39m
-  Xot/app/Filament/Infolists/Components/FileContentEntry [90m..............[39m [32m100.0%[39m
-  Xot/app/Filament/Pages/ArtisanCommandsManager [90m.........................[39m [31m0.0%[39m
-  Xot/app/Filament/Pages/Auth/XotBaseEditProfile [90m......................[39m [32m100.0%[39m
-  Xot/app/Filament/Pages/Auth/XotBaseLogin [90m............................[39m [32m100.0%[39m
-  Xot/app/Filament/Pages/Auth/XotBaseRegister [90m.........................[39m [32m100.0%[39m
-  Xot/app/Filament/Pages/Dashboard [90m......................................[39m [31m0.0%[39m
-  Xot/app/Filament/Pages/EnvPage [90m......................................[39m [32m100.0%[39m
-  Xot/app/Filament/Pages/HealthPage [90m.....................................[39m [31m0.0%[39m
-  Xot/app/Filament/Pages/MainDashboard [90m..................................[39m [31m0.0%[39m
-  Xot/app/Filament/Pages/MetatagPage [90m....................................[39m [31m0.0%[39m
-  Xot/app/Filament/Pages/Test [90m.........................................[39m [32m100.0%[39m
-  Xot/app/Filament/Pages/XotBaseDashboard [90m...............................[39m [31m0.0%[39m
-  Xot/app/Filament/Pages/XotBasePage [90m....................................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/CacheLockResource [90m..........................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/CacheLockResource/Pages/CreateCacheLock [90m..[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/CacheLockResource/Pages/EditCacheLock [90m....[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/CacheLockResource/Pages/ListCacheLocks [90m.....[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/CacheResource [90m..............................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/CacheResource/Pages/CreateCache [90m..........[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/CacheResource/Pages/EditCache [90m............[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/CacheResource/Pages/ListCaches [90m.............[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/ExtraResource [90m..............................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/ExtraResource/Pages/CreateExtra [90m..........[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/ExtraResource/Pages/EditExtra [90m............[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/ExtraResource/Pages/ListExtras [90m.............[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/LogResource [90m................................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/LogResource/Pages/CreateLog [90m..............[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/LogResource/Pages/EditLog [90m................[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/LogResource/Pages/ListLogs [90m.................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/LogResource/Pages/ViewLog [90m..................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/ModuleResource [90m.............................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/ModuleResource/Pages/CreateModule [90m........[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/ModuleResource/Pages/EditModule [90m............[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/ModuleResource/Pages/ListModules [90m...........[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/Pages/XotBaseCreateRecord [90m..................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/Pages/XotBaseEditRecord [90m....................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/Pages/XotBaseListRecords [90m...................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/Pages/XotBaseManageRelatedRecords [90m........[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/Pages/XotBasePage [90m..........................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/Pages/XotBaseResourcePage [90m................[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/Pages/XotBaseViewBanca [90m...................[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/Pages/XotBaseViewRecord [90m....................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/RelationManagers/XotBaseRelationManager [90m....[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/SessionResource [90m............................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/SessionResource/Pages/CreateSession [90m......[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/SessionResource/Pages/EditSession [90m........[39m [32m100.0%[39m
-  Xot/app/Filament/Resources/SessionResource/Pages/ListSessions [90m.........[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/XotBaseResource [90m............................[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/XotBaseResource/Pages/XotBaseManageRelat… [90m..[39m [31m0.0%[39m
-  Xot/app/Filament/Resources/XotBaseResource/RelationManager/XotBaseR… [90m..[39m [31m0.0%[39m
-  Xot/app/Filament/Schemas/Components/XotBaseGroup [90m......................[39m [31m0.0%[39m
-  Xot/app/Filament/Schemas/Components/XotBaseSection [90m....................[39m [31m0.0%[39m
-  Xot/app/Filament/Support/ColumnBuilder [90m................................[39m [31m0.0%[39m
-  Xot/app/Filament/Tables/Actions/XotBaseBulkAction [90m.....................[39m [31m0.0%[39m
-  Xot/app/Filament/Tables/Actions/XotBaseTableAction [90m....................[39m [31m0.0%[39m
-  Xot/app/Filament/Tables/Columns/XotBaseColumn [90m.......................[39m [32m100.0%[39m
-  Xot/app/Filament/Tables/Columns/XotBaseColumnGroup [90m..................[39m [32m100.0%[39m
-  Xot/app/Filament/Tables/Columns/XotBaseIconColumn [90m...................[39m [32m100.0%[39m
-  Xot/app/Filament/Tables/Columns/XotBaseSelectColumn [90m.................[39m [32m100.0%[39m
-  Xot/app/Filament/Traits/.php-cs-fixer.dist [90m............................[39m [31m0.0%[39m
-  Xot/app/Filament/Traits/HasXotTable [90m...................................[39m [31m0.0%[39m
-  Xot/app/Filament/Traits/NavigationLabelTrait [90m..........................[39m [31m0.0%[39m
-  Xot/app/Filament/Traits/NavigationPageLabelTrait [90m......................[39m [31m0.0%[39m
-  Xot/app/Filament/Traits/TransFuncTrait [90m................................[39m [31m0.0%[39m
-  Xot/app/Filament/Traits/TransTrait [90m....................................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/Clock [90m........................................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/EnvWidget [90m....................................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/FilterFormWidget [90m.............................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/HealthOverviewWidget [90m.........................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/ModelTrendChartWidget [90m........................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/ModulesOverviewWidget [90m........................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/StateOverviewWidget [90m..........................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/StatesChartWidget [90m............................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/TestWidget [90m...................................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/XotBaseChartWidget [90m...........................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/XotBaseStatsOverviewWidget [90m.................[39m [32m100.0%[39m
-  Xot/app/Filament/Widgets/XotBaseTableWidget [90m...........................[39m [31m0.0%[39m
-  Xot/app/Filament/Widgets/XotBaseWidget [90m................................[39m [31m0.0%[39m
-  Xot/app/Helpers/ResourceFormSchemaGenerator [90m...........................[39m [31m0.0%[39m
-  Xot/app/Http/Controllers/XotBaseController [90m............................[39m [31m0.0%[39m
-  Xot/app/Http/Http/Controllers/XotBaseController [90m.....................[39m [32m100.0%[39m
-  Xot/app/Http/Http/Controllers/xotbasecontroller [90m.....................[39m [32m100.0%[39m
-  Xot/app/Http/Livewire/XotBaseComponent [90m................................[39m [31m0.0%[39m
-  Xot/app/Http/Middleware/Cors [90m..........................................[39m [31m0.0%[39m
-  Xot/app/Http/Middleware/FilamentMemoryMonitorMiddleware [90m...............[39m [31m0.0%[39m
-  Xot/app/Http/Middleware/PerformanceMonitoringMiddleware [90m...............[39m [31m0.0%[39m
-  Xot/app/Http/Middleware/SecurityMiddleware [90m............................[39m [31m0.0%[39m
-  Xot/app/Http/Middleware/SetDefaultLocaleForUrls [90m.......................[39m [31m0.0%[39m
-  Xot/app/Http/Middleware/SetDefaultTenantForUrlsMiddleware [90m.............[39m [31m0.0%[39m
-  Xot/app/Interfaces/HasTableFunctions [90m................................[39m [32m100.0%[39m
-  Xot/app/Mail/RecordMail [90m...............................................[39m [31m0.0%[39m
-  Xot/app/Models/BaseActivity [90m.........................................[39m [32m100.0%[39m
-  Xot/app/Models/BaseComment [90m..........................................[39m [32m100.0%[39m
-  Xot/app/Models/BaseExtra [90m..............................................[39m [31m0.0%[39m
-  Xot/app/Models/BaseModel [90m..............................................[39m [31m0.0%[39m
-  Xot/app/Models/BaseMorphPivot [90m.........................................[39m [31m0.0%[39m
-  Xot/app/Models/BaseRating [90m...........................................[39m [32m100.0%[39m
-  Xot/app/Models/BaseRatingMorph [90m......................................[39m [32m100.0%[39m
-  Xot/app/Models/BaseTreeModel [90m........................................[39m [32m100.0%[39m
-  Xot/app/Models/Cache [90m................................................[39m [32m100.0%[39m
-  Xot/app/Models/CacheLock [90m............................................[39m [32m100.0%[39m
-  Xot/app/Models/Extra [90m................................................[39m [32m100.0%[39m
-  Xot/app/Models/Feed [90m.................................................[39m [32m100.0%[39m
-  Xot/app/Models/HealthCheckResultHistoryItem [90m.........................[39m [32m100.0%[39m
-  Xot/app/Models/InformationSchemaTable [90m.................................[39m [31m0.0%[39m
-  Xot/app/Models/Log [90m....................................................[39m [31m0.0%[39m
-  Xot/app/Models/Module [90m.................................................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/CacheLockPolicy [90m...............................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/CachePolicy [90m...................................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/ExtraPolicy [90m...................................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/FeedPolicy [90m....................................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/HealthCheckResultHistoryItemPolicy [90m............[39m [31m0.0%[39m
-  Xot/app/Models/Policies/InformationSchemaTablePolicy [90m..................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/LogPolicy [90m.....................................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/ModulePolicy [90m..................................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/PulseAggregatePolicy [90m..........................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/PulseEntryPolicy [90m..............................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/PulseValuePolicy [90m..............................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/SessionPolicy [90m.................................[39m [31m0.0%[39m
-  Xot/app/Models/Policies/XotBasePolicy [90m.................................[39m [31m0.0%[39m
-  Xot/app/Models/PulseAggregate [90m.......................................[39m [32m100.0%[39m
-  Xot/app/Models/PulseEntry [90m...........................................[39m [32m100.0%[39m
-  Xot/app/Models/PulseValue [90m...........................................[39m [32m100.0%[39m
-  Xot/app/Models/Session [90m..............................................[39m [32m100.0%[39m
-  Xot/app/Models/Traits/HasCommonScopes [90m.................................[39m [31m0.0%[39m
-  Xot/app/Models/Traits/HasDynamicFillable [90m..............................[39m [31m0.0%[39m
-  Xot/app/Models/Traits/HasExtraTrait [90m...................................[39m [31m0.0%[39m
-  Xot/app/Models/Traits/HasXotFactory [90m...................................[39m [31m0.0%[39m
-  Xot/app/Models/Traits/RelationX [90m.......................................[39m [31m0.0%[39m
-  Xot/app/Models/Traits/TypedHasRecursiveRelationships [90m..................[39m [31m0.0%[39m
-  Xot/app/Models/XotBaseModel [90m...........................................[39m [31m0.0%[39m
-  Xot/app/Models/XotBaseMorphPivot [90m......................................[39m [31m0.0%[39m
-  Xot/app/Models/XotBasePivot [90m...........................................[39m [31m0.0%[39m
-  Xot/app/Models/XotBaseTreeModel [90m.....................................[39m [32m100.0%[39m
-  Xot/app/Models/XotBaseUuidModel [90m.......................................[39m [31m0.0%[39m
-  Xot/app/Relations/CustomRelation [90m......................................[39m [31m0.0%[39m
-  Xot/app/Resources/views/acts/artisan/show_route_list.blade [90m............[39m [31m0.0%[39m
-  Xot/app/Resources/views/admin/acts/manage_lang_module.blade [90m...........[39m [31m0.0%[39m
-  Xot/app/Resources/views/admin/dashboard.blade [90m.........................[39m [31m0.0%[39m
-  Xot/app/Resources/views/admin/home/acts/db.blade [90m......................[39m [31m0.0%[39m
-  Xot/app/Resources/views/admin/home/acts/xls_import.blade [90m..............[39m [31m0.0%[39m
-  Xot/app/Resources/views/admin/index/acts/manage_lang_module.blade [90m.....[39m [31m0.0%[39m
-  Xot/app/Resources/views/admin/standalone/manage/php-array.blade [90m.....[39m [32m100.0%[39m
-  Xot/app/Resources/views/admin/store/acts/xls_import.blade [90m...........[39m [32m100.0%[39m
-  Xot/app/Resources/views/admin/store/acts/xls_import/step1.blade [90m.......[39m [31m0.0%[39m
-  Xot/app/Resources/views/components/dashboard/item.blade [90m...............[39m [31m0.0%[39m
-  Xot/app/Resources/views/factory-generator/class-factory.blade [90m.......[39m [32m100.0%[39m
-  Xot/app/Resources/views/factory-generator/method-factory.blade [90m........[39m [31m0.0%[39m
-  Xot/app/Resources/views/filament/infolists/components/file-content.… [90m..[39m [31m0.0%[39m
-  Xot/app/Resources/views/filament/pages/dashboard.blade [90m................[39m [31m0.0%[39m
-  Xot/app/Resources/views/filament/pages/env.blade [90m......................[39m [31m0.0%[39m
-  Xot/app/Resources/views/filament/pages/health.blade [90m...................[39m [31m0.0%[39m
-  Xot/app/Resources/views/filament/pages/metatag.blade [90m..................[39m [31m0.0%[39m
-  Xot/app/Resources/views/filament/widgets/clock.blade [90m..................[39m [31m0.0%[39m
-  Xot/app/Resources/views/filament/widgets/env.blade [90m....................[39m [31m0.0%[39m
-  Xot/app/Resources/views/home/index/acts/artisan.blade [90m.................[39m [31m0.0%[39m
-  Xot/app/Resources/views/index.blade [90m...................................[39m [31m0.0%[39m
-  Xot/app/Resources/views/layouts/master.blade [90m..........................[39m [31m0.0%[39m
-  Xot/app/Resources/views/livewire/favorite.blade [90m.......................[39m [31m0.0%[39m
-  Xot/app/Resources/views/livewire/manage_lang_module.blade [90m.............[39m [31m0.0%[39m
-  Xot/app/Resources/views/livewire/manage_lang_module/edit.blade [90m........[39m [31m0.0%[39m
-  Xot/app/Resources/views/livewire/rate/multi.blade [90m.....................[39m [31m0.0%[39m
-  Xot/app/Resources/views/livewire/rate/single.blade [90m....................[39m [31m0.0%[39m
-  Xot/app/Resources/views/livewire/rate_it.blade [90m........................[39m [31m0.0%[39m
-  Xot/app/Resources/views/livewire/xot_base_table_component.blade [90m.......[39m [31m0.0%[39m
-  Xot/app/Resources/views/livewire/xot_base_table_component/checkbox-… [90m..[39m [31m0.0%[39m
-  Xot/app/Resources/views/livewire/xot_base_table_component/checkbox-… [90m..[39m [31m0.0%[39m
-  Xot/app/Resources/views/rss/feed.blade [90m................................[39m [31m0.0%[39m
-  Xot/app/Resources/views/services/table.blade [90m..........................[39m [31m0.0%[39m
-  Xot/app/Resources/views/sitemap/index.blade [90m...........................[39m [31m0.0%[39m
-  Xot/app/Resources/views/test/index/acts/artisan.blade [90m.................[39m [31m0.0%[39m
-  Xot/app/Resources/views/x-debug.blade [90m.................................[39m [31m0.0%[39m
-  Xot/app/Routes/api [90m..................................................[39m [32m100.0%[39m
-  Xot/app/Routes/seo [90m....................................................[39m [31m0.0%[39m
-  Xot/app/Routes/web [90m..................................................[39m [32m100.0%[39m
-  Xot/app/Routes/web_seo [90m................................................[39m [31m0.0%[39m
-  Xot/app/Rules/DateTimeRule [90m............................................[39m [31m0.0%[39m
-  Xot/app/Services/Artisan/CommandRegistry [90m..............................[39m [31m0.0%[39m
-  Xot/app/Services/Artisan/Contracts/CommandHandlerInterface [90m..........[39m [32m100.0%[39m
-  Xot/app/Services/Artisan/Handlers/CacheCommandHandler [90m.................[39m [31m0.0%[39m
-  Xot/app/Services/Artisan/Handlers/DebugbarCommandHandler [90m..............[39m [31m0.0%[39m
-  Xot/app/Services/Artisan/Handlers/ErrorCommandHandler [90m.................[39m [31m0.0%[39m
-  Xot/app/Services/Artisan/Handlers/MigrationCommandHandler [90m.............[39m [31m0.0%[39m
-  Xot/app/Services/Artisan/Handlers/ModuleCommandHandler [90m................[39m [31m0.0%[39m
-  Xot/app/Services/Artisan/Handlers/OptimizeCommandHandler [90m..............[39m [31m0.0%[39m
-  Xot/app/Services/Artisan/Handlers/QueueCommandHandler [90m.................[39m [31m0.0%[39m
-  Xot/app/Services/Artisan/Handlers/RouteCommandHandler [90m.................[39m [31m0.0%[39m
-  Xot/app/Services/Artisan/Handlers/ViewCommandHandler [90m..................[39m [31m0.0%[39m
-  Xot/app/Services/ArtisanService [90m.......................................[39m [31m0.0%[39m
-  Xot/app/Services/ConfigService [90m........................................[39m [31m0.0%[39m
-  Xot/app/Services/HtmlService [90m..........................................[39m [31m0.0%[39m
-  Xot/app/Services/ModuleService [90m........................................[39m [31m0.0%[39m
-  Xot/app/Services/ProfileTest [90m..........................................[39m [31m0.0%[39m
-  Xot/app/Services/RouteDynService [90m......................................[39m [31m0.0%[39m
-  Xot/app/Services/RouteService [90m.........................................[39m [31m0.0%[39m
-  Xot/app/Services/ThemeService [90m.........................................[39m [31m0.0%[39m
-  Xot/app/Services/Translators/Apertium [90m...............................[39m [32m100.0%[39m
-  Xot/app/Services/Translators/BaseTranslator [90m.........................[39m [32m100.0%[39m
-  Xot/app/Services/Translators/DeepL [90m..................................[39m [32m100.0%[39m
-  Xot/app/Services/Translators/Google [90m.................................[39m [32m100.0%[39m
-  Xot/app/Services/Translators/MyMemory [90m...............................[39m [32m100.0%[39m
-  Xot/app/Services/Translators/Systran [90m................................[39m [32m100.0%[39m
-  Xot/app/Services/Trend/Adapters/AbstractAdapter [90m.......................[39m [31m0.0%[39m
-  Xot/app/Services/Trend/Adapters/MySqlAdapter [90m..........................[39m [31m0.0%[39m
-  Xot/app/Services/Trend/Adapters/PgsqlAdapter [90m..........................[39m [31m0.0%[39m
-  Xot/app/Services/Trend/Adapters/SqliteAdapter [90m.........................[39m [31m0.0%[39m
-  Xot/app/Services/UrlService [90m...........................................[39m [31m0.0%[39m
-  Xot/app/Services/XotService [90m...........................................[39m [31m0.0%[39m
-  Xot/app/States/Transitions/XotBaseTransition [90m..........................[39m [31m0.0%[39m
-  Xot/app/States/XotBaseState [90m...........................................[39m [31m0.0%[39m
-  Xot/app/Traits/EnumTrait [90m..............................................[39m [31m0.0%[39m
-  Xot/app/Traits/Filament/HasCustomModelLabel [90m...........................[39m [31m0.0%[39m
-  Xot/app/Traits/HasCsrfToken [90m...........................................[39m [31m0.0%[39m
-  Xot/app/Traits/HasCustomRelations [90m.....................................[39m [31m0.0%[39m
-  Xot/app/Traits/HasTableFunctionsTrait [90m.................................[39m [31m0.0%[39m
-  Xot/app/Traits/Updater [90m................................................[39m [31m0.0%[39m
-  Xot/app/ValueObjects/EmailValueObject [90m.................................[39m [31m0.0%[39m
-  Xot/app/ValueObjects/PhoneValueObject [90m.................................[39m [31m0.0%[39m
-  Xot/app/View/Components/Dashboard/Item [90m................................[39m [31m0.0%[39m
-  Xot/app/View/Components/XDebug [90m........................................[39m [31m0.0%[39m
-  Xot/app/View/Components/XotBaseComponent [90m..............................[39m [31m0.0%[39m
-  Xot/app/View/Composers/XotComposer [90m....................................[39m [31m0.0%[39m
-  [90m────────────────────────────────────────────────────────────────────────────[39m
-                                                                  [1mTotal: 0.0 %[22m
+**Problema**:
+```
+Cannot use function Safe\class_uses as class_uses because the name is already in use
+```
+
+**Causa**: Utilizzo di `class_uses()` senza import della Safe function.
+
+**Soluzione**:
+```php
+// ✅ DOPO - Import aggiunto
+<?php
+
+declare(strict_types=1);
+
+use function Safe\class_uses;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Modules\Activity\Models\Snapshot;
+```
+
+**File Modificato**: `Modules/Activity/tests/Unit/Models/SnapshotBusinessLogicTest.php`
+
+---
+
+### 2. StoredEventBusinessLogicTest.php - Duplicate Import
+
+**Problema**:
+```
+Cannot use function Safe\class_uses as class_uses because the name is already in use
+```
+
+**Causa**: Import duplicato della stessa function.
+
+**Soluzione**:
+```php
+// ❌ PRIMA - Import duplicato
+<?php
+
+declare(strict_types=1);
+use function Safe\class_uses;
+
+use function Safe\class_uses;  // ❌ Duplicato!
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+
+// ✅ DOPO - Import unico
+<?php
+
+declare(strict_types=1);
+
+use function Safe\class_uses;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+```
+
+**File Modificato**: `Modules/Activity/tests/Unit/Models/StoredEventBusinessLogicTest.php`
+
+---
+
+## 📋 Pattern Applicati
+
+### Safe Functions in Test
+
+Il modulo Activity utilizza correttamente le Safe functions di `thecodingmachine/safe` per evitare warnings su funzioni che potrebbero ritornare `false`:
+
+```php
+// ✅ Corretto - Safe function importata
+use function Safe\class_uses;
+
+test('snapshot has factory trait', function (): void {
+    $traits = class_uses(Snapshot::class);
+    expect($traits)->toHaveKey(HasFactory::class);
+});
+```
+
+### Vantaggi Safe Functions
+
+1. **Type Safety**: Le Safe functions lanciano exceptions invece di ritornare `false`
+2. **PHPStan Compliance**: Elimina warning `theCodingMachineSafe.function`
+3. **Error Handling**: Migliore gestione degli errori runtime
+
+## ✅ Risultati
+
+### Prima delle Correzioni
+- **Syntax Errors**: 2
+- **File Bloccanti**: 2
+- **PHPStan Analysis**: ❌ Incompleta
+
+### Dopo le Correzioni
+- **Syntax Errors**: 0 ✅
+- **File Bloccanti**: 0 ✅
+- **PHPStan Analysis**: ✅ Completata
+
+## 🎯 Best Practices
+
+### 1. Import Order Corretto
+```php
+<?php
+
+declare(strict_types=1);
+
+// 1. Function imports
+use function Safe\class_uses;
+use function Safe\file_get_contents;
+
+// 2. Class imports
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Modules\Activity\Models\Snapshot;
+```
+
+### 2. Evitare Duplicati
+```php
+// ❌ NON FARE
+use function Safe\class_uses;
+use function Safe\class_uses;  // Duplicato!
+
+// ✅ FARE - Verificare imports prima di aggiungere
+use function Safe\class_uses;  // Solo una volta
+```
+
+### 3. Safe Functions Consistency
+```php
+// ✅ Usare sempre Safe functions nei test
+use function Safe\class_uses;
+use function Safe\file_get_contents;
+use function Safe\json_decode;
+use function Safe\json_encode;
+```
+
+## 📊 Impatto
+
+| Metrica | Prima | Dopo |
+|---------|-------|------|
+| Syntax Errors | 2 | 0 ✅ |
+| Import Duplicati | 1 | 0 ✅ |
+| Safe Functions Coverage | ~50% | 100% ✅ |
+| PHPStan Blocking | Sì | No ✅ |
+
+## 🔗 Collegamenti
+
+- [PHPStan Quality Rules](./PHPSTAN_QUALITY_RULES.md)
+- [Analisi Generale PHPStan](../../../../docs/project/quality/phpstan-analysis.md)
+- [PHPStan Quality Rules](./phpstan_quality_rules.md)
+- [PHPStan Fixes Activity (Completo)](raccolta-verifiche-parte-b.md#phpstan-fixes-activity-d87050987f)
+
+## 📝 Note
+
+Questi fix erano necessari per permettere a PHPStan di completare l'analisi del modulo Activity. I test ora:
+
+1. ✅ Importano correttamente le Safe functions
+2. ✅ Non hanno import duplicati
+3. ✅ Seguono le best practices per Pest tests
+4. ✅ Sono completamente analizzabili da PHPStan
+
+---
+
+**Fix Completati**: 2025-01-11
+**Fix Completati**: [DATE]
+**Priority**: ALTA
+**Impact**: MEDIO (Bloccava analisi modulo Activity)
+
+
+<a id="phpstan-tests-corrections-119b6fa576"></a>
+
+## PHPStan Tests Corrections - Activity Module
+
+Fonte `phpstan-tests-corrections.md`
+
+# PHPStan Tests Corrections - Activity Module
+
+**Data**: 2025-10-10
+**Livello PHPStan**: max
+**Errori Totali**: 353
+
+## Pattern di Errori Identificati
+
+### 1. Type Hints Errati nei Test (Alta Priorità)
+**Problema**: PHPDoc con `@var \Illuminate\Database\Eloquent\Collection` invece del tipo corretto del Model.
+
+**Esempio Errato**:
+```php
+/** @var \Illuminate\Database\Eloquent\Collection */
+$user = User::factory()->create();
+```
+
+**Correzione**:
+```php
+/** @var User $user */
+$user = User::factory()->create();
+```
+
+**File Corretti**:
+- ✅ `ActivityEventSourcingTest.php` - Corretti tutti i type hints
+
+### 2. Accesso a Proprietà su Collection (Alta Priorità)
+**Problema**: Accesso diretto a proprietà su Collection senza verificare il tipo.
+
+**Esempio Errato**:
+```php
+$activities = Activity::all();
+expect($activities->first()->id)->toBe(1); // first() può essere null
+```
+
+**Correzione**:
+```php
+$activities = Activity::all();
+$first = $activities->first();
+expect($first)->toBeInstanceOf(Activity::class);
+if ($first instanceof Activity) {
+    expect($first->id)->toBe(1);
+}
+```
+
+**File Corretti**:
+- ✅ `ActivityEventSourcingTest.php` - Aggiunti controlli instanceof
+
+### 3. UUID Type Casting (Media Priorità)
+**Problema**: Passaggio di UuidInterface dove è richiesto string.
+
+**Esempio Errato**:
+```php
+$uuid = Str::uuid();
+Activity::forBatch($uuid)->get(); // Richiede string
+```
+
+**Correzione**:
+```php
+$uuid = Str::uuid();
+Activity::forBatch((string) $uuid)->get();
+```
+
+**File Corretti**:
+- ✅ `ActivityEventSourcingTest.php` - Aggiunti cast a string per UUID
+
+### 4. Custom Pest Expectations Non Definite (Bassa Priorità)
+**Problema**: Uso di metodi custom come `toBeActivity()` non definiti in Pest.php.
+
+**File da Correggere**:
+- ❌ `Unit/Models/ActivityTest.php`
+
+### 5. Proprietà ReadOnly in Test (Bassa Priorità)
+**Problema**: Tentativo di scrivere su proprietà readonly di oggetti anonimi.
+
+**File da Correggere**:
+- ❌ `Unit/Models/BaseModelTest.php`
+
+### 6. StoredEvent casts + SchemalessAttributes (Alta Priorità)
+**Problema**:
+- `StoredEvent::$connection` è `activity` (non `testing`): le `assertDatabaseHas()` devono puntare alla connessione corretta.
+- `StoredEvent->meta_data` è un oggetto `SchemalessAttributes` (non un array puro): in test verificare con `->toArray()`.
+- `StoredEvent->event_properties` è castato ad `array`: evitare `json_encode()` e passare direttamente array.
+
+## File Analizzati
+
+### Feature Tests
+1. ✅ `ActivityEventSourcingTest.php` - **CORRETTO**
+2. ❌ `ActivityBusinessLogicTest.php` - Da analizzare
+3. ❌ `ActivityIntegrationTest.php` - Da analizzare
+4. ❌ `ActivityManagementTest.php` - Da analizzare
+5. ❌ `BaseModelBusinessLogicPestTest.php` - Da analizzare
+6. ❌ `SnapshotBusinessLogicTest.php` - Da analizzare
+7. ❌ `StoredEventBusinessLogicTest.php` - Da analizzare
+
+### Unit Tests
+1. ❌ `EventSourcingBusinessLogicTest.php` - Da analizzare
+2. ❌ `Filament/ResourceExtensionTest.php` - Da analizzare
+3. ❌ `Listeners/LoginListenerTest.php` - Da analizzare
+4. ❌ `Listeners/LogoutListenerTest.php` - Da analizzare
+5. ❌ `Models/ActivityBusinessLogicTest.php` - Da analizzare
+6. ❌ `Models/ActivityTest.php` - Custom expectations
+7. ❌ `Models/BaseModelTest.php` - ReadOnly property
+8. ❌ `Models/SnapshotBusinessLogicTest.php` - Da analizzare
+9. ❌ `Models/StoredEventBusinessLogicTest.php` - Da analizzare
+
+## Prossimi Passi
+
+1. **Correggere Pest.php** - Definire custom expectations o rimuoverle
+2. **Correggere ActivityIntegrationTest.php** - Simile a EventSourcingTest
+3. **Correggere BaseModelTest.php** - Rimuovere uso di proprietà readonly
+4. **Applicare pattern di correzione** agli altri file di test
+
+## Note Tecniche
+
+### Factory() Return Type
+`Model::factory()->create()` restituisce sempre un'istanza del Model, NON una Collection.
+`Model::factory()->count(N)->create()` restituisce una Collection.
+
+### Pest Expectations Chain
+Quando si usa `->first()` su una Collection, il risultato può essere `null`.
+Sempre verificare con `instanceof` prima di accedere alle proprietà.
+
+### UUID Handling
+Larav `Str::uuid()` restituisce `UuidInterface`, ma molti metodi richiedono `string`.
+Usare sempre `(string) $uuid` quando necessario.
+
+
+<a id="import-placeholder-test-53814ddd20"></a>
+
+## import placeholder test
+
+Fonte `raw/root-import/import-placeholder-test.md`

@@ -22,9 +22,9 @@ use function Safe\stream_get_contents;
  * scartata cosi' le voci mostrate sono complete. I byte non UTF-8 vengono ripuliti per non rompere
  * la pagina.
  *
- * @see docs/contracts/read-log-tail-action.md
+ * @see docs/contracts/log.md
  *
- * @contract docs/contracts/read-log-tail-action.md
+ * @contract docs/contracts/log.md
  */
 class ReadLogTailAction
 {

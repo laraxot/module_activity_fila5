@@ -6,7 +6,7 @@ return [
     'navigation' => [
         'icon' => 'heroicon-o-document-text',
         'group' => 'Monitoring',
-        'label' => 'Logs',
+        'label' => 'System logs',
         'sort' => 64,
     ],
     'title' => 'System logs',
@@ -30,10 +30,6 @@ return [
         ],
         'download' => [
             'label' => 'Download file',
-        ],
-        'logout' => [
-            'tooltip' => '',
-            'icon' => 'logout',
         ],
     ],
     'messages' => [

@@ -50,12 +50,12 @@ Entry heading: `## [YYYY-MM-DD] <operazione> | <titolo>` (operazioni usate: `php
 - La risorsa `/xot/admin/logs` (modulo Xot) non è stata toccata: spostarla o rimuoverla resta una decisione del team.
 - Secondo audit alle linee guida: story anche in Activity, registro `sprint-status.yaml` aggiornato; scostamenti aperti (CSS in linea, TestCase, PHPMD/PHPInsights, chiavi lang) elencati nel concept.
 - Classi base di Xot: usata `XotBasePage` per `LogViewer`; per Action, Data ed eccezione non c'è una base applicabile (vedi il concept). Unico scostamento: i test usano `Tests\TestCase` della root e non il `TestCase` del modulo (manca `database/test_data.sqlite`).
-- Dettagli: [concepts/log-viewer-sicurezza.md](concepts/log-viewer-sicurezza.md); la story di origine (`quaeris-admin-log-viewer-no-ssh`) sta nel repo di un altro progetto e non esiste qui.
+- Dettagli: [concepts/log-viewer-sicurezza.md](argomenti/sicurezza-e-privacy.md#log-viewer-sicurezza-1b3d2044f2); la story di origine (`quaeris-admin-log-viewer-no-ssh`) sta nel repo di un altro progetto e non esiste qui.
 
 ## [2026-06-13] phpstan | Gate chef — 7 file Actions → Assert
 
 - Convertiti tutti i test `tests/Unit/Actions/*` da `expect()` a `Assert::assert*()` per eliminare `method.internalClass` (82 errori piattaforma → 0).
-- Aggiunti `overviews/completion-status.md` _(target mancante, verificato 2026-11-25)_ e aggiornato [roadmap](../roadmap/README.md) scope Activity.
+- Aggiunti `overviews/completion-status.md` _(target mancante, verificato 2026-11-25)_ e aggiornato [roadmap](reference/raccolta-storie-e-requisiti.md#readme-c274e4859c) scope Activity.
 - Hub: `../../Xot/docs/wiki/overviews/platform-completion-roadmap.md` _(target mancante, verificato 2026-10-14)_.
 - GitHub: [Activity#18](https://github.com/laraxot/module_activity_fila5/issues/18) / base [#372](https://github.com/laraxot/base_fixcity_fila5/issues/372).
 

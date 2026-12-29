@@ -7,6 +7,8 @@ return [
     'title' => 'History :record',
     'default_datetime_format' => 'Y-m-d, H:i:s',
     'table' => [
+        'empty_heading' => 'No activity logged',
+        'empty_description' => 'There is no activity to show: clear the active filters.',
         'field' => 'Field',
         'old' => 'Old',
         'new' => 'New',
@@ -64,7 +66,7 @@ return [
             'description' => '',
         ],
         'log_name' => [
-            'label' => 'Log name',
+            'label' => 'Log',
         ],
         'description' => [
             'label' => 'Description',
@@ -76,16 +78,16 @@ return [
             'label' => 'Subject type',
         ],
         'subject_id' => [
-            'label' => 'Subject id',
+            'label' => 'Subject ID',
         ],
         'causer_type' => [
             'label' => 'Causer type',
         ],
         'causer_id' => [
-            'label' => 'Causer id',
+            'label' => 'Causer ID',
         ],
         'batch_uuid' => [
-            'label' => 'Batch uuid',
+            'label' => 'Batch UUID',
         ],
         'properties' => [
             'label' => 'Properties',
@@ -107,6 +109,14 @@ return [
         ],
         'layout' => [
             'label' => 'Layout',
+        ],
+    ],
+    'filters' => [
+        'log_name' => [
+            'label' => 'Log',
+        ],
+        'event' => [
+            'label' => 'Event',
         ],
     ],
 ];

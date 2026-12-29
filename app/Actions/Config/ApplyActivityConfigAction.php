@@ -17,9 +17,9 @@ use Spatie\QueueableAction\QueueableAction;
  * file contiene davvero, cosi' finche' nessuno salva restano valide le variabili d'ambiente di oggi
  * (`ACTIVITY_LOGGER_ENABLED`).
  *
- * @see docs/contracts/apply-activity-config-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/apply-activity-config-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class ApplyActivityConfigAction
 {

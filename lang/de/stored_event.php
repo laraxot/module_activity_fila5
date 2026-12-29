@@ -7,10 +7,10 @@ return [
         'name' => 'Eventi Archiviati',
         'plural' => 'Eventi Archiviati',
         'group' => [
-            'name' => 'Monitoraggio',
+            'name' => 'Überwachung',
             'description' => 'Gestione degli eventi di sistema archiviati',
         ],
-        'label' => 'Eventi Archiviati',
+        'label' => 'Archivierte Ereignisse',
         'sort' => '62',
         'icon' => 'activity-stored-event-animated',
     ],

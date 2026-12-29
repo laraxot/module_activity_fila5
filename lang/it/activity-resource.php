@@ -16,7 +16,7 @@ return [
     ],
     'fields' => [
         'resource_type' => [
-            'label' => 'Tipo Risorsa',
+            'label' => 'Tipo risorsa',
             'help' => 'Tipo di risorsa attività',
             'tooltip' => '',
             'helper_text' => '',
@@ -30,14 +30,14 @@ return [
             'description' => '',
         ],
         'activity_count' => [
-            'label' => 'Numero Attività',
+            'label' => 'Numero attività',
             'help' => 'Numero di attività associate',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'last_activity' => [
-            'label' => 'Ultima Attività',
+            'label' => 'Ultima attività',
             'help' => 'Data e ora dell\'ultima attività',
             'tooltip' => '',
             'helper_text' => '',
@@ -46,7 +46,7 @@ return [
     ],
     'actions' => [
         'view_activities' => [
-            'label' => 'Visualizza Attività',
+            'label' => 'Visualizza attività',
             'tooltip' => 'Visualizza tutte le attività della risorsa',
         ],
         'export' => [

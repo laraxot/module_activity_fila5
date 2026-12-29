@@ -3,7 +3,8 @@ title: "Activity · Storie e requisiti parte a"
 type: reference
 qmd: "Activity Storie e requisiti parte a indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Activity · Storie e requisiti parte a
@@ -11,8815 +12,3732 @@ updated: 2026-12-23
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
 - [Overflow history (ceiling 100)](#overflow-history-551bb2d4b6) · `digests/overflow-history.md`
+- [GDPR DPO sign-off: impact assessment + evidence](#4-6-dpo-signoff-evidence-story-edf0a28169) · `stories/4.6.dpo-signoff-evidence.story.md`
+- [Cleanup policy: soft-delete + archive scheduling](#6-4-cleanup-policy-archive-scheduling-story-5135c74a13) · `stories/6.4.cleanup-policy-archive-scheduling.story.md`
+- [Restore removed $connection from Activity models](#9-1-fix-connection-property-removed-story-fd8f464311) · `stories/9.1.fix-connection-property-removed.story.md`
+- [Story: Activity module constantTypeCoverage fix + redactor](#activity-constant-type-coverage-fix-story-089b7c60b3) · `stories/activity-constant-type-coverage-fix.story.md`
+- [Story: Activity — pulizia marker di conflitto residui in docs/](#activity-docs-conflict-marker-cleanup-storico-story-da81be35ed) · `stories/activity-docs-conflict-marker-cleanup-storico.story.md`
+- [activity-docs-conflict-marker-cleanup-story-pulizia-conflitto-residui.story](#activity-docs-conflict-marker-cleanup-story-pulizia-conflitt-9e6f37e37e) · `stories/activity-docs-conflict-marker-cleanup-story-pulizia-conflitto-residui.story.md`
+- [Story: Activity — pulizia marker di conflitto residui in docs/](#activity-docs-conflict-marker-cleanup-story-59e5d74393) · `stories/activity-docs-conflict-marker-cleanup.story.md`
+- [Story: Riduzione uso di mixed — Activity](#activity-mixed-type-reduction-story-0dffb8aa3f) · `stories/activity-mixed-type-reduction.story.md`
+- [Story: Quality gate 03 — esecuzione, fix e blocco repo-wide — Activity](#activity-quality-gate-03-execution-storico-story-a8e49dba0b) · `stories/activity-quality-gate-03-execution-storico.story.md`
+- [Story: Quality gate 03: esecuzione, fix e blocco repo-wide: Activity](#activity-quality-gate-03-execution-story-28aa4177c8) · `stories/activity-quality-gate-03-execution.story.md`
+- [Story: Quality gate — phpmd + pest + coverage — Activity](#activity-quality-gate-phpmd-pest-storico-story-9db6fa66c2) · `stories/activity-quality-gate-phpmd-pest-storico.story.md`
+- [Story: Quality gate: phpmd + pest + coverage: Activity](#activity-quality-gate-phpmd-pest-story-299e4d7abd) · `stories/activity-quality-gate-phpmd-pest.story.md`
+- [Activity: test che non girano o non provano e contratto del modulo](#activity-tests-and-contract-story-9bb5f93816) · `stories/activity-tests-and-contract.story.md`
+- [Activity: ogni file di test legato al TestCase del modulo](#activity-tests-bound-to-testcase-story-12bdfe7c9e) · `stories/activity-tests-bound-to-testcase.story.md`
+- [Niente testi fissi nelle Blade del modulo Activity (multilingua it/en/de/es)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#blade-i18n-no-hardcoded-text-story-b5a327b667) · `stories/blade-i18n-no-hardcoded-text.story.md`
+- [bmad activity phpstan.story](#bmad-activity-phpstan-story-ec483d7706) · `stories/bmad-activity-phpstan.story.md`
+- [Consolidation activity docs 2026 10 06.story](#consolidation-activity-docs-story-story-94811beebb) · `stories/consolidation-activity-docs-story.story.md`
+- [Consolidation activity docs 2026 10 06.story](#consolidation-activity-docs-story-206f66c8f5) · `stories/consolidation-activity-docs.story.md`
+- [Story: Audit indice documentazione — Activity](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#docs-index-audit-story-c3fe3fa749) · `stories/docs-index-audit.story.md`
+- [STORY  Ingressi di docs/ del modulo Activity allineati al codice](#docs-ingressi-activity-story-ea479ab223) · `stories/docs-ingressi-activity.story.md`
+- [Story: file di lingua corrotti da una pipe prima di ogni carattere](#lang-files-pipe-corruption-story-4fedb83303) · `stories/lang-files-pipe-corruption.story.md`
+- [phpstan activity fix](#phpstan-activity-fix-23b51961cb) · `stories/phpstan-activity-fix.md`
+- [BMAD Story — Activity PHPStan Fix](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#phpstan-fix-story-ece7a3a498) · `stories/phpstan-fix.story.md`
+- [Rimozione @phpstan-ignore da Activity (trait.unused)](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#phpstan-ignore-removal-story-f0473d16d5) · `stories/phpstan-ignore-removal.story.md`
+- [DEV  PHPStan a zero su Modules/Activity](#phpstan-zero-errors-activity-dev-70aa74bdc3) · `stories/phpstan-zero-errors-activity.dev.md`
+- [STORY  PHPStan a zero su Modules/Activity (rebase in corso che ha sovrascritto il modulo)](#phpstan-zero-errors-activity-story-2bf80d86af) · `stories/phpstan-zero-errors-activity.story.md`
+- [Via le traduzioni segnaposto dai file di lingua](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#placeholder-translations-cleanup-story-b8b56ad661) · `stories/placeholder-translations-cleanup.story.md`
+- [ListSnapshots, tabella nella Table class e non nella List page](#snapshot-list-page-table-class-story-70d187a52e) · `stories/snapshot-list-page-table-class.story.md`
+- [Activity — suite verde e difetti reali emersi](#tests-green-and-config-fixes-story-1999ccab11) · `stories/tests-green-and-config-fixes.story.md`
+- [XotBaseResourceTable model audit — batch-activity](#xotbaseresourcetable-model-audit-batch-activity-story-1ad5aa5316) · `stories/xotbaseresourcetable-model-audit-batch-activity.story.md`
+- [bmad method](../../../../Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-f.md#bmad-method-58f06866a8) · `wiki/bmad-method.md`
+- [Activity: roadmap modulo](#project-roadmap-505821519e) · `wiki/project-roadmap.md` · stato draft
 
 <a id="overflow-history-551bb2d4b6"></a>
 
 ## Overflow history (ceiling 100)
 
-Fonte `digests/overflow-history.md`
+Fonte `digests/overflow-history.md` · stato active
 
-<details><summary>Metadati della fonte</summary>
+Testo tolto; una parte sta in [Topic legacy-roadmap](../argomenti/prodotto-e-roadmap.md#legacy-roadmap-81fec3f754). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
 
-~~~yaml
-created: 2026-11-30
-updated: 2026-12-16
-title: "Overflow history (ceiling 100)"
-type: digest
-status: active
-qmd: "digest ceiling 100 overflow-history"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Overflow history (ceiling 100)
+**Overflow history (ceiling 100)**
 
 Overflow force-cap: 459 file oltre target 100.
 
-### `PRD.md` — Product Requirements Document (PRD) - Activity Module
-
-# Product Requirements Document (PRD) - Activity Module
-
-**Module**: Activity
-**Version**: 1.0
-**Status**: Draft
-**Author**: Product Team
-
-## Executive Summary
-Activity tracking and audit logging module for Laraxot platform.
-
-## Functional Requirements
-- Audit trail for all user actions
-- Activity logging with Spatie Laravel Activity Log
-- Filament resource for activity browsing
-- Integration with all modules
-
-## Technical Specifications
-- PHPStan Level 10 compliance
-- Pest test coverage >90%
-- Integration with Xot base models
-
-### `_integration/filament.md` — filament
+**`PRD.md` — Product Requirements Document (PRD) - Activity Module**
 
 
-# filament
-
-<!-- Contenuto migrato da _docs/filament.txt -->
-
-https://laraveldaily.com/post/filament-activity-logs-three-packages-comparison-review
-
-### `activity-pdf-reports.md` — Activity Log PDF Reports
+**`_integration/filament.md` — filament**
 
 
-# Activity Log PDF Reports
+**`activity-pdf-reports.md` — Activity Log PDF Reports**
 
-## 📋 Overview
 
-Guida completa per generare report PDF delle attività utente utilizzando HTML2PDF con integrazione nativa nel modulo Activity.
+**1. Report Attività Utente**
 
----
-
-## 🎯 Funzionalità PDF
-
-### 1. Report Attività Utente
-
-Genera report completi delle attività di un utente specifico:
-
-```php
-use Modules\Activity\Actions\GenerateActivityPdfAction;
-
-// Generate PDF for user activities
-$pdf = app(GenerateActivityPdfAction::class)->execute(
-
+```text
 ### `analysis-religion-zen.md` — Activity Module: Complete Analysis (Religion, Philosophy, Politics, Zen)
-
-# Activity Module: Complete Analysis (Religion, Philosophy, Politics, Zen)
-
----
-
-## Analisi del modulo
-
-Il modulo Activity gestisce il tracciamento delle attività degli utenti e il log delle azioni, con supporto per event sourcing. Si integra con Spatie Laravel Activitylog e Spatie Laravel Event Sourcing per mantenere un audit trail completo di tutte le operazioni nel sistema.
-
-**Modelli principali**: StoredEvent, Snapshot, Activity
-**Actions**: LogActivityAction, LogUserLogoutAction, RedactModelAttributesAction
-**Dipendenze**: Xot, User
-
----
-
-## Religione
-
-1. **Ogni azione deve essere registrata**: Non esiste operation senza log. Se un'azione viene compiuta, deve esserci un record associato.
 2. **Event Sourcing è sacro**: Gli eventi sono append-only, non cancellabili. Questo garantisce co
-
 ### `architecture/dedicated-connection.md` — Activity Module — Database Connection: Pattern Corretto
-
-
-# Activity Module — Database Connection: Pattern Corretto
-
-## Regola definitiva
-
-**Tutti i modelli del modulo Activity DEVONO dichiarare:**
-
-```php
-/** @var string */
-protected $connection = 'activity';
 ```
-
-Questo vale per: `BaseModel`, `Activity`, `Snapshot`, `StoredEvent`.
-
----
-
-## Perché `/** @var string */` e NON `/** @var string|null */`
-
-- La connessione `'activity'` è **garantita e sempre presente** in `database.php`
-- Il tipo `string` (non nullable) è più preciso — non c'è caso in cui la connessione sia null
-
+```text
 ### `architecture/structure.md` — Modulo Activity
-
-
-# Modulo Activity
-
-Data: 2025-04-23 19:09:55
-
-## Informazioni generali
-
-- **Namespace principale**: Modules\\Activity
-Modules\\Activity\\Database\\Factories
-Modules\\Activity\\Database\\Seeders
-Workbench\\App
-Workbench\\Database\\Factories
-Workbench\\Database\\Seeders
-- **Pacchetto Composer**: laraxot/module_activity_fila5
-Marco Sottana
-- **Dipendenze**: spatie/laravel-activitylog * spatie/laravel-event-sourcing * repositories type path url ../Xot type path url ../Tenant type path url ../UI scripts post-autoload-dump
-- **Totale file PHP**: 55
-- **Totale classi/interfacce**: 30
-
-## Struttura delle directory
-
 ### `architecture/testing-structure-login-analysis.md` — Struttura Corretta dei Test di Login - Analisi Completa
-
-
-# Struttura Corretta dei Test di Login - Analisi Completa
-# Struttura Corretta dei Test di Login - Analisi Completa <nome progetto>
-
-## 🎯 **Struttura del Sistema di Autenticazione**
-
-### **1. PAGINA LOGIN** `/it/auth/login`
-- **Routing**: Laravel Folio automatico
-- **Template**: `laravel/Themes/One/resources/views/pages/auth/login.blade.php`
-- **Component**: Volt component inline
-- **Tipo**: Pagina web frontend con localizzazione
-
-### **2. WIDGET LOGIN** Livewire
-- **Classe**: `Modules\User\Filament\Widgets\Auth\LoginWidget`
-- **Metodo**: `login()` per autenticazione
-- **Tipo**: Widget riutilizzabile Filament/Livewire
-
-### **3. ALTRI COMPONENTI**
-- **Livewire**: `Modules\User\Http\Livewire\Auth\Login`
-- **Volt**: `Modules\Cms\Http\Volt\LoginComponent`
-
 ### `architecture-2.md` — Architecture Documentation
-
-# Architecture Documentation
----
-title: "Activity Module Architecture"
-type: architecture
-tags: [module, architecture, audit]
-created: 2026-07-28
-updated: 2026-07-28
----
----
-title: "Activity: architettura (diagramma non allineato al codice)"
-type: reference
-status: stale
-module: Activity
-updated: 2026-10-14
-tags: [activity, architecture, stale]
-qmd: "activity architettura diagramma repositories services projections stale"
----
-
 > Nota 2026-10-14 (docs-audit): il diagramma elenca Repositories, Services, Commands e Projections che non esistono in `app/` (cartelle reali: Actions, Adapters, Console, Contracts, Datas, Enums, Events, Exceptions, Filament, Http, Listeners, Models, Providers, Traits, View; `Support` assente, riverificato 2026-10-23). Il modulo non ha un layer Services (regola no-se
-
 ### `archived-note.md` — archived-note
-
-
 ### `aws-test-vs-database-connection-2.md` — aws-test-vs-database-connection-2
-
-
-See canonical documentation: ../../../Themes/docs/shared-components/aws-test-vs-database-connection.md
-
 ### `aws-test-vs-database-connection.md` — Overview
-
-
-See canonical documentation: ../../../Themes/docs/shared-components/aws-test-vs-database-connection.md# AWS Test Bugfix vs Database Connection Configuration
-
-## Overview
-This document clarifies the distinction between two separate concepts that may appear related but serve completely different purposes:
-
-1. AWS Test bugfix documentation (related to undefined variables in Blade templates)
-2. Database connection configuration for the Activity module
-
-## AWS Test Bugfix Documentation
-- Located in: `laravel/Modules/UI/docs/bugfix-awstest-undefined-variable.md`
-- Purpose: Addresses undefined variable issues in AWS Test Page
-- Focus: Blade template variable management and error handling
-- Issues addressed: `ErrorException: Undefined variable $results in awstest.blade.php`
-
 ## Database Connectio
-
 ### `bad-practices-2.md` — Bad Practices – Activity
-
-# Bad Practices – Activity
-
-## ❌ Log delle attività senza livello di severità
-Crea noise utile solo se si usa un filtro `level`.
-
-## ❌ Mancanza di indicizzazione per query frequenti
-Aggiungi indici su `user_id`, `log_name`, `created_at`.
-
-## ❌ Dati duplicati nei "properties" JSON
-Normalizza campi ricorrenti in tabelle distinte per query efficienti.
-
 ### `bad-practices.md` — bad-practices
-
-
 ### `basemodel-connection-why-activity-not-null.md` — BaseModel Activity: Perché $connection = 'activity' e NON null
-
-
-# BaseModel Activity: Perché $connection = 'activity' e NON null
-
-## Risposta diretta
-
-**NO, non è corretto avere `protected $connection = null` nel BaseModel del modulo Activity.**
-
-Il BaseModel deve avere `protected $connection = 'activity'`.
-
-## Ragionamento
-
-### 1. Architettura TenantServiceProvider
-
-TenantServiceProvider crea a runtime una connessione per ogni modulo attivo. Per il modulo Activity, `getSnakeName()` restituisce `'activity'`, quindi la connessione si chiama `'activity'`. La connessione punta allo stesso DB del default (o a `DB_DATABASE_ACTIVITY` se configurato).
-
-### 2. Cosa significa $connection = null
-
-In Eloquent, `$connection = null` significa: **usa la connessione default** (`config('database.default')` = `'mysql'`).
-
-### 3. Cosa significa $connection = 'activity'
-
 ### `binary-assets.md` — Asset binari
-
-# Asset binari
-
-Gli asset binari sono file normali del repository.
-
-Regole:
-- non aggiungere filtri o backend di storage esterno in `.gitattributes`;
-- non committare file pointer al posto del contenuto reale;
-- se un asset manca, recuperare il binario originale e committarlo direttamente;
-- prima del push verificare che immagini, font, archivi e PDF siano contenuti reali.
-
 ### `bmad/architecture/module-boundary.md` — Activity — architettura
-
 # Activity — architettura
-
-## Scopo osservato
-
-Modulo per il tracciamento delle attività degli utenti e la gestione di log delle azioni. Scheda derivata da `module.json`, struttura `app/` e conteggi del repository; non sostituisce decisioni architetturali non ancora approvate.
-
-## Inventario verificato
-
-- PHP in `app/`: 89 file.
-- Test PHP in `tests/`: 145 file.
-- Aree applicative: `Enums`, `Http`, `Filament`, `Support`, `Events`, `Exceptions`, `Contracts`, `Models`, `Console`, `Actions`, `Traits`, `Providers`, `Listeners`, `View`, `Datas`, `Adapters`.
-- Persistenza: `database/factories`, `database/migrations`, `database/seeders` presenti.
-
-## Confini
-
 Il modulo espone risorse, azioni e contratti verso i consumatori; la logica di dominio deve restare nelle Action e nei modelli del modulo.
-
 ### `bmad/architecture/module-map.md` — Activity — mappa file -> responsabilita
-
-
 # Activity — mappa file -> responsabilita
-
-> **SUMMARY**: una riga per file (o gruppo omogeneo) con la responsabilita
-> unica. Se un file non sta qui, e probabile che sia da spostare o da dichiarare
-> esplicitamente.
-
-## Entry point
-
-| File | Responsabilita |
-|---|---|
-| `module.json` | Manifesto del modulo: alias, provider, dipendenze (`Xot`, `User`) |
-| `config/config.php` | Icona, posizione di navigazione (sort 20), rotte e middleware |
-
-## Modelli
-
-| File | Responsabilita |
-|---|---|
-| `app/Models/Activity.php` | Riga di audit, estende Spatie Activity, `properties` schemaless |
-| `app/Models/StoredEvent.php` | Evento di event sourcing persistito, `meta_data` schemaless |
-
 ### `bmad/architecture-2.md` — Architecture Documentation
-
-
-# Architecture Documentation
----
-title: "Activity Module Architecture"
-type: architecture
-tags: [module, architecture, audit]
-created: 2026-07-28
-updated: 2026-07-28
----
-
-## Activity Module Architecture
-
-### System Overview
-
-The Activity module provides a comprehensive activity logging and event sourcing system for the Laraxot ecosystem. This document describes the module's architecture, components, and design patterns.
-
-### Core Components
-
-Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](wiki/concepts/queueable-action-execute-entrypoint.md) per la mappa Actions attuale (no Services layer).
-
-
 ### `bmad/audit.md` — Audit BMAD — Activity
-
-
 # Audit BMAD — Activity
-
 SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/activity-audit.md](./audits/activity-audit.md).
-
-**Scopo in una frase:** Activity risponde a "chi ha cambiato cosa, quando e com'era prima" — in una PA è un obbligo ([purpose.md](./purpose.md)).
-
-## Sintesi (2026-11-16)
-
-| Metrica | Valore |
-|---|---:|
-| PHP `app/` / test PHP / file `*Test.php` | 92 / 152 / 100 |
-| Resource / Actions / Services / Widget | 3 / 30 / 0 / 0 |
-| Policy `return true` (solo `before()`) | 2 |
-| Marker conflitto / `RefreshDatabase` | 0 / 0 |
-| Test file vuoti / punti di skip | 8 / 19 |
-
-## Finding principali
-
-| # | Sev | Finding |
-
 ### `bmad/audits/activity-audit.md` — Audit approfondito — Activity
-
-
 # Audit approfondito — Activity
-
-## Metodo
-
-Source-first, 2026-11-16: inventario filesystem, `rg -n` con `path:line`, lettura dei file
-critici (listener, policy, Resource, Action di logging), `git log` sui test svuotati,
-PHPStan sul modulo, Pest sullo scratch DB del repo. La documentazione è stata trattata come
-ipotesi e verificata sul codice. Nessuna UI o screenshot inventati.
-
-Limiti dichiarati: nessun test runtime del pannello Filament (nessun `Livewire::test` nel
-modulo, vedi P1-5); l'esito Pest è nella sezione [Gate](#gate).
-
-## Scopo (perché esiste)
-
-Activity risponde a "chi ha cambiato cosa, quando e com'era prima". In una PA è un obbligo
-di accountability, non una curiosità. Vedi purpose.md. Conseguenza
 progettuale che l'audit usa come criterio: **il registro deve
-
 ### `bmad/bmad-dossier.md` — Activity — BMAD dossier
-
 # Activity — BMAD dossier
-## Product brief / PRD
-Provide trustworthy operational history for every important domain mutation.
-## Architecture / UX / security
-Owning Actions emit actor/reason/time/visibility events; the viewer paginates and filters without exposing internal notes.
-## Epics and stories
-Immutable events; retention/archive; admin viewer/export. Stories cover tamper resistance and high-volume pagination.
-## Gaps / release
-Retention, immutability evidence and public/internal filtering need candidate proof. Release requires the Fixcity transition matrix to be auditable.
-
 ### `bmad/brainstorming/module-opportunities.md` — Activity — brainstorming
-
 # Activity — brainstorming
-
-## Punto di partenza
-
-Modulo per il tracciamento delle attività degli utenti e la gestione di log delle azioni. L'inventario corrente misura 89 file applicativi e 145 file di test.
-
-## Domande ad alto valore
-
-- Quale problema utente risolve il modulo e quale comportamento è vincolante?
-- Quali dati sono autorevoli e quali sono proiezioni o cache?
-- Quali ruoli possono leggere, creare, modificare o approvare?
-- Quale errore deve essere osservabile senza esporre dati sensibili?
-- Quale parte è riusabile e quale è specifica del dominio PTVX?
-
-## Ipotesi da validare
-
-- Le Action sono il punto di orchestrazione del caso d'uso.
-- Le Resource Filament sono adattatori, non il luogo della regola di business.
 - I test esistenti sono evidenza parziale e vanno confrontati c
-
 ### `bmad/brainstorming.md` — Activity — brainstorming BMAD
-
-
 # Activity — brainstorming BMAD
-
-> **SUMMARY**: decisioni prese (con l'evidenza nel codice), problemi aperti
-> verificati, e scelte scartate con il motivo.
-
-## Shard
-
-- [module-opportunities.md](./brainstorming/module-opportunities.md) — brainstorming preesistente del modulo.
-- [module-map.md](./architecture/module-map.md) — mappa file -> responsabilita del modulo.
-
-I problemi aperti verificati sono elencati direttamente in [Problemi aperti](#problemi-aperti-verificati-2026-09-28) sotto, perche non esiste uno shard `open-problems.md` in questo modulo.
-
-## Decisioni prese (verificate nel codice)
-
-### D1 — I moduli non chiamano il recorder, dispatchano l'evento
-
-Il docblock di `app/Contracts/ActivityRecorderContract.php` lo impone esplicitamente:
 *"Modules should dispatch ActivityRecorded e
-
 ### `bmad/decision-log.md` — Decision log — Activity
-
-
-# Decision log — Activity
-
-Append-only, più recente in alto. Le voci d'esempio del template precedente (Widget vs Livewire, array una chiave per riga) sono regole di progetto già in `AGENTS.md`, non decisioni del modulo: rimosse.
-
-| ID | Data | Stato | Decisione | Perché | Evidenza |
-|---|---|---|---|---|---|
-| D-4 | 2026-11-16 | PROPOSTA | Consolidare i due `ActivityLogger` e i due `ActivityRecorderContract` | DRY; l'API non ha caller di produzione | `app/Adapters/`, `app/Actions/ActivityLogger.php`, `app/Contracts/`, `app/Models/Contracts/` |
 | D-3 | 2026-11-16 | **APERTA** | `LoginListener`: implementare o rimuovere | Registrato ma vuoto; il login è già tracciato da User (`RecordAuthenticationLogAction`) | `app/Listeners/LoginListener.php:12`, `tests/Unit/Listeners/LoginListenerTest.ph
-
 ### `bmad/epics/module-roadmap.md` — Activity — epic roadmap
-
 # Activity — epic roadmap
-
-## Epic A — Contratto e architettura
-
-Documentare API pubbliche, dipendenze, confini e invarianti del modulo.
-
-## Epic B — Qualità verificabile
-
-Ridurre finding PHPStan, mantenere test Pest eseguibili e registrare evidence ripetibile.
-
-## Epic C — UX e integrazione
-
-Verificare parità Form/Table, traduzioni, autorizzazioni, error handling e integrazioni dichiarate.
-
-## Epic D — Documentazione viva
-
-Collegare ogni decisione a story BMAD, mantenere il second brain e chiudere i duplicati senza cancellare storia.
-
-## Definition of Done
-
-
 ### `bmad/epics.md` — Epics — Activity
-
-
-# Epics — Activity
-
-Derivate dai finding dell'[audit profondo](./audits/activity-audit.md). Roadmap storica: [epics/module-roadmap.md](./epics/module-roadmap.md).
-Ogni epic diventa una story BMAD prima di toccare il codice.
-
-## E1 — Registro append-only (P1-2)
-
-**Perché:** un audit trail modificabile non è prova.
-**AC:**
-- [ ] `ActivityResource`, `SnapshotResource`, `StoredEventResource` senza Create/Edit/Delete da UI.
-- [ ] Cancellazione solo via `ActivityMaintenanceAction` con permesso dedicato.
-- [ ] Pest Feature: utente con `activity.update` riceve 403 sull'edit.
-
-## E2 — Nessun segreto nel log (P1-3)
-
-**Perché:** il log vive più a lungo del dato e ha lettori diversi.
-**AC:**
-- [ ] `RedactModelAttributesAction` chiamata da `LogModelCreated/Updated/DeletedAction`.
 - [ ] Lista chiavi se
-
 ### `bmad/livewire-inventory.md` — Inventario: Livewire HTTP → Filament: modulo Activity
-
-
 # Inventario: Livewire HTTP → Filament: modulo Activity
-
-**Solo documentazione. Nessun PHP toccato in questo audit.**
-
-Questo file è la SSoT del modulo Activity per la campagna di conversione Livewire → Filament widget. Formato e metodo sono ripresi da [Modules/Cms/docs/bmad/livewire-inventory.md](../../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti.md#livewire-inventory-2296922195), con la differenza che qui non esiste nemmeno una classe da classificare: il risultato verificato è **zero componenti Livewire**.
-
-## Metodo (codice, non assunzione)
-
-```bash
-find Modules/Activity -path '*/vendor/*' -prune -o -name '*.php' -print | xargs grep -l 'extends.*\(Component\|Livewire\)'
-find Modules/Activity -iname '*livewire*' -not -path '*/vendor/*'
-ls Modules/Activity/app/Http/Livewire/ Modules/Activity/app/Livewire/
+```
 grep -rn "@livewire"
 
-### `bmad/piano-miglioramento.md` — Piano di miglioramento — Activity
+**`bmad/piano-miglioramento.md` — Piano di miglioramento — Activity**
 
 
-# Piano di miglioramento — Activity
+**Piano di miglioramento — Activity**
 
 Derivato dall'[audit](./audits/activity-audit.md).
 
-## P0
+**P0**
 
 1. Bonificare marker/conflict se presenti (ora: 0).
 2. Chiudere policy troppo permissive (`return true` ≈ 2) con matrice ruolo×ability.
 3. Blocchi sicurezza runtime (auth panel, mass assignment, export) con test negativi.
 
-## P1
+**P1**
 
 1. Portare Services (0) ad Actions Queueable dove applicabile.
 2. Alzare copertura test (attuale 152 test / 92 app PHP).
 3. Allineare Filament (resources=3) a XotBase* e traduzioni Lang.
 4. Spezzare dipendenze inverse verso verticali peer se rilevate con `rg`.
 
-## P2
-
-### `bmad/quick-reference.md` — Activity — BMAD Quick Reference
+**`bmad/quick-reference.md` — Activity — BMAD Quick Reference**
 
 
-# Activity — BMAD Quick Reference
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, bmad]
+**Activity — BMAD Quick Reference**
+
 qmd: "activity   bmad quick reference activity"
----
 
-# Activity: BMAD Quick Reference
-
-## Comandi Rapidi
-
-### Help
-```bash
-bmad-help
-```
-
-### Workflow Activity
+**Activity: BMAD Quick Reference**
 
 
-### `bmad/setup-guide.md` — Activity — BMAD Setup Guide
+**`bmad/setup-guide.md` — Activity — BMAD Setup Guide**
 
 
-# Activity — BMAD Setup Guide
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, bmad]
+**Activity — BMAD Setup Guide**
+
 qmd: "activity   bmad setup guide activity"
----
 
-# Activity: BMAD Setup Guide
-
-## Scopo
-
-Rendere ripetibile e verificabile l'uso del BMAD Method per il modulo Activity.
-
-## Cosa è "BMAD" qui (Business Logic)
-
-In questo modulo, BMAD serve a:
-- **Tracciare ogni decisione**: ogni azione utente viene registrata
-- **Abilitare il debug**: ricostruire sequenza di eventi
-- **Supportare il code review**: chi ha fatto cosa e quando
-
-### `stories/0020-continuazione-domani.md` — Activity — Continuazione Domani
+**Activity: BMAD Setup Guide**
 
 
-# Activity — Continuazione Domani
-  - ./conflict-markers-cleanup.story.md
-updated: 2026-10-07
-tags: [docs, activity, bmad]
-qmd: "activity   continuazione domani activity"
----
+**`stories/0020-continuazione-domani.md` — Activity — Continuazione Domani**
 
-# Activity: Continuazione Domani
 
-## Stato verificato ora (sessione 2026-09-22)
+**Stato verificato ora (sessione 2026-09-22)**
 
-- `conflict-markers-cleanup-2026-09-22` (**done**, riverificato): 90 file `.md`
-  in `docs/` + `.github/contributing.md` + `.github/security.md` avevano
-  marker di conflitto git mai risolti, in alcuni casi annidati fino a 4 round
-  (`docs/00-index.md`: 39 righe marker su 385). Causa reale: il fix del
-  mattino (`6db1c9e3`, 09:40:04) era stato **annullato** dal merge
-  `baf9bfbd` "Merge remote-tracking branch 'laraxot/dev' into dev" che ha
-  reintrodotto la versione remota stale — entrambi i commit verificati ora
   con `git show -s --fo
 
-### `stories/0022-continuazione-domani.story.md` — Continuazione domani
+**`stories/0022-continuazione-domani.story.md` — Continuazione domani**
 
 
-# Continuazione domani
-
-TODO: story description
-
-### `stories/0023-docs-reorg-core.story.md` — Story — riorganizzazione docs core: Activity
+**`stories/0023-docs-reorg-core.story.md` — Story — riorganizzazione docs core: Activity**
 
 
-# Story — riorganizzazione docs core: Activity
-
-- **ID:** `2026-10-09-docs-reorg-core-activity`
-- **Status:** done
-- **Scope:** sola documentazione del modulo Activity.
-
-## Acceptance criteria
-
-- [x] Esiste l'indice canonico docs/bmad/index.md.
-- [x] Sono indicate directory canoniche e legacy con link relativi.
-- [x] Inventario marker eseguito: nessun marker di merge nei `docs/` posseduti.
-- [x] Nessun file di codice modificato.
-
-## Inventario
-
-Canoniche: [`docs/bmad/architecture`](../../architecture), [`brainstorming`](../brainstorming/), [`epics`](raccolta-storie-e-requisiti-parte-b.md), [`stories`](../../stories), [`docs/wiki`](../../wiki/).
+**Inventario**
 
 Legacy: [`docs/archive`](../../archive/), [`docs/archived`](../../archived/), [`docs/superseded`](../../superseded/), [`docs/raw`](../../raw/), [`docs/chat`](../../..
 
-### `stories/0030-folio-routing-centralization.story.md` — Story: centralizzare il routing Folio dei moduli
+**`stories/0030-folio-routing-centralization.story.md` — Story: centralizzare il routing Folio dei moduli**
 
 
-# Story: centralizzare il routing Folio dei moduli
+**Story: centralizzare il routing Folio dei moduli**
 
-## Problema
+
+**Problema**
 
 `ActivityServiceProvider` registrava direttamente una directory Folio. Questo
 faceva dipendere il router globale dal provider di un singolo modulo e rendeva
 necessario replicare lo stesso blocco in ogni modulo con pagine `resources/views/pages`.
 
-## Perché `Folio::path` in `ActivityServiceProvider` è sbagliato
+**Perché `Folio::path` in `ActivityServiceProvider` è sbagliato**
 
 Un modulo di dominio **non** è il router Folio, con o senza il modulo Cms.
-
 | Ruolo | Owner |
-|-------|--------|
 | File `resources/views/pages/**` | modulo di dominio (Activity) |
 | `Folio::path` nei progetti con Cms | `Cms/FolioVoltServiceProvider` |
 | `Folio::path` nei progetti senza Cms | **non** Activity; `App\Providers\FolioServiceProvider` non è un sostituto di Cms per le pagine dei moduli |
-
 Motivi:
 
-### `stories/0024-phpstan-activity-tests-zero.story.md` — Story — PHPStan Activity tests a zero
+**`stories/0024-phpstan-activity-tests-zero.story.md` — Story — PHPStan Activity tests a zero**
 
 
-# Story — PHPStan Activity tests a zero
-
-## Perché
-
-Activity è audit/event log (Spatie + Filament log viewer). Gli errori PHPStan
-(~151, quasi tutti in `tests/`) bloccavano il gate di qualità del modulo senza
-riflettere bug di produzione: TestCase FQCN corrotto, `use` dopo il codice,
-expectation Filament obsolete, helper Pest non caricati.
-
-Supersede parziale: residui test documentati in
-`0025-phpstan-conflict-markers-bootstrap.story.md` (~112 typing Pest/harness).
-Link da: diario `Xot/docs/bmad/stories/phpstan-modules-swarm-random.story.md`,
-indice BMAD Activity.
-
-Istruzione utente: portare PHPStan Modules/Activity a 0 errori; verificare Pest
-se possibile; aggiornare docs bmad modulo + diario Xot swarm.
-
-## Cosa è stato corretto
+**Story — PHPStan Activity tests a zero**
 
 
-### `stories/0025-phpstan-conflict-markers-bootstrap.story.md` — Story — Conflict markers Activity (PHP)
+**`stories/0025-phpstan-conflict-markers-bootstrap.story.md` — Story — Conflict markers Activity (PHP)**
 
 
-# Story — Conflict markers Activity (PHP)
-
-## Perché
-
-I marker `<<<<<<<` / `=======` / `>>>>>>>` nei PHP di Activity fanno fallire il
-bootstrap PHPStan (parse error) per tutta la fleet. Scopo: ripristinare codice
-eseguibile preservando la funzionalità più completa (audit log, Actions Spatie,
-Filament XotBase).
-
-## Acceptance criteria
-
-- [x] Nessun marker di conflitto in `Modules/Activity/**/*.php` (app/ tests/ lang).
-- [x] `php -l` verde su tutti i file toccati.
-- [x] `phpstan analyse Modules/Activity`: **0 errori su app/**; residui test documentati (~112 typing Pest/harness).
-- [x] Decisioni di merge motivate da scopo (non merge cieco).
-- [x] Docs modulo + nota second brain aggiornate; status → done.
-
-## Lock
+**Story — Conflict markers Activity (PHP)**
 
 
-### `stories/0026-phpstan-modules-zero.story.md` — Story — PHPStan Modules/Activity → 0
+**`stories/0026-phpstan-modules-zero.story.md` — Story — PHPStan Modules/Activity → 0**
 
 
-# Story — PHPStan Modules/Activity → 0
-
-## Perché
-
-Il gate PHPStan su `Modules/Activity` era a **151 file_errors** (inventario
-`/tmp/phpstan_ptvx_fila5/modules/Activity.json`). Quasi tutti nei test: import
-`TestCase`/`Assert` fuori posto dopo merge, Pest empty/redundant, cast
-`(string)` su chiavi morph dell'audit log. Scopo del modulo: audit trail Spatie
-+ Actions Queueable + UI Filament XotBase — i test devono tipizzare quel
-contratto, non silenziare PHPStan.
-
-Supersede il debito typing residuo di
-[phpstan-conflict-markers-bootstrap](0025-phpstan-conflict-markers-bootstrap.story.md)
-(app già a 0).
-
-## Acceptance criteria
-
-- [x] `php -d memory_limit=2G ./vendor/bin/phpstan analyse Modules/Activity --no-progress` → **0 errori**
-- [x] Nessun `@phpstan-ignore` / baseline
-
-### `stories/0021-quality-gates-phpstan-swarm.story.md` — Activity — PHPStan quality gate swarm (2026-09-29)
+**Story — PHPStan Modules/Activity → 0**
 
 
-# Activity — PHPStan quality gate swarm (2026-09-29)
+**`stories/0021-quality-gates-phpstan-swarm.story.md` — Activity — PHPStan quality gate swarm (2026-09-29)**
 
-## Contesto
 
-Uno di 3 moduli assegnati a questo agente in uno swarm parallelo (altri 3
-agenti nella stessa sessione lavorano in contemporanea su Job/Lang/Media/Ptv/
-UI/User, conversione Livewire→Filament Widget — fuori scope). Scope stretto:
-solo `laravel/Modules/Activity`, ordine random fra i 3 moduli assegnati.
-
-Prima di agire: `git status`/`git diff --stat` sul modulo hanno confermato che
-un'altra sessione ha in corso una pulizia radicale della root del modulo
-(rimozione cartelle IDE/tooling duplicate, consolidamento `.code-workspace`,
-potatura `.md`). Non toccato nulla di quello (nessun file `.code-workspace`,
-`.gitignore`, `.md` di root, cartelle root): lavoro limitato a `app/`.
+**Contesto**
 
 Lock acquisito: `laravel/Modules/Activity.lock` (ne
 
-### `bmad/todo.md` — Activity Module Documentation Consolidation TODO
+**`bmad/todo.md` — Activity Module Documentation Consolidation TODO**
 
 
-# Activity Module Documentation Consolidation TODO
+**Activity Module Documentation Consolidation TODO**
 
-**Status**: Phase 1 Complete (2026-10-06)
 **Owner**: BMAD Story consolidation-activity-docs
 
-## Summary
-
-Consolidated 41 orphaned `.md` files in `laravel/Modules/Activity/docs/` into structured BMAD hierarchy.
-
-## Changes Made
-
-### Moved to wiki/ subdirectories
-
-- **wiki/testing/** (11 files)
-  - coverage-*.md (coverage analysis, status, plans, workflows)
-  - testing-coverage-policy.md
-  - phpstan-l10-coverage.md
-  - factory-coverage-report.md
+**`boost-skill-fix-summary-2.md` — Boost Skill Fix Summary - Activity Module**
 
 
-### `boost-skill-fix-summary-2.md` — Boost Skill Fix Summary - Activity Module
+**`boost-skill-fix-summary.md` — Issue Overview**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/boost-skill-fix-summary-Modules.md
-# Boost Skill Fix Summary - Activity Module
-
-**Date**: 2026-03-02
-**Module**: Activity (Activity Tracking & Logging)
-
-## Issue Overview
-
-The Activity module was unable to track activities due to missing Laravel framework dependencies.
-
-## Root Cause
-
-Missing Laravel framework dependencies prevented activity tracking services.
-
-## Impact on Activity Module
-
-The Activity module couldn't:
-- Log activities
-- Track user actions
-
-### `boost-skill-fix-summary.md` — Issue Overview
+**`bottlenecks.md` — Colli di Bottiglia e Soluzioni - Modulo Activity**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/boost-skill-fix-summary-Modules.md# Boost Skill Fix Summary - Activity Module
-
-**Date**: 2026-03-02
-**Module**: Activity (Activity Tracking & Logging)
-
-## Issue Overview
-
-The Activity module was unable to track activities due to missing Laravel framework dependencies.
-
-## Root Cause
-
-Missing Laravel framework dependencies prevented activity tracking services.
-
-## Impact on Activity Module
-
-The Activity module couldn't:
-- Log activities
-- Track user actions
-- Generate activity reports
-
-### `bottlenecks.md` — Colli di Bottiglia e Soluzioni - Modulo Activity
+**`brainstorm-testcase-architecture.md` — Brainstorm: TestCase Architecture for Laravel Modules**
 
 
-# Colli di Bottiglia e Soluzioni - Modulo Activity
-
-## Panoramica
-Questo documento identifica i principali colli di bottiglia nel modulo Activity e fornisce soluzioni dettagliate passo per passo per risolverli.
-
-## 1. Logging Eccessivo delle Attività
-
-### Problema
-Il logging indiscriminato di tutte le attività utente può portare a una crescita rapida della tabella `activity_log`, causando degradazione delle performance del database.
-
-### Impatto
-- Aumento delle dimensioni del database
-- Rallentamento delle query che coinvolgono la tabella `activity_log`
-- Maggiore utilizzo di spazio su disco
-
-### Soluzione Passo-Passo
-
-1. **Implementare Politiche di Logging Selettivo**
+**`bugfix-filament-facade-namespace.md` — Bugfix: Filament Facade Namespace Error**
 
 
-### `brainstorm-testcase-architecture.md` — Brainstorm: TestCase Architecture for Laravel Modules
+**`bugfix-gettablepage-mixed-return.md` — Bugfix: `getTablePage()` returns `mixed` instead of `int` (PHPStan)**
 
 
-# Brainstorm: TestCase Architecture for Laravel Modules
+**`bugfix-geturl-signature-mismatch.md` — Bugfix: PHPStan `getUrl()` signature mismatch + enum/getColumnDefinitions drift**
 
-## Objective
 
-Valutare la proposta:
+**`case-variant-collisions.md` — Collisioni di nome per sola differenza di maiuscole**
+
+
+**`code-redundancy-audit.md` — Code redundancy audit — Activity**
+
+
+**Code redundancy audit — Activity**
+
+
+**`code_quality_analysis.md` — Code Quality Analysis - Activity Module**
+
+
+**N+1 Queries in Activity Logs**
 
 ```text
-Modules/<Module>/tests/TestCase.php
-  -> XotBaseTestCase
-  -> Nwidart\Modules\Tests\BaseTestCase
-```
-
-## Facts First
-
-- La documentazione ufficiale Laravel Modules v13 sui test mostra Pest con `uses(Tests\TestCase::class)` e runner `vendor/bin/pest`.
-- Il package installato in `composer.lock` e' `nwidart/laravel-modules v13.0.0`.
-- Nel vendor installato non esiste `Nwidart\Modules\Tests\BaseTestCase`.
-- Gli stub test del package usano `Tests\TestCase`, non una base class Nwidart.
-
-
-### `bugfix-filament-facade-namespace.md` — Bugfix: Filament Facade Namespace Error
-
-
-# Bugfix: Filament Facade Namespace Error
-
-## 🐛 Errore
-
-**Data:** 2025-01-22
-**Data:** [DATE]
-**File:** `Modules/Activity/app/Filament/Actions/ListLogActivitiesAction.php:69`
-**Messaggio:** `Class "Filament\Support\Facades\Filament" not found`
-
-### Stack Trace
-
-```
-Modules\Activity\Filament\Actions\ListLogActivitiesAction->Modules\Activity\Filament\Actions\{closure}()
-Modules/Activity/app/Filament/Actions/ListLogActivitiesAction.php:69
-
-$panel = Filament::getCurrentPanel();
-```
-
-### Contesto
-
-### `bugfix-gettablepage-mixed-return.md` — Bugfix: `getTablePage()` returns `mixed` instead of `int` (PHPStan)
-
-# Bugfix: `getTablePage()` returns `mixed` instead of `int` (PHPStan)
-
-## 🐛 Errore
-
-**Data:** 2026-07-17
-**Comando:** `php -d memory_limit=2048M ./vendor/bin/phpstan analyse Modules` (root, `laravel/phpstan.neon`, invariata)
-
-**File:** `Modules/Activity/app/Filament/Pages/Concerns/CanPaginate.php` (segnalato
-"in context of class `Modules\Activity\Filament\Pages\ListLogActivities`")
-
-```
-Method Modules\Activity\Filament\Pages\ListLogActivities::getTablePage()
-should return int but returns mixed.
-```
-
-### Causa
-
-`getTablePage()` chiama `$this->getPage($this->getPaginationPageName())`.
-`getPage()` **non** è definito dal trait `CanPaginate` stesso: viene risolto
-da `Livewire\Features\SupportPagination\HandlesPagination::getPage($pageName = 'page')`,
-
-### `bugfix-geturl-signature-mismatch.md` — Bugfix: PHPStan `getUrl()` signature mismatch + enum/getColumnDefinitions drift
-
-# Bugfix: PHPStan `getUrl()` signature mismatch + enum/getColumnDefinitions drift
-
-## 🐛 Errori
-
-**Data:** 2026-07-16/17
-**Comando:** `php -d memory_limit=2048M ./vendor/bin/phpstan analyse Modules` (root, `laravel/phpstan.neon`)
-
-### 1. `getUrl()` override incompatibile con Filament
-
-**File:**
-- `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestResource.php:20`
-- `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestResourceSimple.php:20`
-- `Modules/Activity/tests/Fixtures/ListLogActivitiesActionTestPage.php:26` (chiamante)
-
-Le fixture di test dichiaravano:
-
-```php
-public static function getUrl(string $name, array $parameters = []): string
-```
-
-
-### `case-variant-collisions.md` — Collisioni di nome per sola differenza di maiuscole
-
-# Collisioni di nome per sola differenza di maiuscole
-
-**Misurato**: 2026-08-31
-**Regola violata**: `no-case-variations`, `case_sensitive_naming_critical`
-**Quadro generale**: [Modules/Xot/docs/stato-qualita-progetto-2026-08-31.md](../../Xot/docs/stato-qualita-progetto-2026-08-31.md)
-
-## Il problema
-
-In questo modulo esistono percorsi che differiscono solo per maiuscole. Su Linux
-convivono. Su filesystem case-insensitive, cioe' macOS di default e Windows, i due
-percorsi sono lo stesso percorso: al clone uno dei due file sovrascrive l'altro, in
-modo non deterministico. Il repository risulta corrotto senza che nulla segnali
-l'errore.
-
-Riproduzione:
-
-```bash
-cd laravel && find Modules/Activity -name '*.php' -not -path '*/vendor/*' \
-  | awk '{print tolower($0)}' | sort | uniq -d
-```
-
-### `code-redundancy-audit.md` — Code redundancy audit — Activity
-
-
-# Code redundancy audit — Activity
-
-## Scopo
-
-Ridurre rumore, duplicazione e ambiguita' nel codice di questo module, senza perdere conoscenza storica.
-
-## Metriche
-
-| Voce | Valore |
-|---|---:|
-| File PHP analizzati | 81 |
-| Rischio ridondanza | medium |
-| Basename duplicati locali | 2 |
-| Hash normalizzati duplicati cross-owner | 2 |
-| Class/trait/interface name ripetuti nel monorepo | 12 |
-| File grandi >=350 righe | 0 |
-| File PHP con marker Git | 0 |
-
-## Evidenze
-
-### `code_quality_analysis.md` — Code Quality Analysis - Activity Module
-
-
-# Code Quality Analysis - Activity Module
-
-## 🚨 Critical Issues Identified
-
-### 1. Activity Listing Performance (MEDIUM)
-
-#### N+1 Queries in Activity Logs
-
-**Problem**: 50-100 queries per page load
-
-**Issues**:
-
-- N+1 queries when loading activity logs
-- No proper indexing for common queries
-- Missing eager loading for relationships
-
-**Solution**:
-
-```php
-
 ### `codex-error-fix.md` — codex-error-fix
-
-
-See canonical documentation: ../../../Themes/docs/shared-components/codex-error-fix.md
-
 ### `concepts/xotbase-never-extend-filament.md` — Mai `Filament\*` — sempre `Modules\Xot\Filament\...\XotBase*`
-
-
-# Mai `Filament\*` — sempre `Modules\Xot\Filament\...\XotBase*`
-
-Bridge on-demand. Contenuto canonico: [docs/wiki/rules/xotbase-critical-rules.md](../../../../../docs/wiki/rules/xotbase-critical-rules.md).
-
-## Zen (riassunto)
-
-Nessuna classe in `Modules/Activity` estende una classe `Filament\...` direttamente.
-Si estende sempre lo "specchio" in `Modules\Xot\Filament\...` allo stesso
-percorso relativo (es. `Filament\Tables\Columns\ViewColumn` ->
-`Modules\Xot\Filament\Tables\Columns\XotBaseViewColumn`). Se manca il
-mirror, va creato in Xot prima di usarlo qui, mai come scorciatoia nel modulo.
-
-Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo richiede.
-
 ### `confidence-guidelines.md` — Massimizzare il livello di confidenza
-
-# Massimizzare il livello di confidenza
-
-1. **Test automatizzati**: copertura >90%, includi test unitari, integrazione, e fine‑to‑end.
-2. **CI/CD**: esegui tutti i test su ogni commit, blocca merge se falliscono.
-3. **Analisi statica**: PHPStan, Psalm e Laravel Pint al livello massimo.
-4. **Revisione del codice**: code‑review obbligatoria con checklist di qualità.
-5. **Monitoraggio in produzione**: New Relic / Sentry per errori e performance.
-6. **Documentazione**: mantieni aggiornati doc e changelog.
-7. **Rollback rapido**: feature flags e versioni per tornare indietro.
-
 ### `conflict-resolution.md` — Conflict resolution — Activity (PHP)
-
-
 # Conflict resolution — Activity (PHP)
-
-## Scopo
-
-I marker `<<<<<<<` / `=======` / `>>>>>>>` nei PHP del modulo Activity
-rompevano il bootstrap PHPStan. Risoluzione manuale per preservare audit log,
-Actions Spatie Queueable e Filament XotBase.
-
-## Esito
-
-- Marker PHP: **0** in `app/` + `tests/` + `lang` PHP.
-- `php -l` verde sui file toccati.
-- PHPStan `Modules/Activity`: **0 errori su `app/`**; residui solo in test
-  (typing Pest / harness, ~112) documentati nella story.
-
-## Decisioni (perché)
-
-| Area | Scelta |
-|------|--------|
-
 ### `consolidation-analysis.md` — Consolidation Analysis: Activity Module
-
-
-# Consolidation Analysis: Activity Module
-
-**Module:** Activity
-**Scope:** Root .md files owned by Activity, relocation plan
-**Analysis Date:** 2026-08-18
-
-## Files Relocating to This Module
-
-### Overview
-
-1 critical documentation file currently in root belongs to Activity module and should move to `laravel/Modules/Activity/docs/`:
-
-| File | Lines | Status | Priority | Owner Rationale |
-|------|-------|--------|----------|-----------------|
-| `critical-mai-fare-migrate-refresh.md` | 67 | MOVE | **CRITICAL** | Activity data integrity constraint; must be visible to developers |
-
-## Consolidation Rationale
-
-**Why move:**
-
 ### `contracts/activity-logger.md` — ActivityLogger
-
-
-# ActivityLogger
-
 Facciata di scrittura e lettura del log attività: registra eventi generici e del modello e offre le query e la pulizia. La facciata pubblica è `Adapters/ActivityLogger` (`app/Adapters/ActivityLogger.php`), che delega qui.
-
-## Input
-
 - `log(string $type, mixed $user, ?Model $subject, ?array $properties, ?string $description)`: `$user` deve essere `UserContract` o `null`.
 - `created|updated|deleted(Model $model, ?UserContract $user)`.
 - `login|logout(UserContract $user)`.
 - `custom(string $type, string $description, ?Model $subject, ?array $properties)`.
 - `getUserActivities(UserContract, int $limit=50)`, `getModelActivities(Model, int $limit=50)`, `getByType(string, int $limit=50)`, `getRecent(int $limit=50)`.
 - `cleanOld(int $days=90)`, `getStatistics(?UserContract)`.
-
-#
-
 ### `contracts/activity-maintenance-action.md` — ActivityMaintenanceAction
-
-
-# ActivityMaintenanceAction
-
 Cancella le attivita' piu' vecchie di N giorni, a blocchi. Raggiunta da `Adapters/ActivityLogger::cleanOld()` (`app/Adapters/ActivityLogger.php:122`).
 Tensione da notare con l'[ADR append-oriented](../adr/0001-activity-audit-is-append-oriented.md): questa e' l'unica operazione che rimuove righe di audit.
-
-
-## Input
-
 - `int $days` (default 90): soglia di anzianita' in giorni.
-
-## Output
-
 - `int`: numero di attivita' cancellate.
-
-## Invarianti
-
 - **ACT-CLEAN-INV-1** — `$days <= 0` lancia `InvalidArgumentException('Days must be positive')` prima di toccare il database.
   Non coperto: nessun test dedicato trovato; `Modules/Activity/tests/Unit/Actions/CoverageHundredActionsTest.php:164` esercita il percorso positivo; nessun `->group('ACT-CLEAN-INV-1')`.
 - **ACT-CLEAN-IN
-
 ### `contracts/apply-activity-config-action.md` — ApplyActivityConfigAction
-
-
 # ApplyActivityConfigAction
-
 Copia nella configurazione runtime `activitylog.*` le impostazioni salvate dal tenant. Chiamata al boot da `ActivityServiceProvider` (riga 65).
-
-## Input
-
 - Nessuno. Legge il file di configurazione del tenant `ActivityConfigData::tenantConfigName()` tramite `GetTenantConfigArrayAction` (modulo Tenant).
-
-## Output
-
-- `void`.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-CFG-INV-1` | Se il file del tenant è vuoto, `config()` non cambia. | Test: nessuno sul ramo vuoto (`ActivityConfigDataTest.php` chiama l'Action in tre punti) |
 | `ACT-CFG-INV-2` | Sono copiate solo le chiavi presenti nel file salvato, con i valori di `ActivityConfigData`. Le chiavi assenti restano quelle di prima (es. `ACTIVITY_LOGGER_ENABLED`). | `ActivityConfigDataTest.php` (chia
-
 ### `contracts/authorize-log-access-action.md` — AuthorizeLogAccessAction
-
-
 # AuthorizeLogAccessAction
-
 Chi puo' consultare e scaricare i file di log. Regola unica usata da `LogViewer::canAccess()` (`app/Filament/Pages/LogViewer.php:62`) e dal download (`LogViewer.php:128`).
-
-
-## Input
-
 - `?Authenticatable $user`.
-
-## Output
-
 - `bool`: `true` se l'utente ha il ruolo `super-admin` o il permesso `log.viewAny`.
-
-## Invarianti
-
 - **ACT-LOGAUTH-INV-1** — Ospiti (`null`) e utenti che non implementano `UserContract` sono negati.
   Verifica non marcata: `Modules/Activity/tests/Unit/Actions/Log/AuthorizeLogAccessActionTest.php` («denies guests and users that do not implement the project user contract»); nessun `->group('ACT-LOGAUTH-INV-1')`.
 - **ACT-LOGAUTH-INV-2** — Se il permesso `log.viewAny` non esiste nel database l'accesso e' negato senza errore (`PermissionDoesNotE
-
 ### `contracts/build-log-file-tree-action.md` — BuildLogFileTreeAction
-
-
 # BuildLogFileTreeAction
-
 Trasforma l'elenco piatto dei file di log in un albero di cartelle per la pagina Log. Funzione pura.
-
-## Input
-
 - `list<LogFileData> $files`: file prodotti da `ListLogFilesAction`, con `path` relativo a `storage/logs` e separatori `/`.
-
-## Output
-
 - `LogTreeData`: nodo radice (`name=''`, `path=''`) con `count`, `folders` (sottonodi ricorsivi) e `files` (file diretti).
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-LOGTREE-INV-1` | Ogni file compare solo nel nodo della sua cartella: i file diretti in `files`, gli altri nel sottoalbero. | `BuildLogFileTreeActionTest.php` («builds a nested tree…») |
 | `ACT-LOGTREE-INV-2` | Le cartelle sono in ordine naturale senza distinguere maiuscole (`9` prima di `10`, `252` prima di `1000`). | `BuildLogFileTreeActio
-
 ### `contracts/build-log-viewer-state-action.md` — BuildLogViewerStateAction
-
-
 # BuildLogViewerStateAction
-
 Compone lo stato completo della pagina Log per un render: elenco e albero dei file e, per il file scelto, le voci della coda filtrate. Non sostituisce l'autorizzazione, che resta al chiamante.
-
-## Input
-
 - `string $file`: percorso relativo a `storage/logs` del file scelto; `''` se nessuno.
 - `string $level = ''`: livello da filtrare; se non è un `LogLevelEnum` valido diventa `''` (nessun filtro).
 - `string $search = ''`: testo cercato nel corpo delle voci.
 - `string $window = '256'`: finestra di lettura in KB, come stringa; se non è in `WINDOW_OPTIONS_KB` diventa 256 KB.
-
-## Output
-
 - `LogViewerStateData`: `files`, `tree`, `levels`, `windows`, `entries` (massimo 200), `total`, `tail` (`LogTailData|null`), `modifiedAt` (int|null), `error` (string|null).
-
 ## Inv
-
 ### `contracts/check-activity-log-writable-action.md` — CheckActivityLogWritableAction
-
-
 # CheckActivityLogWritableAction
-
 Dice se la tabella del log attività esiste ed è nello schema atteso (colonna `attribute_changes`). Logica uguale a `IsActivityLogSchemaWritableAction`, con risoluzione di connessione e tabella in metodi separati.
-
-## Input
-
 - Nessuno. Legge `activitylog.enabled`, `activitylog.database_connection`, `activitylog.table_name`, `database.default`.
-
-## Output
-
 - `bool`.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-SCHEMA-CHK-INV-1` | Con `activitylog.enabled` falso restituisce `false` senza interrogare lo schema. | Test: nessuno (`CheckActivityLogWritableAction` non ha test dedicati) |
 | `ACT-SCHEMA-CHK-INV-2` | Restituisce `true` solo se la tabella esiste e ha la colonna `attribute_changes`, sulla connessione risolta. | Test: nessuno |
 | `ACT-SC
-
 ### `contracts/download-log-file-action.md` — DownloadLogFileAction
-
-
 # DownloadLogFileAction
-
 Risposta HTTP di download per un file di log scelto dall'utente. Il percorso passa da `ResolveLogFilePathAction`.
-
-## Input
-
 - `string $file`: percorso relativo a `storage/logs`, come da `ResolveLogFilePathAction`.
-
-## Output
-
 - `BinaryFileResponse`: download con nome file = percorso relativo con `/` sostituito da `_`, `Content-Type: text/plain; charset=UTF-8`.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-LOGDL-INV-1` | Un file fuori da `storage/logs`, non `.log` o inesistente non produce risposta: viene rilanciata `InvalidLogFileException`. | `DownloadLogFileActionTest.php` («refuses files outside the log directory…») |
 | `ACT-LOGDL-INV-2` | La risposta è `BinaryFileResponse`: il file è letto a blocchi dal disco, non caricato in memoria. | `Downloa
-
 ### `contracts/filter-log-entries-action.md` — FilterLogEntriesAction
-
-
 # FilterLogEntriesAction
-
 Filtra le voci di un log per livello e testo e le restituisce dalla più recente alla più vecchia, con un tetto. Funzione pura.
-
-## Input
-
 - `list<LogEntryData> $entries`: voci in ordine di file (dalla più vecchia alla più recente).
 - `string $level = ''`: livello, normalizzato in maiuscolo e `trim`; `''` non filtra.
 - `string $search = ''`: testo, `trim`; cercato senza distinguere maiuscole nel corpo intero della voce.
 - `int $limit = 200`: tetto di voci restituite; il valore effettivo è `max(1, $limit)`.
-
-## Output
-
 - `FilteredLogEntriesData`: `entries` (al massimo `limit`), `total` (voci corrispondenti prima del taglio).
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
-
 ### `contracts/get-activities-by-type-action.md` — GetActivitiesByTypeAction
-
-
 # GetActivitiesByTypeAction
-
 Restituisce le attività recenti con un dato `event`, con causer e soggetto caricati.
-
-## Input
-
 - `string $type`: tipo evento, non vuoto.
 - `int $limit = 50`: numero massimo di righe, positivo.
-
-## Output
-
 - `Collection<int, Activity>`: dalla più recente, con `causer` e `subject` eager-loaded.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-QTYPE-INV-1` | `$type === ''` lancia `InvalidArgumentException('Type cannot be empty')` prima di interrogare il database. | Test: nessuno che asserisca il messaggio (`QueryAndValidationTest.php` richiama l'Action, ramo non verificato) |
 | `ACT-QTYPE-INV-2` | `$limit <= 0` lancia `InvalidArgumentException('Limit must be positive')`. | Test: nessuno diretto |
-
 ### `contracts/get-activity-statistics-action.md` — GetActivityStatisticsAction
-
-
-# GetActivityStatisticsAction
-
 Statistiche del log attività (totale, per tipo, oggi, settimana, mese) per la dashboard, con cache di 5 minuti per utente.
-
-## Input
-
 - `?UserContract $user = null`: se valorizzato, statistiche limitate alle attività causate da quell'utente.
-
-## Output
-
 - `array{total: int, by_type: array<string, int>, today: int, this_week: int, this_month: int}`.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-QSTATS-INV-1` | Il risultato è in cache per 5 minuti sotto la chiave `activity.statistics.<id utente>` o `activity.statistics.global`. Utenti diversi non condividono la cache. | Test: nessuno su TTL o chiave; `CoverageHundredActionsTest.php` (~righe 189-193) copre solo il percorso |
 | `ACT-QSTATS-INV-2` | Un utente che non è un Eloquent `Model` lancia `In
-
 ### `contracts/get-model-activities-action.md` — GetModelActivitiesAction
-
-
-# GetModelActivitiesAction
-
 Restituisce le attività recenti il cui soggetto è un dato modello Eloquent.
-
-## Input
-
 - `Model $model`: modello soggetto; la classe è `$model::class`, la chiave `getKey()`.
 - `int $limit = 50`: numero massimo di righe.
-
-## Output
-
 - `Collection<int, Activity>`: dalla più recente, con `causer` eager-loaded.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-QMODEL-INV-1` | Filtro esatto su `subject_type = FQCN del modello` e `subject_id = chiave`, ordine `created_at` decrescente, massimo `$limit` righe. | `CoverageHundredActionsTest.php` (percorso positivo, non verificato riga per riga) |
-
-
 ### `contracts/get-recent-activities-action.md` — GetRecentActivitiesAction
-
-
 # GetRecentActivitiesAction
-
 Restituisce le ultime attività registrate, senza filtri.
-
-## Input
-
 - `int $limit = 50`: numero massimo di righe, positivo.
-
-## Output
-
 - `Collection<int, Activity>`: dalla più recente, con `causer` e `subject` eager-loaded.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-QRECENT-INV-1` | `$limit <= 0` lancia `InvalidArgumentException('Limit must be positive')` prima della query. | Test: nessuno diretto (il messaggio compare solo in un mock di `AdapterActivityLoggerDelegationTest.php`) |
 | `ACT-QRECENT-INV-2` | Nessun filtro, ordine `created_at` decrescente, massimo `$limit` righe. | `QueryAndValidationTest.php` (richiama l'Action, non verificato) |
-
-
 ### `contracts/get-subject-activity-log-action.md` — GetSubjectActivityLogAction
-
-
 # GetSubjectActivityLogAction
-
 Restituisce il log di un soggetto identificato da classe e id, come array, senza bisogno di un'istanza del modello.
-
-## Input
-
 - `string $modelClass`: FQCN del soggetto, usato così com'è (non verificato come classe esistente).
 - `int|string $modelId`: chiave del soggetto.
 - `int $limit = 500`: numero massimo di righe; non validato.
-
-## Output
-
 - `array<int, array<string, mixed>>`: per ogni attività, `toArray()` con le sole chiavi stringa, reindicizzato.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-QSUBJECT-INV-1` | Filtro `subject_type = $modelClass` e `subject_id = $modelId`, ordine `created_at` decrescente, massimo `$limit` righe. | `CoverageHundredActionsTest.php`, `QueryAndValidationTest.php`, `AdapterActivityRecorderTest.php` (percorsi, n
-
 ### `contracts/get-user-activities-action.md` — GetUserActivitiesAction
-
-
-# GetUserActivitiesAction
-
 Restituisce le attività causate da un utente.
-
-## Input
-
 - `UserContract $user`: deve essere anche un Eloquent `Model`.
 - `int $limit = 50`: numero massimo di righe, positivo.
-
-## Output
-
 - `Collection<int, Activity>`: dalla più recente, con `subject` eager-loaded.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-QUSER-INV-1` | Un utente che non è un `Model` lancia `InvalidArgumentException('User must be an Eloquent model')`. | Test: nessuno che asserisca il messaggio |
 | `ACT-QUSER-INV-2` | `$limit <= 0` lancia `InvalidArgumentException('Limit must be positive')`. | Test: nessuno diretto |
-
 ### `contracts/is-activity-log-schema-writable-action.md` — IsActivityLogSchemaWritableAction
-
-
 # IsActivityLogSchemaWritableAction
-
 Verifica che la tabella `activity_log` esista e abbia la colonna `attribute_changes`, richiesta da Spatie activitylog v4+. Usata dalla registrazione utente per decidere se scrivere il log.
-
-## Input
-
 - Nessuno. Legge `activitylog.enabled`, `activitylog.database_connection`, `activitylog.table_name`, `database.default`.
-
-## Output
-
 - `bool`.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-SCHEMA-IS-INV-1` | Con `activitylog.enabled` falso restituisce `false` senza interrogare lo schema. | `IsActivityLogSchemaWritableActionTest.php` («returns false when activity log is disabled»); `Support/ActivityLogSchemaTest.php` |
 | `ACT-SCHEMA-IS-INV-2` | `true` solo se la tabella esiste e ha `attribute_changes` sulla connessione risolta. | Test: nessuno
-
 ### `contracts/log-activity-action.md` — LogActivityAction
-
-
-# LogActivityAction
-
 Scrive una riga in `activity_log`. È il punto comune usato da `LogModel*Action`, `LogUser*Action`.
-
-## Input
-
 - Costruttore: `string $type` (non vuoto), `?Model $user`, `?Model $subject`, `?array $properties`, `?string $description`.
 - `execute()`: nessun argomento.
-
-## Output
-
 - `Activity`: la riga creata.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-LOGACT-INV-1` | `$type` vuoto lancia `InvalidArgumentException('Type cannot be empty')` al costruttore. | `LogActivityActionConstructorTest.php` |
 | `ACT-LOGACT-INV-2` | Un `$user` non null che non è `UserContract` lancia `InvalidArgumentException('User must implement UserContract')` in `execute()`. | `LogActivityActionExecuteValidationTest.php` |
-
 ### `contracts/log-user-login-action.md` — LogUserLoginAction
-
-
 # LogUserLoginAction
-
 Registra il login di un utente. Il soggetto e il causer sono l'utente stesso.
-
-## Input
-
 - Costruttore: `?UserContract $user`. `execute(?UserContract $user = null)`: se passato, prevale sul costruttore.
-
-## Output
-
 - `Activity` con `event = 'login'`, `description = 'User logged in'`, `subject` e `causer` = l'utente.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-LOGIN-INV-1` | Se l'utente risolto non è un `Model` lancia `InvalidArgumentException('User must implement UserContract and extend Model')`. | `ActivityActionsUnitTest.php`, `LogActionsTest.php` (percorsi, non verificati nel dettaglio) |
 | `ACT-LOGIN-INV-2` | Il tipo è `login`; `subject_type` è la classe dell'utente. | Test: nessuno diretto |
-
-
 ### `contracts/log-user-logout-action.md` — LogUserLogoutAction
-
-
 # LogUserLogoutAction
-
 Registra il logout di un utente. Il soggetto e il causer sono l'utente stesso.
-
-## Input
-
 - Costruttore: `?UserContract $user`. `execute(?UserContract $user = null)`: se passato, prevale sul costruttore.
-
-## Output
-
 - `Activity` con `event = 'logout'`, `description = 'User logged out'`, `subject` e `causer` = l'utente.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-LOGOUT-INV-1` | Se l'utente risolto non è un `Model` lancia `InvalidArgumentException('User must implement UserContract and extend Model')`. | `LogUserLogoutActionTest.php`, `ActivityActionsUnitTest.php` (percorsi, non verificati nel dettaglio) |
 | `ACT-LOGOUT-INV-2` | Il tipo è `logout`; `subject_type` è la classe dell'utente. | Test: nessuno diretto |
-
-
 ### `contracts/parse-log-entries-action.md` — ParseLogEntriesAction
-
-
 # ParseLogEntriesAction
-
 Divide il testo di un log nel formato Monolog di Laravel in voci. Funzione pura.
-
-## Input
-
 - `string $text`: testo grezzo, per esempio la coda letta da `ReadLogTailAction`.
-
-## Output
-
 - `list<LogEntryData>`: per ogni voce `timestamp`, `environment`, `level`, `message`, `body` (corpo con `rtrim`).
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-LOGPARSE-INV-1` | Ogni riga `[data ora] ambiente.LIVELLO:` apre una voce; le righe successive (stack trace, contesto) restano nella stessa voce. | `ParseAndFilterLogEntriesActionTest.php` («splits a Monolog file…») |
 | `ACT-LOGPARSE-INV-2` | Le righe iniziali senza intestazione formano una voce grezza con `timestamp`, `environment`, `level` null. | `ParseAndFilterLogEntriesActionTest.php` («keeps unrecognized l
-
 ### `contracts/read-log-tail-action.md` — ReadLogTailAction
-
-
 # ReadLogTailAction
-
 Legge solo gli ultimi N byte di un file di log, senza caricarlo intero in memoria.
-
-## Input
-
 - `string $absolutePath`: percorso assoluto già risolto da `ResolveLogFilePathAction`.
 - `int $maxBytes = 262144` (256 KiB): richiesta; il valore effettivo è limitato tra 1024 byte e 4 MiB.
-
-## Output
-
 - `LogTailData`: `content` (UTF-8 valido), `size` (dimensione del file), `bytesRead`, `truncated` (true se la coda è solo una parte del file).
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-LOGTAIL-INV-1` | Non si legge mai più di `min(max(maxBytes, 1024), 4 MiB)` byte, anche se richiesto di più. | `ReadLogTailActionTest.php` («never reads more than the hard limit…») |
 | `ACT-LOGTAIL-INV-2` | Se il file è più grande della finestra si legge la coda; se il blocco con
-
 ### `contracts/record-subject-activity-action.md` — RecordSubjectActivityAction
-
-
 # RecordSubjectActivityAction
-
 Registra un evento su un soggetto identificato da classe e id, senza bisogno di un'istanza del modello.
-
-## Input
-
 - `class-string $subjectType`, `int|string $subjectId`, `string $event`, `?array $properties = null`, `?string $description = null`.
-
-## Output
-
 - `Activity` creata.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-RECSUBJ-INV-1` | Crea una riga con `subject_type`, `subject_id`, `event`, `properties`, `log_name = 'default'`; la descrizione di default è `<Basename> <event>`. | `CoverageHundredActionsTest.php`, `QueryAndValidationTest.php`, `AdapterActivityRecorderTest.php` (percorsi, non verificati nel dettaglio) |
 | `ACT-RECSUBJ-INV-2` | Non valorizza `causer_type` né `causer_id`, anche se c'è un utente autenticato. | Test: nessuno |
-
-
 ### `contracts/redact-model-attributes-action.md` — RedactModelAttributesAction
-
-
-# RedactModelAttributesAction
-
 Rimuove dagli attributi di un modello le chiavi sensibili prima della persistenza nel log attività.
-
-## Input
-
 - `array<string, mixed> $attributes`.
-
-## Output
-
 - `array<string, mixed>`: l'array senza le chiavi `password`, `remember_token`, `two_factor_secret`, `two_factor_recovery_codes`.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-REDACT-INV-1` | Rimuove esattamente le quattro chiavi di primo livello, con confronto case-sensitive. | `RedactModelAttributesActionTest.php` («rimuove chiavi sensibili») |
 | `ACT-REDACT-INV-2` | Non modifica l'array in ingresso. | Test: nessuno |
-
-
 ### `contracts/resolve-log-directory-action.md` — ResolveLogDirectoryAction
-
-
 # ResolveLogDirectoryAction
-
 Restituisce il percorso reale della cartella dei log, `storage/logs` salvo indicazione diversa.
-
-## Input
-
 - `?string $directory = null`: cartella da risolvere; `null` usa `storage_path('logs')`.
-
-## Output
-
 - `string`: percorso reale (link simbolici risolti) della cartella.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
 | `ACT-LOGDIR-INV-1` | Il risultato è il percorso reale, con i link simbolici risolti. | `ResolveLogFilePathActionTest.php` («resolves the log directory to its real path…») |
 | `ACT-LOGDIR-INV-2` | Cartella inesistente o non directory: `InvalidLogFileException::baseDirectoryMissing`. | `ResolveLogFilePathActionTest.php` («fails clearly when the base directory does not exist») |
-
-
 ### `contracts/resolve-log-file-path-action.md` — ResolveLogFilePathAction
-
-
 # ResolveLogFilePathAction
-
 Unico punto in cui l'input dell'utente del visualizzatore di log (`Filament/Pages/LogViewer.php`) diventa un percorso su disco; lettura (`BuildLogViewerStateAction`) e download (`DownloadLogFileAction`) passano da qui.
-
-
-## Input
-
 - `string $relativePath`: percorso relativo scelto dall'utente.
 - `?string $baseDirectory`: cartella dei log; se `null` e' `storage/logs` (`ResolveLogDirectoryAction`).
-
-## Output
-
 - `ResolvedLogFileData(absolutePath, relativePath)` con percorso reale e percorso relativo normalizzato con `/`.
-
-## Invarianti
-
 - **ACT-LOGPATH-INV-1** — Percorso vuoto o con byte nullo e' rifiutato (`InvalidLogFileException::invalidPath`).
   Verifica non marcata: `Modules/Activity/tests/Unit/Actions/Log/ResolveLogFilePathActionTest.php` («rejects files th
-
 ### `contracts/restore-activity-action.md` — RestoreActivityAction
-
-
 # RestoreActivityAction
-
 Ripristina un record con i valori precedenti di un'attività (`old` di un evento `updated`). Chiamata da `ListLogActivities` (riga 193).
-
-## Input
-
 - `Model $record`: record da aggiornare.
 - `array<string, mixed> $oldProperties`: valori da riportare; non vuoto.
 Riporta un record ai valori che aveva prima di una modifica, presi dalle `properties.old` di un'attività registrata.
 Chiamante: la pagina `app/Filament/Pages/ListLogActivities.php` (azione «ripristina» sulla cronologia di un record).
 Sorgente: `app/Actions/RestoreActivityAction.php`.
-
 Test: `cd laravel && vendor/bin/pest Modules/Activity/tests/Unit/Actions/RestoreActivityActionExecuteTest.php`.
-
-## Input
-
 - `Model $record`: il record da ripristinare.
 - `array<string, mixed> $oldProperties`: i valori preceden
-
 ### `contracts/template.md` — <operazione> — contratto comportamentale
-
-
 # <operazione> — contratto comportamentale
-
 Classe o superficie: `<FQCN>`
 Riferimento nel codice: `@contract docs/contracts/<file>.md`
-
-## Input
-
 - <input e validazione>
-
-## Output
-
 - <risultato osservabile>
-
-## Invarianti
-
 | ID | Regola | Verifica |
-|---|---|---|
 | `<MODULE>-INV-1` | <regola che deve restare vera> | <test o controllo ripetibile> |
-
-
 ### `contracts-naming.md` — Contracts Naming & Placement in Activity
+```
 
+**`copilot-redundancy-audit.md` — copilot-redundancy-audit**
 
-# Contracts Naming & Placement in Activity
-
-> A contract is an **agreement**, not a PHP keyword. We name it `*Contract` and place it under `app/Contracts/`.
-
-## Rule
-
-- ✅ `app/Contracts/ExampleContract.php`
-- ❌ `app/Interfaces/ExampleInterface.php`
-
-## Why
-
-- `Contract` describes the domain concept (a pact between components).
-- `interface` describes a PHP implementation detail.
-- One folder (`app/Contracts/`) keeps the module language consistent and reduces cognitive noise.
-- Aligned with Laravel `Illuminate\Contracts\*` convention.
-
-## Verification
-
-```bash
-
-### `copilot-redundancy-audit.md` — copilot-redundancy-audit
-
-
-Copilot Redundancy Audit — 2026-05-25
-
-Sintesi
-- Scansione iniziale dei moduli ha rilevato ridondanze ricorrenti nei nomi file e nella documentazione (es.: README.md, .gitkeep, index.md, auth.php, validation.php, messages.php).
-
-Problemi rilevati
-- Documentazione duplicata o molto simile presente in più moduli.
-- Traduzioni ripetute (validation/auth/messages) duplicate tra moduli.
-
-Raccomandazioni immediate
-- Centralizzare linee guida comuni in laravel/Modules/docs/ (MASTER_DOCS.md) e usare link canonical nei moduli.
-- Consolidare traduzioni condivise in resources/lang/shared/ o pacchetto comune.
-- Standardizzare nomi dei file docs (index.md) e usare metadati YAML per mapping.
-
-Migliorare il "second brain"
 - Aggiungere metadati (module, topic, canonical) a ogni documento per poter indiciz
 
-### `cosa-migliorare.md` — Cosa migliorare: modulo Activity
+**`cosa-migliorare.md` — Cosa migliorare: modulo Activity**
 
 
-# Cosa migliorare: modulo Activity
-
-Ogni affermazione qui sotto viene da un comando eseguito il 1 settembre 2026, dopo il
-ripristino di `vendor/` a 330 pacchetti. Le misure precedenti a quella data giravano su
-un autoloader dimezzato e non valgono.
-
-## I numeri
-
-| | |
-|---|---:|
-| Errori PHPStan (modulo isolato) | 0 |
-| Rilievi PHPMD su `app/` | 2 |
-| PHPInsights: Code | 94.1 % |
-| PHPInsights: Architecture | 92.9 % |
-| PHPInsights: Style | 86.4 % |
-| File PHP | 294 |
-| Casi di test | 464 |
-| Casi di test per file | 1.58 |
-| Coverage di riga | **mai misurata** |
-
-### `coverage.md` — Activity Module Test Coverage
+**Cosa migliorare: modulo Activity**
 
 
-# Activity Module Test Coverage
+**`coverage.md` — Activity Module Test Coverage**
 
-## Coverage Results
 
-**Date**: January 17, 2026
-**Module**: Activity
-**Status**: Tests pass but 0% code coverage
+**`critical-migration-constraints.md` — ⚠️ CRITICAL: MAI FARE migrate:refresh/fresh/rollback O --force 🔴🔴**
 
-## Test Execution Summary
 
-- **Tests Passed**: 171
-- **Tests Skipped**: 2
-- **Assertions**: 864
-- **Duration**: 90.02s
-- **Coverage**: 0% (0/53369 elements)
+**✅ SOLO FARE QUESTO**
 
-## Test Results Details
-
-The Activity module has extensive test coverage with 171 tests passing across multiple categories, but shows 0% code coverage. This is typical for modules with comprehensive feature tests that verify functionality at the API/feature level rather than unit testing individual code elements.
-
-### `critical-migration-constraints.md` — ⚠️ CRITICAL: MAI FARE migrate:refresh/fresh/rollback O --force 🔴🔴
-
-# ⚠️ CRITICAL: MAI FARE migrate:refresh/fresh/rollback O --force 🔴🔴
-
-## I Dati Sono SACRI
-
-**QUESTO È UN PROMEMORIA PERMANENTE PER TUTTI GLI AI AGENTI**
-
-### ❌ MAI E POI MAI FARE
-
-```bash
-php artisan migrate:refresh    # CANCELLA I DATI
-php artisan migrate:fresh      # CANCELLA I DATI
-php artisan migrate:rollback   # CANCELLA I DATI
-php artisan migrate --force    # PERICOLOSO IN PRODUZIONE
-```
-
-### ✅ SOLO FARE QUESTO
-
-```bash
-php artisan migrate                         # ✅ Preserva i dati
-php artisan migrate --path=...              # ✅ Preserva i dati
-
+```text
 ### `current-status.md` — Activity Module - Status Attuale
-
-
-# Activity Module - Status Attuale
-
-## ⚠️ STATO: Parzialmente Disabilitato
-
-### Modelli con Activity Log Attivo
-
-✅ Modelli che NON estendono `BaseScheda`:
-- `User`
-- `Team`
-- Altri modelli senza SchedaTrait
-
-### Modelli con Activity Log Disabilitato
-
-❌ Modelli che estendono `BaseScheda`:
-- `IndennitaResponsabilita`
-- `Progressioni`
-- `CondizioniLavoro`
-- Altri modelli che usano SchedaTrait
-
-
 ### `cyclomatic-complexity-report.md` — Cyclomatic Complexity Report - Module: Activity
-
-
-# Cyclomatic Complexity Report - Module: Activity
-
-**Analyzer:** Super Mucca 🐮
-
----
-
-## 📊 Summary Statistics
-
-| Metric | Value |
-|--------|-------|
-| Total PHP Files | 100 |
-| Total Lines of Code | 8664 |
-| Total Classes/Traits/Interfaces | 84 |
-| Total Methods | 249 |
-| High Complexity Methods (>10) | 0 |
-
----
-
-## 🎯 Cyclomatic Complexity Overview
-
 ### `data-models.md` — Data Models
-
-
-# Data Models
-
 ### `database/migrations.md` — Migrazioni del modulo Activity
-
-
 # Migrazioni del modulo Activity
-
-Questo documento descrive le migrazioni del database per il modulo Activity. Ogni migrazione include un docblock e un type hint `Blueprint $table` per migliorare la leggibilità e l'analisi statica con PHPStan.
-
-## 2023_03_31_103350_create_activity_table.php
-- Crea la tabella `activity` con i campi:
-  - `id`, `log_name`, `description`, `subject`, `causer`, `properties`, `batch_uuid`, `event`, indici su `log_name`
-- Utilizza una closure tipizzata e documentata:
-  ```php
-  /**
-   * @param Blueprint $table
-   */
-  function (Blueprint $table) {
-      // definizione colonne...
-  }
-  ```
-
-## 2023_10_30_103350_create_stored_events_table.php
-- Crea la tabella `stored_events` per l'Event Sourcing con i campi:
-
+```
+```text
 ### `database-connections.md` — Regola: Connessioni Database - Modulo Activity
-
-
-# Regola: Connessioni Database - Modulo Activity
-
-## Principio
-
-- **database.php**: NON aggiungere 'activity' (TenantServiceProvider la crea a runtime)
-- **Modelli**: DEVONO avere `protected $connection = 'activity'`
-
-## Perché
-
-TenantServiceProvider crea la connessione 'activity' per ogni modulo (getSnakeName). La connessione punta allo stesso DB del default, con eventuali override via env. I modelli devono dichiararla per DatabaseTransactions e coerenza.
-
-## Modelli che usano la connessione 'activity'
-
-- StoredEvent, Activity, Snapshot, BaseModel (Activity), BaseActivity (Xot)
-
-## Modelli - pattern obbligatorio
-
-```php
-/** @var string */
-
-### `database-schema.md` — Activity Module: Database Schema
-
-
-# Activity Module: Database Schema
-
-## activities Table
-
-```sql
-id BIGINT PRIMARY KEY AUTO_INCREMENT
-log_name VARCHAR(255) DEFAULT 'default'
-description TEXT
-subject_id UUID NULL
-subject_type VARCHAR(255) NULL
-causer_id UUID NULL
-causer_type VARCHAR(255) NULL
-properties LONGTEXT (JSON)
-created_at, updated_at TIMESTAMP
 ```
 
-- **Polymorphic:** subject_id + subject_type (can be any model)
-- **Causer:** User performing the action
-- **Properties:** JSON metadata (email, old values, etc.)
+**`database-schema.md` — Activity Module: Database Schema**
 
-### `decision-log.md` — Decision Log — Activity
 
-# Decision Log — Activity
+**`decision-log.md` — Decision Log — Activity**
 
-## Decisions
 
-### 2026-10-08: Riallineamento dell'intero modulo all'ultimo commit buono `bc3d22ca`
-- **Choose**: Confronto a tre vie dell'intero modulo (app, config, routes, resources, lang, database, tests) con `bc3d22ca` (07/10 06:35), l'ultimo commit prima degli eventi del 07/10 (copia vecchia fusa alle 10:59, re-import).
-- **Over**: Tenere le versioni portate dagli eventi, o il commit `68803a66` di Marco dell'08/10 sui 4 file che tocca.
-- **Because**: Ogni contenuto sovrascritto e' stato verificato come gia' esistente prima del 07/10 (241 su 241).
+**2026-10-08: Riallineamento dell'intero modulo all'ultimo commit buono `bc3d22ca`**
+
   - 241 toccati solo dagli eventi: contenuto da `bc3d22ca`. Tra questi tornano le firme con `UserContract` al posto della classe concreta `User` (`ActivityLogger`, `GetActivityStatisticsAction`, `GetUserActivitiesAc
 
-### `dependencies.md` — Dependencies (Module Activity)
+**`dependencies.md` — Dependencies (Module Activity)**
 
 
-# Dependencies (Module Activity)
+**`dependency-intelligence.md` — Dependency Intelligence - Module Activity**
 
-Canonical dependency map:
 
-- [../../../../docs/dependencies.md](../../../../docs/dependencies.md)
+**`development/roadmap.md` — Roadmap Modulo Activity**
 
-Module/theme specific notes:
 
-- (add notes here when a dependency is directly used by this module/theme)
+**`docs-archive-policy.md` — Docs archive policy (puntatore)**
 
-Installed packages index:
 
-- [../../../../docs/packages/index.md](../../../../docs/packages/index.md)
+**`docs-health.md` — Docs Health - Activity**
 
-### `dependency-intelligence.md` — Dependency Intelligence - Module Activity
 
+**`documentation-2.md` — documentation-2**
 
-# Dependency Intelligence - Module Activity
 
-Aggiornato da `composer show` il 2026-03-02.
+**`documentation-3.md` — documentation-3**
 
-## Runtime dependencies (`require`)
 
-| Package | Constraint | Installed | Area |
-|---|---|---|---|
-| `spatie/laravel-activitylog` | `*` | `4.11.0` | `spatie-ecosystem` |
-| `spatie/laravel-event-sourcing` | `*` | `7.13.0` | `spatie-ecosystem` |
+**`documentation-archive.md` — documentation-archive**
 
-## Dev dependencies (`require-dev`)
 
-| Package | Constraint | Installed | Area |
-|---|---|---|---|
-| _(none)_ | - | - | - |
+**`documentation.md` — documentation**
 
-## Declared but missing from installed set
 
+**`domain-logic.md` — Domain Logic**
 
-### `development/roadmap.md` — Roadmap Modulo Activity
 
+**`dual-label-chart-widget-implementation.md` — SimpleChartWidget - Analisi Qualità del Codice e Best Practices**
 
-# Roadmap Modulo Activity
 
-## Stato Attuale
-- **Versione**: 1.0.0
-- **Stato Implementazione**: 70%
-- **Priorità**: Media
-- **Dipendenze**: Xot, User
+**`env-development-configuration.md` — Configurazione .env.development - Ambiente di Sviluppo**
 
-## Obiettivi Strategici
 
-### 1. Sistema di Logging Avanzato (Q2 2024)
-- [ ] Implementazione logging strutturato
-- [ ] Categorizzazione automatica attività
-- [ ] Filtri avanzati per ricerca
-- [ ] Integrazione con sistemi di monitoring
+**SQLite per Sviluppo (`.env.development`)**
 
-### 2. Analisi e Reporting (Q3 2024)
-- [ ] Dashboard analytics
-- [ ] Report personalizzabili
-
-### `docs-archive-policy.md` — Docs archive policy (puntatore)
-
-
-# Docs archive policy (puntatore)
-
-Policy globale: [../../../../docs/wiki/concepts/second-brain-continuous-improvement.md](../../../../docs/wiki/concepts/second-brain-continuous-improvement.md).
-
-`docs/legacy/` è solo scratch locale; non fonte canonica. Vedi [module-docs-deduplication](../../../../docs/wiki/how-to/module-docs-deduplication.md).
-
-### `docs-health.md` — Docs Health - Activity
-
-
-# Docs Health - Activity
-
-## Snapshot
-
-- Scope directory: laravel/Modules/Activity/docs
-- Markdown files (top-level in this docs folder): 190
-- Has canonical index 00-index.md: yes
-- Has README.md: yes
-
-## Confidence Checklist
-
-- [ ] 00-index links only canonical docs (no obsolete duplicates)
-- [ ] README and 00-index are coherent and do not diverge
-- [ ] New docs use stable names (no dates in filename)
-- [ ] Deprecated docs are explicitly marked and linked to canonical replacements
-- [ ] Every technical decision has one canonical reference doc
-
-## Canonical Rules
-
-
-### `documentation-2.md` — documentation-2
-
-
-### `documentation-3.md` — documentation-3
-
-
-### `documentation-archive.md` — documentation-archive
-
-
-### `documentation.md` — documentation
-
-
-### `domain-logic.md` — Domain Logic
-
-
-# Domain Logic
-
-### `dual-label-chart-widget-implementation.md` — SimpleChartWidget - Analisi Qualità del Codice e Best Practices
-
-
-# SimpleChartWidget - Analisi Qualità del Codice e Best Practices
-
-## Panoramica
-
-Questo documento fornisce un'analisi approfondita della qualità del codice del widget `SimpleChartWidget`, identificando pattern di codice debole, violazioni di principi DRY+KISS e proposte di miglioramento per raggiungere la qualità di codice di livello enterprise.
-
-## Analisi Statica del Codice
-
-### 1. Violazioni di Principi DRY+KISS
-
-#### **Violazione 1: Codice JavaScript Inline**
-```php
-// PROBLEMA: Codice JavaScript inline non riutilizzabile
-'formatter' => 'function(v, ctx) {
-    var avg = Number(v) || 0;
-    var voters = ctx.dataset.voteCounts[ctx.dataIndex] || 0;
-    return avg.toFixed(1) + "/10\n" + voters + " voti";
-}'
-```
-
-### `env-development-configuration.md` — Configurazione .env.development - Ambiente di Sviluppo
-
-
-# Configurazione .env.development - Ambiente di Sviluppo
-
-## Panoramica
-
-Il file `.env.development` è la configurazione di sviluppo standard per l'ambiente locale di Quaeris Fila5 Mono. Questa configurazione è ottimizzata per lo sviluppo rapido e zero-setup, differenziandosi significativamente dalla configurazione di produzione.
-Il file `.env.development` è la configurazione di sviluppo standard per l'ambiente locale di healthcare_app Fila5 Mono. Questa configurazione è ottimizzata per lo sviluppo rapido e zero-setup, differenziandosi significativamente dalla configurazione di produzione.
-
-## Differenze Chiave con .env.example
-
-### 1. Database Configuration
-
-#### SQLite per Sviluppo (`.env.development`)
-```bash
-# SQLite per development - Zero setup required
-DB_CONNECTION=sqlite
+```text
 DB_DATABAS
-
 ### `epics/activity-epics-and-stories.md` — Activity Epics and User Stories
-
-# Activity Epics and User Stories
-
-## Epic 1: Core Activity Logging
-As an Administrator, I want to track all user actions so that I can maintain audit trails.
-
-### Story 1.1: Activity Creation
-**Acceptance Criteria**:
-- [ ] Log create/update/delete operations
-- [ ] Capture user, timestamp, and IP
-- [ ] Store changes in activities table
-- [ ] Link to affected models
-
-## Technical Specifications
-- Uses Spatie Laravel ActivityLog package
-- Custom activity models if needed
-- Integration with Laravel events
-- Performance optimized logging
-
-
 ### `errori/activity-factory-uuid-consistency.md` — Fix: ActivityFactory subject_id deve usare UUID
-
-
-# Fix: ActivityFactory subject_id deve usare UUID
-
-## Problema
-
-`ActivityFactory` usava `subject_id => $this->faker->numberBetween(1, 999999)` mentre `causer_id` usava `$this->faker->uuid()`. Dopo la migrazione che converte entrambe le colonne in `string(36)` per supportare User (UUID), `subject_id` deve essere coerente.
-
-## Soluzione
-
-Usare `uuid()` per entrambi:
-
-```php
-'subject_id' => $this->faker->uuid(),
-'causer_id' => $this->faker->uuid(),
 ```
-
-## Riferimenti
-
-- [subject-id-causer-id-uuid-migration-fix.md](./subject-id-causer-id-uuid-migration-fix.md)
-
+```text
 ### `errori/attributerawvalues-null-firstorcreate.md` — Errore: Attempt to read property "attributeRawValues" on null durante firstOrCreate
-
-
-# Errore: Attempt to read property "attributeRawValues" on null durante firstOrCreate
-
-## Problema
-
-Quando si utilizza `firstOrCreate()` su un modello che usa il trait `LogsActivity` di Spatie, si verifica l'errore:
-
 ```
-ErrorException - Internal Server Error
-Attempt to read property "attributeRawValues" on null
-```
-
-### Stack Trace
-
-L'errore si verifica in:
-- `vendor/spatie/laravel-activitylog/src/Traits/LogsActivity.php:352`
-- Durante l'esecuzione di `firstOrCreate()` su un modello che estende `BaseScheda`
-
-### Causa Radice
-
-
+```text
 ### `errori/duplicate-entry-accessor-save.md` — Errore: Duplicate Entry Durante Activity Log
-
-
-# Errore: Duplicate Entry Durante Activity Log
-
-## Problema
-
 ```
-SQLSTATE[23000]: Integrity constraint violation: 1062
-Duplicate entry '9075' for key 'indennita_responsabilita.PRIMARY'
-```
-
-**Quando**: Durante il salvataggio di una modifica in Filament EditRecord
-**Trigger**: Spatie Activity Log cerca di serializzare le properties
-**Causa**: Accessor che chiamano `$this->save()` al loro interno
-
-## Business Logic
-
-### Scenario Utente
-
-Un amministratore modifica un record IndennitaResponsabilita esistente (ID 9075):
-1. Apre `/indennita-responsabilitas/9075/edit`
-
+```text
 ### `errori/modulo-disabilitato.md` — Errore: Modulo Activity Disabilitato
-
-
-# Errore: Modulo Activity Disabilitato
-
-## Descrizione del Problema
-
-Quando il modulo Activity è disabilitato, il ServiceProvider non viene caricato e di conseguenza:
-- Il view namespace `activity::` non viene registrato
-- Tutte le pagine che estendono `ListLogActivities` generano l'errore "No hint path defined for [activity]"
-- Le feature del modulo non sono disponibili
-
-## Sintomi
-
-### Errore Tipico
-
 ```
-InvalidArgumentException
-No hint path defined for [activity].
-```
-
-### Route Interessate
-
+```text
 ### `errori/no-hint-path-defined.md` — Errore: No hint path defined for [activity]
-
-
-# Errore: No hint path defined for [activity]
-
-## Descrizione dell'Errore
-
-```
-InvalidArgumentException - Internal Server Error
-No hint path defined for [activity].
 ```
 
-Questo errore si verifica quando Laravel non riesce a risolvere il namespace "activity" per le view Blade, tipicamente quando si tenta di accedere a una pagina che estende `ListLogActivities` del modulo Activity.
-
-## Contesto dell'Errore
-
-### Stack Trace Tipico
-
-```
-0 - vendor/laravel/framework/src/Illuminate/View/FileViewFinder.php:111
-1 - vendor/laravel/framework/src/Illuminate/View/FileViewFinder.php:89
-2 - vendor/laravel/framework/src/Illuminate/View/Factory.php:150
-
-### `errori/route-method-does-not-exist.md` — Errore: Method ::route does not exist
+**`errori/route-method-does-not-exist.md` — Errore: Method ::route does not exist**
 
 
-# Errore: Method ::route does not exist
-
-## Descrizione dell'Errore
-
-```
-BadMethodCallException
-Method Modules\IndennitaResponsabilita\Filament\Resources\IndennitaResponsabilitaResource\Pages\ListSchedaLogActivities::route does not exist.
-```
-
-Errore che si verifica durante il bootstrap dell'applicazione quando Filament tenta di registrare le pagine di una Resource.
-
-## Contesto dell'Errore
-
-### Stack Trace Critico
-
-```
-0 - vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:89
-1 - Modules/IndennitaResponsabilita/app/Filament/Resources/IndennitaResponsabilitaResource.php:63
-```
-
-### `errori/subject-id-causer-id-uuid-migration-fix.md` — Fix: subject_id e causer_id devono supportare UUID
+**Errore: Method ::route does not exist**
 
 
-# Fix: subject_id e causer_id devono supportare UUID
+**`errori/subject-id-causer-id-uuid-migration-fix.md` — Fix: subject_id e causer_id devono supportare UUID**
 
-## Problema
 
-I test Activity falliscono con:
+**Soluzione**
 
-```
-SQLSTATE[01000]: Warning: 1265 Data truncated for column 'subject_id' at row 1
-SQLSTATE[HY000]: General error: 1366 Incorrect integer value: 'ea5a5c92-...' for column 'subject_id'
-```
-
-**Causa**: La tabella `activity_log` è stata creata con `nullableMorphs()` che genera colonne `subject_id` e `causer_id` come `unsignedBigInteger`. Il modello `User` usa UUID come primary key. Inserire un UUID in una colonna bigint causa l'errore.
-
-## Soluzione
-
-La migrazione `2024_01_01_000002_create_activity_table.php` deve convertire **sia** `subject_id` **che** `causer_id` in `string(36)` nel blocco `tableUpdate`:
-
-```php
-$this->tableUpdate(function (Blueprint $table): void {
-
+```text
 ### `errori-migrazione-activity-table-lezioni.md` — Lezioni Apprese: Errori Migrazione Activity Table
-
-
-# Lezioni Apprese: Errori Migrazione Activity Table
-
-## Caso Studio: Errore Critico nella Modifica Migrazione Activity
-
-### 🚨 **ERRORE COMMESSO**
-Ho creato una **NUOVA** migrazione `2025_08_22_140500_update_activity_table_causer_nullable.php` per modificare la tabella `activity_log`, violando le regole fondamentali Laraxot.
-
-### ✅ **APPROCCIO CORRETTO APPRESO**
-Per modificare una tabella esistente:
-1. **MODIFICARE** direttamente la migrazione originale `2023_03_31_103351_create_activity_table.php`
-2. **AGGIORNARE** il timestamp nel nome file (es. `2024_01_15_103351_create_activity_table.php`)
-3. **NON creare** mai nuove migrazioni separate per modifiche
-
-## 🧠 **PRINCIPI ARCHITETTURALI COMPRESI**
-
-### 1. Single Source of Truth
-**Principio**: Una tabella = Una migrazione
-**Motivazione**:
-*
-
 ### `errors-and-fixes.md` — Activity Module - Errori Rilevati e Soluzioni
-
-
-# Activity Module - Errori Rilevati e Soluzioni
-
-## Stato Test Attuale
-
-```
-Tests:    28 failed, 2 skipped, 203 passed (831 assertions)
 ```
 
-### Test che passano: 203 ✅
-### Test che falliscono: 28 ❌
-### Test saltati: 2
-
-## Errori di Test
-
-### 1. QueryException: Column not found 'state' in 'users' (28 test)
-
-**Descrizione:**
-```
-SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list'
-
-### `factory-coverage-report.md` — Factory Coverage Report - Activity Module
+**`factory-coverage-report.md` — Factory Coverage Report - Activity Module**
 
 
-# Factory Coverage Report - Activity Module
-
-## 📊 Status Report
-**Module:** Activity
-
-## ✅ Factory Coverage Complete
-
-### Models with Factories:
-- **Activity** - ✅ `ActivityFactory.php` (existing)
-- **Snapshot** - ✅ `SnapshotFactory.php` (newly created)
-- **StoredEvent** - ✅ `StoredEvent.php` (newly created)
-
-### Factory Details:
-
-#### SnapshotFactory
-- **Location:** `Modules/Activity/database/factories/SnapshotFactory.php`
-- **Purpose:** Generates event sourcing snapshots
-- **Fields:** aggregate_uuid, aggregate_version, state, timestamps
+**`filament/archive/FILAMENT_V4_UPGRADE.md` — Documento unificato**
 
 
-### `filament/archive/FILAMENT_V4_UPGRADE.md` — Documento unificato
+**1. Schema-based Resource Definitions**
 
-
-# Documento unificato
-
-Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [filament_v4_upgrade.md](./filament_v4_upgrade.md).
-# Filament v4 Upgrade Documentation
-
-## Overview
-This document outlines the key changes and upgrades implemented for Filament v4 in the Activity module.
-
-## Key Changes Made
-
-### 1. Schema-based Resource Definitions
-- **Updated**: `ActivityResource` now uses `getFormSchema()` method
-- **New Pattern**: Returns array of `Filament\Schemas\Components\Component`
-- **Migration**: Moved from v3 `form(Form $form)` to v4 schema approach
-
-```php
-// v4 Approach (Current)
-public static function getFormSchema(): array
-{
-
+```text
 ### `filament/errors/label-usage-error.md` — Non utilizzare `->label()` nei componenti Filament
-
-
-# Non utilizzare `->label()` nei componenti Filament
-
-> **NOTA IMPORTANTE**: Questo documento è un riferimento specifico per il modulo Activity.
-> La documentazione principale e completa si trova nel [modulo UI](../../../UI/docs/filament/label-translation-system.md).
-> La documentazione principale e completa si trova nel [modulo UI](../../../ui/docs/filament/label-translation-system.md).
-
-## Regola fondamentale
-
-Nel progetto, **non è mai consentito utilizzare il metodo `->label()`** nei componenti Filament. Questa è una regola fondamentale che deve essere rispettata in tutti i moduli, compreso il modulo Activity.
-
-## Errore individuato
-
 Nei file del modulo Activity, sono stati trovati diversi componenti Filament che utilizzano il metodo `->label()` direttamente, violando questa regola. Ad
-
 ### `filament/errors/static-instance-method-incompatibility.md` — Incompatibilità tra metodi statici e di istanza in Filament
-
-
-# Incompatibilità tra metodi statici e di istanza in Filament
-
-> **NOTA IMPORTANTE**: Questo documento è un riferimento specifico per il modulo Activity.
-> La documentazione principale e completa si trova nel [modulo UI](../../../UI/docs/filament/errors/static-instance-method-incompatibility.md).
-> La documentazione principale e completa si trova nel [modulo UI](../../../ui/docs/filament/errors/static-instance-method-incompatibility.md).
-
-## Errore incontrato
-
-Nel file `Modules/Activity/app/Filament/Resources/ActivityResource/Pages/ListActivities.php` è stato rilevato il seguente errore:
-
 ```
-Cannot make non static method Filament\Resources\Pages\ListRecords::getTableColumns() static in class Modules\Activity\Filament\Resources\ActivityResource\Pages\ListActivities
-```
-
+```text
 ## Analisi dell'er
-
 ### `filament-5-nested-resources-complete-guide.md` — 🎯 Filament 5.x Nested Resources - Guida Completa 2024
-
-
-# 🎯 Filament 5.x Nested Resources - Guida Completa 2024
-
-## 📋 **Introduzione a Nested Resources**
-
-I Nested Resources in Filament 5.x forniscono un modo potente per creare relazioni gerarchiche tra le risorse, permettendo di gestire entità figlio come risorse complete con le loro proprie pagine di lista, creazione e modifica.
-
-## 🎯 **Caso d'Uso Principale**
-
-### **Esempio: Course e Lessons**
-- **CourseResource**: Risorsa principale per corsi
-- **LessonResource**: Nested resource per lezioni
-- **Relazione**: Un corso può avere molte lezioni
-- **Flusso**: Gestire lezioni direttamente dalla pagina del corso
-
-## 🚀 **Creazione di un Nested Resource**
-
-### **Passo 1: Creare la Nested Resource**
-
-```bash
-
-### `filament-5-nested-resources.md` — Filament 5.x Nested Resources Guide
-
-
-# Filament 5.x Nested Resources Guide
-
-## Overview
-Filament 5.x Nested Resources allow hierarchical relationships between resources with automatic routing and breadcrumb generation.
-
-## Key Concepts
-
-### 1. Creating Nested Resources
-```bash
-# Create parent resource
-php artisan make:filament-resource User
-
-# Create nested resource (automatically creates relation manager)
-php artisan make:filament-resource Post --nested
 ```
 
-### 2. Class Structure
-```
-app/Filament/Resources/UserResource.php
+**`filament-5-nested-resources.md` — Filament 5.x Nested Resources Guide**
 
+
+**2. Class Structure**
+
+```text
 ### `filament-actions-usage.md` — Filament Actions nel Modulo Activity
-
-
-# Filament Actions nel Modulo Activity
-
-## Panoramica
-
-Il modulo Activity fornisce Actions Filament riutilizzabili per semplificare l'integrazione dell'Activity Log nelle Resources.
-
-## Business Logic
-
-**Problema DRY**: Senza Actions riutilizzabili, ogni Resource deve implementare manualmente:
-```php
-// ❌ Codice ripetuto in ogni Resource
-Action::make('activities')
-    ->label('Cronologia')
-    ->tooltip('Visualizza storico modifiche')
-    ->icon('heroicon-o-clock')
-    ->color('gray')
-    ->url(fn ($record) => MyResource::getUrl('log-activity', ['record' => $record]))
-    ->visible(fn ($record) => $record->activities()->exists())
+```
+```text
+### `filament-resources-2.md` — Filament Resources nel Modulo Activity
 ```
 
-### `filament-resources-2.md` — Filament Resources nel Modulo Activity
-
-# Filament Resources nel Modulo Activity
-
-## Struttura delle Risorse
-
-Le risorse Filament nel modulo Activity seguono una struttura specifica che estende le classi base di Xot.
-
-### ActivityResource e SnapshotResource
-
-Le risorse principali per la gestione delle attività e degli snapshots.
-
-```php
-use Modules\Xot\Filament\Resources\XotBaseResource;
-
-class ActivityResource extends XotBaseResource
-{
-    // ...
-}
-
-class SnapshotResource extends XotBaseResource
-{
-
-### `filament-resources.md` — Filament Resources nel Modulo Activity
+**`filament-resources.md` — Filament Resources nel Modulo Activity**
 
 
-# Filament Resources nel Modulo Activity
+**ActivityResource e SnapshotResource**
 
-## Struttura delle Risorse
-
-Le risorse Filament nel modulo Activity seguono una struttura specifica che estende le classi base di Xot.
-
-### ActivityResource e SnapshotResource
-
-Le risorse principali per la gestione delle attività e degli snapshots.
-
-```php
-use Modules\Xot\Filament\Resources\XotBaseResource;
-
-class ActivityResource extends XotBaseResource
-{
-    // ...
-}
-
-class SnapshotResource extends XotBaseResource
-
+```text
 ### `filament-table-architecture.md` — La tabella si configura nella Table class, non nella pagina
-
-
 # La tabella si configura nella Table class, non nella pagina
+```
 
-Vale per ogni Resource di questo modulo.
-
-## La regola
-
-Colonne, filtri e azioni di una Resource stanno in
-`app/Filament/Resources/<Nome>Resource/Tables/<Plurale>Table.php`, che estende
-`Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable`.
-
-**Non** nella pagina `Pages/List<Plurale>.php`. Quello che scrivi li' dentro non viene
-letto da nessuno.
-
-```php
-namespace Modules\Activity\Filament\Resources\FooResource\Tables;
-
-use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
-
-class FoosTable extends XotBaseResourceTable
-
-### `filament-version.md` — Filament Version Declaration — Activity
+**`filament-version.md` — Filament Version Declaration — Activity**
 
 
-# Filament Version Declaration — Activity
-
-**Current Version**: Filament v5 (Livewire v4 + Schemas)
-
-This module/theme is developed against **Filament v5**.
-
-All resources, forms, tables, infolists, widgets and actions must follow the v5 + XotBase patterns documented in:
-
-- `docs/wiki/rules/filament-rules-summary.md`
-- `docs/wiki/memories/filament-version-policy.md`
-- `laravel/Modules/Xot/docs/filament-5-laraxot-rules.md`
-
-**Legacy v4 documents** in this folder (if any) are historical only and must not be used as current reference.
-
-**Last verified**: 2026-05-21
-
-**Firmato:** Cursor Agent (Composer) — template propagato ai package `docs/`
-
-### `filament.md` — filament
+**`filament.md` — filament**
 
 
-https://laraveldaily.com/post/filament-activity-logs-three-packages-comparison-review
+**`filament5-pattern-migration.md` — Filament 5 Pattern Migration - Activity Module**
 
 
-### `filament5-pattern-migration.md` — Filament 5 Pattern Migration - Activity Module
+**`filaments.md` — filaments**
 
 
-# Filament 5 Pattern Migration - Activity Module
-
-## Data Migration
-
-**Date:** 2026-05-06
-**Story:** 8-44-activity-resource-filament5-pattern-fix
-**Status:** Completed
-
-## Philosophy
-
-The FixCity project follows the official Filament 5 demo pattern from `filamentphp/demo` (branch 5.x).
-
-### Key Principles
-
-1. **XotBaseResource handles `form()` and `table()` methods as `final`**
-   - These methods are defined as `final` in `XotBaseResource` (lines 112, 162)
-   - They automatically delegate to Schema/Table classes via `configure()` static methods
-   - Resource classes should NOT override these methods
+**`file-naming-rules.md` — file-naming-rules**
 
 
-### `filaments.md` — filaments
+**`folio-volt-best-practices.md` — Laravel Folio + Volt - Best Practices and Patterns Analysis**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/filament-errors-duplicate.md
+**2. Volt Component Structure**
 
-### `file-naming-rules.md` — file-naming-rules
-
-
-See canonical documentation: ../../../Themes/docs/shared-components/file-naming-rules.md
-
-### `folio-volt-best-practices.md` — Laravel Folio + Volt - Best Practices and Patterns Analysis
-
-
-# Laravel Folio + Volt - Best Practices and Patterns Analysis
-
-## Overview
-
-Based on research of multiple Laravel Folio + Volt repositories and official documentation, this document outlines the best practices and patterns for implementing Folio + Volt in applications.
-
-## Key Patterns Identified
-
-### 1. File Structure
-- **Pages Directory**: Folio automatically maps files in `resources/views/pages/` to routes
-  - Example: `resources/views/pages/events.blade.php` → `/events`
-  - Example: `resources/views/pages/events/[event].blade.php` → `/events/{event}`
-- **Subdirectories**: Organize related pages in subdirectories (e.g., `resources/views/pages/auth/`)
-- **Blade Components**: Store reusable UI components in `resources/views/components/`
-
-### 2. Volt Component Structure
 - Volt components
 
-### `frameworks.md` — Activity: Framework Integration Notes
-
-# Activity: Framework Integration Notes
-
-Integration guidelines for caveman, graphify, bmad-method, headroom, ponytail.
-
-**Status:** Awaiting Phase 3 framework research results
-
-## Code Review (caveman)
-
-Surgical editing patterns:
-- Single-file edits encouraged
-- Multi-file refactors discouraged
-- Mechanical renames via caveman agent
-
-## Architecture (graphify)
-
-Dependency analysis:
-- Module dependencies: [TBD: graphify analysis]
-- Circular deps: [TBD]
-- Cross-theme usage: [TBD]
+**`frameworks.md` — Activity: Framework Integration Notes**
 
 
-### `gestionale-platform-activity-audit.md` — Activity vs Platform.AuditLog: Mappatura e Gap Analysis
-
-# Activity vs Platform.AuditLog: Mappatura e Gap Analysis
-
-> Ultimo aggiornamento: 2026-07-23
-
-## Panoramica
-
-| Aspetto | Gestionale Commesse | Base Workorder Fila5 |
-|---------|-------------------|---------------------|
-| **Modulo SRC** | `Modules/Platform` (parziale: `AuditLog`) | `Modules/Activity` |
-| **Ruolo** | Audit logging delle azioni utente | Tracciamento attività event-sourced con snapshot |
-| **Stato mapping** | VICINO: Activity è più ricco, copre AuditLog ~90% | |
-
----
-
-## Cosa fa Platform.AuditLog (SRC)
-
-- **Modello `AuditLog`**: tabella `audit_logs`
-- Campi: `user_id`, `action` (string), `auditable_type` (morph), `auditable_id` (morph), `old_values` (json), `new_values` (json), `ip_address`, `user_agent`
-- **Filament Resource**: `AuditLogResource` (read-only: List + View)
--
-
-### `gestionale-platform-audit-mapping.md` — Platform AuditLog (SRC) vs Activity
+**`gestionale-platform-activity-audit.md` — Activity vs Platform.AuditLog: Mappatura e Gap Analysis**
 
 
-# Platform AuditLog (SRC) vs Activity
-
-> **Perché:** SRC `Platform` espone `AuditLog` + `AuditLogger`. Da noi l’owner naturale è **Activity** (event/snapshot store).
-
-## Mapping
-
-| SRC | Nostro |
-|---|---|
-| `AuditLog` model + Filament resource | Activity / StoredEvent / Snapshot |
-| `AuditLogger` service | pattern activitylog già in Laraxot |
-
-## Gap
-
-- Allineare UI audit business alle resource SRC solo se manca vista operativa
-- Settings di Platform → vedi Tenant (`gestionale-platform-mapping.md`)
-
-### `git-conflicts-resolution-summary.md` — Risoluzione Conflitti Git - Modulo Activity
+**Activity vs Platform.AuditLog: Mappatura e Gap Analysis**
 
 
-# Risoluzione Conflitti Git - Modulo Activity
+**`gestionale-platform-audit-mapping.md` — Platform AuditLog (SRC) vs Activity**
 
-## Data Risoluzione
-4 Agosto 2025 - 11:23:36
 
-## File Risolti
+**`git-conflicts-resolution-summary.md` — Risoluzione Conflitti Git - Modulo Activity**
 
-### File di Traduzione
-- `lang/it/activity.php` - Traduzioni complete per navigazione, campi e azioni
-- `lang/it/stored_event.php` - Traduzioni per eventi memorizzati
 
-### Documentazione
-- `docs/README.md` - Documentazione principale del modulo
-- `docs/event-sourcing.md` - Architettura event sourcing
+**Documentazione**
+
 - `docs/use_cases/prediction_market/` - Documentazione completa casi d'uso
 
-## Modifiche Applicate
-
-### Traduzioni Activity
-
-### `git-conflicts-resolution-sumy.md` — Risoluzione Conflitti Git - Modulo Activity
+**`git-conflicts-resolution-sumy.md` — Risoluzione Conflitti Git - Modulo Activity**
 
 
-# Risoluzione Conflitti Git - Modulo Activity
-
-## Data Risoluzione
-4 Agosto 2025 - 11:23:36
-
-## File Risolti
-
-### File di Traduzione
-- `lang/it/activity.php` - Traduzioni complete per navigazione, campi e azioni
-- `lang/it/stored_event.php` - Traduzioni per eventi memorizzati
-
-### Documentazione
-- `docs/README.md` - Documentazione principale del modulo
-- `docs/event-sourcing.md` - Architettura event sourcing
-- `docs/use_cases/<nome progetto>ion_market/` - Documentazione completa casi d'uso
-
-## Modifiche Applicate
-
-### Traduzioni Activity
-
-### `git-multi-org-sync-handoff.md` — Handoff — multi-org sync (STORY-003)
+**`git-multi-org-sync-handoff.md` — Handoff — multi-org sync (STORY-003)**
 
 
-# Handoff — multi-org sync (STORY-003)
-
-## Scopo
-
-Allineare questo owner ai remote raggiungibili (**0 0**, working tree clean) e documentare decisioni di sessione 2026-07-21.
-
-## Perché
-
-Un tree dirty o un remote dietro/avanti **non** è sincronizzato, anche se l’altro org è a posto. Su PTVX i path vivono in `gitmodules.ini` con org `provtv` (+ `laraxot` se esiste).
-
-## Link
-
-| Tipo | URL |
-|------|-----|
-| Issue owner | https://github.com/provtv/module_activity_fila5/issues/15 |
-| Discussion | https://github.com/provtv/base_ptv_fila5/discussions/204 |
-| Hub base issue | https://github.com/provtv/base_ptv_fila5/issues/203 |
-| Hub base discussion | https://github.com/provtv/base_ptv_fila5/discussions/204 |
-| Story monorepo | `docs/stories/STORY-003-multi-org-sync-geo-boundary-bashscripts.md
-
-### `glossary.md` — Glossario di dominio Activity
+**`glossary.md` — Glossario di dominio Activity**
 
 
-# Glossario di dominio Activity
+**Glossario di dominio Activity**
 
 Termini verificati nel codice con `rg`. Se glossario e codice divergono vale il codice.
 Percorsi relativi a `laravel/Modules/Activity/`.
-
-| Termine | Significato | Nel codice |
-|---|---|---|
 | Attivita' (Activity) | Riga di audit: cosa e' successo (`description`, `event`), a quale record (`subject_*`), chi l'ha causato (`causer_*`), con `properties`. | `app/Models/Activity.php`, risorsa `app/Filament/Resources/ActivityResource.php` |
 | Subject | Record Eloquent su cui e' avvenuta l'attivita'. | colonne `subject_type`, `subject_id` di `Activity` |
 | Causer | Utente che ha causato l'attivita'; se non indicato si usa `Auth::id()`. | colonne `causer_type`, `causer_id`, `LogActivityAction::execute()` |
 | Log name / tipo | Etichetta con cui l'attivita' e' regist
 
-### `guida-migrazione-step-by-step.md` — Activity Module - Guida Step-by-Step Migrazione Filament 4
+**`guida-migrazione-step-by-step.md` — Activity Module - Guida Step-by-Step Migrazione Filament 4**
 
 
-# Activity Module - Guida Step-by-Step Migrazione Filament 4
+**Step 1: Environment Preparation**
 
-## 🎯 Panoramica della Migrazione
-
-Il modulo Activity gestisce logging delle attività utente con Spatie Activity Log. La migrazione a Filament 4 migliorerà significativamente performance e UX per visualizzazione/analisi degli activity logs.
-
----
-
-## 📋 Pre-Migrazione Checklist
-
-### Step 1: Environment Preparation
-```bash
-# 1.1 - Backup del modulo
-cp -r Modules/Activity/ backup_activity_module/
-git branch activity-filament-4-migration
-
-# 1.2 - Verificare dipendenze Spatie
-composer show spatie/laravel-activitylog
-
-
+```text
 ### `html2pdf/advanced.md` — Html2Pdf — advanced
-
-
 # Html2Pdf — advanced
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ advanced.md
-
 ### `html2pdf/laravel.md` — Html2Pdf — laravel
-
-
 # Html2Pdf — laravel
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ laravel.md
-
 ### `html2pdf/security.md` — Html2Pdf — security
-
-
 # Html2Pdf — security
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ SECURITY.md
-
 ### `html2pdf/styling.md` — Html2Pdf — styling
-
-
 # Html2Pdf — styling
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ styling.md
-
 ### `html2pdf/usage.md` — Html2Pdf — usage
-
-
 # Html2Pdf — usage
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ usage.md
-
 ### `index-generated-2.md` — Activity Module Documentation Index
-
-# Activity Module Documentation Index
-
-**Stats**: 698 files | 20 categories | Last update: 2026-07-28 10:45
-
-## Quick Navigation
-
-- [Root Documentation](.) | [Wiki](wiki/) | [Architecture](architecture/) | [Use Cases](use_cases/) | [Tasks](tasks/)
-- [Roadmap](roadmap/) | [Development](development/) | [Schema](schema/) | [Testing](testing/)
-
-## Documentation by Category
-
-### Root (292 files)
-
-Strategic, foundational, and consolidated documentation at module level:
-
-**Core Documentation** (Key files)
   - [architecture-3.md](architecture-3.md) — System architecture and design patterns
   - [api-2.md](api-2.md) — API reference and endpoints
   - [database-schema-2.md](database-schema-2.md) — Database schema definitions
-  - [QUICK-START.md](QUICK-START.md) — Quick start guide
-
 ### `index-generated.md` — Activity Module Documentation Index
-
-# Activity Module Documentation Index
-
-**Stats**: 698 files | 20 categories | Last update: 2026-07-28 10:45
-
-## Quick Navigation
-
-- [Root Documentation](.) | [Wiki](wiki/) | [Architecture](architecture/) | [Use Cases](use_cases/) | [Tasks](tasks/)
-- [Roadmap](roadmap/) | [Development](development/) | [Schema](schema/) | [Testing](testing/)
-
-## Documentation by Category
-
-### Root (292 files)
-
-Strategic, foundational, and consolidated documentation at module level:
-
-**Core Documentation** (Key files)
-  - [architecture.md](architecture.md): System architecture and design patterns
   - [api-2.md](api.md): API reference and endpoints
-  - [database-schema.md](database-schema.md): Database schema definitions
-  - [quick-start.md](quick-start.md): Quick start guide
-
 ### `integration.md` — Integration
-
-
-# Integration
-
 ### `investigation/activity-investigation.md` — Investigation: Activity Audit Log
-
-# Investigation: Activity Audit Log
-
-## Problem Statement
-Il sistema Activity attualmente non dispone di un audit log completo per tracciare lo stato delle segnalazioni nel tempo. Sono presenti solo stati singoli senza tracciamento temporale intermedio.
-
-## Current State
-- Sono presenti documenti BMAD storici (STORY-401 in Fixcity) ma non nel modulo Activity
-- Il modulo Activity ha architettura consolidata (Filament, Folio, Actions) ma manca la funzionalità audit trail temporale
-- I competitor (FixMyStreet, SeeClickFix, Decoro Urbano) hanno tutti sistemi di timeline completi
-
-## Root Cause Analysis
-- Il modello dati non include timestamp per stati intermedi (solo stato finale `status` enum)
-- Non esiste un'Action per registrare i cambiamenti di stato
 - Non esiste una Folio page per visuali
-
 ### `investigation/investigation.md` — Investigation: Audit Log Completamento Workflow
-
-# Investigation: Audit Log Completamento Workflow
-
-## Problem Statement
-Analisi delle feature mancanti nel modulo Activity.
-
-## Current State
-- Documentazione esistente: 40 stories
-- Architettura: Actions,Adapters,Console,Contracts,Datas,Enums,Events,Exceptions,Filament,Http,Listeners,Models,Providers,Support,Traits,View,
-
-## Feature Missing
-1. Feature A - descrizione
-2. Feature B - descrizione
-3. Feature C - descrizione
-
-## Proposed Solution
-- Implementare le feature A/B/C usando le regole BMAD
-- Seguire: no controller, no services layer, module providers manifest
-
-## Acceptance Criteria
-- [ ] APCA contrast ≥75 body, ≥45 large-bold
-
 ### `jpgraph-class-reference-comprehensive-analysis.md` — 📚 JpGraph Class Reference - Analisi Completta 2024
-
-
-# 📚 JpGraph Class Reference - Analisi Completta 2024
-
-## 🎯 **Introduzione alla Documentazione JpGraph**
-
-La documentazione ufficiale JpGraph Class Reference (https://jpgraph.net/download/manuals/classref/) è una risorsa estremamente dettagliata che copre tutte le classi principali, metodi disponibili e funzionalità avanzate della libreria grafica PHP.
-
-## 📋 **Struttura della Documentazione**
-
-### **1. Classi Principali**
-
-#### **Graph Class**
-La classe `Graph` è la classe base per tutti i grafici in JpGraph. Fornisce metodi per:
-- Creazione e configurazione del contesto grafico
-- Impostazione delle dimensioni e del formato
-- Configurazione delle scale e degli assi
-- Aggiunta di plot e elementi grafici
-
-**Metodi Principali:**
-```php
-
-### `jpgraph-guide.md` — JpGraph 4.4.2 Guide
-
-
-# JpGraph 4.4.2 Guide
-
-## Overview
-JpGraph 4.4.2 is a PHP charting library with 200+ functions for server-side chart generation with PDF embedding support.
-
-## Installation
-```bash
-composer require jpgraph/jpgraph
 ```
 
-## Key Features
-- 200+ chart functions
-- Server-side chart generation
-- PDF embedding support
-- Multi-language support
-- Advanced interpolation
-- Image map support
-- Multi-Y axis support
+**`jpgraph-guide.md` — JpGraph 4.4.2 Guide**
 
 
-### `jpgraph.md` — jpgraph
+**`jpgraph.md` — jpgraph**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/jpgraph-guide.txt
-
-### `laravel-13-upgrade.md` — Upgrade Laravel 13 - Activity 🐄✨
+**`laravel-13-upgrade.md` — Upgrade Laravel 13 - Activity 🐄✨**
 
 
-# Upgrade Laravel 13 - Activity 🐄✨
+**🛠️ Modifiche Eseguite**
 
-## 🎯 Visione Architetturale
-L'upgrade a Laravel 13 per il modulo **Activity** non è un mero aggiornamento tecnico, ma un atto di purificazione zen. Seguendo i dettami della **Super Mucca**, ogni riga di codice è stata meditata per raggiungere la massima indipendenza.
-
-## 🧘 Principi Applicati
-1.  **Isolamento (SOLID)**: Il modulo dichiara ora esplicitamente le proprie dipendenze, riducendo l'accoppiamento con il core.
-2.  **Semplicità (KISS)**: Rimossi i wrapper obsoleti e le dipendenze ridondanti.
-3.  **Memoria (Documentation)**: Questo documento funge da memoria persistente dell'evoluzione del modulo.
-
-## 🛠️ Modifiche Eseguite
-- [x] **PHP ^8.4**: Allineamento ai requisiti di Laravel 13.
 - [x] **composer.json**: Aggiornato con `laravel/framework: ^13.0`
 
-### `launch-plan.md` — Product Launch Plan: Activity Module
+**`launch-plan.md` — Product Launch Plan: Activity Module**
 
 
-# Product Launch Plan: Activity Module
-
-## 🚀 Launch Overview
-- **Launch Date:** Q2 2026
-- **Launch Lead:** @CoreTeam
-
-## 🎯 Launch Goals
-- Deploy stable version of Activity Module.
-
-### `logging-optimization-2.md` — Activity Module - Logging Optimization
+**`logging-optimization-2.md` — Activity Module - Logging Optimization**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/logging-optimization.md
-# Activity Module - Logging Optimization
-
-## Current Issues
-
-### Excessive Logging in ActivityLogger
-
-```php
-// app/Actions/ActivityLogger.php:64
-Log::info('Activity logged', ['activity_id' => $id]);
-
-// app/Actions/ActivityLogger.php:225
-Log::info('Old activities cleaned', ['count' => $count]);
-```
-
-### Performance Impact
-
-- **Database Write**: Activities are already saved to database
-- **Double Writing**: Both database AND log file
-
-### `logging-optimization.md` — Current Issues
+**Activity Module - Logging Optimization**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/logging-optimization.md# Activity Module - Logging Optimization
+**`logging-optimization.md` — Current Issues**
 
-## Current Issues
 
-### Excessive Logging in ActivityLogger
+**`manuale-uso-attori.md` — Manuale d'uso per attori**
 
-```php
-// app/Actions/ActivityLogger.php:64
-Log::info('Activity logged', ['activity_id' => $id]);
 
-// app/Actions/ActivityLogger.php:225
-Log::info('Old activities cleaned', ['count' => $count]);
-```
+**Manuale d'uso per attori**
 
-### Performance Impact
 
-- **Database Write**: Activities are already saved to database
-- **Double Writing**: Both database AND log file
-- **Unnecessary Overhead**: Log calls add ~5-10ms per activity
-
-### `manuale-uso-attori.md` — Manuale d'uso per attori
-
-# Manuale d'uso per attori
-
-## Scopo
+**Scopo**
 
 Activity registra attivita', eventi e snapshot e offre risorse Filament e consultazione dei log. L'accesso alle risorse e' espresso da permessi granulari; il log viewer ha una regola separata.
 
-## Attori e capacita'
+**Attori e capacita'**
 
 | Attore | Capacita' verificata | Verifica |
-|---|---|---|
 | Ospite | N/A verificato. | Le policy richiedono un `UserContract`; il log viewer rifiuta un utente non compatibile. |
 | Utente normale autenticato | Puo' eseguire ogni azione per cui possiede il relativo permesso (`activity.*`, `stored_event.*`, `snapshot.*`); senza permesso N/A verificato. | [ActivityPolicy](../app/Models/Policies/ActivityPolicy.php#L15-L65), [StoredEventPolicy](../app/Models/Policies/StoredEventPolicy.php), [SnapshotPolicy](../app/Models/Policies/SnapshotPolicy
 
-### `manuals/manuale-utente.md` — Manuale d'uso per attori
-
+**`manuals/manuale-utente.md` — Manuale d'uso per attori**
 
 > Screenshot reale del front office FixCity, verificato il 23 novembre 2026. Per questo modulo è una superficie condivisa: il manuale non attribuisce al modulo una UI propria se non documentata dalle fonti.
-
 ![Screenshot reale del front office](assets/front-office-home.png)
 
-# Manuale d'uso per attori
+**Manuale d'uso per attori**
 
-## Scopo
+
+**Scopo**
 
 Activity registra attivita', eventi e snapshot e offre risorse Filament e consultazione dei log. L'accesso alle risorse e' espresso da permessi granulari; il log viewer ha una regola separata.
 
-## Attori e capacita'
+**Attori e capacita'**
 
 | Attore | Capacita' verificata | Verifica |
-|---|---|---|
 | Ospite | N/A verificato. | Le policy richiedono un `UserContract`; il log viewer rifiuta un utente non compatibile. |
 | Utente normale autenticato | Puo' eseguire ogni azione per cui possiede il relativo per
 
-### `manuals/user-manual.md` — Manuale utente Activity
+**`manuals/user-manual.md` — Manuale utente Activity**
 
 
-# Manuale utente Activity
+**Manuale utente Activity**
 
 Integra il manuale actor-oriented. Activity conserva audit, eventi e snapshot usati dai moduli autorizzati.
 
-## Attori e uso
+**Attori e uso**
 
 | Attore | Uso verificato |
-|---|---|
 | Utente normale/gruppo | Non gestisce direttamente l'audit; le proprie operazioni possono essere registrate. |
 | Operatore/admin/auditor | Consulta attività secondo policy e risorse esposte. |
 | Super-admin | Governa accesso globale all'audit. |
-
 La cronologia non va modificata per correggere una visualizzazione.
 
-## Evidenza visuale reale
+**Evidenza visuale reale**
 
 ![Schermata reale documentata del modulo Activity](../../screenshots/event-detail-page.png)
-
 Schermata reale presente nella documentazione del modulo.
 
-### `mcp-configuration.md` — MCP Server Configuration - Activity Module
+**`mcp-configuration.md` — MCP Server Configuration - Activity Module**
 
 
-# MCP Server Configuration - Activity Module
-
-
-**Status**: ✅ Configured
-**MCP Servers**: Asana, ClickUp, Filesystem, Database, Redmine (Planned)
-
----
-
-## 📋 Overview
-
-The Activity module's MCP configuration enables AI assistants to interact with:
-- **Asana Work Graph** - Task and project management
-- **ClickUp Workspace** - Advanced task workflows and time tracking
-- **Redmine** - Project management (planned, requires self-hosted instance)
-- **Filesystem** - Direct file access
-- **Database** - SQLite queries for data inspection
-
----
-
-
-### `mcp-server-recommended.md` — MCP Server Consigliati per il Modulo Activity
-
+**`mcp-server-recommended.md` — MCP Server Consigliati per il Modulo Activity**
 
 See canonical documentation: mcp-server-recommended-2.md
-title: "MCP Server Consigliati per il Modulo Activity"
-type: note
-status: stub
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "mcp server consigliati per il modulo activity activity"
----
-
 See canonical documentation: mcp-server-recommended-2.md
 
-
-# MCP Server Consigliati per il Modulo Activity
-
-## Scopo del Modulo
-Gestione delle attività utente, log, cron e tracciamento eventi.
-
-## Server MCP Consigliati
-- `memory`: Per tracciare lo stato temporaneo delle attività.
-
-### `merge-conflict-files-list.md` — merge-conflict-files-list
+**`merge-conflict-files-list.md` — merge-conflict-files-list**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/merge-conflict-files-list.md
-
-### `merge-conflicts-list.md` — Merge conflict markers — file list
+**`merge-conflicts-list.md` — Merge conflict markers — file list**
 
 
-# Merge conflict markers — file list
-
-Elenco dei file trovati contenenti marker di merge (<<<<<<<, >>>>>>>, .merge_file). Seguire la lista per assegnare task agli agenti.
-
-## Lista (auto-generata)
-
-- memory/MEMORY.md
-- _bmad/bmm/4-implementation/bmad-create-story/stories/1-1-segnalazione-ui-ux-improvement.md
-- laravel/Themes/Sixteen/public/manifest.json
-- docs/wiki/concepts/no-docs-archive-rule.md
-- docs/wiki/index.md
-- docs/wiki/log.md
-- laravel/Themes/Sixteen/docs/wiki/index.md
-- laravel/Themes/Sixteen/docs/wiki/log.md
-- laravel/Modules/Lang/docs/module-analysis.md
-- laravel/Modules/Lang/docs/translatable/json-content-translation.md
-- laravel/Modules/Lang/docs/module.md
-- laravel/Modules/Notify/docs/wiki/index.md
-- laravel/Modules/Geo/resources/js/components/coordinate-picker-styles.js
-
-### `metodi-duplicati-analisi-2.md` — metodi-duplicati-analisi-2
-
-
-**Powered by**: Super Mucca AI 🐄✨
-**Versione**: 2.0 ULTIMATE
-**Confidenza**: 99.9% (Dati Reali dal Codice)
-
----
+**`metodi-duplicati-analisi-2.md` — metodi-duplicati-analisi-2**
 
 See canonical documentation: metodi-duplicati-analisi-3.md
 
-### `metodi-duplicati-analisi.md` — Metodi Duplicati: Analisi Activity
+**`metodi-duplicati-analisi.md` — Metodi Duplicati: Analisi Activity**
 
 
-# Metodi Duplicati: Analisi Activity
-
-Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modulo **Activity**, estratti dal report globale generato da `/tmp/metodi_duplicati_domain_report.md`.
-
-## Metodo: `before` (14 occorrenze)
-
-**Moduli coinvolti:** Activity, Gdpr, Job, Lang, Media, Performance, Progressioni, Setting, Sigma, Tenant, UI, User, Xot
-
-**File in Activity:**
-
-- `./laravel/Modules/Activity/app/Models/Policies/ActivityBasePolicy.php`
-
-[Riflessione: Presente in 13 moduli diversi: forte candidato per refactoring in trait/modulo Xot o helper condiviso]
-
----
-
-## Metodo: `user` (10 occorrenze)
-
-**Moduli coinvolti:** Activity, Job, Rating, User, Xot
-
-### `metodiuplicati-analisi.md` — metodiuplicati-analisi
+**`metodiuplicati-analisi.md` — metodiuplicati-analisi**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/metodi-duplicati-analisi-Modules.md
-
-### `migration-filament.md` — migration-filament
+**`migration-filament.md` — migration-filament**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep
-
-### `migration-policy.md` — Migration Policy
+**`migration-policy.md` — Migration Policy**
 
 
-# Migration Policy
+**Principi**
 
-Regola canonica di progetto: [`docs/wiki/concepts/no-legacy-folders-code.md`](../../../../docs/wiki/concepts/no-legacy-folders-code.md)
-— vietate cartelle `Legacy/`, `Old/`, `Deprecated/`, `Archive/`, e in generale
-qualunque albero parallelo per "codice vecchio" (anche `_bak/`, anche se il
-guard automatico controlla solo i nomi espliciti `legacy|deprecated|archive|old`).
-La logica: un albero parallelo raddoppia la superficie da mantenere e rende
-ambiguo cosa sia la SSoT. La cronologia vive in Git, non in cartelle.
-
-## Principi
-
-1. **Una sola migration owner per modello** — tutte le modifiche consolidate nel file `create_*` più recente
-2. **Niente prefissi `add_*`, `fix_*`, `update_*`** — usare sempre il pattern `create_*` con `XotBaseMigration`
 3. **Mai cancellare** —
 
-### `migration-spatie-integration.md` — Migration Spatie Activity Log Integration
+**`migration-spatie-integration.md` — Migration Spatie Activity Log Integration**
 
 
-# Migration Spatie Activity Log Integration
+**✅ Pattern Corretto per activity_log**
 
-## Gestione Tabella activity_log
-
-Il modulo Activity utilizza Spatie Laravel Activity Log. La tabella `activity_log` è gestita dal pacchetto ma richiede adattamenti per UUID.
-
-### ✅ Pattern Corretto per activity_log
-
-```php
-<?php
-
-declare(strict_types=1);
-
-use Illuminate\Database\Schema\Blueprint;
-use Modules\Xot\Database\Migrations\XotBaseMigration;
-
-return new class extends XotBaseMigration
-{
-    public function up(): void
-
+```text
 ### `migrations.md` — Activity: Migrazioni
-
-# Activity: Migrazioni
-
-Bridge minimale alla **fonte canonica**:
-
-> **docs/wiki/rules/migration-convention-zen.md**
-
-Non duplicare la filosofia qui. Questa pagina è solo un ponte.
-
----
-
-## Regola rapida per Activity
-
-- Tutte le migrazioni estendono `XotBaseMigration`
-- Nessun `protected $connection` (si ricava dal modello)
-- Nomi file: `YYYY_MM_DD_HHMMSS_create_<tabella>_table.php`
-- Parità: 1 migrazione = 1 modello = 1 seeder = 1 factory
-
-## Riferimenti
-
-- Regola tecnica: `.kilo/rules/migration-xot-base-standard.md`
-
 ### `migrazione-filament.md` — migrazione-filament
-
-
-See canonical documentation: ../../../Themes/docs/shared-components/migrazione-filament-4-Modules.md
-
 ### `model-classification.md` — Activity Module - Model Classification
-
-
-# Activity Module - Model Classification
-
-## Business-Relevant Models (Require Factories/Seeders)
-
-### ✅ Core Business Entities
-- **Activity** - User activity tracking
-- **Snapshot** - System state snapshots
-- **StoredEvent** - Event sourcing storage
-
-## Base Classes (No Factories/Seeders Needed)
-
-### ⚠️ Abstract Base Classes
-- **BaseActivity** - Abstract base for activity models
-- **BaseSnapshot** - Abstract base for snapshot models
-- **BaseStoredEvent** - Abstract base for stored events
-
-## Recommendations
-- Only create factories/seeders for concrete business entities (Activity, Snapshot, StoredEvent)
-- Base classes should not have factories as they're not instantiable
-
 ### `model-factory-seeder-audit.md` — Model/Factory/Seeder Audit
-
-
-# Model/Factory/Seeder Audit
-
-Generated: 2025-08-22 16:20
-Generated: [DATE] 16:20
-
-## Coverage
-- Models: Activity, Snapshot, StoredEvent
-- Factories: present for all 3
-- Seeders: `ActivityDatabaseSeeder.php` exists, but no direct model usage detected
-
-## Missing
-- Model-specific seeding for: Activity, Snapshot, StoredEvent (populate realistic samples)
-
-## Candidates likely non-business-critical
-- None. All three are infrastructural but used by activity tracking.
-
-## Actions
-- Add seeding inside `Modules/Activity/database/seeders/ActivityDatabaseSeeder.php`
-- Keep factories updated with strict typing
-
 ### `models-analysis.md` — Models Analysis - Activity Module
-
-
-# Models Analysis - Activity Module
-
-## Factory e Seeder Status
-
-### Models con Factory ✅ (3/7)
-- Activity - ActivityFactory
-- Snapshot - SnapshotFactory
-- StoredEvent - StoredEventFactory
-
-### Models senza Factory ❌ (4/7)
-- BaseActivity - Abstract base class (no factory needed)
-- BaseModel - Abstract base class (no factory needed)
-- BaseSnapshot - Abstract base class (no factory needed)
-- BaseStoredEvent - Abstract base class (no factory needed)
-
-### Seeders Status ✅ (1)
-- ActivityDatabaseSeeder - Main seeder for module
-
-## Models Business Logic Analysis
-
 ### `models-factory-seeder-analysis.md` — Analisi Modelli, Factory e Seeder - Modulo Activity
-
-
-# Analisi Modelli, Factory e Seeder - Modulo Activity
-
-## Riepilogo Modelli
-
-### Modelli Presenti
-1. **Activity** - Estende `Spatie\Activitylog\Models\Activity`
-2. **StoredEvent** - Estende `Spatie\EventSourcing\StoredEvents\Models\EloquentStoredEvent`
-3. **Snapshot** - Estende `BaseSnapshot`
-
-### Factory Presenti
-- ✅ **ActivityFactory** - Presente
-- ✅ **StoredEventFactory** - Presente
-- ✅ **SnapshotFactory** - Presente
-
-### Seeder Presenti
-- ✅ **ActivityDatabaseSeeder** - Seeder principale del modulo
-
-## Stato di Completezza
-
-
 ### `module-analysis-2.md` — Modulo Activity - Logging e Event Sourcing
-
-
-# Modulo Activity - Logging e Event Sourcing
-
-## Scopo Principale
-
-Il modulo **Activity** fornisce un sistema completo di **activity logging e event sourcing** per il monolite Laraxot. Traccia tutte le operazioni significative del sistema con storage ottimizzato e capacità di auditing.
-
-## Funzionalità Implementate
-
-### ✅ Core Logging System
-1. **Spatie ActivityLog Integration**
-   - Logging automatico delle operazioni CRUD
-   - Configurazione per哪些 modelli tracciare
-   - Custom activity descriptions
-   - Causalità e relazioni eventi
-
-2. **Event Sourcing Pattern**
-   - Spatie Event Sourcing integration
-   - Stored events reconstruction
-   - Snapshot management
-
 ### `module-analysis.md` — Modulo Activity - Logging e Event Sourcing# Activity Module - Comprehensive Analysis
-
 # Modulo Activity - Logging e Event Sourcing# Activity Module - Comprehensive Analysis
-
-## Scopo Principale
-
-Il modulo **Activity** fornisce un sistema completo di **activity logging e event sourcing** per il monolite Laraxot. Traccia tutte le operazioni significative del sistema con storage ottimizzato e capacità di auditing.
-
-## Funzionalità Implementate
-
-### ✅ Core Logging System
-1. **Spatie ActivityLog Integration**
-   - Logging automatico delle operazioni CRUD
-   - Configurazione per哪些 modelli tracciare
-   - Custom activity descriptions
-   - Causalità e relazioni eventi
-
-2. **Event Sourcing Pattern**
-   - Spatie Event Sourcing integration
-   - Stored events reconstruction
-   - Snapshot management
-   - Event replay capabilities
-
 ### `module-path-assets-resolution.md` — Activity Module - Path Assets Resolution
-
-
-# Activity Module - Path Assets Resolution
-
-**Data Creazione**: 2026-01-02
-**Data Creazione**: [DATE]
-**Status**: ✅ RESOLVED
-**Versione**: 1.0.0
-
-## 🚨 Problema
-
-### Errore Originale
 ```
-Module path not found:
-name:[Activity]
-generatorPath:[assets]
-relativePath:[resources/assets]
-error_message:[Target class [cache] does not exist.]
-```
-
-### Causa
-
+```text
 ### `module.md` — module
-
-
-**Versione**: v2.5.0-beta
-**Stato**: Production Ready with Compliance Enhancement
-
 ### `modules-optimization-analysis.md` — 📊 Activity Module - Optimization Analysis
+```
+
+**`multi-org-sync-laraxot-provtv.md` — Sincronizzazione multi-organizzazione (laraxot + provtv)**
 
 
-# 📊 Activity Module - Optimization Analysis
+**Problemi riscontrati e risolti**
 
-## 🎯 Current Status
-**GOOD** - Well-structured event sourcing implementation with Spatie packages
-
-## 📈 Priority Score: 7/10
-- ✅ Solid architecture foundation
-- ⚠️ Configuration hardcoding issues
-- ⚠️ Performance optimization needs
-- ✅ Good test coverage potential
-
-## 🔥 Top 5 Optimization Priorities
-
-### 1. **Fix Database Connection Hardcoding**
-**Impact: High** | **Effort: Low**
-```php
-// ❌ Current problematic pattern
-protected $connection = 'activity';
-
-
-### `multi-org-sync-laraxot-provtv.md` — Sincronizzazione multi-organizzazione (laraxot + provtv)
-
-
-# Sincronizzazione multi-organizzazione (laraxot + provtv)
-
-## Cosa è stato fatto
-
-Questo repository è tracciato da due remote GitHub (`laraxot` = org upstream canonica,
-`provtv` = org operativa del progetto ptvx). Il 2026-07-21 è stata eseguita una
-sincronizzazione completa seguendo `bashscripts/tools/prompts/02-gitmodules-sync.md`:
-fetch di tutti i remote, quality gates (PHPStan L10, PHPMD), risincronizzazione dopo ogni modifica.
-
-## Problemi riscontrati e risolti
-
-- **Clone shallow**: il repo era stato clonato con storia troncata, causando push
-  respinti (`did not receive expected object`). Fix: `git fetch --unshallow` su tutti i remote.
-- **Storie scollegate ("unrelated histories")**: alcuni repo avevano un branch `dev`
   remoto rigenerato senza antenato comune con la storia locale.
 
-### `nested-resources.md` — Activity Module - Nested Resource Implementation Guide
+**`nested-resources.md` — Activity Module - Nested Resource Implementation Guide**
 
 
-# Activity Module - Nested Resource Implementation Guide
-
-## Overview
-
-The Activity module provides comprehensive activity logging and audit trail functionality using the spatie/laravel-activitylog package. Nested resources in this module focus on organizing activity logs by context and subject, enabling better audit trails and system monitoring.
-
-## Current Relationship Structure
-
-### Activity Model Relationships (from spatie/laravel-activitylog)
-- `Activity` belongsTo `Subject` (morphTo - any model that was affected)
-- `Activity` belongsTo `Causer` (morphTo - user or model that caused the activity)
-- `Activity` belongsTo `Team` (for multi-tenancy support)
-
-### Subject Relationships (any model that can be logged)
-- Models that use `LogsActivity` trait have many activities as subject
-- Us
-
-### `nestedset-migration-best-practices.md` — NestedSet Migration Best Practices - Activity Module
+**`nestedset-migration-best-practices.md` — NestedSet Migration Best Practices - Activity Module**
 
 
-# NestedSet Migration Best Practices - Activity Module
+**Pattern per Activity Categories**
 
-## Overview
-
-Questo documento descrive le best practices per implementare migrazioni con strutture ad albero (nested sets) nel modulo Activity utilizzando il pacchetto `kalnoy/laravel-nestedset`.
-
-## Pattern per Activity Categories
-
-```php
-<?php
-
-use Illuminate\Database\Schema\Blueprint;
-use Kalnoy\Nestedset\NestedSet;
-use Modules\Xot\Database\Migrations\XotBaseMigration;
-
-return new class extends XotBaseMigration
-{
-    protected ?string $model_class = \Modules\Activity\Models\ActivityCategory::class;
-
-
+```text
 ### `no-ai-tool-scaffold-dirs.md` — Perché queste cartelle non devono esistere qui
-
-
-# Perché queste cartelle non devono esistere qui
-
-Regola canonica: [module-theme-root-cleanup.md: Rule 5](../../../../docs/wiki/rules/module-theme-root-cleanup.md).
-
-Rimosse in questo modulo: `_docs/`, `scripts/`, `bashscripts/`, `docs/archive|archived|legacy|workbench/`, `.circleci/`, `.claude-audit/`, `tests/.claude-audit/`, `_bmad-output/`, `test-results/`, `.devcontainer/`, `.kilocode/`, `.kiro/`, `.ralph/` (dove presenti) e aggiunte al `.gitignore` di questo modulo.
-
 **Perché**: questo modulo vive anche come repo Git indipendente (multi-repo); ogni agente/tool AI o pipeline CI che gira in quella root scrive lì la propria cache/scaffold locale (skill `.kiro/`, output `_bmad-output/`, stato `.ralph/`, audit `.claude-audit/`, log `test-results/`), ignorando che quella root è in realtà u
-
 ### `no-git-lfs.md` — Git LFS non si usa in questo progetto
-
-
 # Git LFS non si usa in questo progetto
-
 Vale per il repo root, per `bashscripts/` e per ogni modulo e tema. Questo modulo non fa
 eccezione.
-
-## La regola
-
 I binari: immagini, font, PDF, archivi: si versionano come **blob git normali**.
-
 Vietato:
-
 - aggiungere `filter=lfs diff=lfs merge=lfs` in un qualunque `.gitattributes`;
 - eseguire `git lfs install` o `git lfs track` dentro questo repo;
 - committare come contenuto di un file il testo `version https://git-lfs.github.com/spec/v1`.
-
 ## Perche'
-
 Non e' una preferenza di stile, e' il risultato di incidenti ripetuti.
-
-
 ### `on-demand-pattern.md` — On-Demand Pattern — Module **Activity**
-
-
-# On-Demand Pattern — Module **Activity**
-
-**Fonte canonica**: [../../docs/wiki/rules/on-demand-pattern.md](../../../../docs/wiki/rules/on-demand-pattern.md)
-
-## Principio
-
-Questo Module segue il **pattern on-demand** per rules, skills, commands e memories:
-
-- ✅ **Vivono solo nel wiki** — ../../docs/wiki/
-- ✅ **Caricati on-demand** — via trigger map o
-- ❌ **NON pre-caricati** — mai embeddare nei bootstrap files
-- ❌ **Nessuna duplicazione** — wiki = sorgente di verità unica
-
-## Perché On-Demand?
-
-1. **Contesto minimo** — Carico solo le regole pertinenti al task corrente
-2. **Token efficient** — Nessun carico inutile all'avvio (~50K → ~2K token)
-3. **Scalabile** — Aggiungere nuove rules non richiede modifiche ai bootstrap
-4. **Manutenibile** — Una sola fonte di verità (wiki)
-
 ### `optimization-analysis.md` — Analisi di Ottimizzazione - Modulo Activity
-
-
-# Analisi di Ottimizzazione - Modulo Activity
-
-## 🎯 Principi Applicati: DRY + KISS + SOLID + ROBUST + Laraxot
-
-### 📊 Stato Attuale
-- **Sistema di tracking** completo con 100+ eventi predefiniti
-- **Audit trail** dettagliato per compliance
-- **Real-time monitoring** con broadcasting
-- **Analytics** avanzate per business intelligence
-
-## 🚨 Problemi Identificati
-
-### 1. **Performance Issues**
-- **N+1 queries** su relazioni activity
-- **Mancanza di indici** su colonne frequentemente filtrate
-- **Cache non ottimizzato** per query ripetitive
-
-### 2. **Architettura**
-- **Event listeners** non ottimizzati
-
 ### `ottimizzazioni-correzioni.md` — Activity Module - Ottimizzazioni e Correzioni
+```
+
+**`ottimizzazioni-dry-kiss.md` — Ottimizzazioni DRY + KISS - Modulo Activity**
 
 
-# Activity Module - Ottimizzazioni e Correzioni
+**Problemi Identificati**
 
-## Panoramica
-Il modulo Activity gestisce il logging delle attività utilizzando Spatie Activity Log e Event Sourcing. L'analisi rivela diverse aree di miglioramento.
-
-## 🔧 Ottimizzazioni Tecniche
-
-### 1. Struttura Codebase
-**Problemi identificati:**
-- Presenza di numerose duplicazioni nei documenti (`*-duplicate.md`)
-- Directory `.git` annidata che potrebbe causare confusione
-- Struttura di test duplicata (`tests/tests/`)
-
-**Correzioni consigliate:**
-```bash
-# Rimuovere file duplicati
-rm -rf Modules/Activity/docs/archived/duplicates/
-rm -f Modules/Activity/docs/*-duplicate.md
-
-
-### `ottimizzazioni-dry-kiss.md` — Ottimizzazioni DRY + KISS - Modulo Activity
-
-
-# Ottimizzazioni DRY + KISS - Modulo Activity
-
-## Panoramica del Modulo
-Il modulo Activity gestisce il sistema di event sourcing e tracciamento delle attività nel sistema PTVX, con focus su performance e scalabilità.
-
-## Analisi Attuale
-
-### Problemi Identificati
-1. **Duplicazioni critiche**:
    - `event_sourcing.md` vs `event-sourcing.md` vs `event-sourcing-introduction-3.md`
    - `filament-errors-3.md` vs `filament-errors.md`
    - `mcp-server-recommended-3.md` vs `mcp-server-recommended.md`
-2. **File di test temporanei**: 10+ file `.txt` nella root del modulo
-3. **Configurazioni PHPStan duplicate**: 5 file di configurazione diversi
-4. **Documentazione frammentata**: 30+ file sparsi senza struttura logica
-5. **Inheritance inutile**: `BaseActivity` vuoto che estende `SpatieActivity`
-6. **
 
-### `pandoc-guide.md` — Pandoc Documentation Generation: Activity Module
+**`pandoc-guide.md` — Pandoc Documentation Generation: Activity Module**
 
 
-# Pandoc Documentation Generation: Activity Module
-
-This guide explains how to generate distributable documentation for the Activity module using Pandoc.
-
-## Installation
-
-Pandoc is installed at `~/.local/bin/pandoc`. Verify:
-
-```bash
-pandoc --version
-# pandoc 3.10.1
-# Features: +server +lua
-# Scripting engine: Lua 5.4
-```
-
-## Documentation Files
-
-Current module documentation:
+**`patterns.md` — Activity Module: Patterns**
 
 
-### `patterns.md` — Activity Module: Patterns
+**`performance-optimization.md` — Performance Optimization — Module Activity**
 
 
-# Activity Module: Patterns
-
-## Audit Trail Pattern
-
-✅ Log all state changes in Actions:
-```php
-class UpdateUserAction {
-    public function execute(User $user, array $data) {
-        $oldEmail = $user->email;
-        $user->update($data);
-
-        (new LogActivityAction)->execute([
-            'description' => 'Email changed',
-            'type' => 'user.email_changed',
-            'properties' => ['old' => $oldEmail, 'new' => $data['email']],
-        ]);
-    }
-}
-```
-
-### `performance-optimization.md` — Performance Optimization — Module **Activity**
+**`philosophy-complete.md` — Activity - Filosofia Completa: Logica, Religione, Politica, Zen**
 
 
-# Performance Optimization — Module **Activity**
-
-## Ottimizzazioni Applicate
-
-### 1. On-Demand Loading (principale)
-
-**Prima**: Bootstrap caricava tutte le rules (50K+ token)
-**Dopo**: Carico solo what's needed (~2K startup)
-
-```diff
-- 150+ rules embeddate in AGENTS.md
-+ 0 rules embeddate — tutte on-demand
-
-- 150+ rules embeddate in AGENTS.md
-+ 0 rules embeddate — tutte on-demand
-
-- 150+ rules embeddate in AGENTS.md+ 0 rules embeddate — tutte on-demand
-```
+**`philosophy.md` — Activity Module: Philosophy, Purpose, and Design Principles**
 
 
-### `philosophy-complete.md` — Activity - Filosofia Completa: Logica, Religione, Politica, Zen
+**🎯 Purpose and Core Responsibilities**
 
-
-# Activity - Filosofia Completa: Logica, Religione, Politica, Zen
-
-**Data Creazione**: 2025-12-23
-**Data Creazione**: [DATE]
-**Status**: Documentazione Filosofica Completa
-**Versione**: 1.0.0
-
-## 📋 Indice Filosofico
-
-1. [Logica (Logic)](#logica-logic)
-2. [Religione (Religion)](#religione-religion)
-3. [Politica (Politics)](#politica-politics)
-4. [Zen (Zen)](#zen-zen)
-5. [Manifestazioni Pratiche](#manifestazioni-pratiche)
-
----
-
-## 🧠 Logica (Logic)
-
-
-### `philosophy.md` — Activity Module: Philosophy, Purpose, and Design Principles
-
-
-# Activity Module: Philosophy, Purpose, and Design Principles
-
-
-## 🎯 Purpose and Core Responsibilities
-
-The `Activity` module is designed to provide comprehensive tracking and logging of significant events and user actions within the application. Its core purpose is to establish an audit trail, facilitate monitoring, and enable historical analysis of system and user behavior. Key responsibilities include:
-
-1.  **Event Tracking Integration:** Serving as the primary integration point for an underlying activity logging mechanism (likely a third-party library like Spatie's Laravel Activitylog), allowing other modules to easily record relevant actions.
 2.  **Configuration Management:** Handling the publication and merging of its `activity.php` configuration file, which enables developers to cu
 
-### `phpinsights-errors.md` — phpinsights-errors
+**`phpinsights-errors.md` — phpinsights-errors**
 
-
-[[DATE] 21:07:02] `Modules/Activity/app`
-
-
-              90.0%                 89.2%                 82.4%                 98.8%
-
-
-               Code               Complexity           Architecture             Style
-
-
-Score scale: ◼ 1-49 ◼ 50-79 ◼ 80-100
-
-[CODE] 90 pts within 1132 lines
-
-Comments ...................................................... 53.2 %
-Classes ....................................................... 24.7 %
 Functions ........................
 
-### `phpinsightss.md` — phpinsightss
+**`phpinsightss.md` — phpinsightss**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/phpinsights-errors-Modules.md
-
-### `phpmd-analysis-2.md` — phpmd-analysis-2
-
+**`phpmd-analysis-2.md` — phpmd-analysis-2**
 
 See canonical documentation: phpmd-analysis-2.md
-topic: phpmd_analysis
-topic: PHPMD_ANALYSIS
 canonical: phpmd-analysis-2.md
-title: "phpmd analysis"
-type: note
-status: stub
-updated: 2026-10-08
-tags: [docs, activity]
-qmd: "phpmd analysis activity"
----
-
 See canonical documentation: phpmd-analysis-2.md
-*
-*Status: In Progress - Complexity Fixes*
 See canonical documentation: phpmd-analysis-2.md
 See canonical documentation: phpmd-analysis-2.md
 See canonical documentation: phpmd-analysis-2.md
 See canonical documentation: phpmd-analysis-2.md*
 
-### `phpmd-analysis.md` — PHPMD Analysis & Fixes - Activity Module
+**`phpmd-analysis.md` — PHPMD Analysis & Fixes - Activity Module**
 
 
-# PHPMD Analysis & Fixes - Activity Module
-
-## 📊 Current Status
-
-### ✅ COMPLETED FIXES (18/25 issues)
-
-- **CamelCase Method Names**: All test methods already compliant
-- **Unused Formal Parameters**: Fixed in all Policies and Listeners
-- **CamelCase Property Names**: Fixed in ServiceProviders
-
-### 🚨 REMAINING ISSUES (7 issues)
-
-#### 1. High Coupling (MEDIUM) - 2 files
-
-- `ActivityLogger.php` - 13 dependencies (threshold: 13)
-- `ListLogActivities.php` - 13 dependencies (threshold: 13)
-
-#### 2. Else Expression (LOW) - 2 files
+**`phpmd-baseline.md` — phpmd-baseline**
 
 
-### `phpmd-baseline.md` — phpmd-baseline
+**`phpmd-errors.md` — phpmd-errors**
 
 
-/var/www/_bases/base_techplanner_fila5/laravel/Modules/Activity/app/Filament/Pages/ListLogActivities.php:70   ShortVariable  Avoid variables with short names like $v. Configured minimum length is 2.
-/var/www/_bases/base_techplanner_fila5/laravel/Modules/Activity/app/Filament/Pages/ListLogActivities.php:95   ShortVariable  Avoid variables with short names like $v. Configured minimum length is 2.
-/var/www/_bases/base_techplanner_fila5/laravel/Modules/Activity/app/Filament/Pages/ListLogActivities.php:276  ShortVariable  Avoid variables with short names like $v. Configured minimum length is 2.
-/var/www/_bases/base_techplanner_fila5/laravel/Modules/Activity/app/Filament/Pages/ListLogActivities.php:290  ShortVariable  Avoid variables with short names like $v. Configured minimum length is 2.
-
-### `phpmd-errors.md` — phpmd-errors
+**`phpmd-fixes.md` — PHPMD Fixes - Activity Module**
 
 
-Modules/Activity/app/Actions/ActivityLogger.php:22               CouplingBetweenObjects  The class ActivityLogger has a coupling between objects value of 14. Consider to reduce the number of dependencies under 13.
-Modules/Activity/app/Actions/ActivityLogger.php:258              UnusedFormalParameter   Avoid unused parameters such as '$_key'.
-Modules/Activity/app/Filament/Pages/Concerns/CanPaginate.php:20  LongVariable            Avoid excessively long variable names like $defaultRecordsPerPageSelectOption. Keep variable name length under 20.
-Modules/Activity/app/Filament/Pages/ListLogActivities.php:41     CouplingBetweenObjects  The class ListLogActivities has a coupling between objects value of 14. Consider to reduce the number of dependencies under 13.
-
-### `phpmd-fixes.md` — PHPMD Fixes - Activity Module
+**`phpmd.md` — phpmd**
 
 
-# PHPMD Fixes - Activity Module
-
-## ✅ COMPLETED FIXES
-
-### 1. CamelCase Method Names in Tests (COMPLETED)
-**Status**: ✅ FIXED
-**Files Affected**:
-- `SnapshotBusinessLogicTest.php` - 13 methods
-- `StoredEventBusinessLogicTest.php` - 12 methods
-- `ActivityBusinessLogicTest.php` - 8 methods
-
-**Solution**: All test methods were already in proper camelCase format
-
-### 2. Unused Formal Parameters (COMPLETED)
-**Status**: ✅ FIXED
-**Files Affected**:
-- `TestCase.php` - parameter `$app` → `$_app`
-- `LoginListener.php` - removed unused `$event` parameter
-- `LogoutListener.php` - removed unused `$event` parameter
-
-### `phpmd.md` — phpmd
+**`phpmds.md` — phpmds**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/phpmd-analysis.md
-
-### `phpmds.md` — phpmds
+**`phpstan-analysis-archive.md` — PHPStan Analysis - Activity Module - November 2025**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/phpmd-errors-Modules.md
-
-### `phpstan-analysis-archive.md` — PHPStan Analysis - Activity Module - November 2025
+**`phpstan-analysis-snapshot-historical.md` — PHPStan Analysis - Activity Module - November 2025**
 
 
-# PHPStan Analysis - Activity Module - November 2025
-
-## Risultato Analisi
-
-**Data Analisi:** 24 Novembre 2025
-**PHPStan Level:** 10 (Massimo)
-**File Analizzati:** 106
-**Errori Trovati:** 0 ✅
-
-## Status
-
-✅ **MODULO COMPLETAMENTE CONFORME**
-
-Il modulo Activity è completamente conforme all'analisi PHPStan livello 10, dimostrando:
-
-- ✅ Type hints rigorosi implementati
-- ✅ Gestione corretta dei valori null
-- ✅ Definizioni corrette delle strutture array
-- ✅ Compatibilità Filament 4.x
-
-### `phpstan-analysis-snapshot-historical.md` — PHPStan Analysis - Activity Module - November 2025
-
-# PHPStan Analysis - Activity Module - November 2025
-
-## Risultato Analisi
-
-**Data Analisi:** 6 Novembre 2025
-**PHPStan Level:** 10 (Massimo)
-**File Analizzati:** 102
-**Data Analisi:** 24 Novembre 2025
-**PHPStan Level:** 10 (Massimo)
-**File Analizzati:** 106
-**Data Analisi:** 6 Novembre 2025
-**PHPStan Level:** 10 (Massimo)
-**File Analizzati:** 102
-**Errori Trovati:** 0 ✅
-
-## Status
-
-✅ **MODULO COMPLETAMENTE CONFORME**
-
-Il modulo Activity è completamente conforme all'analisi PHPStan livello 10, dimostrando:
-
-### `phpstan.md` — phpstan
+**`phpstan.md` — phpstan**
 
 
-See canonical documentation: ../../../Themes/docs/shared-components/phpstan-report-Modules.txt
-
-### `ponytail-audit-over-engineering.md` — Ponytail audit — Activity (over-engineering)
+**`ponytail-audit-over-engineering.md` — Ponytail audit — Activity (over-engineering)**
 
 
-# Ponytail audit — Activity (over-engineering)
+**Esito run 2026-06-30**
 
-**Ultimo run:** 2026-06-30
-**Hub:** [../../../../docs/audit/ponytail-audit.md](../../../../docs/audit/ponytail-audit.md)
-**Remediation:** [../../../../docs/project/ponytail-audit-remediation.md](../../../../docs/project/ponytail-audit-remediation.md)
-**GitHub monorepo:** [Issue #221](https://github.com/laraxot/base_predict_fila5/issues/221) · [Discussion #222](https://github.com/laraxot/base_predict_fila5/discussions/222) · [Discussion #228](https://github.com/laraxot/base_predict_fila5/discussions/228)
+Eventuali voci storiche (ActivityLogger, contratti Geo) sono in [docs/qualita/audit/ponytail-audit.md](../../../../docs/audit/ponytail-audi
 
-## Esito run 2026-06-30
-
-Lean già sul perimetro codice principale. Nessun finding P0–P1 nel run repo-wide.
-
-Eventuali voci storiche (ActivityLogger, contratti Geo) sono in [docs/audit/ponytail-audit.md](../../../../docs/audit/ponytail-audi
-
-### `prd.md` — PRD - Activity Module
-
-# PRD - Activity Module
-
-## 1. Executive Summary
-The Activity module is responsible for tracking and logging all system actions, audit trails, and user interactions across the PTVX platform. It provides a centralized repository for observability and compliance.
-
-## 2. Target Personas
-- **System Administrators:** Monitor system health and audit logs.
-- **Security Officers:** Review access logs for compliance and security investigations.
-- **Internal Developers:** Integrate activity logging into other modules.
-
-## 🎯 Goals & Success Metrics
-- **Goal 1:** 100% PHPStan L10 compliance.
-- **Goal 2:** Seamless integration with XotBase.
+**`prd.md` — PRD - Activity Module**
 
 
-# PRD - Activity Module (2025-2026 Lean Standard)
+**1. Problem Statement**
 
-## 1. Problem Statement
 System observability and audit trails are fragmented and lack a unified, type-safe impl
 
-### `product-launch-plan-2.md` — Activity Module - Product Launch Plan
-
-# Activity Module - Product Launch Plan
-
-**Module:** Activity
-**Version:** 1.0.0
-**Last Updated:** March 12, 2026
-**Owner:** Product Team
-
----
-
-## Launch Objectives
-
-1. **Product:** Deploy activity tracking across all modules
-2. **User:** Enable admins with comprehensive activity visibility
-3. **Compliance:** Meet audit trail requirements
-4. **Technical:** Zero performance impact on tracked operations
-
----
-
-## Pre-Launch Checklist
+**`product-launch-plan-2.md` — Activity Module - Product Launch Plan**
 
 
-### `product-launch-plan.md` — product-launch-plan
+**`product-launch-plan.md` — product-launch-plan**
 
 
-### `product-requirements.md` — Product Requirements Document (PRD)
+**`product-requirements.md` — Product Requirements Document (PRD)**
 
 
-# Product Requirements Document (PRD)
+**`product-roadmap-2.md` — Activity Module - Product Roadmap**
 
-## Metadata
 
-| Campo | Valore |
-|-------|--------|
-| **Version** | 1.0.0 |
-| **Status** | Approved |
-| **
-| **Owner** | Core Team |
-| **Module** | Activity |
-| **Repository** | laraxot/module_activity_fila5 |
+**Vision Pillars**
 
----
-
-## 1. Panoramica del Prodotto
-
-### Descrizione Breve
-Il modulo Activity fornisce **audit trail completo** e **event sourcing** per l'ecosistema Laraxot. Traccia tutte le azioni degli utenti e supporta pattern CQRS per operazioni complesse.
-
-### `product-roadmap-2.md` — Activity Module - Product Roadmap
-
-# Activity Module - Product Roadmap
-
-**Module:** Activity
-**Version:** 1.0.0
-**Last Updated:** March 12, 2026
-**Owner:** Product Team
-**Status:** In Development
-
----
-
-## Vision Statement
-
-To provide a **comprehensive activity tracking and audit trail system** that enables complete visibility into user actions, system events, and data changes across the entire platform. The Activity module serves as the central nervous system for understanding user behavior, debugging issues, and maintaining compliance.
-
-### Vision Pillars
-
-1. **Complete Visibility:** Every significant action is captured and queryable
-2. **Real-Time Insights:** Activity data is available immediately for monitoring and alerts
-3. **Compliance Ready:** Audit trails meet regulatory requirements (GDPR, SOC2)
 4. **Perform
 
-### `product-roadmap.md` — product-roadmap
+**`product-roadmap.md` — product-roadmap**
 
 
----
-
-*Last Updated: March 12, 2026*
-
-### `product-strategy.md` — Activity Module - Product Strategy# Activity - Product Strategy
-
-# Activity Module - Product Strategy# Activity - Product Strategy
-
-**Module:** Activity
-**Version:** 1.0.0
-**Last Updated:** March 12, 2026
-**Owner:** Product Team
-
----
-
-## Executive Summary
-
-The Activity module provides essential activity tracking and audit trail capabilities across the platform. This strategy document outlines our approach to building a best-in-class activity system that serves both operational and compliance needs.
-
----
-
-## Market Analysis
-
-### TAM / SAM / SOM
-
-| Segment | TAM | SAM | SOM (2028) |
-
-### `project-structure.md` — Project Structure — Module **Activity**
+**`product-strategy.md` — Activity Module - Product Strategy# Activity - Product Strategy**
 
 
-# Project Structure — Module **Activity**
+**Activity Module - Product Strategy# Activity - Product Strategy**
 
-## Directory Structure
 
-```
-./laravel/Modules/Activity/docs/
-├── wiki/                          # Knowledge base locale (LLM Wiki)
-│   ├── index.md                  # Master catalog
-│   ├── log.md                    # Activity log
-│   ├── concepts/                 # Topic/theme pages
-│   ├── entities/                 # Organization/person pages
-│   ├── rules/                    # ⚠️ 151+ regole progettuali
-│   │   ├── 00-index.md          # Indice regole
-│   │   ├── 00-TRIGGER_MAP.md    # Trigger map (link a globale)
-│   │   └── *.md                 # Regole specifiche modulo
-│   ├── skills/                   # Skill progettuali
-│   │   ├── index.md
-│   │   └── *.md
-│   ├── commands/                 # Comandi progettuali
+**`project-structure.md` — Project Structure — Module Activity**
 
+
+**Directory Structure**
+
+```text
 ### `prompts/01.md` — Prompt 01 — Folio non va in `ActivityServiceProvider`
-
-
 # Prompt 01 — Folio non va in `ActivityServiceProvider`
-
-## Cosa è sbagliato
-
-```php
-Folio::path(module_path($this->name, 'resources/views/pages'))
-    ->middleware(['*' => ['web']]);
 ```
-
-nel provider Activity (anche dentro `booted()`).
-
-## Perché / senso
-
-1. **Owner**: solo `Cms\FolioVoltServiceProvider` (mai `App\Providers\FolioServiceProvider`, mai mount nel provider Activity).
-2. **DRY**: altrimenti ogni modulo ripete lo stesso mount.
-3. **Catch-all**: la prima registrazione Folio vince; un mount locale può interferire con Filament/tema.
-4. Activity resta owner di **config/comportamento**, non del router globale.
-
-## Verifica
-
+```text
 ### `prompts/fix.md` — fix
-
-
-in laravel/Modules/Activity/tests/TestCase.php  ci sono collisioni git, ma entrambe fan schifo , non dobbiamo usare migrated , perche' sempre facciamo la migrazione senza force completa ovvero php artisan migrate , senza specificare modulo, la vogliamo completa, tanto i test devono usare la configurazione .env.testing che deve essere la copia carbone di .env tranne che i nomi dei database son concatenati a _test , tutto questo lo trovi gia' nelle cartelle docs, nelle tue rules, nelle tue memories , se non trovi aggiorna, non dobbiamo neppure fare
-config(['xra.pub_theme' => 'Meetup']);
-        config(['xra.main_module' => 'User']);
-ancora piu' sbagliato fare
- \Modules\Xot\Datas\XotData::make()->update([
-            'pub_theme' => 'Meetup',
-            'main_module' => 'User',
-        ]);
-
-
 ### `prompts/fix01.md` — Fix: Connessione database 'activity' - Regola corretta
-
-
-# Fix: Connessione database 'activity' - Regola corretta
-
-## Regola
-
-1. **database.php**: NON aggiungere 'activity' in config/database.php
-2. **Modelli**: DEVONO avere `protected $connection = 'activity'`
-
-## Perché
-
-TenantServiceProvider crea la connessione 'activity' a runtime per ogni modulo (getSnakeName = 'activity'). La connessione punta allo stesso DB del default, con eventuali override via env (DB_DATABASE_ACTIVITY, ecc.). I modelli devono dichiarare `$connection = 'activity'` per:
-- DatabaseTransactions: sapere quali connessioni wrappare
-- Coerenza: il modulo dichiara quale connessione logica usa
-- Multi-tenant: ogni modulo può avere config dedicata via env
-
-## Modelli che devono avere $connection = 'activity'
-
-- StoredEvent.php
-- Activity.php
-- Snapshot.php
-
 ### `prompts/fix02.md` — Fix: Rimuovere 'activity' da database.php
-
-
-# Fix: Rimuovere 'activity' da database.php
-
-## Azione
-
-Rimuovere la connessione `'activity'` da `laravel/config/database.php` (se presente).
-
-Blocco da rimuovere (variante con url e DB_*_ACTIVITY):
-```php
-'activity' => [
-    'driver' => 'mysql',
-    'url' => env('DB_URL'),
-    'host' => env('DB_HOST_ACTIVITY', env('DB_HOST', '127.0.0.1')),
-    ...
-],
 ```
-
-## Perché
-
-TenantServiceProvider crea la connessione `'activity'` a runtime per ogni modulo attivo (getSnakeName = 'activity'). Avere la stessa connessione in database.php causa:
-
+```text
 ### `prompts/fix03.md` — Fix: .env.testing - NON usare variabili DB_*_ACTIVITY
-
-
 # Fix: .env.testing - NON usare variabili DB_*_ACTIVITY
-
-## Azione
-
-NON aggiungere (o rimuovere se presenti) in `.env.testing`:
-- DB_DATABASE_ACTIVITY
-- DB_USERNAME_ACTIVITY
-- DB_PASSWORD_ACTIVITY
-
-## Perché
-
-TenantServiceProvider crea la connessione 'activity' a runtime. Per ogni modulo usa:
-```php
-env("DB_DATABASE_ACTIVITY", $databaseFallback)  // fallback = default connection
-env("DB_USERNAME_ACTIVITY", $usernameFallback)
-env("DB_PASSWORD_ACTIVITY", $passwordFallback)
 ```
-
-Se le variabili non sono impostate, usa i valori della connessione default (mysql). In testing:
-
+```text
 ### `prompts/test01.md` — test01
-
-
-FAILED  Modules\Activity\tests\Feature\ActivityEventSourcingTest > activity with batch scope returns…
-  Failed asserting that actual size 40 matches expected size 1.
-
-  at Modules/Activity/tests/Feature/ActivityEventSourcingTest.php:225
-    221▕
-    222▕     $activitiesWithBatch = Activity::hasBatch()->get();
-    223▕
-    224▕     $firstActivity = $activitiesWithBatch->first();
-  ➜ 225▕     $this->assertCount(1, $activitiesWithBatch);
-    226▕     \assert($firstActivity instanceof Activity);
-    227▕     $this->assertNotNull($firstActivity);
-    228▕     $this->assertSame($withBatch->id, $firstActivity->id);
-    229▕ });
-
-  1   Modules/Activity/tests/Feature/ActivityEventSourcingTest.php:225
-
-  ───────────────────────────────────────────────────────────────────────────────────────────────
-
 ### `psr4-autoloading-fix.md` — PSR-4 Autoloading Compliance Fix
-
-
-# PSR-4 Autoloading Compliance Fix
-
-## Data: 21 Gennaio 2025
-
-## Problema Iniziale
-
-Durante l'esecuzione di `composer dump-autoload`, venivano segnalati i seguenti warning PSR-4:
-
 ```
-Class LogModelDeletedActionTestModel located in ./Modules/Activity/tests/Unit/Actions/LogModelDeletedActionTest.php
-does not comply with psr-4 autoloading standard (rule: Modules\Activity\Tests\ => ./Modules/Activity/tests). Skipping.
-
-Class LogActivityActionTestModel located in ./Modules/Activity/tests/Unit/Actions/LogActivityActionTest.php
-does not comply with psr-4 autoloading standard (rule: Modules\Activity\Tests\ => ./Modules/Activity/tests). Skipping.
-
-Class LogModelUpdatedActionTestModel located in ./Modules/Activity/tests/Unit/Actions/LogModelUpdatedActionTest.php
 does not comply with psr-4 autoload
 
-### `qmd-setup.md` — QMD Setup per Module **Activity**
+**`qmd-setup.md` — QMD Setup per Module Activity**
 
 
-# QMD Setup per Module **Activity**
+**Collection Configuration**
 
-## Configurazione QMD per Questo Module
-
-### Collection Configuration
-
-Il progetto usa una collection QMD centralizzata in  che include:
-
-```yaml
-collection:
-  name: fixcity
-  source: docs/wiki  # Include tutti i moduli
-
-paths:
-  include:
-    - docs/wiki/rules/**/*.md
-    - docs/wiki/skills/**/*.md
-    - docs/wiki/commands/**/*.md
-    - docs/wiki/memories/**/*.md
-
+```text
 ### `quality-analysis/activity-module-quality-report.md` — Analisi Qualità - Modulo Activity
-
-
-# Analisi Qualità - Modulo Activity
-
-**Data Analisi**: 2025-01-22
-**Analista**: AI Assistant
-**Status**: In Progress
-
-## 📊 Risultati Strumenti Qualità
-
-### PHPStan Livello 10 ✅
-- **Errori**: **0** ✅
-- **Status**: Perfetto
-- **Note**: Tutti i file passano PHPStan livello 10
-
-### PHPMD ⚠️
-- **Violations**: ~8 (StaticAccess warnings + 1 ElseExpression)
-- **Categorie**: cleancode, codesize, design
-- **Status**: Accettabile (warnings su Facades Laravel, accettati)
-
-**Violations Identificate**:
-
 ### `quality-audit.md` — Audit di qualita: modulo Activity
-
-
 # Audit di qualita: modulo Activity
-
-Misurato il 1 settembre 2026 a tree fermo. Ogni numero viene da un comando
-eseguito, non da una stima; i comandi sono in fondo, cosi la misura si puo
-rifare e contestare.
-
-## Stato misurato
-
-| Metrica | Valore |
-|---|---:|
-| File PHP | 304 |
-| Righe di codice | 22215 |
-| File di test `*Test.php` | 88 |
-| Casi di test | 464 |
-| Casi di test per file PHP | 1.53 |
-| `@phpstan-ignore` nel codice | 1 |
-| Rilievi PHPMD su `app/` | 2 |
-| PHPInsights: Code | 94.1 % |
-| PHPInsights: Complexity | 100.0 % |
-
 ### `quality-report.md` — Quality Report: Activity
+```
 
-
-# Quality Report: Activity
-
-Aggiornato: 2026-08-24. Rigenera con: `bashscripts/tools/quality-report.sh Activity`
-
-| Metrica | Valore |
-|---|---|
-| File PHP (app/) | 67 |
-| LOC app/ | 3449 |
-| File test | 132 |
-| LOC test | 10296 |
-| Test/App LOC ratio | 298.5% |
-| PHPStan (level max) |  |
-
-## Come misurare la coverage Pest
-
-```bash
-cd laravel
-XDEBUG_MODE=coverage php -d memory_limit=2G ./vendor/bin/pest Modules/Activity/tests \
-  --coverage-text --colors=never
-
-### `quality-status-nov.md` — quality-status-nov
-
+**`quality-status-nov.md` — quality-status-nov**
 
 See canonical documentation: ../../../Themes/docs/shared-components/quality-status-2025-11.md
 
-### `quality-status.md` — Activity Module - Quality Status (November 2025)
+**`quality-status.md` — Activity Module - Quality Status (November 2025)**
 
 
-# Activity Module - Quality Status (November 2025)
+**PHPMD Analysis ⚠️**
 
-## 🎯 Overview
-
-Modulo completamente compliant con PHPStan livello max (10).
-
-## 📊 Static Analysis Results
-
-### PHPStan Level MAX ✅
-```bash
-Status: PASSED
-Errors: 0
-Baseline: Empty (no ignored errors)
-```
-
-### PHPMD Analysis ⚠️
-```bash
-Status: WARNINGS
-Primary Issues: StaticAccess (Filament DSL)
-
+```text
 ### `queueable-actions.md` — Queueable Actions — Activity Module Doctrine
-
-
 # Queueable Actions — Activity Module Doctrine
-
-> The full doctrine lives in `Modules/Xot/docs/queueable-actions.md`.
-> This module follows the same rules.
-
-## Rules
-
-1. Every class under `app/Actions/` is a [Spatie Laravel Queueable Action](https://github.com/spatie/laravel-queueable-action).
-2. The only public entry point is `execute()`.
-3. No repository pattern — no `*Repository` classes, no repository injection.
-4. No inline `new ...Action` or `new ...Repository` in constructor default parameters.
-5. Retire files by renaming with `.old` suffix; do not `rm` and do not create `archive/` directories.
-6. YAGNI: reuse existing code, prefer stdlib/native Laravel, keep it minimal.
-
-## Example
-
-```php
-<?php
-
-
-### `quick-start.md` — Activity Module: Quick Start
-
-
-# Activity Module: Quick Start
-
-## Log Activity
-
-```php
-use Modules\Activity\Actions\LogActivityAction;
-
-(new LogActivityAction)->execute([
-    'description' => 'User created',
-    'subject' => $user,
-    'causer' => auth()->user(),
-    'type' => 'user.created',
-    'properties' => ['email' => $user->email],
-]);
 ```
 
-## Query Activity
+**`quick-start.md` — Activity Module: Quick Start**
 
-```php
 
+**Query Activity**
+
+```text
 ### `readme-en.md` — 📋 Activity — English presentation
-
-
-# 📋 Activity — English presentation
-
-[![Domain-Audit](https://img.shields.io/badge/Domain-Activity%20Log-455A64.svg)](#)
-[![Laravel 12](https://img.shields.io/badge/Laravel-12-red.svg)](https://laravel.com/)
-[![Filament 5](https://img.shields.io/badge/Filament-5-ffab00.svg)](https://filamentphp.com/)
-[![PHP 8.4+](https://img.shields.io/badge/PHP-8.4+-777BB4.svg)](https://php.net/)
-[![PHPStan Level 10](https://img.shields.io/badge/PHPStan-Level%2010-brightgreen.svg)](https://phpstan.org/)
-[![PSR-12](https://img.shields.io/badge/Code-PSR--12-blue.svg)](https://www.php-fig.org/psr/psr-12/)
-[![Strict Types](https://img.shields.io/badge/PHP-strict__types-1-informational.svg)](#)
-[![Laraxot Modules](https://img.shields.io/badge/Architecture-Modular-purple.svg)](#)
 [![FixCity Platform](https://i
-
 ### `redundancy-analysis.md` — redundancy-analysis
-
-
 See canonical documentation: redundancy-analysis-3.md
-
 ### `redundancy-audit.md` — Activity redundancy audit 2026-05-21
-
-
-# Activity redundancy audit 2026-05-21
-
-Static metrics: 996 files scanned, 28 case-only groups, 64 duplicate hash groups, 0 duplicate FQCN.
-
-Findings:
-- Large docs duplication cluster: query optimization, PHPMD, MCP server recommendations, best practices, and use-case docs have case-only and archive variants.
-- Several docs under `docs/archive/` duplicate active docs.
-- Root-level scratch docs such as `test.md`, `test02.md`, `documentation.md`, and dated variants share empty or boilerplate content.
-- Tests contain case-only variants such as `PlaceTest.test`/`placetest.test` and `ComuneTest.php`/`comunetest.php`.
-
-Risk:
-- Documentation search returns obsolete archive/scratch files before canonical docs.
-- Case-only tests can behave differently across filesystems.
-
-Suggested cleanup order:
-
-
 ### `release-marketing-standard.md` — Release e README marketing — Activity
-
-
 # Release e README marketing — Activity
-
-## Scopo
-
-Ogni modulo/tema deve essere pubblicabile, comprensibile e desiderabile: workflow release, changelog automatico e README vetrina.
-
-## File canonici locali
-
-- `../README.md`
-- `../.github/workflows/semantic-release.yml`
-- `../.releaserc.json`
-- `../CHANGELOG.md`
-
-## Confidenza
-
-La configurazione usa semantic-release con Conventional Commits, changelog, GitHub release e commit automatico del changelog.
-
 ### `roadmap/00-overview.md` — Roadmap overview (Module Activity)
-
-
-# Roadmap overview (Module Activity)
-
-## Scope
-
-## Goals
-
-## Non-goals
-
 ### `roadmap/01-now.md` — Now (Module Activity)
-
-
-# Now (Module Activity)
-
-## Stabilization
-
-## Bugfixes
-
-## Quality gates
-
 ### `roadmap/02-next.md` — Next (Module Activity)
-
-
-# Next (Module Activity)
-
-## Features
-
-## Refactors
-
 ### `roadmap/03-later.md` — Later (Module Activity)
-
-
-# Later (Module Activity)
-
-## Longer-term ideas
-
 ### `roadmap/04-risks.md` — Risks and dependencies (Module Activity)
-
-
-# Risks and dependencies (Module Activity)
-
-## Risks
-
-## Dependencies
-
 ### `roadmap/05-risks.md` — Risks - Activity
-
-
-# Risks - Activity
-
-## Top Risks
-
-1. Drift tra documentazione e comportamento runtime.
-2. Regressioni introdotte da fix rapidi non verificati.
-3. Dipendenze incrociate non documentate.
-
-## Mitigations
-
-1. Aggiornare docs insieme ai fix di codice.
-2. Usare checklist pre-merge e post-fix.
-3. Mantenere un set di file canonici per diagnosi rapida.
-
 ### `roadmap/acceptance-criteria.md` — Criteri di accettazione Modulo Activity
-
-
-# Criteri di accettazione Modulo Activity
-
-Criteri verificabili per le fasi della roadmap Activity (audit trail e observability).
-
----
-
-## Fase 1 · Qualità e pulizia (in corso)
-
-- [ ] PHPStan Level 10 su tutto il modulo; nessun errore.
-- [ ] Inventario file obsoleti/duplicati completato; rimozione pianificata o eseguita secondo documento di cleanup.
-- [ ] GitHub Actions (o CI) eseguono analisi PHPStan sul modulo Activity e falliscono in caso di errori.
-- [ ] Guida agli eventi di dominio (quali eventi si loggano, convenzioni di naming) documentata in `docs/`.
-- [ ] Migrazioni `activity_log` (o equivalenti) allineate a XotBaseMigration; riferimento a [Xot migrations-consolidated](../Xot/docs/migrations-consolidated.md) verificato.
-
-## Fase 2 · Enterprise UI (pianificata)
-
 - [ ] Cluster Obse
-
 ### `roadmap/current-state.md` — Current State - Activity
-
-# Current State - Activity
-
-## Baseline
-
-- Stato attuale documentato nei file `docs/` del Modulo.
-- Presenza di roadmap strutturata in sotto-file.
-- Necessita verifica periodica di coerenza tra codice e documentazione.
-
-## Immediate checks
-
-1. Coerenza tra regole architetturali e implementazione runtime.
-2. Coerenza tra naming, namespace e percorsi view/traduzioni.
-3. Copertura test minima per i flussi critici.
-
 ### `roadmap/dependencies.md` — Dipendenze e confini Modulo Activity
-
-
-# Dipendenze e confini Modulo Activity
-
-## Dipendenze in ingresso
-
-- **Laravel**: Eloquent, eventi, queue (se logging async), cache.
-- **Xot**: XotBaseMigration, convenzioni namespace e Filament (se Resource activity).
-- **Moduli che emettono eventi**: Activity non dipende da moduli di dominio per la logica core; riceve eventi o chiamate da altri moduli che registrano azioni (pattern observer o dispatch).
-
-## Dipendenze in uscita
-
-- **Nessun modulo deve dipendere da Activity per funzionalità critiche di business**: Activity è osservabilità e audit; i flussi applicativi non devono fallire se il logging fallisce (resilienza).
-- **Admin / Filament**: Cluster Observability e dashboard consumano dati da Activity.
-
-## Rischio dipendenze circolari
-
 - Activity non deve importare modelli di domini
-
 ### `roadmap/goals.md` — Goals - Activity
-
-# Goals - Activity
-
-## Short Term
-
-1. Allineare documentazione e stato reale del codice.
-2. Ridurre i punti di fragilita piu frequenti.
-3. Consolidare checklist operative per incident response.
-
-## Medium Term
-
-1. Aumentare test di regressione sui flussi critici.
-2. Migliorare osservabilita e diagnosi errori.
-3. Ridurre duplicazioni tra documenti e tra componenti.
-
-## Long Term
-
-1. Stabilita sotto fault randomizzati (chaos testing).
-2. Manutenibilita alta con onboarding rapido.
-
 ### `roadmap/later.md` — Later (Module Activity)
-
-# Later (Module Activity)
-
-## Longer-term ideas
-
 ### `roadmap/metrics.md` — Metriche Modulo Activity
-
-
-# Metriche Modulo Activity
-
-| Metrica | Obiettivo | Verifica |
-|--------|-----------|----------|
-| PHPStan Level 10 | 0 errori | `./vendor/bin/phpstan analyse Modules/Activity --memory-limit=-1` |
-| Copertura test Pest | > 90% (target moduli core) | `php artisan test --filter=Activity` + coverage |
-| Documentazione | Centralizzata in docs/, link aggiornati | Review roadmap e Xot migrazioni |
-| File obsoleti | Inventario e piano di rimozione | Documento cleanup o issue tracker |
-| Migrazioni | Allineate XotBaseMigration | Riferimento a Xot/docs |
-
 ### `roadmap/milestones.md` — Milestones - Activity
-
-# Milestones - Activity
-
-## M1 Documentation Baseline
-
-- `roadmap.md` allineato e `docs/roadmap/` completo.
-- Link relativi verificati.
-
-## M2 Operational Readiness
-
-- Checklist incident response disponibile.
-- Procedure di recovery validate sui casi principali.
-
-## M3 Regression Safety
-
-- Test minimi sui flussi critici in esecuzione regolare.
-- Riduzione regressioni ricorrenti.
-
 ### `roadmap/next.md` — Next (Module Activity)
-
-# Next (Module Activity)
-
-## Features
-
-## Refactors
-
 ### `roadmap/now.md` — Now (Module Activity)
-
-# Now (Module Activity)
-
-## Stabilization
-
-## Bugfixes
-
-## Quality gates
-
 ### `roadmap/overview.md` — Roadmap overview (Module Activity)
-
-# Roadmap overview (Module Activity)
-
-## Scope
-
-## Goals
-
-## Non-goals
-
 ### `roadmap/phases.md` — Fasi di sviluppo - Activity Module
-
-
-# Fasi di sviluppo - Activity Module
-
-## Fase 1: Qualità e Pulizia (In Corso)
-
-- [x] PHPStan Level 10 Compliance (Modulo di Riferimento)
-- [ ] Rimozione sistematica dei file duplicati e obsoleti
-- [ ] Automazione delle GitHub Actions per il controllo qualità
-- [ ] Consolidamento della guida agli eventi di dominio
-
-## Fase 2: Enterprise UI (Pianificato)
-
-- [ ] Implementazione del **Cluster Observability** per Filament:
-  - Risorsa per gli Activity Logs
-  - Dashboard di performance
-  - Pagina di Security Audit
-
-## Fase 3: Analytics Evolute e AI (Futuro)
-
-- [ ] **AI Anomaly Detection**: Identificazione automatica di pattern anomali o accessi sospetti
-
 ### `roadmap/quality.md` — Checklist qualità - Activity Module
-
-
-# Checklist qualità - Activity Module
-
-- [x] PHPStan Level 10
-- [ ] Copertura Test (Pest) > 90%
-- [ ] Documentazione centralizzata in `docs/`
-- [ ] Zero Static Access (dove possibile)
-- [x] Migrazioni activity_log allineate a XotBaseMigration
-
 ### `roadmap/risks.md` — Risks and dependencies (Module Activity)
-
-# Risks and dependencies (Module Activity)
-
-## Risks
-
-## Dependencies
-
 ### `roadmap/tasks/enhanced-activity-filtering.md` — Task: Implement Enhanced Activity Filtering
-
-
-# Task: Implement Enhanced Activity Filtering
-
-## 🎯 Objective
-Implement advanced filtering capabilities for the activity log to enable users to quickly search and find specific activities based on multiple criteria.
-
-## 📋 Description
-
-Currently, the activity module has basic filtering capabilities. This task aims to enhance the filtering system with:
-
-1. **Multi-criteria filtering**: Filter by user, action, resource, date range, IP address, and custom properties
-2. **Saved filters**: Allow users to save frequently used filter combinations
-3. **Real-time search**: Implement debounced search with live results
-4. **Export filtered results**: Export filtered activities to CSV/PDF
-5. **Performance optimization**: Ensure fast filtering even with millions of activity records
-
 ## 🔧 Technical Requ
-
 ### `roadmap/tasks/gdpr-compliance-enhancement.md` — Task: GDPR Compliance Enhancement
-
-
-# Task: GDPR Compliance Enhancement
-
-## 🎯 Objective
-Enhance the Activity module to ensure full GDPR compliance including data subject rights, consent management, and privacy by design principles.
-
-## 📋 Description
-
-Implement comprehensive GDPR compliance features for the activity logging system to ensure:
-
-1. **Data Subject Rights**: Right to access, rectification, erasure, and portability
-2. **Consent Management**: Explicit consent tracking for activity logging
-3. **Data Minimization**: Only log necessary personal data
-4. **Retention Policies**: Automatic data deletion based on retention rules
-5. **Privacy by Design**: Built-in privacy controls and anonymization
-
-## 🔧 Technical Requirements
-
-### Consent Management
-- [ ] Create `ActivityConsentService` for managing user consent
-
 ### `roadmap/tasks/realtime-monitoring-dashboard.md` — Task: Real-time Activity Monitoring Dashboard
-
-
-# Task: Real-time Activity Monitoring Dashboard
-
-## 🎯 Objective
-Create a real-time dashboard for monitoring live activities across the application, providing administrators with instant visibility into user actions and system events.
-
-## 📋 Description
-
-Implement a WebSocket-based real-time dashboard that displays live activity feeds, system metrics, and alerts. The dashboard should provide:
-
-1. **Live Activity Feed**: Real-time stream of user activities with filtering
-2. **System Metrics**: Active users, request rates, error rates
-3. **Alert System**: Critical activity notifications
-4. **Geographic Visualization**: World map of user activities
-5. **Performance Monitoring**: Real-time application performance indicators
-
-## 🔧 Technical Requirements
-
-### Backend Implementation
 - [ ] Implemen
-
 ### `roadmap/vision.md` — Visione - Activity Module
-
-
-# Visione - Activity Module
-
-Evolvere il sistema di audit trail e logging verso:
-
-- Analisi proattiva (AI-driven)
-- Visualizzazione dati granulare ed efficiente
-- Conformità nativa a PHPStan Level 10
-
 ### `roadmap/workstreams.md` — Workstreams - Activity
-
-# Workstreams - Activity
-
-## WS1 Architecture
-
-- Verifica confini e responsabilita dei componenti.
-- Aggiornamento pattern e guardrail.
-
-## WS2 Reliability
-
-- Hardening dei flussi principali.
-- Miglioramento fallback e recovery path.
-
-## WS3 Documentation
-
-- Consolidamento documenti canonici.
-- Eliminazione drift documentale.
-
-## WS4 Testing
-
-- Test funzionali mirati sui percorsi ad alto rischio.
-
 ### `roadmap-and-issues.md` — Activity Module - Roadmap & Optimization
-
-
-# Activity Module - Roadmap & Optimization
-
-**Modulo**: Activity (Audit Trail & Activity Logging)
-**Data Analisi**: 1 Ottobre 2025
-**Status PHPStan**: ✅ 0 errori (Level 9)
-**Status Generale**: ✅ ECCELLENTE
-
----
-
-## ✅ COMPLETEZZA: 95%
-
-**Funzionalità Implementate**:
-- ✅ Activity logging completo
-- ✅ Audit trail per tutti i models
-- ✅ User activity tracking
-- ✅ Filament integration
-
----
-
-
 ### `roadmap-miglioramenti.md` — Activity: cosa migliorare (visione, non lamento)
-
 # Activity: cosa migliorare (visione, non lamento)
-
-I numeri misurati (PHPStan, PHPMD, PHPInsights, coverage, casi di test) sono
-in [`docs/cosa-migliorare.md`](cosa-migliorare.md), rilevati il 2026-09-01
-da un altro agente dopo il ripristino di `vendor/`. Questo documento non li
-ripete: li legge, e ci aggiunge quello che un grep sull'anagrafica del
-modulo (composer.json, struttura `docs/`) fa emergere e che una tabella di
-gate non cattura.
-
-## Il vero bug non è nel codice, è nella cartella docs/
-
-`app/` è pulito: zero `TODO`, zero `FIXME`, zero `dddx(`/`dd(` residui -
-coerente col `TODO/FIXME/HACK: 0` già misurato in `cosa-migliorare.md`. Chi
-ha scritto la logica di audit-trail e CQRS event sourcing di questo modulo
-l'ha scritta bene e l'ha lasciata pulita (PHPMD: solo 2 rilievi su `app/`,
-
 ### `roadmap-vision.md` — Activity Module - Complete Roadmap 2026
-
-
-# Activity Module - Complete Roadmap 2026
-
-**Status**: Event Sourcing & Audit Foundation
-**Methodology**: Super Mucca (DRY + KISS + Deep Understanding)
-**PHPStan Level**: 10 ✅ (0 errors)
-
----
-
-## 🎯 **MODULE IDENTITY**
-
-### **Domain**: Event Sourcing & Audit Trail
-### **Purpose**: Comprehensive system memory through immutable event tracking
-### **Philosophy**: "Every action leaves a trace - the system never forgets"
-
-**Core Mission**: Provide bulletproof event sourcing, comprehensive audit logging, and immutable historical context that enables complete system traceability, debugging, and compliance reporting.
-
----
-
-## 🧠 **DEEP UNDERSTANDING - The Memory Paradigm**
-
 ### `roadmap.md` — 🎯 ACTIVITY MODULE - ROADMAP 2025
-
-# 🎯 ACTIVITY MODULE - ROADMAP 2025
-
-**Modulo**: Activity ([Description])
-**Status**: 0% COMPLETATO
-**Priority**: MEDIUM
-**PHPStan**: 🚧 Level 0 (N/A errori)
-**Filament**: 🚧 4.x Compatibile
-
----
-
-## 🎯 MODULE OVERVIEW
-
-Il modulo **Activity** [descrizione del modulo].
-
-### 🏗️ Architettura Modulo
 ```
-Activity Module
-├── 🏛️ Core Features
-│   ├── [Feature 1]
-│   ├── [Feature 2]
 
-### `rules-index.md` — Rules Index
+**`rules-index.md` — Rules Index**
 
 
-# Rules Index
-
-This module follows the global Laraxot coding standards.
-
-- [Coding Standards](../../../../docs/laraxot-coding-standards.md)
-
-### `rules-testing-no-migrate-fresh.md` — CRITICAL ARCHITECTURE RULE: NO MIGRATE:FRESH
+**`rules-testing-no-migrate-fresh.md` — CRITICAL ARCHITECTURE RULE: NO MIGRATE:FRESH**
 
 
-# CRITICAL ARCHITECTURE RULE: NO MIGRATE:FRESH
-
-## Rule
-**NEVER** use `migrate:fresh` or the `RefreshDatabase` trait in any test or setup script within this modular architecture (Laraxot).
-
-## Why?
-1. **Destructive**: It destroys all tables across the default database connection.
-2. **Tenant/Module Coupling**: In a modular application, tables are meant to be isolated. Wiping the entire database crashes other concurrently running tests or removes shared look-up tables that are not seeded correctly per-module.
-3. **Data Loss**: Running tests with `RefreshDatabase` against a shared testing database will indiscriminately destroy other modules' data.
-
-## Correct Approach
-- Only use `DatabaseTransactions` to rollback state after tests.
-- Maintain strict database boundaries.
-
-### `schema.md` — Activity Module Schema
+**`schema.md` — Activity Module Schema**
 
 
-# Activity Module Schema
-
-> **Purpose:** Defines folder rules, frontmatter standards, and workflows for AI agents.
-
-## Module Identity
-
-- **Name:** Activity
-- **Type:** Laravel Module (Laraxot)
-- **Location:** `laravel/Modules/Activity/`
-- **Docs:** `laravel/Modules/Activity/docs/`
-
-## Wiki Rules
-
-### raw/ Rules
-- ✅ Immutable — AI reads but never modifies or deletes
-- ✅ Drop liberally — articles, code snippets, decisions
-- ✅ Subdivide by type: `articles/`, `papers/`, `code-examples/`, `decisions/`
-
-### wiki/ Rules
-
-### `second-brain.md` — Second brain (modulo)
+**`second-brain.md` — Second brain (modulo)**
 
 
-# Second brain (modulo)
+**`security.md` — Security Documentation**
 
-Stub **puntatore**: disciplina e link esterni curati stanno nella wiki di progetto.
 
-| Strato | Dove in questo package |
-|--------|-------------------------|
-| Input / note grezze | questa cartella `docs/` (escluso `docs/wiki/`) |
-| Wiki compilata | `docs/wiki/` del modulo |
-| Regole globali | wiki root del monorepo |
+**1. Input Validation**
 
-## Link operativi (relativi al repo)
-
-- Modello: [../../../../docs/wiki/concepts/second-brain-operating-model.md](../../../../docs/wiki/concepts/second-brain-operating-model.md)
-- Guida wiki modulo: [../../../../docs/wiki/how-to/module-wiki-documentation.md](../../../../docs/wiki/how-to/module-wiki-documentation.md)
-- Benchmark lettura esterna (Karpathy, Obsidian, PARA, …): [../../../../docs/wiki/sources/second-brain-external-benchmarks.md](../../../..
-
-### `security.md` — Security Documentation
-
-# Security Documentation
-
-## Security Overview
-
-This document outlines security considerations, best practices, and compliance requirements for the Activity module.
-
-## Security Standards
-
-### 1. Input Validation
-
-All external inputs must be validated using Laravel's built-in validation mechanisms:
-
-```php
-// Example: User input validation
-public function store(Request $request)
-{
-    $validated = $request->validate([
-        'activity_type' => ['required', 'string', 'max:255'],
-        'description' => ['nullable', 'string', 'max:1000'],
-        'ip_address' => ['nullable', 'ip'],
-
+```text
 ### `simplechartwidget-problems-analysis.md` — SimpleChartWidget - Analisi Problemi e Miglioramenti UI/UX
-
-
-# SimpleChartWidget - Analisi Problemi e Miglioramenti UI/UX
-
-## Panoramica
-
-Questo documento analizza le problematiche identificate nel widget `SimpleChartWidget` e propone soluzioni per migliorare l'esperienza utente e l'esperienza visiva. L'analisi si basa sulle osservazioni della chart mostrata nell'immagine fornita e sulle best practices di design moderno.
-
-## Problemi Identificati
-
-### 1. **Problemi di Rendering e Layout**
-
-#### **Issue 1: Testo Anomalo nei Datalabels**
-- **Descrizione**: Il testo "R 8", "Q 1", "R 0" ecc. nei datalabels indica problemi di rendering o template variables non sostituite
-- **Impatto**: Distrazione visiva, riduce professionalità
-- **Esempio**: Febbraio mostra "R 1" invece di "8.1"
-
-#### **Issue 2: Spaziatura Inconsistente**
 - **Descrizione**: La spaziatu
-
 ### `simplechartwidget-quality-analysis.md` — Panoramica
-
-
-See canonical documentation: ../../../Themes/docs/shared-components/dual-label-chart-widget-implementation.md
-## Panoramica
-
-Questo documento fornisce un'analisi approfondita della qualità del codice del widget `SimpleChartWidget`, identificando pattern di codice debole, violazioni di principi DRY+KISS e proposte di miglioramento per raggiungere la qualità di codice di livello enterprise.
-
-## Analisi Statica del Codice
-
-### 1. Violazioni di Principi DRY+KISS
-
-#### **Violazione 1: Codice JavaScript Inline**
-```php
-// PROBLEMA: Codice JavaScript inline non riutilizzabile
-'formatter' => 'function(v, ctx) {
-    var avg = Number(v) || 0;
-    var voters = ctx.dataset.voteCounts[ctx.dataIndex] || 0;
-    return avg.toFixed(1) + "/10\n" + voters + " voti";
-}'
+```
+```text
+### `snapshot-test-fix.md` — Snapshot Business Logic Test Fix
 ```
 
-
-### `snapshot-test-fix.md` — Snapshot Business Logic Test Fix
-
-
-# Snapshot Business Logic Test Fix
-
-## Problema Identificato
-
-Il test `SnapshotBusinessLogicTest.php` ha gli STESSI problemi di StoredEventBusinessLogicTest.
-
-### ❌ Cosa Fa di Sbagliato
-
-```php
-test('snapshot has correct connection configured', function () {
-    $snapshot = new Snapshot;  // ❌ NO Laravel app
-    expect($snapshot->getConnectionName())->toBe('activity');
-});
-
-test('snapshot has factory trait for testing', function () {
-    $traits = class_uses(Snapshot::class);
-    expect($traits)->toHaveKey(HasFactory::class);  // ❌ Wrong trait
-});
+**`stabilization-roadmap.md` — Stabilization Roadmap - Activity Module**
 
 
-### `stabilization-roadmap.md` — Stabilization Roadmap - Activity Module
+**The Great Debate ("Litigata")**
 
-
-# Stabilization Roadmap - Activity Module
-
-## Context & Philosophy
-Following the "Super Mucca" methodology, this roadmap outlines the resolution of newly discovered PHPStan Level 10 errors in the `Activity` module.
-The errors primarily involve variable name mismatches in PHPDoc tags within `ActivityLogger.php`.
-
-## The Great Debate ("Litigata")
-Internal debate regarding `@var` tags for collections:
-- **Thesis (KISS)**: Remote the `@var` tags entirely if the collection is already type-hinted in the method signature or assignment.
-- **Antithesis (SOLID/Robust)**: Keep the tags but fix the variable names. Precise PHPDoc is better for IDE support and PHPStan Level 10 narrowing, even if it feels verbose.
 - **Winner**: Antithesis. Precision wins. Verbosity is a fair price for 100% type safety
 
-### `stored-event-test-fix.md` — StoredEvent Business Logic Test Fix
+**`stored-event-test-fix.md` — StoredEvent Business Logic Test Fix**
 
 
-# StoredEvent Business Logic Test Fix
+**❌ Test Sbagliato**
 
-## Problema Identificato
-
-Il test `StoredEventBusinessLogicTest.php` sta fallendo perché cerca metodi che non esistono direttamente nella classe.
-
-### ❌ Test Sbagliato
-
-```php
-test('stored event has after version scope method', function (): void {
-    expect(method_exists(StoredEvent::class, 'scopeAfterVersion'))->toBeTrue();
-});
-
-test('stored event has where aggregate root scope method', function (): void {
-    expect(method_exists(StoredEvent::class, 'scopeWhereAggregateRoot'))->toBeTrue();
-});
-
-test('stored event has where event scope method', function (): void {
-    expect(method_exists(StoredEvent::class, 'scopeWhereEvent'))->toBeTrue();
-
+```text
 ### `stories/01.activity-sync-marker-repair.story.md` — Riparazione marker di sync nei test Pest di Activity
-
-
 # Riparazione marker di sync nei test Pest di Activity
-
-## Obiettivo
-
 `phpstan analyse Modules` non parte se un PHP contiene `<<<<<<<` / `=======` / `>>>>>>>`. Lo script di sync
 (`bashscripts/git/subtrees/merge_remote_repo_2.sh`) ne aveva committati dieci in `Modules/Activity/tests/Unit/`,
 annidati fino a 8 livelli. Obiettivo: ogni test deve asserire il comportamento della classe di produzione
 **attuale**, senza scegliere un lato alla cieca.
-
-## Scope
-
 Solo `laravel/Modules/Activity/tests/Unit/**/*.php` (10 file). Nessun file di `app/` modificato. Nessun
 `RefreshDatabase`, nessun `migrate:fresh`.
-
 ## File, scopo, risoluzione
-
 | File | Scopo del test | Risoluzione |
-|------|----------------|-------------|
 | `Actions/ActivityActionsUnitTest.php` | contratto costruttori di `ActivityMaintenan
-
 ### `stories/0008-activity-audit.md` — Story Activity Audit Log Completo
-
-# Story Activity Audit Log Completo
-
-## User Job + Success State
-Come cittadino o operatore comunale, voglio vedere la cronologia completa di una segnalazione (data creazione, presa in carico, inizio lavori, completamento, verifica) per avere trasparenza sullo stato di avanzamento e garantire accountability.
-
-## Screen Inventory
-- **Header**: Logo, menu principale, ricerca
-- **Hero section**: Titolo principale, call-to-action primaria
-- **Featured content**: Ultimi articoli, segnalazioni attive, KPI in evidenza
-- **Sidebar/Secondary**: Link rapidi, categorie
-- **Footer**: Navigazione, contatti, link utili
-
-## Token Constraints (from DESIGN.md)
-- **Palette**: Accento `forest #1E6B50`, neutri tintati `paper #F6F4EE`, `ink #22302A`
 - **Typography**: Testata `Spline Sans 700–800`, corpo `IBM P
-
 ### `stories/0003-activity-mixed-type-reduction.story.md` — Story: Riduzione uso di `mixed`: Activity
+### `stories/0011-audit-qualita.story.md` — Audit qualita' — modulo Activity
+# Audit qualita' — modulo Activity
+### `stories/0009-consolidation-activity-docs.story.md` — Story: Activity Module Documentation Consolidation (Phase 1)
+### `stories/0004-lang-files-pipe-corruption.story.md` — Story: file di lingua corrotti da una pipe prima di ogni carattere
+**gia' committata** venga vista, perche' oggi il preflight guarda solo la dirty l
+### `stories/0006-phpstan-cleanup-activity-wave.dev.md` — [DEV] PHPStan cleanup — Activity
+# [DEV] PHPStan cleanup — Activity
+- `tests/Fixtures/RestoreActivityRecordingModel.php`, `RestoreActivityFailingUpdateModel.php`, `RestoreActivityEmptyModel.php`, `ListLogActivitiesTransl
+### `stories/0006-phpstan-cleanup-activity-wave.story.md` — [STORY] PHPStan cleanup — Activity
+# [STORY] PHPStan cleanup — Activity
+lettura della *coda* del file (finestra da 128 KB a 4 MB), parsing delle voci, filtro
+### `stories/0007-phpstan-cleanup-activity.dev.md` — [DEV] PHPStan cleanup — Activity
+# [DEV] PHPStan cleanup — Activity
+- `tests/Fixtures/RestoreActivityRecordingModel.php`, `RestoreActivityFailingUpdateModel.php`, `RestoreActivityEmptyModel.php`, `ListLogActivitiesTransl
+### `stories/0007-phpstan-cleanup-activity.story.md` — [STORY] PHPStan cleanup — Activity
+# [STORY] PHPStan cleanup — Activity
+lettura della *coda* del file (finestra da 128 KB a 4 MB), parsing delle voci, filtro
+### `stories/0013-phpstan-log-tests-false-positives.story.md` — 227.1 Activity — 183 segnalazioni PHPStan, zero difetti
+# 227.1 Activity — 183 segnalazioni PHPStan, zero difetti
+```
+```text
+### `stories/0010-placeholder-translations-cleanup.story.md` — Via le traduzioni segnaposto dai file di lingua
+### `strategy.md` — Product Strategy: Activity Module
+### `structure.md` — Modulo Activity
+### `support-to-actions-migration.md` — Migration: Support → Actions
+### `task-consolidare-documentazione.md` — Task: Consolidare Documentazione - Activity
+### `task-migliorare-report-pdf.md` — Task: Migliorare Report PDF - Activity
+### `task-ridurre-phpstan-test.md` — Task: Ridurre Suppressioni PHPStan nei Test - Activity
+### `tasks/001-activity-categorization-system.md` — Task 001: Implement Complete Activity Categorization System
+### Techni
+### `tasks/002-advanced-activity-filtering.md` — Task 002: Implement Advanced Activity Filtering and Search
+- Advanced boolean searc
+### `tasks/003-activity-analytics-dashboard.md` — Task 003: Build Activity Analytics Dashboard
+### `tasks/004-activity-notification-system.md` — Task 004: Implement Activity Notification System
+### `tasks/005-activity-audit-trail.md` — Task 005: Implement Activity Audit Trail with Compliance Features
+- Activi
+### `tasks/activity-ai-detection.md` — Task: AI-Driven Anomaly Detection - Activity
+### `tasks/activity-filament-v5.md` — Task: Allineamento Filament v5 (Clusters) - Activity
+### `tasks/cleanup-activity-docs.md` — Task: Cleanup Documentazione Activity
+### `tasks/documentation/csv-export.md` — CSV Export - Activity
+### `tasks/documentation/custom-exports.md` — Custom Exports - Activity
+### `tasks/documentation/json-export.md` — JSON Export - Activity
+### `tasks/documentation/pdf-export.md` — PDF Export - Activity
+### `tasks/documentation/real-time-guide.md` — Real-Time Guide - Activity
+### `tasks/documentation/security-guide.md` — Security Guide - Activity
+### `tasks/features/activity-alerts.md` — Activity Alerts - Activity
+### `tasks/features/activity-filters.md` — Activity Filters - Activity
+### `tasks/features/activity-heatmaps.md` — Activity Heatmaps - Activity
+### `tasks/features/activity-streams.md` — Activity Streams - Activity
+### `tasks/features/advanced-analytics.md` — Advanced Analytics - Activity
+### `tasks/features/anomaly-detection.md` — Anomaly Detection - Activity
+### `tasks/features/custom-events.md` — Custom Events - Activity
+### `tasks/features/custom-reports.md` — Custom Reports - Activity
+### `tasks/features/event-cqrs.md` — Event CQRS - Activity
+### `tasks/features/event-groups.md` — Event Groups - Activity
+### `tasks/features/event-projection.md` — Event Projection - Activity
+### `tasks/features/export-features.md` — Export Features - Activity
+### `tasks/features/live-dashboard.md` — Live Dashboard - Activity
+### `tasks/features/security-alerts.md` — Security Alerts - Activity
+### `tasks/features/security-violation-detection.md` — Security Violation Detection - Activity
+### `tasks/refactoring/batch-processing.md` — Batch Processing - Activity
+### `tasks/refactoring/performance-optimization.md` — Performance Optimization - Activity
+### `tasks/tasks-index.md` — Indice task - Modulo Activity
+### `tasks/testing/achieve-95-test-coverage.md` — Achieve 95%+ Test Coverage - Activity
+### `tasks/testing/integration-tests.md` — Integration Tests - Activity
+### `tasks/testing/performance-tests.md` — Performance Tests - Activity
+### `tasks/testing/security-tests.md` — Security Tests - Activity
+### `tech-spec.md` — Technical Specification - Activity Module
+### `tecnico/laraxot/module-activity.md` — Overview
+### `test-archive-1.md` — test-archive-1
+### `test-archive-2.md` — test-archive-2
+### `test-errors.md` — Activity Module - Errori Test e Configurazione
+### `test02.md` — test02
+### `test03.md` — test03
+### `test04.md` — test04
+### `test2222.md` — test2222
+### `test444.md` — test444
+### `testcase-sqlite-to-mysql-fix.md` — TestCase SQLite to MySQL Fix - Activity Module
+```
+
+**`testcase.md` — TestCase Configuration**
 
 
-# Story: Riduzione uso di `mixed`: Activity
+**`testing/no-refresh-database-policy.md` — Policy: MAI Usare RefreshDatabase nei Test**
+
+
+**Regola Fondamentale**
+
+```text
+### `testing/snapshot-testing-patterns.md` — Snapshot Testing Patterns - Best Practices
+```
+
+**`testing/test-naming-convention.md` — Convenzione Naming File Test - Activity Module**
+
+
+**✅ Esempi Corretti (Activity Module)**
+
+```text
+### `testing/testing-connection-hack.md` — Activity Model: Testing Connection Hack
+```
+```text
+3. **Fix corretto sarebbe**: Configurare correttamente la
+### `testing-coverage-policy.md` — Activity Module - Testing Coverage Policy
+### `testing-errors-fixes.md` — Activity Module - Errori di Test e Correzioni
+```
+```text
+### `testing-guidelines.md` — Activity Module - Testing Guidelines
+```
+DB_DATABASE=laravelpizza_data_test
+DB_DATABASE_USER=laravelpizza_user_test
+```text
+### `testing-phpstan-progress.md` — Activity Module - PHPStan Testing Progress
+### `testing-rules.md` — Testing Rules Summary
+### `testing-strategy-implementation.md` — Testing Strategy Implementation - Activity Module
+```
+```text
+### `testing-structure-login-analysis.md` — Struttura Corretta dei Test di Login - Analisi Completa
+### `testing-testcase-database-connection-fix.md` — Fix: Activity TestCase - Database Connection Configuration
+- Il test non configura tutte le connessioni necessarie come fa User/tests/T
+### `testing.md` — Activity Module — Testing
+```
+
+**`third-party-model-patterns.md` — Activity Module - Third-Party Model Patterns**
+
+
+**Current Implementation**
+
+```text
+### `translations.md` — Traduzioni del Modulo Activity
+```
+
+**`troubleshooting/properties-vuote-activity-log.md` — Troubleshooting: Properties Vuote in Activity Log**
+
+
+**`troubleshooting.md` — Troubleshooting**
+
+
+**`untitled-2.md` — untitled-2**
+
+
+**`untitled.md` — untitled**
+
+
+**`use-cases/tracking-email-sent-schede.md` — Use Case: Tracking Email Sent - Schede Valutazione**
+
+
+**`use_cases/bank/09-console-commands.md` — Console Commands per Bank (Event Sourcing)**
+
+
+**Esempio di Comando**
+
+```text
+### `use_cases/bank/aggregate.md` — Aggregate in Larabank
+- **Automatizzare Azioni**: Se il limite di -5000
+### `use_cases/bank/analisi-larabank.md` — Analisi di Larabank-Aggregates (Spatie)
+### `use_cases/bank/analysis-aggregates.md` — Analisi di Larabank Aggregates
+   - `MoneySubtracted`: Emesso quando viene prelevato
+### `use_cases/bank/analysis-eventsauce.md` — Analisi di Larabank Eventsauce
+### `use_cases/bank/analysis-larabank.md` — analysis-larabank
+### `use_cases/bank/analysis-projectors.md` — Analisi di Larabank Projectors
+### `use_cases/bank/analysis-traditional.md` — Analisi di Larabank Traditional
+### `use_cases/bank/approfondimento-eventsauce.md` — Approfondimento: Larabank-Eventsauce
+### `use_cases/bank/best-practice.md` — best-practice
+### `use_cases/bank/comparison.md` — Confronto tra le Implementazioni di Larabank
+  - Semplicità per sviluppatori abituati al flusso di lavo
+### `use_cases/bank/confronto-approcci.md` — Confronto tra Approcci: Traditional, Projectors, Aggregates, Eventsauce
+- **Vantaggi**: Tracciabilità degli eventi, possibilità di creare nuove proiezioni anche a p
+### `use_cases/bank/domain-model.md` — Modello di Dominio - Use Case Bancario
+### `use_cases/bank/examples.md` — Esempi Pratici - Use Case Bancario
+```
+```text
+### `use_cases/bank/flow.md` — Flussi Principali - Use Case Bancario
+```
+
+**`use_cases/bank/projectors.md` — Proiettori in Larabank**
+
+
+**Esempi di Proiettori in Larabank**
+
+Basandoci sul repository `larabank-aggregates` di Spatie, po
+
+**`use_cases/bank/tips.md` — Consigli e Best Practice - Use Case Bancario**
+
+
+**`use_cases/prediction_market/04-best-practice.md` — Best Practice <nome progetto>ion Market**
+
+
+**`use_cases/prediction_market/architettura-moduli-vs-domain.md` — Architettura a Moduli vs Domain per <nome progetto>ion Market**
+
+
+**Struttura a Moduli (Laravel Modules)**
+
+```text
+### `use_cases/prediction_market/12-console-commands.md` — Console Commands per <nome progetto>ion Market
+```
+
+**`use_cases/prediction_market/aggregate-root.md` — Radice Aggregate per <nome progetto>ion Market**
+
+
+**Esempio di Implementazione**
+
+```text
+### `use_cases/prediction_market/analisi-siti-esistenti.md` — Analisi dei Principali <nome progetto>ion Market (2024-2025)
+- AMM, DeFi integration, "no-loss markets",
+### `use_cases/prediction_market/analysis-siti-esistenti.md` — analysis-siti-esistenti
+### `use_cases/prediction_market/architettura-moduli-vs-domain.md` — Architettura a Moduli vs Domain per <nome progetto>ion Market
+```
+
+**`use_cases/prediction_market/challenges.md` — Sfide e Soluzioni per il <nome progetto>ion Market**
+
+
+**2. Calcolo delle Probabilità in Tempo Reale**
+
+- **Soluzione**: Utilizzare un proiettore dedicato (`MarketProbabilityProjector`) per c
+
+**`use_cases/prediction_market/development.md` — 🛠️ Guida allo Sviluppo del Modulo <nome progetto>ion Market**
+
+
+**1. Installazione delle Dipendenze**
+
+```text
+### `use_cases/prediction_market/domain-model.md` — Modello di Dominio - <nome progetto>ion Market
+### `use_cases/prediction_market/examples.md` — Esempi Reali di <nome progetto>ion Market Platforms
+  - Smart contracts per l
+### `use_cases/prediction_market/flow.md` — Flusso degli Eventi - <nome progetto>ion Market
+```
+
+**`use_cases/prediction_market/flusso-utente.md` — Flusso Utente <nome progetto>ion Market**
+
+
+**Esempio di Flusso**
+
+- Attes
+
+**`use_cases/prediction_market/integration.md` — Integrazione con Laravel e Event Sourcing**
+
+
+**`use_cases/prediction_market/introduction.md` — Introduzione al <nome progetto>ion Market**
+
+
+**Benefici**
+
+- **Engagement**: Coinvolge utenti interni ed esterni in attivit
+
+**`use_cases/prediction_market/lmsr.md` — LMSR – Logarithmic Market Scoring Rule nei <nome progetto>ion Market**
+
+
+**Proprietà e Vantaggi**
+
+- Incentiva la partecipazione e la scoperta
+
+**`use_cases/prediction_market/projectors.md` — Proiettori per <nome progetto>ion Market**
+
+
+**Proiettori Principali**
+
+   - **Tabella di destinazione*
+
+**`use_cases/prediction_market/tips.md` — Consigli e Best Practice - <nome progetto>ion Market**
+
+
+**`use_cases/prediction_market/use-cases.md` — Casi d'Uso del <nome progetto>ion Market**
+
+
+**`use_cases/shop/04-best-practice.md` — Best Practice, Zen e Pattern per uno Shop Event Sourced**
+
+
+**`use_cases/shop/11-console-commands.md` — Console Commands per Shop Event Sourced**
+
+
+**Esempio di Comando**
+
+```text
+### `use_cases/shop/analisi-laravel-shop-command-bus.md` — Analisi Approfondita: laravel-shop-command-bus
+```
+```text
+- **Motivazione**: single source of truth per le regole
+### `use_cases/shop/analisi-laravel-shop-main.md` — Analisi Approfondita: laravel-shop-main
+```
+```text
+- **Motivazione**: audit, rollback, debugging, proi
+### `use_cases/shop/analysis-laravel-shop-command-bus.md` — analysis-laravel-shop-command-bus
+### `use_cases/shop/analysis-laravel-shop-main.md` — analysis-laravel-shop-main
+### `use_cases/shop/build-from-scratch.md` — Creazione di un Carrello della Spesa da Zero con Event Sourcing
+- **Tracciabilità**: Ogni modific
+### `use_cases/shop/comparison.md` — Confronto tra Implementazioni del Carrello della Spesa
+  - Facile da usare come punto di partenza per un progetto person
+### `use_cases/shop/confronto-approcci.md` — Confronto Approfondito: laravel-shop-main vs laravel-shop-command-bus
+- **Contro**: meno fles
+### `use_cases/shop/console_commands.md` — console_commands
+### `use_cases/shop/domain-vs-modules.md` — Confronto tra Struttura a Domain e Struttura a Moduli
+- `app/Domain/Cart`: Contiene tutto ciò che riguarda
+### `use_cases/shop/flusso-utente.md` — Flusso Utente Shop Event Sourced
+```
+```text
+### `use_cases/shop/philosophy.md` — Filosofia e Scelte di Design del Carrello della Spesa
+- **Tracciabilità**: Ogni azione (aggiunta di un articolo, checkout) genera un evento, consentendo di ricostruire lo stato del carrello in qualsiasi momento. Questo è cruciale per
+### `user-research-2.md` — Activity Module - User Research
+### `user-research.md` — user-research
+### `validation.md` — Validation
+### `wiki/accessor-delegation-pattern.md` — Accessor Delegation Pattern (SACRO)
+```
+    if (is_float($va
+
+**`wiki/agent-confidence-discipline.md` — Disciplina agenti per massimizzare la confidenza**
+
+
+**`wiki/agent-confidence-protocol.md` — Massima confidenza agente**
+
+
+**`wiki/analysis/analysis-religion-zen.md` — Activity Module: Complete Analysis (Religion, Philosophy, Politics, Zen)**
+
+
+**Religione**
+
+2. **Event Sourcing è sacro** — Gli eventi sono append-only, non cancellabili. Questo garantisce
+
+**`wiki/concepts/activity-domain-focus.md` — Activity Domain Focus**
+
+
+**`wiki/concepts/activity-migration-ownership.md` — Activity Migration Ownership**
+
+
+**`wiki/concepts/claude-audit-static.md` — claude-audit static (Activity)**
+
+
+**claude-audit static (Activity)**
+
+
+**Comando**
+
+```text
+bash bashscripts/tools/run-claude-audit-module-static.sh Activity
+```
+Equivalente:
+```text
+cd laravel && npx claude-audit --static Modules/Activity/ --max-files 2000
+```
+**Obbligatorio `--max-files 2000`**: con default 500 la scan tronca `tests/` e il ratio risulta ~0%.
+
+**Limiti noti dello scanner**
+
+| Pattern | Rilevato da claude-audit |
+
+**`wiki/concepts/composer-root-minimal-nwidart.md` — Activity e composer root minimale**
+
+
+**`wiki/concepts/context-mode-activity-discipline.md` — Activity Module — Context-Mode Discipline**
+
+
+**Activity Module — Context-Mode Discipline**
+
+
+**`wiki/concepts/context-overflow-prevention.md` — context overflow prevention**
+
+
+**`wiki/concepts/duplicate-method-bodies.md` — Corpi metodo duplicati: Activity**
+
+
+**Corpi metodo duplicati: Activity**
+
+
+**`wiki/concepts/log-viewer-sicurezza.md` — Lettura dei log dal pannello**
+
+
+**Lettura dei log dal pannello**
+
+
+**La catena**
+
+| `ResolveLogDirectoryAction` | percorso reale della cartella base (`storage/logs` salvo diversa indicazione) |
+| `ResolveLogFilePathAction` | **quale** file, e la sola traduzione da input utente a percorso su disco |
+
+**`wiki/concepts/method-name-homonyms.md` — Censimento omonimi metodi — Activity**
+
+
+**Censimento omonimi metodi — Activity**
+
+
+**`wiki/concepts/model-migration-seeder-rule.md` — Regola: 1 Modello = 1 Migration + 1 Seeder — Modulo Activity**
+
+
+**1. Migrations Duplicate**
+
+```text
+### `wiki/concepts/no-app-support-queueable-actions.md` — Activity — `app/Support/` eliminato
+| `ActivityLogSchema` | `IsActivityLogSchemaWritableAction` |
+| `ActivityLogger` (coordinator) | `Adapters/ActivityLogger` — delega alle Action esistenti |
+Zen: il coordinator multi-metodo non è una Action; vive in `Adapters/` e chiama solo `execute()` sulle Action.
+### `wiki/concepts/no-services-no-support-queueable-actions.md` — Activity — Services/Support vietati: solo Actions
+### `wiki/concepts/organizzativa-money.md` — organizzativa money
+### `wiki/concepts/package-ownership-event-sourcing.md` — Package ownership — Activity
+### `wiki/concepts/pest-bootstrap-extend-ignore.md` — Pest bootstrap — `pest()->extend()` con ignore inline (Activity)
+```
+```text
+- **Non** bindare `XotBaseTestCase` abstract — sempre il `TestCase` concreto del
+### `wiki/concepts/ponytail-audit.md` — Ponytail audit — Activity
+### `wiki/concepts/schemas-tables-pattern.md` — Schemas & Tables Pattern
+### `wiki/concepts/second-brain-local-discipline.md` — Contratto wiki locale — stub Activity
+# Contratto wiki locale — stub Activity
+### `wiki/concepts/spatie-activitylog-module-dependency.md` — spatie/laravel-activitylog — owner Activity
+# spatie/laravel-activitylog — owner Activity
+```
+
+**`wiki/concepts/testcase-hierarchy-architecture.md` — Activity TestCase Hierarchy Architecture**
+
+
+**`wiki/concepts/xotbase-resource-zen-pattern.md` — XotBaseResource Zen Pattern**
+
+
+**Anti-Pattern (NEVER DO THIS)**
+
+```text
+### `wiki/coverage-coordination-workflow.md` — Activity Coverage Coordination Workflow
+### `wiki/factory-coverage-report.md` — Factory Coverage Report - Activity Module
+### `wiki/features/activity-pdf-reports.md` — Activity Log PDF Reports
+```
+
+**`wiki/how-to/gitmodules-sync-session.md` — Gitmodules sync session**
+
+
+**Gitmodules sync session**
+
+
+**`wiki/memories/phpstan-bootstrap-marker-blocker.md` — PHPStan: bootstrap bloccato da marker Activity**
+
+
+**PHPStan: bootstrap bloccato da marker Activity**
+
+e la scansione è salita a 1.452 file PHP m
+
+**`wiki/memories/testcase-hierarchy-decision.md` — Activity TestCase Hierarchy Decision**
+
+
+**Activity TestCase Hierarchy Decision**
+
+
+**`wiki/overviews/completion-status.md` — Activity — stato completamento**
+
+
+**Activity — stato completamento**
+
+
+**`wiki/product/_da-riconciliare/product-strategy.md` — Activity Module - Product Strategy**
+
+
+**`wiki/sources/activity-core-sources.md` — Activity Core Sources**
+
+
+**`wiki/testing/phpstan-l10-coverage.md` — PHPStan Level 10 Compliance - Activity Module**
+
+
+**`wiki/testing-coverage-policy.md` — Activity Module - Testing Coverage Policy**
+
+
+**`wiki/topics/analisi-ottimizzazioni.md` — Topic analisi-ottimizzazioni**
+
+
+**Topic analisi-ottimizzazioni**
+
+Sintesi automatica di 3 documenti (chiave `analisi-ottimizzazioni`).
+
+**📊 analisi e ottimizzazioni - modulo activity**
+
+_Fonte: `analisi-ottimizzazioni.md`_
+
+**`wiki/topics/console-commands.md` — Topic console-commands**
+
+
+**Topic console-commands**
+
+Sintesi automatica di 4 documenti (chiave `console-commands`).
+
+**`wiki/topics/duplicate-methods.md` — Topic duplicate-methods**
+
+
+**Topic duplicate-methods**
+
+Sintesi automatica di 4 documenti (chiave `duplicate-methods`).
+
+**Metodi duplicati — Activity**
+
+_Fonte: `duplicate-methods-2.md`_
+
+**`wiki/topics/errori-migrazione.md` — Topic errori-migrazione**
+
+
+**Topic errori-migrazione**
+
+Sintesi automatica di 3 documenti (chiave `errori-migrazione`).
+
+**Lezioni Apprese: Errori Migrazione Activity Table**
+
+_Fonte: `errori-migrazione-activity-table-lezioni-1.md`_
+
+**✅ APPROCCIO CORRETTO APPRESO**
+
+2. **AGGIORNARE** il timestamp nel nome file (es. `2024_01_15_103351_create_activity_table.p
+
+**`wiki/topics/filament-resource.md` — Topic filament-resource**
+
+
+**Topic filament-resource**
+
+Sintesi automatica di 3 documenti (chiave `filament-resource`).
+
+**Activity Module Filament Resource Guidelines**
+
+_Fonte: `filament-resource-guidelines-1.md`_
+
+**✅ Correct Pattern**
+
+```text
+### `wiki/topics/import-placeholder.md` — Topic import-placeholder
+# Topic import-placeholder
+Sintesi automatica di 3 documenti (chiave `import-placeholder`).
+## import-placeholder-documentation
+_Fonte: `import-placeholder-documentation.md`_
+## import-placeholder-test
+_Fonte: `import-placeholder-test.md`_
+## import-placeholder
+_Fonte: `import-placeholder.md`_
+### `wiki/topics/modelli-factory.md` — Topic modelli-factory
+# Topic modelli-factory
+Sintesi automatica di 3 documenti (chiave `modelli-factory`).
+_Fonte: `modelli-factory-seeder-analisi-1.md`_
+### `wiki/topics/module-activity.md` — Topic module-activity
+# Topic module-activity
+Sintesi automatica di 3 documenti (chiave `module-activity`).
+_Fonte: `tecnico/laraxot/archive/module-activity.md`_
+### `wiki/topics/query-optimization.md` — Topic query-optimization
+# Topic query-optimization
+Sintesi automatica di 3 documenti (chiave `query-optimization`).
+_Fonte: `query-optimization-analysis-2.md`_
+### `wiki/topics/queueable-action.md` — Topic queueable-action
+# Topic queueable-action
+Sintesi automatica di 3 documenti (chiave `queueable-action`).
+## QueueableAction — unico ingresso `execute`
+_Fonte: `wiki/concepts/queueable-action-execute-entrypoint.md`_
+# QueueableAction — unico ingresso `execute`
+| **No metodi domain su Action aliasing** | Vie
+### `wiki/topics/sprint-planning.md` — Topic sprint-planning
+# Topic sprint-planning
+Sintesi automatica di 3 documenti (chiave `sprint-planning`).
+_Fonte: `sprint-planning-2.md`_
+### `wiki/troubleshooting/git-merge-conflict-inventory-snapshot-historical.md` — Git Conflict Inventory
+### `wiki/troubleshooting/git-merge-conflict-inventory.md` — Git Conflict Inventory
+### `wiki/troubleshooting/git-push-dual-remote.md` — Git push dual-remote: modulo Activity
+# Git push dual-remote: modulo Activity
+### `workflows.md` — Workflows
+```
+
+
+<a id="4-6-dpo-signoff-evidence-story-edf0a28169"></a>
+
+## GDPR DPO sign-off: impact assessment + evidence
+
+Fonte `stories/4.6.dpo-signoff-evidence.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: '4.6'
+epic: 4
+story: '6'
+title: 'GDPR DPO sign-off: impact assessment + evidence'
+slug: dpo-signoff-evidence
+status: backlog
+scope: module:Activity
+epic_title: 4 — Audit & Compliance
+~~~
+
+</details>
+
+# 4.6: GDPR DPO sign-off: impact assessment + evidence
+
+**Story ID:** 4.6
+**Epic:** 4 — Audit & Compliance
+**Slug:** dpo-signoff-evidence
+**Status:** backlog
+
+## Story
+
+As a PA Data Protection Officer,
+I want a recorded GDPR compliance checklist and impact-assessment sign-off, backed by links to the audit evidence produced elsewhere in Epic 4,
+so that the PA can prove pre-launch GDPR compliance review before going to production.
+
+## Acceptance Criteria
+
+<!-- LOCKED. External dev tools must not edit Acceptance Criteria. -->
+
+1. A `DpoSignOff` record captures the checklist items reviewed, the reviewing DPO's identity, the sign-off decision (approved/rejected/pending), a decision timestamp, and free-text notes. [Source: prd.md#NFR-SEC-001 — "DPO review: GDPR compliance checklist signed off by PA DPO before production"] [Source: prd.md#NFR-REG-002 — "DPO review: GDPR impact assessment signed off before launch"] [Inference — record shape synthesized from the requirement text; prd.md/architecture.md do not publish an explicit DpoSignOff schema]
+2. The checklist references, by link or ID, the concrete evidence already produced by this epic: the immutable Activity log (4.1), the retention/archive job (4.2), and appeal logging (4.3) — so the DPO's decision is traceable to specific implemented controls, not a free-standing form. [Source: prd.md#NFR-SEC-001] [Source: prd.md#NFR-REG-002] [Inference — traceability linkage synthesized from the epic's own dependency structure]
+3. Only a user with a DPO-equivalent role can create or update a sign-off decision; all other roles (including admin) can view but not edit it, distinct from the existing RBAC roles already defined for the project. [Source: prd.md#NFR-SEC-001] [Inference — role restriction synthesized from the requirement's compliance-gate intent]
+4. Every sign-off creation and status change emits an Activity log entry, consistent with this epic's own append-only audit discipline. [Source: architecture.md#adr-009 — "Stories that mutate Scheda, roles, Sigma state, or exports must emit Activity events."]
+5. A Filament resource lets the DPO view the checklist, attach notes, and record the decision; the resource is read-only for non-DPO roles. [Source: prd.md#NFR-SEC-001] [Inference — UI surface synthesized from the requirement's review-workflow intent]
+
+## Tasks / Subtasks
+
+- [ ] Create `DpoSignOff` model and migration (checklist items, reviewer identity, decision, decision timestamp, notes, evidence links to Activity/appeal records) (AC: #1, #2)
+- [ ] Create `Modules/Activity/app/Filament/Resources/DpoSignOffResource.php` with DPO-only edit access and read-only access for other roles (AC: #3, #5)
+- [ ] Add a DPO role/permission check (reusing the project's existing Spatie Permissions RBAC convention rather than inventing a new authorization mechanism) (AC: #3)
+- [ ] Wire sign-off creation/decision changes to emit Activity log entries, reusing the event-logging pattern delivered in 4.1 (AC: #4)
+- [ ] Populate the checklist's evidence-links section by referencing 4.1's Activity immutability guard, 4.2's archive job, and 4.3's appeal-logging records (read-only references, not copies) (AC: #2)
+- [ ] Write feature tests covering creation, role-restricted editing, Activity emission, and evidence-link population (AC: #1-#5)
+
+## Dev Notes
+
+<!-- LOCKED. External dev tools must not edit Dev Notes. -->
+
+- **NFR-SEC-001 full text**: "Right to access: staff self-export via FR-008 (<5 min). Right to erasure: 30-day soft-delete grace period before permanent removal. Data minimization: collect only fields required for evaluation. Consent: staff informed of data retention policy at first login. Audit: Activity log tracks all access to staff personal data. DPO review: GDPR compliance checklist signed off by PA DPO before production." [Source: prd.md#NFR-SEC-001] Only the "DPO review" bullet is this story's responsibility — the rest ("Right to access," "Right to erasure," "Audit") are delivered by other stories (3.7's export, soft-delete/retention mechanics, 4.1's Activity log) and are referenced here only as evidence, not rebuilt.
+- **NFR-REG-002 full text**: "Export format: JSON/CSV machine-readable (not just PDF). Timeliness: <30 days (target 5 minutes via FR-008). Completeness: personal data only (exclude HR notes, internal flags). DPO review: GDPR impact assessment signed off before launch." [Source: prd.md#NFR-REG-002] Again, only the "DPO review" bullet is this story's scope; the export mechanics belong to 3.7.
+- **ADR-009 grounding**: "Create Activity entries from domain events for create/update/delete/approve/email/export/role-change/sync actions... Stories that mutate Scheda, roles, Sigma state, or exports must emit Activity events." A DPO sign-off decision is a compliance-relevant domain event and should follow the same emission pattern as 4.1's approval logging and 4.3's appeal logging. [Source: architecture.md#adr-009]
+- **Evidence traceability is the distinguishing feature of this story**: without linking to 4.1 (immutability), 4.2 (retention/archive), and 4.3 (appeal logging), a "sign-off" would be an unsubstantiated checkbox rather than an auditable compliance artifact — this is why the story is sequenced last in the epic and blocked by all three. [Inference — sequencing rationale, not a direct source quote]
+- **Existing redaction mechanism as supporting evidence**: `Modules/Activity/app/Actions/RedactModelAttributesAction.php` (confirmed present in the codebase, strips `password`, `remember_token`, `two_factor_secret`, `two_factor_recovery_codes` before persisting to the log) is exactly the kind of "legally required erasure workflow" ADR-009 describes and is a natural evidence citation for the DPO checklist's data-minimization/erasure review items, even though this story does not modify that Action. [Source: architecture.md#adr-009] [Inference — confirmed by reading `Modules/Activity/app/Actions/RedactModelAttributesAction.php` in a prior session turn]
+- **Role model — new DPO role, not reuse of admin**: prd.md's phrasing ("signed off by PA DPO") implies a distinct reviewer identity separate from the PA's regular admin/HR roles already covered by Epic 3's RBAC stories (3.1-3.4); this story introduces the DPO-equivalent authorization check but does not redefine or touch Epic 3's existing role definitions. [Inference — no explicit "DPO role" is defined in prd.md or architecture.md's RBAC sections reviewed]
+- **Not a per-story or per-deploy gate mechanism**: NFR-SEC-001's DPO review is described as occurring "before production," i.e., a one-time (or per-major-release) compliance milestone, not a per-Scheda or per-tenant workflow step — this story builds the record-keeping and evidence-linking mechanism; it does not block deployment pipelines or CI, which is out of this story's scope. [Inference]
+- **Coverage matrix**: NFR-SEC-001 → component "Access Control, Audit/GDPR", ADRs "ADR-004, ADR-009, ADR-010", status "Addressed." [Source: architecture.md#fr-nfr-coverage-matrix] No standalone NFR-REG-002 row was found in the matrix excerpt reviewed; flagged as a minor matrix gap, not a contradiction, consistent with 4.3/4.4/4.5's Dev Notes.
+
+## Testing
+
+<!-- LOCKED. External dev tools must not edit Testing. -->
+
+- **Test type:** Feature tests (Pest) covering sign-off creation, role-restricted editing, Activity emission, and evidence-link correctness; one policy test for non-DPO write denial.
+- **Fixtures:** `User` factory with a DPO-equivalent role/permission assigned; `User` factory with admin/HR role (for the negative access-control case); seeded Activity, archive-job, and appeal records (or minimal stubs referencing 4.1/4.2/4.3's factories) to populate evidence links.
+- **Scenarios to prove each AC:**
+  - AC #1: creating a sign-off record populates checklist items, reviewer identity, decision, `decided_at`, and notes.
+  - AC #2: assert the sign-off record's evidence links resolve to real Activity/archive/appeal records (or their IDs), not placeholder text.
+  - AC #3: a DPO-role user can create/update a sign-off; an admin or staff user attempting to do so is denied (403/policy exception); all roles can view an existing sign-off.
+  - AC #4: assert exactly one Activity entry is produced on sign-off creation and one on each decision change.
+  - AC #5: a DPO-role user can access `DpoSignOffResource`'s edit form; a non-DPO role sees a read-only view (no save action available).
+- **Edge cases:** a sign-off attempted before 4.1/4.2/4.3's evidence exists (empty tenant with no Activity/archive/appeal records yet) — should still allow record creation but show "no evidence available yet" rather than erroring; a second sign-off submitted after a prior "approved" decision (should be recorded as a new decision entry reflecting the append-only discipline, not silently overwrite the prior approval).
+
+## Dependency Maps
+
+- Blocked by: 4.1 (immutable Activity log is cited as evidence), 4.2 (retention/archive job is cited as evidence), 4.3 (appeal logging is cited as evidence), 3.7 (GDPR export mechanics referenced by NFR-SEC-001/NFR-REG-002's "right to access" context, read-only reference)
+- Blocks: none (last story in Epic 4; MVP gate dependency — epics.md's Epic 4 MVP Gate is "Activity log immutable; DPO sign-off")
+- External: Spatie Permissions RBAC (existing project convention, reused not reinvented); no new external service
+
+## Owned File/Module Scope
+
+- `Modules/Activity/app/Models/DpoSignOff.php` — new
+- `Modules/Activity/database/migrations/{timestamp}_create_dpo_sign_offs_table.php` — new
+- `Modules/Activity/app/Filament/Resources/DpoSignOffResource.php` — new
+- `Modules/Activity/tests/Feature/DpoSignOffTest.php` — new
+- Explicitly NOT owned: `Modules/Activity/app/Actions/RedactModelAttributesAction.php` (referenced as evidence only, not modified); Epic 3's RBAC role-definition files (3.1-3.4 scope, not touched — this story only adds a new permission check, not new role infrastructure)
+
+## Learnings from Previous Stories
+
+- 4.1 confirmed the event-logging delegation pattern (`Log*Action` → shared `LogActivityAction`) this story reuses for sign-off Activity emission. (from 4.1)
+- 4.3 established the precedent of creating a dedicated Filament resource for a new compliance-record type rather than overloading an existing one — applied here with `DpoSignOffResource.php`. (from 4.3)
+- 4.2 surfaced the `DataExport` cross-epic scope gap (Epic 3's 3.7 assumes Epic 4 ownership, sharding-context.md's scope list omits it); this story does not resolve that gap but avoids repeating the pattern by keeping its own evidence-links read-only references rather than claiming ownership of 3.7's export artifacts. (from 4.2)
+
+## Dev Agent Record
+
+_(empty — to be completed by the external dev tool)_
+
+
+<a id="6-4-cleanup-policy-archive-scheduling-story-5135c74a13"></a>
+
+## Cleanup policy: soft-delete + archive scheduling
+
+Fonte `stories/6.4.cleanup-policy-archive-scheduling.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: '6.4'
+epic: 6
+story: '4'
+title: 'Cleanup policy: soft-delete + archive scheduling'
+slug: cleanup-policy-archive-scheduling
+status: backlog
+scope: module:Activity
+epic_title: 6 — Setup & Operations
+~~~
+
+</details>
+
+# 6.4: Cleanup policy: soft-delete + archive scheduling
+
+**Story ID:** 6.4
+**Epic:** 6 — Setup & Operations
+**Slug:** cleanup-policy-archive-scheduling
+**Status:** backlog
+
+## Story
+
+As a PA admin completing tenant setup,
+I want the archive/cleanup schedule and retention defaults registered automatically,
+so that Activity logs age out to cold storage on schedule without a manual cron step per PA.
+
+## Acceptance Criteria
+
+<!-- LOCKED. External dev tools must not edit Acceptance Criteria. -->
+
+1. A scheduled task registers the existing Activity auto-archive job (delivered under Epic 4, e.g. `ArchiveActivityLogs`/`ArchiveActivity`) to run weekly during off-peak hours for each tenant provisioned via the setup wizard. [Source: prd.md#NFR-OP-003] [Source: architecture.md#adr-005]
+2. A Setup-module artisan command verifies the archive schedule is registered and reports its next scheduled run time, usable as a setup-completion checklist item. [Source: prd.md#NFR-OP-003]
+3. Retention defaults — archive after 2 years, hard-delete after 7 years — are stored in Setup-module config and are the values a newly provisioned tenant is set up with; this story only schedules/configures, it never performs a destructive delete itself. [Source: prd.md#NFR-OP-003] [Source: architecture.md#adr-009]
+4. The setup command confirms that `Scheda` (and any other model the wizard registers as soft-deletable) uses the `SoftDeletes` trait, and fails the checklist item if it does not. [Source: architecture.md#data-model]
+5. Scheduling changes are additive only: existing entries in the shared scheduler registration file are preserved; this story appends the archive-run and verification-command entries without removing or reordering existing schedule entries. [Inference: forward-only change discipline applied to a shared file]
+
+## Tasks / Subtasks
+
+- [ ] Add Setup-module `config/setup.php` with `archive_after_years = 2` and `hard_delete_after_years = 7` defaults (AC: #3)
+- [ ] Register the weekly off-peak schedule entry for the existing Activity archive job in the shared scheduler file, additive-only (AC: #1, #5)
+- [ ] Implement `VerifyCleanupPolicyCommand` (artisan) that inspects the schedule and prints the next run time for the archive job (AC: #2)
+- [ ] Extend `VerifyCleanupPolicyCommand` (or a small `SoftDeletePolicyCheckAction`) to reflect on `Scheda::class` (and any wizard-registered soft-deletable model list) and assert the `SoftDeletes` trait is present (AC: #4)
+- [ ] Wire the command's pass/fail result into the Setup wizard's completion checklist output (AC: #2, #4)
+
+## Dev Notes
+
+<!-- LOCKED. External dev tools must not edit Dev Notes. -->
+
+- **Requirement numbering:** this story implements `NFR-OP-003: MUST — Activity Log Auto-Archive`; do not introduce any new NFR ID for archive scheduling. [Source: prd.md#NFR-OP-003]
+- **NFR text**: "Policy: move records >2 years old to cold storage (S3 Glacier). Frequency: weekly cronjob (off-peak hours). Query redirect: searches on archive dates hit Glacier (slower, <2s SLA). Cleanup: hard-delete records >7 years per PA law (audit trail before deletion)." This is the literal source for the 2-year archive / 7-year hard-delete defaults and the weekly off-peak cadence. [Source: prd.md#NFR-OP-003]
+- **Job already exists, this story only schedules it**: "Use Laravel queued jobs, scheduled commands, and retry/backoff policies for... `ArchiveActivityLogs`." The archive job itself is Epic 4's deliverable (`Modules/Activity/app/Jobs/ArchiveActivity.php` per sharding-context.md); this story's job is registering *when* it runs for a newly set-up tenant, not building the job. [Source: architecture.md#adr-005] [Source: sharding-context.md#epic-4]
+- **Append-only / audit discipline**: "Activity rows are append-only except legally required erasure workflows, which write a redaction marker." The hard-delete-after-7-years config value must feed a process that still respects this — this story stores the config value only; it does not implement the deletion itself. [Source: architecture.md#adr-009]
+- **Soft-delete constraint on Scheda**: data model table lists `Scheda` constraints as "score checks 1-10; year >= 2020; soft delete." The verification command in this story checks that this constraint is actually implemented in code (trait present) as a setup-time safety check, since a missing `SoftDeletes` trait would silently break the 30-day-restore behavior relied on elsewhere. [Source: architecture.md#data-model] [Inference: extending a data constraint into a setup-time verification step]
+- **Deployment/ops constraint**: "Add 5-minute health checks, database backups with tested restore, CI validation for Git LFS pointers, and no US-based log shipping." Relevant context for where this story's scheduled command sits operationally, though health checks/backups/LFS are out of this story's scope (Epic 5/deployment infra). [Source: architecture.md#adr-010]
+- **Shared-file caution**: the scheduler registration file (`routes/console.php` or an app-level `Kernel.php`, depending on Laravel version conventions already in the repo) is not owned exclusively by Epic 6 — other epics may register their own scheduled commands there. This story must add its entries without touching unrelated ones. [Inference]
+
+## Testing
+
+<!-- LOCKED. External dev tools must not edit Testing. -->
+
+- **Test types**: unit test for the schedule registration (assert the archive job appears in `Schedule::events()` with the expected weekly/off-peak cron expression); feature/console test for `VerifyCleanupPolicyCommand` output; unit test for the `SoftDeletes` trait reflection check.
+- **AC #1**: inspect the application's `Schedule` container in a test and assert an entry exists whose command/job matches the Epic-4 archive job class, with a cron expression that falls in an off-peak window (e.g. not business hours) and a weekly frequency.
+- **AC #2**: run `VerifyCleanupPolicyCommand` in isolation; assert exit code 0 and output containing a parseable "next run" timestamp when the schedule is registered; assert a non-zero exit code / clear failure message when it is not.
+- **AC #3**: assert `config('setup.archive_after_years') === 2` and `config('setup.hard_delete_after_years') === 7` by default; assert these are read, not hardcoded, in the command output.
+- **AC #4**: run the soft-delete check against `Scheda::class` (should pass, per architecture.md's documented constraint) and against a fixture/dummy model without the trait (should fail) to prove the check actually detects absence, not just presence.
+- **AC #5**: diff the scheduler file's entries before/after this story's change in a test fixture; assert only additions, zero deletions or reorderings of pre-existing entries.
+- **Fixtures**: a minimal dummy Eloquent model without `SoftDeletes` for the negative-case trait check; no real archive execution needed (archive job itself is out of scope — mock/spy it, don't run it against real data).
+- **Edge cases**: schedule verification run before the wizard (6.1) has provisioned a tenant (should report "not yet scheduled," not throw); a tenant whose scheduled entry was manually removed outside this flow (verification command must detect and report absence, not assume success).
+- Do not execute tests, linters, or builds as part of this planning story — this section defines the strategy only.
+
+## Dependency Maps
+
+- Blocked by: `6.1` — a tenant must be provisioned before its cleanup schedule is registered; `4.2` (Epic 4, "Activity retention: auto-archive >7 years") — the archive job being scheduled must exist first
+- Blocks: none
+- External: Laravel scheduler/cron (server-level cron entry running `schedule:run`), no new environment variables
+
+## Owned File/Module Scope
+
+- `Modules/Activity/config/setup.php`
+- `Modules/Activity/app/Console/Commands/VerifyCleanupPolicyCommand.php`
+- `Modules/Activity/tests/Feature/Setup/CleanupPolicySchedulingTest.php`
+- Note (shared/contended file): the scheduler registration entry point (`routes/console.php` or `app/Console/Kernel.php`, whichever the repo already uses) is edited by this story to *append* the archive-schedule call only. This file is not exclusively owned by Epic 6 — coordinate with any other story registering scheduled commands concurrently; do not remove or reorder unrelated entries.
+
+## Learnings from Previous Stories
+
+(none — first story in this epic)
+
+## Dev Agent Record
+
+_(empty — to be completed by the external dev tool)_
+
+
+<a id="9-1-fix-connection-property-removed-story-fd8f464311"></a>
+
+## Restore removed `$connection` from Activity models
+
+Fonte `stories/9.1.fix-connection-property-removed.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: '9.1'
+epic: 9
+story: '1'
+title: Restore removed `$connection` from Activity models
+slug: fix-connection-property-removed
+status: done
+scope: module:Activity
+epic_title: 9 — Technical Debt / Corrections
+~~~
+
+</details>
+
+# 9.1: Restore removed `$connection` from Activity models
+
+**Story ID:** 9.1
+**Epic:** 9 — Technical Debt / Corrections
+**Slug:** fix-connection-property-removed
+**Status:** done
+
+## Story
+
+As a developer,
+I need the Activity log models to keep targeting the `activity` database connection,
+so that audit events are correctly isolated from the main app connection and the existing
+`Activity`, `Snapshot`, and `StoredEvent` queries keep working.
+
+## Acceptance Criteria
+
+<!-- LOCKED. External dev tools must not edit Acceptance Criteria. -->
+
+1. The `$connection = 'activity'` property is present on `Modules/Activity/Models/Activity.php`,
+   `Modules/Activity/Models/Snapshot.php`, and `Modules/Activity/Models/StoredEvent.php`.
+2. After restoring the property, the existing Activity test suite passes and PSR-4 autoloading
+   warnings for these classes no longer include "missing connection" related errors.
+3. No other connection-related configuration (config files, `.env` keys) was modified by the
+   removal — only the model property was touched.
+4. A test asserts that model resolution uses the `activity` connection (i.e. the property is
+   present and matches the configured connection name).
+
+## Tasks / Subtasks
+
+- [ ] Restore `protected $connection = 'activity';` on `Activity.php`
+- [ ] Restore `protected $connection = 'activity';` on `Snapshot.php`
+- [ ] Restore `protected $connection = 'activity';` on `StoredEvent.php`
+- [ ] Run `php artisan test --filter Activity` to confirm green
+- [ ] Add a small assertion (or extend existing tests) that the connection is `activity`
+
+## Dev Notes
+
+- **Root cause — analisi forense (2026-08-19):**
+  Nel repo del modulo `laravel/Modules/Activity/` (`.git` separato dal monorepo),
+  il commit `807b2f60` del **2026-03-06** (autore: Nicola `storgatonicola@provincia.treviso.it`)
+  ha cambiato `protected $connection = 'activity'` → `protected $connection` (null implicito)
+  in `Activity.php`. Il diff mostra che era un commit di pulizia docblock (rimozione spazi,
+  `?mixed` → `mixed`) e la rimozione del valore era collaterale e probabilmente non intenzionale.
+  Il commit successivo `873e2a73` (3 marzo) lo aveva già ripristinato; il commit `807b2f60`
+  (6 marzo) lo ha rimosso di nuovo. La storia successiva ha ricreato il valore corretto.
+  **Al 2026-08-19 i tre file hanno già `$connection = 'activity'` — il fix è applicato.**
+
+- **Perché l'errore si ripete:** due repo git separati (monorepo radice + modulo Activity)
+  rendono invisibili le modifiche al modulo in `git log` della radice. Un agente che lavora
+  solo dalla radice non vede le modifiche al modulo e non può rilevare la rimozione.
+
+- **Why it must stay:** `config/database.php` dichiara `activity` come connessione separata.
+  I modelli devono dichiararla esplicitamente; senza, Eloquent usa la connessione default
+  silenziosamente — i log finiscono nel DB sbagliato senza errori visibili.
+
+- **Perché questo errore è grave:**
+  Non c'è eccezione né log di errore quando la connessione cade sul default. Il bug è
+  **silenzioso**: i log vengono scritti nel DB principale, corrompendo l'isolamento dei dati
+  di audit. Può passare inosservato fino a quando qualcuno controlla le query sul DB sbagliato.
+
+- **Source citations:**
+  - `807b2f60` — commit che ha rimosso il valore (Nicola, 2026-03-06, repo modulo Activity)
+  - `Modules/Activity/app/Models/Activity.php:113` — stato attuale corretto
+  - `Modules/Activity/app/Models/Snapshot.php:46` — stato attuale corretto
+  - `Modules/Activity/app/Models/StoredEvent.php:69` — stato attuale corretto
+
+- **Rule learned (do NOT repeat):**
+  > **Non rimuovere MAI `$connection` da un modello Eloquent** senza che ci sia una decisione
+  > architetturale esplicita che sposta la tabella su un'altra connessione. L'assenza del valore
+  > non è neutra: è un fallback silenzioso sulla connessione default che può rompere l'isolamento
+  > dei dati senza errori visibili.
+
+## Testing
+
+- **Test type:** Unit test in `Modules/Activity/tests/Unit` or extend an existing Activity test.
+- **Fixture:** None needed; reflection or a DB-free assertion on the static property.
+- **Assertion:**
+  ```php
+  $this->assertSame('activity', (new Activity())->getConnectionName());
+  ```
+
+## Dependency Maps
+
+- Blocked by: none
+- Blocks: none (corrective, unblocks further Activity model changes)
+
+## Owned File/Module Scope
+
+- `Modules/Activity/app/Models/Activity.php`
+- `Modules/Activity/app/Models/Snapshot.php`
+- `Modules/Activity/app/Models/StoredEvent.php`
+- `Modules/Activity/tests/Unit/ConnectionTest.php` (new, single-file assertion per YAGNI)
+
+## Learnings from Previous Stories
+
+(none — first Technical Debt epic; existing epics 1–3 are functional features)
+
+## Rule Update (Second Brain)
+
+Add to edit-discipline rules:
+
+> **Never remove a `$connection` override from an Eloquent model** unless the table has
+> been migrated to a new connection. Connection overrides exist for a reason; the default
+> connection is a fallback, not a safe replacement. Tag such removals as `risk:connection`.
+
+## Dev Agent Record
+
+**2026-08-19 — analisi forense:**
+- Stato al momento della segnalazione: `$connection = 'activity'` già presente in tutti e tre i file.
+- Il commit responsabile della rimozione è `807b2f60` (2026-03-06, Nicola) nel repo del modulo Activity (`.git` separato dal monorepo radice).
+- La rimozione era collaterale a una pulizia di docblock, probabilmente non intenzionale.
+- Il ripristino era già avvenuto in commit successivi prima della segnalazione del 2026-08-19.
+- **Fix da fare:** aggiungere test `assertSame('activity', (new Activity())->getConnectionName())` per rendere la regressione rilevabile automaticamente.
+- Story aggiornata, regola aggiunta al second brain (vedi sotto).
+
+
+<a id="activity-constant-type-coverage-fix-story-089b7c60b3"></a>
+
+## Story: Activity module constantTypeCoverage fix + redactor
+
+Fonte `stories/activity-constant-type-coverage-fix.story.md`
+
+# Story: Activity module constantTypeCoverage fix + redactor
+Status: backlog
+Module: Modules/Activity (independent .git)
+Context: RedactModelAttributesAction has 97.9% constant type coverage; need to reach 99%. 2 files modified locally.
+Errors: constantTypeCoverage in RedactModelAttributesAction.php line 18 (last seen: 145/148 = 97.9%)
+Dependencies: None
+Accept Criteria: PHPStan constantTypeCoverage 99%+; PHPMD clean; docs/ updated; git sync done; no mixed types.
+Owner: AI Agent (BMAD sprint)
+
+
+<a id="activity-docs-conflict-marker-cleanup-storico-story-da81be35ed"></a>
+
+## Story: Activity — pulizia marker di conflitto residui in docs/
+
+Fonte `stories/activity-docs-conflict-marker-cleanup-storico.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Activity — pulizia marker di conflitto residui in docs/](#activity-docs-conflict-marker-cleanup-story-59e5d74393). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**Contesto**
+
+`Modules/Media/docs/stories/media-docs-conflict-marker-cleanup-2026-09-22.story.md`,
+
+
+<a id="activity-docs-conflict-marker-cleanup-story-pulizia-conflitt-9e6f37e37e"></a>
+
+## activity-docs-conflict-marker-cleanup-story-pulizia-conflitto-residui.story
+
+Fonte `stories/activity-docs-conflict-marker-cleanup-story-pulizia-conflitto-residui.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "activity-docs-conflict-marker-cleanup-story-pulizia-conflitto-residui.story"
+type: alias
+status: superseded
+canonical: "stories/activity-docs-conflict-marker-cleanup.story.md"
+qmd: "activity-docs-conflict-marker-cleanup-story-pulizia-conflitto-residui.story alias superseded"
+~~~
+
+</details>
+
+# activity-docs-conflict-marker-cleanup-story-pulizia-conflitto-residui.story
+
+Documento identico al canonico: [activity-docs-conflict-marker-cleanup.story.md](#activity-docs-conflict-marker-cleanup-story-59e5d74393).
+
+Canonico: `laravel/Modules/Activity/docs/stories/activity-docs-conflict-marker-cleanup.story.md`. Qui non ci sono istruzioni: seguire il file collegato.
+
+
+<a id="activity-docs-conflict-marker-cleanup-story-59e5d74393"></a>
+
+## Story: Activity — pulizia marker di conflitto residui in docs/
+
+Fonte `stories/activity-docs-conflict-marker-cleanup.story.md`
+
+# Story: Activity — pulizia marker di conflitto residui in docs/
+
+## Status
+Done (risoluzione meccanica) + follow-up esplicito aperto per la
+consolidazione editoriale di README.md/index.md (non fatta qui, vedi sotto).
+
+## Contesto
+Stesso task ricorrente descritto in
+`Modules/Media/docs/stories/media-docs-conflict-marker-cleanup.story.md`,
+applicato ad Activity. Causa radice: daemon locale di auto-commit che
+committa marker non risolti dopo merge con remote divergente (diagnosi in
+`docs/stories/5.122-gitmodules-sync-2026-09-15-safe-subset.story.md`, repo
+principale). Quella story (2026-09-15) aveva trovato **1 solo file** marcato
+in Activity (`docs/wiki/agents.md`, gia' risolto). Una settimana dopo
+(2026-09-22, questa story) i file marcati erano **88**: il daemon ha
+continuato a corrompere il modulo nel frattempo.
+
+## Trovato
+88 file con marker committati. A differenza di Media, la maggior parte NON
+ha una struttura piatta: verificato con un validatore di sequenza marker
+(`< = > < = > ...` atteso) che la maggioranza dei file ha sequenze
+non valide — marker annidati/impilati su piu' generazioni (fino a 3-4
+`<<<<<<< ` consecutivi nello stesso punto, es. `docs/lang-link.md`,
+`docs/README.md`, `docs/filament-errors.md`), risultato di piu' merge non
+risolti sovrapposti nel tempo.
+
+## Decisione
+La risoluzione blocco-per-blocco a giudizio editoriale (come per Media) non
+era praticabile in sicurezza su questa scala/struttura: il parser piatto
+standard non identifica correttamente i confini di un blocco annidato,
+rischio concreto di perdere contenuto in modo silenzioso scegliendo il lato
+sbagliato o tagliando a meta' un blocco. Applicata invece una rimozione
+meccanica delle sole righe marker, mantenendo **tutto** il contenuto di
+**tutti** i lati e **tutte** le generazioni (nessuna riga di contenuto
+rimossa o scelta) — 1143 righe marker rimosse, 0 righe di contenuto perse.
+
+Prima di applicarla su tutto il modulo, verificato che nessuno degli 88 file
+usasse marker di conflitto come citazione documentale intenzionale (pattern
+trovato invece in Lang, vedi story Lang): cercata prosa con
+"conflitto/conflict/marker" immediatamente prima di un fence di codice in
+tutti gli 88 file originali — nessun risultato, quindi tutti i marker erano
+conflitti reali del daemon, non citazioni.
+
+## Follow-up esplicito (non fatto qui)
+`docs/README.md` e `docs/index.md` contengono ora 3-4 generazioni di
+contenuto quasi-completo concatenate in sequenza (redazioni AI diverse nel
+tempo; almeno una contiene dati chiaramente fittizi: email/Discord/
+statistiche inventate del tipo "1M+ attivita' tracciate", "94/100 score").
+Consolidarle in un'unica versione richiede giudizio editoriale su contenuto
+sostanziale (non solo rimozione marker) e non e' stato fatto in questa
+sessione per non rischiare scelte affrettate su file cosi' centrali. Da
+trattare come story dedicata.
+
+`docs/root-files-hygiene.md` verificato coerente (dedup code-workspace del
+2026-09-22 gia' presente, commit 96e7575a) — nessuna modifica necessaria.
+
+## Verifica
+```bash
+cd laravel/Modules/Activity
+grep -rl '^<<<<<<< \|^=======$\|^>>>>>>> ' docs/ --include='*.md'
+# atteso: nessun output (verificato, exit 1)
+```
+
+Commit: `6db1c9e3`.
+
+## 2026-11-03: marker committati nel codice, non solo nei docs
+
+Durante il rebase del mono dopo il pull dei sottomoduli (quadro generale in
+[resolve-conflict-markers-xot.story.md](../../../../Xot/docs/wiki/reference/raccolta-storie-e-requisiti.md#resolve-conflict-markers-xot-story-e59b49e3a0))
+PHPStan si fermava con `Syntax error, unexpected T_SL on line 8` su
+`app/Actions/Query/GetActivityStatisticsAction.php`. Il file non era in conflitto nel rebase:
+i marker sono committati nell'HEAD di Activity, nel merge `200def5c9` (Marco Xot,
+2026-11-01) tra `18997544c` e `f339962b9`, e sono arrivati nel mono con lo snapshot locale.
+
+Il blocco aveva la meta' vecchia vuota e la meta' nuova con due import, `Model` e `Collection`.
+
+| Import | Scelta | Motivo |
+|---|---|---|
+| `Illuminate\Database\Eloquent\Model` | Tenuto | Il corpo usa `$user instanceof Model`. Senza l'import `Model` diventa `Modules\Activity\Actions\Query\Model`, una classe che non esiste: `instanceof` da' sempre false senza errori, e ogni chiamata con un utente lancia `InvalidArgumentException`. |
+| `Illuminate\Support\Collection` | Tolto | Serviva al vecchio `countByType()` con `mapWithKeys`. Il merge ha tenuto la versione con `foreach` e `getAttribute()`, che non lo usa. Pint lo rimuoverebbe comunque. |
+
+Verifica:
+
+- `php -l`, `pint --test` e PHPStan sul file: nessun errore.
+- Il test `GetActivityStatisticsAction con e senza user e event null` in
+  `tests/Unit/Actions/CoverageHundredActionsTest.php` chiama `execute($user)` con un `User` vero,
+  quindi protegge gia' l'import di `Model`. Non e' stato aggiunto un test nuovo.
+- Pest non e' verde: quel test e `Adapter ActivityLogger getStatistics delega al container`
+  falliscono prima di arrivare al codice, con `SQLiteDatabaseDoesNotExistException`. In
+  `laravel/database/` manca il file SQLite condiviso dei test, che e' in `.gitignore` e si
+  ricostruisce con `php artisan xot:build-test-sqlite`. Il comando esegue le migration di tutti i
+  moduli e non e' stato lanciato senza il via dell'utente.
+
+Aperto: il fix va committato anche nel repo di Activity, altrimenti il prossimo pull riporta i marker.
+Lock preso con `bashscripts/lock/lock.sh` (task `activity-rebase-markers-20261103`) e rilasciato.
+
+Nota 2026-11-03 (seconda passata): in `GetActivityStatisticsAction` importato `InvalidArgumentException` al posto del nome qualificato (PHPMD `MissingImport`). PHPStan intero progetto `[OK]`, Pint passa.
+
+
+<a id="activity-mixed-type-reduction-story-0dffb8aa3f"></a>
+
+## Story: Riduzione uso di `mixed` — Activity
+
+Fonte `stories/activity-mixed-type-reduction.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Riduzione uso di mixed: Activity](../argomenti/storie-aperte.md#0003-activity-mixed-type-reduction-a1256623e0). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**Story: Riduzione uso di `mixed` — Activity**
+
+
+<a id="activity-quality-gate-03-execution-storico-story-a8e49dba0b"></a>
+
+## Story: Quality gate 03 — esecuzione, fix e blocco repo-wide — Activity
+
+Fonte `stories/activity-quality-gate-03-execution-storico.story.md`
+
+# Story: Quality gate 03 — esecuzione, fix e blocco repo-wide — Activity
 
 **Modulo**: Activity
-**Tipo**: type-safety (best-effort, no PHPStan regression)
+**Tipo**: quality-gate (Build+Measure)
+**Data**: 2026-09-10
+**Agente**: claude-sonnet5-qgates
+
+## Contesto
+
+Richiesta utente: eseguire `bashscripts/docs/prompts/03-quality-gates.md` su questo
+repo. Scope scelto: `Modules/Activity` (35 file `M` in git status, coerenti con lo
+snapshot iniziale) + 1 doc `Modules/UI/docs/test.md`. `Modules/Xot` (598 file `M`) era
+WIP di un'altra sessione — non toccato.
+
+Lock presi/rilasciati per ogni file editato via `bashscripts/lock/{check,lock,unlock}.sh`
+(3 lock stale >65h riacquisiti per età, nessuno rubato a sessioni vive).
+
+## Cosa ho trovato e corretto
+
+### 1. Pint — 9 file rossi → verdi
+Import inutilizzati, whitespace, spaziatura attributi su Resource/Schemas/test. Fix
+meccanico, riverificato con `pint --test`.
+
+### 2. Blocco repo-wide (non colpa Activity): `getFormSchema()` static/non-static
+`php artisan list`, PHPStan e Pest fatalizzavano ovunque:
+```
+Cannot make non static method XotBaseResourceForm::getFormSchema() static in class <X>Form
+```
+`XotBaseResourceForm::getFormSchema()` reso `abstract public` (non static) da un
+refactor Xot in corso, ma 173 Form concrete in 13 moduli lo dichiaravano ancora
+`static` — terza regressione della stessa regola di story 18.19/18.21 (`Modules/Xot/docs/stories/`).
+Segnalato in `docs/rendicontazione/chat/quality-gates-esecuzione-e-correzioni.md`, non corretto (fuori
+scope, WIP di un'altra sessione). Risolto dall'altra sessione durante questa stessa
+finestra di lavoro (residuo sceso da 173 a 1 file, poi a 0).
+
+### 3. Fix reale — `ActivityFilamentExtendedTest.php` senza `uses(TestCase::class)`
+Unico file su 30+ della cartella `tests/**` di Activity senza il binding. Causava
+`BindingResolutionException: Target class [translator] does not exist` sul test che
+chiama `DeleteAction::make()`. Aggiunto import + `uses(TestCase::class)`, allineato ai
+gemelli.
+
+### 4. Fix reale — `TestActivityModel.php`: `insteadof` su metodo inesistente
+```php
+use HasFactory, HasXotFactory {
+    HasXotFactory::newFactory insteadof HasFactory; // <- newFactory() non esiste più su HasXotFactory
+    HasXotFactory::factory insteadof HasFactory;
+}
+```
+`HasXotFactory` (Xot) fornisce solo `factory()` da tempo (vedi commento nel trait
+stesso: "DO NOT drop newFactory()" si riferisce al metodo `factory()`, il nome
+`newFactory` nella docblock è residuo). La regola PHP: un `insteadof` su un metodo che
+il trait non dichiara è fatal **all'autoload della classe**, non a runtime — bloccava
+ogni test che referenziava `TestActivityModel`, inclusi quelli che non chiamano mai
+`factory()`. Rimossa la riga, tenuta solo `HasXotFactory::factory insteadof HasFactory`.
+
+## Trovato ma NON risolto — richiede decisione
+
+### `TestActivityModel::factory()` non funziona per limite architetturale di `GetFactoryAction`
+Test `'can use factory'` in `BaseModelBusinessLogicPestTest.php` fallisce con
+`Call to a member function getPath() on null` (in `module_path()`, chiamato da
+`Modules/Xot/app/Actions/Factory/GetFactoryAction::getFactoryPath()`).
+
+Causa: `GetFactoryAction` estrae il nome del modulo con
+`Str::of($model_class)->between('Modules\\', '\Models\\')` — richiede che il FQCN del
+model contenga **esattamente** un segmento `\Models\`. `TestActivityModel` vive in
+`Modules\Activity\Tests\Feature\TestActivityModel` (namespace `Tests\Feature`, per
+design — la sua docblock dice esplicitamente "per testare BaseModel senza classi
+anonime"), quindi `between()` non trova il delimitatore e ritorna l'intera stringa;
+`module_path('Activity\Tests\Feature\TestActivityModel', ...)` cerca un modulo con
+quel nome letterale, che non esiste → `find()` ritorna null → fatal.
+
+Non è un bug isolato di Activity: `GetFactoryAction` è condivisa da tutto il monorepo e
+il suo contratto (`\Models\` obbligatorio nel namespace) è incompatibile *by design*
+con qualunque model-fixture di test tenuto fuori da `app/Models/`. Tre strade, nessuna
+a rischio zero:
+
+1. **Spostare `TestActivityModel` sotto un `\Models\` namespace/path reale** — ma il
+   file è deliberatamente in `tests/Feature/` per non diventare un model di produzione.
+2. **Estendere `GetFactoryAction`** per accettare anche path senza `\Models\` — tocca
+   codice condiviso Xot, blast radius su tutti i moduli, non decidibile da questa
+   sessione.
+3. **Rimuovere l'asserzione `'can use factory'`** — perde un pezzo di copertura reale
+   (verifica che `HasFactory`+`HasXotFactory` coesistano senza collisione), il resto
+   della classe (18 test) passa.
+
+Lasciato **non toccato**, riportato qui per decisione utente/prossima sessione.
+
+## Pest — risultato pieno modulo (dopo risoluzione blocco #2)
+
+```
+Tests:    110 failed, 6 risky, 322 passed (5627 assertions)
+Duration: 295.93s
+```
+Non ancora triagato riga per riga (Activity ha 90 file di test, alto rumore da carico
+multi-agente sul DB MySQL `*_test` condiviso — 5 processi `pest` concorrenti osservati
+durante la corsa).
+
+### 5. Fix reale #3 — `XotBasePestActivityTest.php` senza `uses(TestCase::class)`
+Ultimo failure visibile in coda alla corsa full-suite: `assertInstanceOf(TestCase::class,
+$this)` falliva — **non era rumore da contesa**, riprodotto identico in isolamento
+(`pest Modules/Activity/tests/Unit/XotBasePestActivityTest.php` da solo). Stessa causa
+dei fix #3: file senza `uses(TestCase::class)`, `$this` era l'istanza di default Pest
+(`P\...\XotBasePestActivityTest`), non `Modules\Activity\Tests\TestCase`. Aggiunto il
+binding, 5/5 verdi dopo.
+
+### Pattern confermato, non ancora chiuso: altri 15 file senza `uses(...)`
+```
+find Modules/Activity/tests -name "*.php" -not -path "*/Fixtures/*" \
+  -not -name "TestCase.php" -not -name "Pest.php" -not -name "PestHelpers.php" \
+  | xargs grep -L "^uses("
+```
+→ 18 file, di cui 2 non pertinenti (`PestStubs.php` è un helper non-test,
+`TestActivityModel.php` è il model-fixture del fix #4, non un test). Restano **16 file
+candidati**. Campione ispezionato (`CanPaginateUnitTest.php`,
+`ActivityLoggerPartialMockTest.php`, `ListLogActivitiesPureMethodsTest.php`): sembrano
+unit test deliberatamente "senza database" (uno lo dichiara nel nome del test stesso),
+quindi **non tutti vanno corretti allo stesso modo** — aggiungere `uses(TestCase::class)`
+a un file che non ne ha bisogno introduce `DatabaseTransactions` e rallenta/rischia di
+rompere test che oggi passano senza DB. Ogni file va giudicato singolarmente: serve solo
+se referenzia `TestCase` nella propria docblock/asserzioni (come i 3 già corretti) o
+tocca funzionalità che richiedono il container pieno (`trans()`, facade non ancora
+bootate). Lista completa dei 16 candidati, non ancora processati:
+
+```
+Modules/Activity/tests/Unit/ListLogActivitiesPageTest.php
+Modules/Activity/tests/Unit/CanPaginateUnitTest.php
+Modules/Activity/tests/Unit/CanPaginatePaginateQueryTest.php
+Modules/Activity/tests/Unit/PestExtendBootstrapTest.php
+Modules/Activity/tests/Unit/Filament/ListLogActivitiesPureMethodsTest.php
+Modules/Activity/tests/Unit/Filament/ListLogActivitiesRemainingCoverageTest.php
+Modules/Activity/tests/Unit/Filament/ListLogActivitiesDeepCoverageTest.php
+Modules/Activity/tests/Unit/Actions/QueryAndValidationTest.php
+Modules/Activity/tests/Unit/Actions/CoverageHundredActionsTest.php
+Modules/Activity/tests/Unit/Actions/RestoreActivityActionExecuteTest.php
+Modules/Activity/tests/Unit/Actions/LogActivityActionConstructorTest.php
+Modules/Activity/tests/Unit/Actions/LogActivityActionExecuteValidationTest.php
+Modules/Activity/tests/Unit/Actions/ActivityActionsUnitTest.php
+Modules/Activity/tests/Unit/Actions/ActivityLoggerPartialMockTest.php
+Modules/Activity/tests/Unit/Adapters/AdapterActivityLoggerDelegationTest.php
+Modules/Activity/tests/Unit/Adapters/AdapterActivityRecorderTest.php
+```
+
+**Prossimo passo consigliato**: per ciascuno, `pest <file>` isolato; se rosso e
+l'errore è da container mancante (translator/facade/DB), aggiungere
+`uses(TestCase::class)`; se verde così com'è, lasciare stare (unit test puro, più
+veloce senza boot Laravel). Questo copre solo una parte dei 110 failure iniziali — il
+resto va comunque triagato file per file, rerun fuori da orario di picco multi-agente
+per escludere contesa DB.
+
+## Documentazione aggiornata
+
+- `bashscripts/docs/prompts/03-quality-gates.md` → v3.25.0 (path PHPMD, PHPInsights
+  assente, gotcha getFormSchema, gotcha parser PDepend/PHP 8.4). Bug residuo trovato da
+  un'altra sessione (riga 499 del blocco bash, stesso `../phpmd.xml` non corretto) —
+  lock occupato al momento della scoperta, non ancora applicato.
+- `docs/rendicontazione/chat/quality-gates-esecuzione-e-correzioni.md` — coordinamento multi-agente.
+
+## Definition of Done
+
+- [x] Pint verde su scope Activity
+- [x] PHPStan verde su `Modules/Activity` (dopo sblocco repo-wide)
+- [x] 3 fatal reali trovati e corretti (2× uses(TestCase) mancante, 1× insteadof stale)
+- [ ] Pest full-module: 110 failed, 16 file candidati per pattern "uses() mancante"
+      identificati e non ancora processati uno per uno (vedi sopra)
+- [ ] `TestActivityModel::factory()` — decisione architetturale in sospeso
+- [ ] Riga 499 di `03-quality-gates.md` — path PHPMD da correggere (lock occupato)
+
+
+<a id="activity-quality-gate-03-execution-story-28aa4177c8"></a>
+
+## Story: Quality gate 03: esecuzione, fix e blocco repo-wide: Activity
+
+Fonte `stories/activity-quality-gate-03-execution.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Quality gate 03 — esecuzione, fix e blocco repo-wide — Activity](#activity-quality-gate-03-execution-storico-story-a8e49dba0b). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
+
+
+<a id="activity-quality-gate-phpmd-pest-storico-story-9db6fa66c2"></a>
+
+## Story: Quality gate — phpmd + pest + coverage — Activity
+
+Fonte `stories/activity-quality-gate-phpmd-pest-storico.story.md`
+
+# Story: Quality gate — phpmd + pest + coverage — Activity
+
+**Modulo**: Activity
+**Tipo**: quality-gate (Build+Measure)
 **Data**: 2026-09-04
 
 ## Contesto
 
-Convenzione di progetto: "cerchiamo di non usare mixed, quando lo troviamo cerchiamo di
-sostituirlo con qualcosa di adeguato" (dove possibile, non 100% coverage). Censiti 159
-usi di `mixed` (nativi e docblock) in 50 file del modulo.
+PHPStan sul modulo era già verificato a 0 errori (sessione precedente dello stesso
+giorno, "Mixed type reduction — 2026-09-04" in `docs/coverage.md`). Questo task chiude
+il resto del gate di chiusura modulo: phpmd, phpinsights (non installato, vedi sotto),
+pest, coverage, git.
+
+Lock preso su `laravel/Modules/Activity` via `bashscripts/lock/lock.sh` prima di
+qualunque edit, rilasciato a fine sessione. Nessuna nota bloccante trovata in
+`docs/chat/` per Activity (le note esistenti, `activity-sync-in-sync.md` e
+`activity-legacy-activitylogger-recurring-revert.md`, sono del 2026-07-20 e già
+superate).
 
 ## Cosa ho trovato
 
-La maggior parte dei `mixed` del modulo e' gia' giustificata:
+### PHPStan (baseline)
+Confermato 0 errori, sia `analyse Modules/Activity` sia (una volta, con retry per via di
+un'altra sessione che stava editando `Modules/Xot` in parallelo — vedi sotto) senza path
+arg. Durante il task, due `clear-result-cache` + `analyse Modules/Activity` sono falliti
+con "Application bootstrap failed" per errori transitori in `Modules/Xot`
+(`ComponentFileData::$name` non inizializzata, poi `GetComponentsAction::hasCurrentSchema()`
+non trovato) — non file di Activity, non miei; al retry immediato sono spariti. Prova
+diretta di editing concorrente non coordinato su Xot da un'altra sessione nello stesso
+periodo (vedi anche il processo `pest -c Modules/Media/phpunit.xml` visto attivo durante
+questo task).
+
+### PHPMD (`./tools/phpmd.sh Modules/Activity/app text ../docs/phpmd.ruleset.xml`)
+5 finding iniziali:
+1. `app/Actions/ActivityLogger.php:22` — CouplingBetweenObjects 14 (soglia 13)
+2. `app/Actions/ActivityLogger.php:264` — UnusedFormalParameter `$_key`
+3. `app/Adapters/ActivityLogger.php:29` — CouplingBetweenObjects 19 (soglia 13)
+4. `app/Filament/Pages/Concerns/CanPaginate.php:18` — LongVariable
+   `$defaultRecordsPerPageSelectOption` (34 char, soglia 20)
+5. `app/Filament/Pages/ListLogActivities.php:43` — CouplingBetweenObjects 19 (soglia 13)
+
+### Pest — bloccante grave, non solo finding di stile
+`Modules/Activity/phpunit.xml` dichiarava `bootstrap="vendor/autoload.php"` (relativo,
+punta a un `vendor/` locale al modulo che non esiste — il monorepo ha un solo `vendor/`
+in `laravel/`). Già rilevato nella sessione precedente dello stesso giorno (vedi
+`docs/coverage.md`, sezione "Mixed type reduction") ma lasciato non corretto perché "non
+un file toccato da questa sessione". Effetto: **0 test eseguibili**, Pest fallisce subito
+con `Cannot open bootstrap script`.
+
+Dopo aver corretto il bootstrap path (pattern già documentato in
+`Modules/{Lang,Notify,Tenant,UI,Xot}/phpunit.xml`: `../../vendor/autoload.php` +
+invocazione con `--test-directory` per caricare `Pest.php`/helper del modulo), la suite
+si è bloccata su un secondo bug, questa volta fatale a runtime: PHP Fatal error
+`Declaration of Illuminate\Database\Eloquent\Factories\HasFactory::newFactory() must be
+compatible with Modules\Xot\Models\XotBaseModel::newFactory(): Factory` — in
+`tests/Feature/TestActivityModel.php`, la classe usava contemporaneamente
+`HasFactory` (Laravel, `newFactory()` non tipizzato) e `HasXotFactory` (Xot, già
+ereditato da `BaseModel extends XotBaseModel`, `newFactory(): Factory` tipizzato) senza
+risolvere la collisione tra i due trait. Verificato via grep sull'intero monorepo: **nessun
+altro modello che estende `XotBaseModel`/`BaseModel` in nessun modulo combina `HasFactory`
+con `HasXotFactory`** — pattern univoco, introdotto (non da me, working tree già `M` prima
+del mio lock) insieme all'aggiunta del supporto factory a `TestActivityModel`.
+
+## Cosa ho fatto
+
+1. **`app/Actions/ActivityLogger.php`**: rimosso il parametro `$_key` non usato dalla
+   closure di `mapWithKeys()` — sicuro, le closure PHP possono accettare meno parametri
+   di quanti il chiamante ne passi.
+2. **`app/Filament/Pages/Concerns/CanPaginate.php`** (+ `tests/Fixtures/CanPaginateHarness.php`,
+   `tests/Feature/FilamentTest.php`): rinominata la property `$defaultRecordsPerPageSelectOption`
+   → `$defaultPerPageOption`. Fix già proposto in 3 documenti di sessioni passate
+   (`docs/phpmd-analysis.md`, `docs/PHPMD-ANALYSIS.md`, `docs/code-quality-analysis.md`)
+   ma mai applicato perché un test verifica il nome della property via reflection
+   (`FilamentTest.php`) — aggiornato in lockstep, nessuna regressione.
+3. **`phpunit.xml`**: bootstrap `vendor/autoload.php` → `../../vendor/autoload.php`,
+   con commento che documenta l'invocazione canonica (stesso pattern di Lang/Notify/
+   Tenant/UI/Xot).
+4. **`tests/Feature/TestActivityModel.php`**: risolta la collisione tra trait con
+   `insteadof` esplicito:
+   ```php
+   use HasFactory, HasXotFactory {
+       HasXotFactory::newFactory insteadof HasFactory;
+   }
+   ```
+   Mantiene `HasFactory::factory()` (usato in `tests/Feature/BaseModelBusinessLogicPestTest.php:70`)
+   ma usa la `newFactory()` tipizzata di `HasXotFactory` (compatibile con l'antenato),
+   eliminando il fatal error.
+
+I 3 finding CouplingBetweenObjects residui **non sono stati toccati**: sono tutti su
+classi "coordinatore" che delegano esplicitamente a QueueableAction singole (pattern
+architetturale imposto da questo repo, no-Services) o su una Filament Resource Page che
+aggrega form/tabella/notifiche/paginazione (glue code di framework). Ridurre il coupling
+lì significherebbe o violare il pattern coordinator-delega-ad-Action, o spezzare
+artificialmente una classe che Filament si aspetta monolitica. Documentato, non forzato.
+
+phpinsights: **non installato in questo repo** (rimosso, incompatibile con Pest 5 — vedi
+memoria second-brain `pest5-incompatibile-con-phpinsights.md`). Verificato con
+`composer show nunomaduro/phpinsights` → "not found". Step saltato coerentemente.
+
+## Come l'ho verificato
+
+- **PHPStan**: `clear-result-cache` + `analyse Modules/Activity` → 0 errori, sia prima sia
+  dopo tutti i fix.
+- **PHPMD**: rieseguito su `app/` dopo i fix → 5 finding → 3 (i 2 real fixati spariti, i 3
+  CouplingBetweenObjects documentati sopra restano, invariati).
+- **Pest**: `php -d xdebug.mode=coverage ./vendor/bin/pest --test-directory
+  Modules/Activity/tests -c Modules/Activity/phpunit.xml` (invocazione canonica, cfr.
+  commento in `phpunit.xml`). Da **0 test eseguibili** (fatal crash) a **340 passed / 92
+  failed / 6 risky su 432 test totali (5679 assertion)**, risultato identico e
+  deterministico su 3 run separate (durate 560s, 266s, 156s). Verificato in isolamento
+  (singolo file, processo separato) che:
+  - `ActivityLoggerTest.php` (15/16 failed nella run intera) → **16/16 passed** in
+    isolamento: conferma che il fallimento è inquinamento di stato statico tra test nello
+    stesso processo (`Model::$booting` mai resettato dopo un'eccezione precoce in un test
+    precedente), non un bug del codice né dei miei fix.
+  - Il rename `defaultRecordsPerPageSelectOption` → `defaultPerPageOption` non causa
+    nessun fallimento (il test dedicato passa).
+  - Il fix `mapWithKeys` non causa nessun fallimento (`mapWithKeys`/`_key` non compare in
+    nessun log di fallimento).
+  - Senza `--test-directory` (solo `-c phpunit.xml`): 330 passed / 102 failed — 10 test in
+    più falliscono per `Call to undefined function Modules\Activity\Tests\Unit\mockeryExpect()`,
+    helper definito solo in `Modules/User/tests/Helpers.php` — conferma che
+    `--test-directory` è necessario (come già documentato per Lang/Notify/Tenant/UI/Xot) e
+    che l'invocazione canonica è quella coi meno fallimenti.
+- **Coverage**: `XDEBUG_MODE=coverage` (env var) risultava ignorato da Xdebug 3.5.3 in
+  questo ambiente (`ini_get('xdebug.mode')` restava `develop` nonostante
+  `getenv('XDEBUG_MODE')` restituisse `coverage`) — bypassato con `php -d
+  xdebug.mode=coverage`, che funziona. `--coverage`/`--coverage-text` non stampavano
+  nulla su stdout (anche su singolo file, run 100% passed) ma `--coverage-clover` genera
+  correttamente il report su file: **781 statement, 450 coperti (57.62%)**; 134 metodi,
+  71 coperti (52.99%); 67 file, 3519 loc / 2699 ncloc, 55 classi. Vedi
+  `docs/coverage.md` per il dettaglio.
 
-- `@method`/`@property` generati da ide-helper su `Activity`/`StoredEvent` che
-  rispecchiano le firme vendor di Eloquent (`whereDate(..., mixed $value)`, ecc.) -
-  narrowing rompe la generazione automatica.
+## Bloccanti
 
-### `stories/0011-audit-qualita.story.md` — Audit qualita' — modulo Activity
+**Git**: unico remote `laraxot` (`git@github.com:laraxot/module_activity_fila5.git`).
+`git fetch laraxot` + `git rev-list --left-right --count HEAD...laraxot/dev` → `5 1289`
+(locale 5 avanti — i miei fix committati in `af7bda04` più 4 preesistenti — remoto 1289
+avanti). `git merge laraxot/dev --no-edit` **abortito da git stesso** prima di iniziare:
+`error: Your local changes to the following files would be overwritten by merge:
+.gitattributes` — la working tree del modulo ha **142 file modificati non miei**
+(docs/*.md, Filament Resources, Models, `.gitattributes`, `.gitignore`, README.md, ecc.),
+lavoro concorrente di altre sessioni non ancora committato. Non ho toccato/stashato
+nessuno di questi file (non miei, regola esplicita del task). `git push laraxot dev
+--dry-run` → rejected, non-fast-forward, come atteso essendo 1289 commit indietro.
+**Il mio commit `af7bda04` resta locale, non pushato**, in attesa che il drift di working
+tree venga risolto centralmente (fuori scope di questo task).
 
+## Note
 
-# Audit qualita' — modulo Activity
+- I 92 fallimenti Pest residui sono in stragrande maggioranza (43/92) cascata di
+  `LogicException: Model::bootIfNotBooted ... while it is being booted` — inquinamento di
+  stato statico tra file di test nello stesso processo, verificato non riproducibile in
+  isolamento. Altri 26 sono `BindingResolutionException` (`Target class [session]/[config]
+  does not exist` — binding container mancanti per test non agganciati alla `TestCase` del
+  modulo) e ~14 `Error` di vario tipo (helper cross-modulo mancante, registrazione
+  nwidart/modules non disponibile in questo bootstrap). Tutti pre-esistenti,
+  non introdotti da questo diff, non forzati a fix per restare dentro lo scope del task
+  (phpmd/pest/coverage/git, non un audit completo dell'infrastruttura di test).
 
-Story BMAD dell'audit di qualita' coordinato nella issue
-[#64](https://github.com/laraxot/base_techplanner_fila5/issues/64).
-Ambito: solo `Modules/Activity` (documentazione e `app/`).
 
-## Baseline e risultato
+<a id="activity-quality-gate-phpmd-pest-story-299e4d7abd"></a>
 
-| Verifica | Prima | Dopo |
-|---|---|---|
-| PHPStan max (`Modules/Activity`) | 0 errori | 0 errori |
-| Pest (`Modules/Activity/tests`) | 12 falliti / 458 passati / 16 skipped | 11 falliti / 459 passati / 16 skipped |
-| Occorrenze `mixed` in `app/` | 36 | 29 |
+## Story: Quality gate: phpmd + pest + coverage: Activity
 
-## Documentazione
+Fonte `stories/activity-quality-gate-phpmd-pest.story.md`
 
-- File `.md` con data/timestamp nel nome: 0 rinominati, 11 uniti al file canonico
-  omonimo (contenuto unico conservato sotto "Contenuto unito da ..."), 7 rimossi perche' vuoti
-  o gia' contenuti nel canonico. La data originale e' ora nel frontmatter `created:`.
+<details><summary>Metadati della fonte</summary>
 
-### `stories/0009-consolidation-activity-docs.story.md` — Story: Activity Module Documentation Consolidation (Phase 1)
+~~~yaml
 
+~~~
 
-# Story: Activity Module Documentation Consolidation (Phase 1)
+</details>
 
-**Phase**: BMAD
-**Date**: 2026-10-06
-**Owner**: Marco Xot (Claude Haiku 4.5)
-**Status**: Complete (Phase 1)
-**Module**: Activity
+Testo uguale o quasi a [Story: Quality gate — phpmd + pest + coverage — Activity](#activity-quality-gate-phpmd-pest-storico-story-9db6fa66c2). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
 
-## Objective
 
-Organize 41 orphaned `.md` files in Activity module into structured BMAD hierarchy:
-- Categorize by type (API, architecture, testing, features, concepts)
-- Consolidate duplicates
-- Move to appropriate wiki/ or bmad/ subdirectories
-- Create canonical file reference
+<a id="activity-tests-and-contract-story-9bb5f93816"></a>
 
-## Problem Statement
+## Activity: test che non girano o non provano e contratto del modulo
 
-Activity module `docs/` contained 155 .md files with:
+Fonte `stories/activity-tests-and-contract.story.md`
 
-### `stories/0004-lang-files-pipe-corruption.story.md` — Story: file di lingua corrotti da una pipe prima di ogni carattere
+<details><summary>Metadati della fonte</summary>
 
+~~~yaml
+title: "Activity: test che non girano o non provano e contratto del modulo"
+type: story
+status: blocked
+priority: P2
+created: 2026-10-20
+updated: 2026-10-30
+module: Activity
+epic: ../../../Xot/docs/bmad/epic-code-quality-ratchet.md
+depends_on:
+  - ../../../Xot/docs/stories/test-database-guard.story.md
+  - ./phpstan-test-wave-activity.story.md
+tags: [bmad, activity, tests, pest, test-database, sqlite, skip, tautologies, filament-blueprint, w2]
+qmd: "Activity Pest test_data.sqlite SQLite condiviso XotBaseTestCase dati sacri blocker"
+issues:
+  - "https://github.com/laraxot/base_fixcity_fila5/issues/328"
+discussions:
+  - "https://github.com/laraxot/base_fixcity_fila5/discussions/329"
+~~~
 
-# Story: file di lingua corrotti da una pipe prima di ogni carattere
+</details>
 
-Status: done
+# Activity: test che non girano o non provano e contratto del modulo
 
-## GitHub (tracciamento): OBBLIGATORIO
+Fase BMAD: Create Story (wave W2 dell'epic, lane Activity). Solo documentazione: nessun PHP toccato per scriverla.
 
-| Tipo | Repo | # | URL |
-|------|------|---|-----|
-| **Discussion** (canon) | `provtv/module_activity_fila5` | 21 | https://github.com/provtv/module_activity_fila5/discussions/21 |
-| Issue (owner modulo) | `provtv/module_activity_fila5` | 19 | https://github.com/provtv/module_activity_fila5/issues/19 |
+## Richiesta
 
-## Story
-
-As an **utente di un pannello Activity**,
-I want **vedere le etichette tradotte invece delle chiavi grezze**,
-so that **l'interfaccia sia leggibile e le traduzioni del modulo servano a qualcosa**.
-
-E, dietro: come **agente che esegue i quality gate**, voglio che una corruzione
-**gia' committata** venga vista, perche' oggi il preflight guarda solo la dirty l
-
-### `stories/0006-phpstan-cleanup-activity-wave.dev.md` — [DEV] PHPStan cleanup — Activity
-
-
-# [DEV] PHPStan cleanup — Activity
-
-## Technical Plan
-
-- Costanti: tipi nativi, nessun enum (configurazione e liste di opzioni)
-- Per le classi anonime: riusare le fixture esistenti prima di crearne di nuove
-
-## Files to Modify
-
-- `app/Actions/Log/{ReadLogTail,ListLogFiles,FilterLogEntries,ParseLogEntries,BuildLogViewerState}Action.php`, `app/Actions/RedactModelAttributesAction.php`, `app/Filament/Pages/LogViewer.php`
-- `tests/Feature/ActivityBusinessLogicTest.php`, `tests/PestStubs.php`
-- `tests/Unit/CanPaginateTest.php`, `tests/Unit/Actions/RestoreActivityActionExecuteTest.php`, `tests/Unit/Filament/ListLogActivitiesPureMethodsTest.php`
-- `tests/Fixtures/RestoreActivityRecordingModel.php`, `RestoreActivityFailingUpdateModel.php`, `RestoreActivityEmptyModel.php`, `ListLogActivitiesTransl
-
-### `stories/0006-phpstan-cleanup-activity-wave.story.md` — [STORY] PHPStan cleanup — Activity
-
-
-# [STORY] PHPStan cleanup — Activity
-
-## User Request
-
-«sistema tutte le segnalazioni di phpstan [...] concentrati sullo scopo/funzionalità, non sull'errore; aumenta la qualità del codice; usa enum al posto delle costanti».
-
-Perimetro: segnalazioni PHPStan (level max) del modulo Activity. Errori di partenza: 11 `constantTypeCoverage` (visualizzatore log), 1 `assign.redundant`, 1 `variable.unused`, 4 `function.unusedParameter` (PestStubs), ~12 `missingType.*` generati da classi anonime nei test (CanPaginate, Restore, ListLogActivities).
-
-## Analysis
-
-**Scopo del codice.** Il modulo registra e mostra l'activity log (Spatie ActivityLog) e include la pagina **Log Viewer**: elenco e albero di `storage/logs`,
-lettura della *coda* del file (finestra da 128 KB a 4 MB), parsing delle voci, filtro
-
-### `stories/0007-phpstan-cleanup-activity.dev.md` — [DEV] PHPStan cleanup — Activity
-
-
-# [DEV] PHPStan cleanup — Activity
-
-## Technical Plan
-
-- Costanti: tipi nativi, nessun enum (configurazione e liste di opzioni)
-- Per le classi anonime: riusare le fixture esistenti prima di crearne di nuove
-
-## Files to Modify
-
-- `app/Actions/Log/{ReadLogTail,ListLogFiles,FilterLogEntries,ParseLogEntries,BuildLogViewerState}Action.php`, `app/Actions/RedactModelAttributesAction.php`, `app/Filament/Pages/LogViewer.php`
-- `tests/Feature/ActivityBusinessLogicTest.php`, `tests/PestStubs.php`
-- `tests/Unit/CanPaginateTest.php`, `tests/Unit/Actions/RestoreActivityActionExecuteTest.php`, `tests/Unit/Filament/ListLogActivitiesPureMethodsTest.php`
-- `tests/Fixtures/RestoreActivityRecordingModel.php`, `RestoreActivityFailingUpdateModel.php`, `RestoreActivityEmptyModel.php`, `ListLogActivitiesTransl
-
-### `stories/0007-phpstan-cleanup-activity.story.md` — [STORY] PHPStan cleanup — Activity
-
-
-# [STORY] PHPStan cleanup — Activity
-
-## User Request
-
-«sistema tutte le segnalazioni di phpstan [...] concentrati sullo scopo/funzionalità, non sull'errore; aumenta la qualità del codice; usa enum al posto delle costanti».
-
-Perimetro: segnalazioni PHPStan (level max) del modulo Activity. Errori di partenza: 11 `constantTypeCoverage` (visualizzatore log), 1 `assign.redundant`, 1 `variable.unused`, 4 `function.unusedParameter` (PestStubs), ~12 `missingType.*` generati da classi anonime nei test (CanPaginate, Restore, ListLogActivities).
-
-## Analysis
-
-**Scopo del codice.** Il modulo registra e mostra l'activity log (Spatie ActivityLog) e include la pagina **Log Viewer**: elenco e albero di `storage/logs`,
-lettura della *coda* del file (finestra da 128 KB a 4 MB), parsing delle voci, filtro
-
-### `stories/0013-phpstan-log-tests-false-positives.story.md` — 227.1 Activity — 183 segnalazioni PHPStan, zero difetti
-
-
-# 227.1 Activity — 183 segnalazioni PHPStan, zero difetti
-
-## Il numero
-
-| Momento | Activity | Job | Configurazione |
-|---------|----------|-----|----------------|
-| Rilevazione iniziale | 183 | 85 | `phpstan.neon` con gli `includes` manuali, `GeneratedConfig.php` vuoto |
-| Dopo la correzione della configurazione | 0 | 0 | `phpstan.neon` senza gli `includes` manuali, extension-installer attivo |
-
-Misurato da `laravel/` con cache fredda:
-
-```bash
-COMPOSER_ALLOW_SUPERUSER=1 ./vendor/bin/phpstan analyse Modules/Activity Modules/Job \
-    --memory-limit=-1 --no-progress
-```
-
-## La causa
-
-Pest dichiara nelle proprie `Functions.php`:
-
-### `stories/0010-placeholder-translations-cleanup.story.md` — Via le traduzioni segnaposto dai file di lingua
-
-
-# Via le traduzioni segnaposto dai file di lingua
-
-Rimosse le voci `helper_text`, `placeholder`, `description`, `tooltip`, `label`, `heading` e `hint` uguali al nome del
-campo. Le aveva scritte il salvataggio automatico delle chiavi mancanti (`AutoLabelAction`, solo in locale) e
-comparivano in produzione come testo sotto e dentro i campi. Eliminati anche i file `.php` senza nome.
-
-Strumento: `php artisan lang:clean-placeholders {Modulo} [--dry-run]` (modulo Lang). Tocca solo i file di soli
-dati: quelli che chiamano funzioni restano come sono.
-
-### `strategy.md` — Product Strategy: Activity Module
-
-
-# Product Strategy: Activity Module
-
-## 🌍 Market Context
-Specialized requirement for Activity within the Public Administration sector.
-
-## 💎 Unique Value Proposition
-Agnostic, modular, and type-safe implementation of Activity logic.
-
-### `structure.md` — Modulo Activity
-
-
-# Modulo Activity
-
-Data: [DATE] 19:09:55
-Data: 2025-04-23 19:09:55
-Data: [DATE] 19:09:55Data: 2025-04-23 19:09:55
-Data: [DATE] 19:09:55
-
-## Informazioni generali
-
-- **Namespace principale**: Modules\\Activity
-Modules\\Activity\\Database\\Factories
-Modules\\Activity\\Database\\Seeders
-Workbench\\App
-Workbench\\Database\\Factories
-Workbench\\Database\\Seeders
-- **Pacchetto Composer**: laraxot/module_activity_fila5
-Marco Sottana
-- **Dipendenze**: spatie/laravel-activitylog * spatie/laravel-event-sourcing * repositories type path url ../Xot type path url ../Tenant type path url ../UI scripts post-autoload-dump
-- **Totale file PHP**: 55
-
-### `support-to-actions-migration.md` — Migration: Support → Actions
-
-# Migration: Support → Actions
-
-**Module:** Activity
-**Date:** 2026-07-13
-**Scope:** convert `app/Support/ActivityLogSchema.php` to a QueueableAction.
-
-## Why
-
-The project architecture forbids a Service/Support layer. Business logic must live in `app/Actions/*` as single-purpose, queueable actions.
-
-## What changed
-
-### Removed
-- `app/Support/ActivityLogSchema.php`
-- `tests/Unit/Support/ActivityLogSchemaTest.php`
-- `app/Actions/IsActivityLogSchemaWritableAction.php` (moved to sub-folder)
-
-### Created / moved
-- `app/Actions/Schema/IsActivityLogSchemaWritableAction.php`
-  - Uses `Spatie\QueueableAction\QueueableAction`.
-
-### `task-consolidare-documentazione.md` — Task: Consolidare Documentazione - Activity
-
-
-# Task: Consolidare Documentazione - Activity
-
-**Modulo**: Activity
-**Priorita'**: Bassa
-**Completamento**: 30%
-
----
-
-## Criteri di Completamento
-
-- [ ] Rimossi duplicati da 130 docs
-- [ ] README.md aggiornato
-
-### `task-migliorare-report-pdf.md` — Task: Migliorare Report PDF - Activity
-
-
-# Task: Migliorare Report PDF - Activity
-
-**Modulo**: Activity
-**Priorita'**: Bassa
-**Completamento**: 60%
-
----
-
-## Descrizione
-
-I report PDF di attivita' funzionano ma possono essere migliorati con grafici e filtri avanzati.
-
-## Criteri di Completamento
-
-- [ ] Grafici inclusi nei report PDF
-- [ ] Filtri per data range
-- [ ] Filtri per tipo attivita'
-- [ ] Export in formato Excel alternativo
-
-### `task-ridurre-phpstan-test.md` — Task: Ridurre Suppressioni PHPStan nei Test - Activity
-
-
-# Task: Ridurre Suppressioni PHPStan nei Test - Activity
-
-**Modulo**: Activity
-**Priorita'**: Media
-**Completamento**: 0%
-
----
-
-## Descrizione
-
-79 suppressioni PHPStan nei file test. Principalmente problemi di integrazione Pest/PHPStan.
-
-## Criteri di Completamento
-
-- [ ] Analizzate tutte le 79 suppressioni
-- [ ] Risolte quelle non dovute a limiti Pest
-- [ ] Documentati pattern di integrazione Pest/PHPStan
-
-### `tasks/001-activity-categorization-system.md` — Task 001: Implement Complete Activity Categorization System
-
-
-# Task 001: Implement Complete Activity Categorization System
-
-## Description
-Implement a comprehensive activity categorization and tagging system to organize and classify all user activities throughout the system.
-
-## Context
-The Activity module currently has basic activity logging but lacks a proper categorization system. This makes it difficult to filter, search, and analyze activities by type, category, or tags.
-
-## Requirements
-
-### Functional Requirements
-- Create activity categories (e.g., auth, content, admin, system, user)
-- Implement activity subcategories for granular classification
-- Add tag system for flexible activity labeling
-- Support multiple categories per activity
-- Create category hierarchy (parent-child relationships)
-- Implement category-specific metadata
-
-### Techni
-
-### `tasks/002-advanced-activity-filtering.md` — Task 002: Implement Advanced Activity Filtering and Search
-
-
-# Task 002: Implement Advanced Activity Filtering and Search
-
-## Description
-Implement advanced filtering, searching, and sorting capabilities for activities with support for complex queries, date ranges, and multi-criteria filters.
-
-## Context
-The current activity filtering is basic and limited. Users need powerful search and filtering capabilities to find specific activities quickly, especially for audit and compliance purposes.
-
-## Requirements
-
-### Functional Requirements
-- Multi-criteria filtering (category, tag, user, date range, action)
-- Full-text search on activity descriptions and properties
-- Date range filtering with preset options (today, yesterday, last 7 days, etc.)
-- Save custom filters for reuse
-- Export filtered results
-- Real-time filter updates
-- Advanced boolean searc
-
-### `tasks/003-activity-analytics-dashboard.md` — Task 003: Build Activity Analytics Dashboard
-
-
-# Task 003: Build Activity Analytics Dashboard
-
-## Description
-Create a comprehensive analytics dashboard for activities with charts, metrics, trend analysis, and real-time monitoring capabilities.
-
-## Context
-Activity data is being logged but there's no visualization or analytics. Users need insights into system usage, user behavior, and activity patterns to make informed decisions.
-
-## Requirements
-
-### Functional Requirements
-- Activity overview metrics (total, by type, by category)
-- Timeline visualization of activities
-- User activity analysis (most active users, activity distribution)
-- Category/tag breakdown with charts
-- Trend analysis (daily, weekly, monthly comparisons)
-- Real-time activity monitoring
-- Customizable dashboard widgets
-- Export analytics reports
-
-### `tasks/004-activity-notification-system.md` — Task 004: Implement Activity Notification System
-
-
-# Task 004: Implement Activity Notification System
-
-## Description
-Create a notification system for activities that allows users to subscribe to specific activity types and receive real-time alerts via multiple channels.
-
-## Context
-Users need to be notified about important activities in the system (e.g., failed logins, permission changes, critical system events). Currently, there's no notification system for activities.
-
-## Requirements
-
-### Functional Requirements
-- Subscribe to activity categories/types
-- Subscribe to specific user activities
-- Subscribe to tag-based notifications
-- Multiple notification channels (email, in-app, SMS, webhook)
-- Real-time notifications
-- Digest notifications (hourly, daily, weekly)
-- Notification preferences management
-- Notification history and logs
-
-### `tasks/005-activity-audit-trail.md` — Task 005: Implement Activity Audit Trail with Compliance Features
-
-
-# Task 005: Implement Activity Audit Trail with Compliance Features
-
-## Description
-Create a comprehensive audit trail system for activities with compliance features, retention policies, and immutable logging for regulatory requirements.
-
-## Context
-For GDPR compliance and regulatory requirements, activities must be logged with complete audit trails, immutability guarantees, and defined retention policies. Current implementation lacks these features.
-
-## Requirements
-
-### Functional Requirements
-- Immutable activity logging (cannot be modified or deleted)
-- Complete audit trail with before/after state
-- Digital signatures for tamper evidence
-- Retention policies with automatic archival
-- Compliance reports generation
-- Audit trail export for regulators
-- Chain of custody tracking
-- Activi
-
-### `tasks/activity-ai-detection.md` — Task: AI-Driven Anomaly Detection - Activity
-
-
-# Task: AI-Driven Anomaly Detection - Activity
-
-**Modulo**: Activity
-**Fase**: 3 - Analytics Evolute
-**Priorità**: Media
-
-## Obiettivo
-
-Integrare strumenti di analisi pattern per identificare accessi sospetti o operazioni non autorizzate dai log. Ridurre l'analisi manuale dei log.
-
-## Sottotask
-
-- [ ] Definire pattern di anomalia (accessi anomali, orari, volumi)
-- [ ] Integrazione con strumenti di analisi pattern (o algoritmo interno)
-- [ ] Alert o report su anomalie rilevate
-- [ ] Dashboard o widget per anomalie
-- [ ] Test e documentazione
-
-## Dipendenze
-
-### `tasks/activity-filament-v5.md` — Task: Allineamento Filament v5 (Clusters) - Activity
-
-
-# Task: Allineamento Filament v5 (Clusters) - Activity
-
-**Modulo**: Activity
-**Fase**: 2 - Enterprise UI
-**Priorità**: Alta
-
-## Obiettivo
-
-Organizzare logs e widgets in una struttura a Cluster Filament per navigazione premium: **Observability** (Activity logs Resource, Performance Dashboard, Security Audit Page).
-
-## Sottotask
-
-- [ ] Implementare Cluster "Observability"
-- [ ] Activity logs Resource (lista/filtri)
-- [ ] Performance Dashboard (widget)
-- [ ] Security Audit Page
-- [ ] Test UI e navigazione
-- [ ] Documentazione
-
-
-### `tasks/cleanup-activity-docs.md` — Task: Cleanup Documentazione Activity
-
-
-# Task: Cleanup Documentazione Activity
-
-**Modulo**: Activity
-**Fase**: 1 - Qualità e Pulizia
-**Priorità**: Alta
-
-## Obiettivo
-
-Rimuovere file duplicati (suffissi -duplicate.md), file di log/coverage (.txt, .xml) inutili e consolidare la guida agli eventi di dominio. Circa 140 file in docs.
-
-## Sottotask
-
-- [ ] Rimozione sistematica file `.txt`, `.xml` di coverage
-- [ ] Rimozione file duplicati con suffisso `-duplicate.md`
-- [ ] Consolidamento guida eventi di dominio
-- [ ] Verifica compatibilità Laravel 13
-- [ ] Indice documentazione aggiornato
-- [ ] Documentazione
-
-
-### `tasks/documentation/csv-export.md` — CSV Export - Activity
-
-
-# CSV Export - Activity
-
-**Task ID**: ACTIVITY-FEATURE-016
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 50%
-**Estimated Completion**: 2026-05-15
-**Status**: In Progress
-
-## Description
-Implement CSV export functionality for activities, allowing users to export activity data in CSV format with customizable columns and filters.
-
-## Requirements
-- [ ] Create CSV export engine
-- [ ] Add customizable column selection
-- [ ] Implement filter-based export
-- [ ] Create export preview
-- [ ] Add CSV formatting options
-- [ ] Implement large dataset handling
-
-### `tasks/documentation/custom-exports.md` — Custom Exports - Activity
-
-
-# Custom Exports - Activity
-
-**Task ID**: ACTIVITY-FEATURE-019
-**Module**: Activity
-**Priority**: Low
-**Percentage Complete**: 20%
-**Estimated Completion**: 2026-08-31
-**Status**: Pending
-
-## Description
-Implement custom export functionality allowing developers to create custom export formats and processors for activity data.
-
-## Requirements
-- [ ] Create custom export framework
-- [ ] Implement export processor interface
-- [ ] Add export processor registration
-- [ ] Create custom export examples
-- [ ] Document custom export API
-- [ ] Add export testing utilities
-
-### `tasks/documentation/json-export.md` — JSON Export - Activity
-
-
-# JSON Export - Activity
-
-**Task ID**: ACTIVITY-FEATURE-017
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 50%
-**Estimated Completion**: 2026-05-15
-**Status**: In Progress
-
-## Description
-Implement JSON export functionality for activities, allowing users to export activity data in JSON format with customizable structure and formatting options.
-
-## Requirements
-- [ ] Create JSON export engine
-- [ ] Add customizable JSON structure
-- [ ] Implement filter-based export
-- [ ] Create export preview
-- [ ] Add JSON formatting options
-- [ ] Implement large dataset handling
-
-### `tasks/documentation/pdf-export.md` — PDF Export - Activity
-
-
-# PDF Export - Activity
-
-**Task ID**: ACTIVITY-FEATURE-018
-**Module**: Activity
-**Priority**: Low
-**Percentage Complete**: 30%
-**Estimated Completion**: 2026-07-31
-**Status**: Pending
-
-## Description
-Implement PDF export functionality for activities, allowing users to generate professional PDF reports of activity data with customizable templates and formatting.
-
-## Requirements
-- [ ] Create PDF export engine
-- [ ] Add customizable PDF templates
-- [ ] Implement filter-based export
-- [ ] Create PDF preview
-- [ ] Add PDF formatting options
-- [ ] Implement pagination and headers
-
-### `tasks/documentation/real-time-guide.md` — Real-Time Guide - Activity
-
-
-# Real-Time Guide - Activity
-
-**Task ID**: ACTIVITY-DOC-001
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 70%
-**Estimated Completion**: 2026-03-15
-**Status**: In Progress
-
-## Description
-Create comprehensive documentation for real-time features in the Activity module, including WebSocket setup, real-time monitoring, live dashboards, and event streaming.
-
-## Requirements
-- [ ] Write real-time setup guide
-- [ ] Document WebSocket configuration
-- [ ] Document real-time monitoring
-- [ ] Document live dashboard usage
-- [ ] Document event streaming
-- [ ] Create code examples
-
-### `tasks/documentation/security-guide.md` — Security Guide - Activity
-
-
-# Security Guide - Activity
-
-**Task ID**: ACTIVITY-DOC-002
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 60%
-**Estimated Completion**: 2026-04-15
-**Status**: In Progress
-
-## Description
-Create comprehensive security documentation for the Activity module, covering security best practices, access control, data protection, and vulnerability prevention.
-
-## Requirements
-- [ ] Write security best practices guide
-- [ ] Document access control
-- [ ] Document data protection
-- [ ] Document vulnerability prevention
-- [ ] Document security monitoring
-- [ ] Create security checklist
-
-### `tasks/features/activity-alerts.md` — Activity Alerts - Activity
-
-
-# Activity Alerts - Activity
-
-**Task ID**: ACTIVITY-FEATURE-006
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 50%
-**Estimated Completion**: 2026-03-15
-**Status**: In Progress
-
-## Description
-Implement real-time alerting system for activities, allowing users to set up alerts for specific event types, patterns, or thresholds with multiple notification channels.
-
-## Requirements
-- [ ] Create Alert model and alert rules
-- [ ] Implement alert rule builder
-- [ ] Add multiple notification channels (email, SMS, webhook)
-- [ ] Create alert management UI
-- [ ] Implement alert history and tracking
-- [ ] Add alert rate limiting and deduplication
-
-### `tasks/features/activity-filters.md` — Activity Filters - Activity
-
-
-# Activity Filters - Activity
-
-**Task ID**: ACTIVITY-FEATURE-014
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 60%
-**Estimated Completion**: 2026-03-31
-**Status**: In Progress
-
-## Description
-Implement advanced filtering system for activities, allowing complex queries, saved filters, filter presets, and filter sharing across the Filament admin interface.
-
-## Requirements
-- [ ] Create SavedFilter model
-- [ ] Implement advanced query builder
-- [ ] Add filter presets and templates
-- [ ] Create filter sharing functionality
-- [ ] Build filter management UI
-- [ ] Implement filter performance optimization
-
-### `tasks/features/activity-heatmaps.md` — Activity Heatmaps - Activity
-
-
-# Activity Heatmaps - Activity
-
-**Task ID**: ACTIVITY-FEATURE-010
-**Module**: Activity
-**Priority**: Low
-**Percentage Complete**: 30%
-**Estimated Completion**: 2026-06-30
-**Status**: Pending
-
-## Description
-Implement visual activity heatmaps showing activity patterns over time, across different dimensions, and on various visualizations for insights into user behavior.
-
-## Requirements
-- [ ] Create heatmap generation engine
-- [ ] Implement time-based heatmaps
-- [ ] Add dimensional heatmaps (user, page, action)
-- [ ] Create heatmap visualization library
-- [ ] Add heatmap filtering and drill-down
-- [ ] Implement heatmap export
-
-### `tasks/features/activity-streams.md` — Activity Streams - Activity
-
-
-# Activity Streams - Activity
-
-**Task ID**: ACTIVITY-FEATURE-007
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 40%
-**Estimated Completion**: 2026-04-15
-**Status**: In Progress
-
-## Description
-Implement activity streams following ActivityStreams specification, providing standardized feed formats for activities with support for followers, timelines, and social interactions.
-
-## Requirements
-- [ ] Create ActivityStream model
-- [ ] Implement ActivityStreams spec compliance
-- [ ] Add timeline generation
-- [ ] Create follower/following system
-- [ ] Implement stream filtering and personalization
-- [ ] Add stream export and RSS feeds
-
-### `tasks/features/advanced-analytics.md` — Advanced Analytics - Activity
-
-
-# Advanced Analytics - Activity
-
-**Task ID**: ACTIVITY-FEATURE-008
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 60%
-**Estimated Completion**: 2026-03-31
-**Status**: In Progress
-
-## Description
-Implement deep analytics features for activities, including funnel analysis, cohort analysis, user journey mapping, and <nome progetto>ive analytics.
-
-## Requirements
-- [ ] Create funnel analysis engine
-- [ ] Implement cohort analysis
-- [ ] Add user journey mapping
-- [ ] Create <nome progetto>ive analytics models
-- [ ] Build advanced analytics dashboard
-- [ ] Add analytics export and scheduling
-
-### `tasks/features/anomaly-detection.md` — Anomaly Detection - Activity
-
-
-# Anomaly Detection - Activity
-
-**Task ID**: ACTIVITY-FEATURE-013
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 50%
-**Estimated Completion**: 2026-05-31
-**Status**: Pending
-
-## Description
-Implement machine learning-based anomaly detection to identify unusual activity patterns, outliers, and potential issues in user behavior and system performance.
-
-## Requirements
-- [ ] Create AnomalyDetection model
-- [ ] Implement statistical anomaly detection
-- [ ] Add machine learning models
-- [ ] Create anomaly scoring system
-- [ ] Build anomaly detection UI
-- [ ] Implement anomaly feedback loop
-
-### `tasks/features/custom-events.md` — Custom Events - Activity
-
-
-# Custom Events - Activity
-
-**Task ID**: ACTIVITY-FEATURE-001
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 60%
-**Estimated Completion**: 2026-02-28
-**Status**: In Progress
-
-## Description
-Implement user-defined custom events system to allow developers to create and track custom activity types beyond the 100+ predefined events. This feature will provide flexibility for domain-specific activity tracking.
-
-## Requirements
-- [ ] Create CustomEvent model with user-defined event types
-- [ ] Implement CustomEventRegistry for managing custom events
-- [ ] Add validation rules for custom event creation
-- [ ] Create Filament UI for managing custom events
-- [ ] Integrate custom events with TracksActivity trait
-- [ ] Add event category system for organization
-
-### `tasks/features/custom-reports.md` — Custom Reports - Activity
-
-
-# Custom Reports - Activity
-
-**Task ID**: ACTIVITY-FEATURE-009
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 50%
-**Estimated Completion**: 2026-04-30
-**Status**: In Progress
-
-## Description
-Build a custom reporting system allowing users to create, schedule, and export custom activity reports with flexible query builders and visualization options.
-
-## Requirements
-- [ ] Create Report model and report builder
-- [ ] Implement flexible query builder
-- [ ] Add multiple visualization types (charts, tables)
-- [ ] Create report scheduling and automation
-- [ ] Implement report export (PDF, CSV, Excel)
-- [ ] Add report sharing and collaboration
-
-### `tasks/features/event-cqrs.md` — Event CQRS - Activity
-
-
-# Event CQRS - Activity
-
-**Task ID**: ACTIVITY-FEATURE-004
-**Module**: Activity
-**Priority**: Low
-**Percentage Complete**: 30%
-**Estimated Completion**: 2026-06-30
-**Status**: Pending
-
-## Description
-Implement Command Query Responsibility Segregation (CQRS) pattern for event handling, separating command operations from query operations for better scalability and performance.
-
-## Requirements
-- [ ] Create Command Bus for event commands
-- [ ] Implement Query Bus for read operations
-- [ ] Add command handlers with validation
-- [ ] Create query handlers with caching
-- [ ] Implement eventual consistency handling
-- [ ] Add CQRS monitoring and debugging tools
-
-### `tasks/features/event-groups.md` — Event Groups - Activity
-
-
-# Event Groups - Activity
-
-**Task ID**: ACTIVITY-FEATURE-002
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 40%
-**Estimated Completion**: 2026-03-15
-**Status**: In Progress
-
-## Description
-Implement event groups to organize related events into logical categories for better management, filtering, and reporting. This will improve navigation and analytics capabilities.
-
-## Requirements
-- [ ] Create EventGroup model with parent-child relationships
-- [ ] Implement hierarchical event group structure
-- [ ] Add group-based filtering in activity queries
-- [ ] Create Filament UI for managing event groups
-- [ ] Generate group-based analytics reports
-- [ ] Add group permissions for access control
-
-### `tasks/features/event-projection.md` — Event Projection - Activity
-
-
-# Event Projection - Activity
-
-**Task ID**: ACTIVITY-FEATURE-003
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 50%
-**Estimated Completion**: 2026-04-30
-**Status**: In Progress
-
-## Description
-Implement event projections to transform raw events into optimized read models for efficient querying and reporting. This follows CQRS pattern principles for better performance.
-
-## Requirements
-- [ ] Create Projection model and projection runner
-- [ ] Implement projection registration system
-- [ ] Add projection rebuilding functionality
-- [ ] Create projection scheduling and auto-update
-- [ ] Implement projection caching
-- [ ] Add projection monitoring and health checks
-
-### `tasks/features/export-features.md` — Export Features - Activity
-
-
-# Export Features - Activity
-
-**Task ID**: ACTIVITY-FEATURE-015
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 50%
-**Estimated Completion**: 2026-04-30
-**Status**: In Progress
-
-## Description
-Implement comprehensive data export functionality for activities, supporting multiple formats, custom export configurations, scheduled exports, and large dataset handling.
-
-## Requirements
-- [ ] Create Export model and export engine
-- [ ] Support multiple formats (CSV, JSON, XML, Excel)
-- [ ] Implement custom export configurations
-- [ ] Add scheduled exports with automation
-- [ ] Create export management UI
-- [ ] Implement large dataset handling with streaming
-
-### `tasks/features/live-dashboard.md` — Live Dashboard - Activity
-
-
-# Live Dashboard - Activity
-
-**Task ID**: ACTIVITY-FEATURE-005
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 60%
-**Estimated Completion**: 2026-02-28
-**Status**: In Progress
-
-## Description
-Build a real-time dashboard for monitoring activities as they happen, with live charts, event streams, and instant statistics updates using WebSocket broadcasting.
-
-## Requirements
-- [ ] Create live dashboard Filament page
-- [ ] Implement real-time event streaming
-- [ ] Add live statistics charts
-- [ ] Create activity feed with filters
-- [ ] Implement dashboard personalization
-- [ ] Add dashboard performance optimization
-
-### `tasks/features/security-alerts.md` — Security Alerts - Activity
-
-
-# Security Alerts - Activity
-
-**Task ID**: ACTIVITY-FEATURE-012
-**Module**: Activity
-**Priority**: High
-**Percentage Complete**: 60%
-**Estimated Completion**: 2026-03-15
-**Status**: In Progress
-
-## Description
-Implement real-time security alerting system to notify administrators and users of security events, violations, and potential threats via multiple channels.
-
-## Requirements
-- [ ] Create SecurityAlert model
-- [ ] Implement alert notification system
-- [ ] Add multiple notification channels
-- [ ] Create alert escalation policies
-- [ ] Build alert management dashboard
-- [ ] Add alert aggregation and deduplication
-
-### `tasks/features/security-violation-detection.md` — Security Violation Detection - Activity
-
-
-# Security Violation Detection - Activity
-
-**Task ID**: ACTIVITY-FEATURE-011
-**Module**: Activity
-**Priority**: High
-**Percentage Complete**: 70%
-**Estimated Completion**: 2026-02-28
-**Status**: In Progress
-
-## Description
-Implement automatic detection of security violations based on activity patterns, including suspicious login attempts, unusual access patterns, and potential security breaches.
-
-## Requirements
-- [ ] Create SecurityViolation model
-- [ ] Implement violation detection rules engine
-- [ ] Add pattern recognition algorithms
-- [ ] Create anomaly detection system
-- [ ] Build violation management UI
-- [ ] Implement automated response actions
-
-### `tasks/refactoring/batch-processing.md` — Batch Processing - Activity
-
-
-# Batch Processing - Activity
-
-**Task ID**: ACTIVITY-REFACTOR-002
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 50%
-**Estimated Completion**: 2026-05-31
-**Status**: Pending
-
-## Description
-Implement batch processing capabilities for activities to handle large volumes of events efficiently, with support for async processing, progress tracking, and error handling.
-
-## Requirements
-- [ ] Create BatchProcessor model
-- [ ] Implement batch job queue
-- [ ] Add progress tracking
-- [ ] Create batch management UI
-- [ ] Implement error handling and retry
-- [ ] Add batch cancellation and rollback
-
-### `tasks/refactoring/performance-optimization.md` — Performance Optimization - Activity
-
-
-# Performance Optimization - Activity
-
-**Task ID**: ACTIVITY-REFACTOR-001
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 60%
-**Estimated Completion**: 2026-04-30
-**Status**: In Progress
-
-## Description
-Optimize activity module performance by improving database queries, caching strategies, and resource utilization for high-volume activity tracking scenarios.
-
-## Requirements
-- [ ] Analyze and optimize database queries
-- [ ] Improve caching strategies
-- [ ] Implement query result pagination
-- [ ] Add database indexing
-- [ ] Optimize memory usage
-- [ ] Create performance monitoring
-
-### `tasks/tasks-index.md` — Indice task - Modulo Activity
-
-
-# Indice task - Modulo Activity
-
-Lista dei task del modulo con link ai file .md separati. Ogni task è un file nella cartella `tasks/`. Dettagli dalla roadmap.
-
-## Fase 1: Qualità e Pulizia
-
-| Task | File | Priorità |
-|------|------|----------|
-| Cleanup documentazione (140+ file) | [cleanup-activity-docs.md](cleanup-activity-docs.md) | Alta |
-
-## Fase 2: Enterprise UI
-
-| Task | File | Priorità |
-|------|------|----------|
-| Allineamento Filament v5 (Cluster Observability) | [activity-filament-v5.md](activity-filament-v5.md) | Alta |
-
-## Fase 3: Analytics Evolute
-
-| Task | File | Priorità |
-
-### `tasks/testing/achieve-95-test-coverage.md` — Achieve 95%+ Test Coverage - Activity
-
-
-# Achieve 95%+ Test Coverage - Activity
-
-**Task ID**: ACTIVITY-TEST-004
-**Module**: Activity
-**Priority**: High
-**Percentage Complete**: 91%
-**Estimated Completion**: 2026-03-31
-**Status**: In Progress
-
-## Description
-Increase test coverage from current 91% to 95%+ for the Activity module by adding comprehensive tests for all uncovered code paths and edge cases.
-
-## Requirements
-- [ ] Analyze current test coverage
-- [ ] Identify uncovered code paths
-- [ ] Write tests for uncovered code
-- [ ] Add edge case tests
-- [ ] Improve test documentation
-- [ ] Maintain coverage in CI/CD
-
-### `tasks/testing/integration-tests.md` — Integration Tests - Activity
-
-
-# Integration Tests - Activity
-
-**Task ID**: ACTIVITY-TEST-001
-**Module**: Activity
-**Priority**: High
-**Percentage Complete**: 70%
-**Estimated Completion**: 2026-03-31
-**Status**: In Progress
-
-## Description
-Implement comprehensive integration tests for the Activity module covering end-to-end scenarios, multi-model interactions, and real-world use cases.
-
-## Requirements
-- [ ] Create integration test suite
-- [ ] Test activity tracking workflows
-- [ ] Test event sourcing patterns
-- [ ] Test real-time features
-- [ ] Test Filament integration
-- [ ] Test API endpoints
-
-### `tasks/testing/performance-tests.md` — Performance Tests - Activity
-
-
-# Performance Tests - Activity
-
-**Task ID**: ACTIVITY-TEST-002
-**Module**: Activity
-**Priority**: Medium
-**Percentage Complete**: 50%
-**Estimated Completion**: 2026-05-31
-**Status**: Pending
-
-## Description
-Implement performance tests for the Activity module to ensure it performs well under load, with tests for query performance, throughput, and resource utilization.
-
-## Requirements
-- [ ] Create performance test suite
-- [ ] Test query performance
-- [ ] Test throughput
-- [ ] Test memory usage
-- [ ] Test concurrent access
-- [ ] Create performance benchmarks
-
-### `tasks/testing/security-tests.md` — Security Tests - Activity
-
-
-# Security Tests - Activity
-
-**Task ID**: ACTIVITY-TEST-003
-**Module**: Activity
-**Priority**: High
-**Percentage Complete**: 60%
-**Estimated Completion**: 2026-04-30
-**Status**: In Progress
-
-## Description
-Implement security tests for the Activity module to ensure data protection, access control, and vulnerability prevention across all features.
-
-## Requirements
-- [ ] Create security test suite
-- [ ] Test access control
-- [ ] Test data protection
-- [ ] Test input validation
-- [ ] Test SQL injection prevention
-- [ ] Test XSS prevention
-
-### `tech-spec.md` — Technical Specification - Activity Module
-
-# Technical Specification - Activity Module
-
-## Overview
-Activity logging implementation using Spatie Laravel ActivityLog.
-
-## Core Dependencies
-- spatie/laravel-activitylog
-- Laravel events system
-- Xot base model extensions
-
-## Implementation Details
-- Activity model extends Spatie ActivityLog
-- Event listeners for model changes
-- Queued processing for high volume
-- Configurable logging levels
-
-## API Endpoints
-- GET /api/activities - List activities
-- GET /api/activities/{id} - Show activity details
-- DELETE /api/activities/{id} - Delete activity
-
-### `tecnico/laraxot/module-activity.md` — Overview
-
-
-## Overview
-Il modulo Activity fornisce un sistema completo di logging e monitoraggio delle attività nel sistema.
-
-## Funzionalità Principali
-
-### 1. Logging Attività
-- Tracciamento automatico delle azioni CRUD
-- Log delle modifiche ai modelli
-- Registrazione delle attività utente
-
-### 2. Monitoraggio Sistema
-- Monitoraggio delle performance
-- Tracciamento degli errori
-- Statistiche di utilizzo
-
-### 3. Audit Trail
-- Cronologia completa delle modifiche
-- Chi ha fatto cosa e quando
-- Ripristino delle modifiche
-
-### `test-archive-1.md` — test-archive-1
-
-
-### `test-archive-2.md` — test-archive-2
-
-
-### `test-errors.md` — Activity Module - Errori Test e Configurazione
-
-
-# Activity Module - Errori Test e Configurazione
-
-## Sommario
-
-- **Test passati**: 203
-- **Test falliti**: 28
-- **Causa principale**: Database di test non aggiornato
-
-## Errori Identificati
-
-### 1. Errore: "Column not found: 1054 Unknown column 'state'"
-
-**Causa**: Il database di test (`<nome progetto>_data_test`) non ha tutte le migrazioni eseguite.
-
-**Causa**: Il database di test (`techplanner_data_test`) non ha tutte le migrazioni eseguite.
-
-**Causa**: Il database di test (`<nome progetto>_data_test`) non ha tutte le migrazioni eseguite.
-
-**Soluzione**:
-
-### `test02.md` — test02
-
-
-### `test03.md` — test03
-
-
-### `test04.md` — test04
-
-
-### `test2222.md` — test2222
-
-
-### `test444.md` — test444
-
-
-### `testcase-sqlite-to-mysql-fix.md` — TestCase SQLite to MySQL Fix - Activity Module
-
-
-# TestCase SQLite to MySQL Fix - Activity Module
-
-## Problema Identificato
-
-Il TestCase del modulo Activity (156 righe) commette lo STESSO errore del modulo Job:
-
-### ❌ Cosa Fa di Sbagliato
-
-```php
-protected function setUp(): void
-{
-    parent::setUp();
-
-    // ❌ SBAGLIATO: Sovrascrive con SQLite
-    $this->app['config']->set('database.default', 'testing');
-    $this->app['config']->set('database.connections.testing', [
-        'driver' => 'sqlite',
-        'database' => ':memory:',
-    ]);
-
-### `testcase.md` — TestCase Configuration
-
-
-# TestCase Configuration
-
-## Overview
-
-Activity module TestCase extends `XotBaseTestCase` which provides:
-- Database transactions for test isolation
-- Automatic database creation before tests
-- Automatic migrations before tests
-- Configurable database connections
-
-## Database Connections
-
-```php
-protected $connectionsToTransact = ['mysql', 'activity', 'user'];
-```
-
-This ensures all connections used by Activity models are rolled back after each test.
-
-## How It Works
-
-### `testing/no-refresh-database-policy.md` — Policy: MAI Usare RefreshDatabase nei Test
-
-
-# Policy: MAI Usare RefreshDatabase nei Test
-
-## Regola Fondamentale
-
-**In questo progetto è VIETATO l'uso del trait `RefreshDatabase` nei test.**
-
-```php
-// ❌ MAI FARE QUESTO
-use Illuminate\Foundation\Testing\RefreshDatabase;
-
-class MyTest extends TestCase
-{
-    use RefreshDatabase;  // ← VIETATO!
-}
-```
-
-```php
-// ✅ PATTERN CORRETTO
-class MyTest extends TestCase
-
-### `testing/snapshot-testing-patterns.md` — Snapshot Testing Patterns - Best Practices
-
-
-# Snapshot Testing Patterns - Best Practices
-
-## Overview
-
-Pattern e best practice per testare il modello `Snapshot` che implementa Event Sourcing snapshot pattern.
-
-## Pattern Fondamentale: Manual Cleanup
-
-```php
-test('snapshot test', function (): void {
-    // 1. Arrange - Usa UUID univoco
-    $uuid = Str::uuid()->toString();
-
-    // 2. Act - Crea snapshot
-    $snapshot = Snapshot::create([
-        'aggregate_uuid' => $uuid,
-        'aggregate_version' => 1,
-        'state' => json_encode(['data' => 'value']),
-    ]);
-
-### `testing/test-naming-convention.md` — Convenzione Naming File Test - Activity Module
-
-
-# Convenzione Naming File Test - Activity Module
-
-**Modulo:** Activity
-**Data:** 10 Ottobre 2025
-**Categoria:** Testing Standards
-
-## 🎯 Regola
-
-**File test DEVONO seguire PascalCase**
-
-## ✅ Esempi Corretti (Activity Module)
-
-```bash
-ActivityBusinessLogicTest.php
-ActivityIntegrationTest.php
-StoredEventBusinessLogicTest.php
-EventSourcingBusinessLogicTest.php
-LoginListenerTest.php
-LogoutListenerTest.php
-
-### `testing/testing-connection-hack.md` — Activity Model: Testing Connection Hack
-
-
-# Activity Model: Testing Connection Hack
-
-## Cosa (STORICO – HACK RIMOSSO)
-
-In una versione precedente, nel modello `Activity` (che estende `SpatieActivity`) era presente un override in `__construct()`:
-
-```php
-if (app()->environment('testing')) {
-    $this->connection = config('database.default');
-}
-```
-
-## Perché è una cagata (anti-pattern)
-
-1. **Comportamento dipendente dall'ambiente**: Il modello si comporta diversamente in test vs produzione. In prod usa `activitylog.database_connection` (o `activity`), in test usa `database.default`.
-
-2. **I test non rispecchiano la produzione**: Se in produzione Activity scrive sulla connessione `activity`, i test dovrebbero fare lo stesso. Questo hack nasconde problemi di configurazione.
-
-3. **Fix corretto sarebbe**: Configurare correttamente la
-
-### `testing-coverage-policy.md` — Activity Module - Testing Coverage Policy
-
-
-# Activity Module - Testing Coverage Policy
-
-## Obiettivo
-
-Raggiungere e mantenere **100% coverage** con Pest sul modulo Activity.
-
-## Regole Critiche
-
-### 1. NO RefreshDatabase - MAI
-
-- **MAI** usare `RefreshDatabase` o `RefreshDatabase` trait
-- **MAI** usare `migrate:fresh` nei test
-- I dati non devono mai essere persi tra esecuzioni
-
-### 2. .env.testing
-
-- `.env.testing` è uguale a `.env` tranne per i nomi database
-
-### `testing-errors-fixes.md` — Activity Module - Errori di Test e Correzioni
-
-
-# Activity Module - Errori di Test e Correzioni
-
-## Obiettivo
-
-Documentare gli errori trovati nei test del modulo Activity e le relative correzioni per raggiungere coverage 100%.
-
-## Errori Risolti
-
-### 1. ActivityLoggerTest getRecent - Isolamento Dati
-
-**Problema**: Il test `ActivityLogger can get recent activities` falliva con:
-```
-Failed asserting that actual size 1 matches expected size 2.
-```
-
-**Causa**: La connessione `activity` non era inclusa in `$connectionsToTransact`. Le attività create dai test precedenti non venivano fatte rollback. `getRecent(5)` restituiva le 5 attività più recenti di TUTTO il database.
-
-**Soluzione**: Aggiungere `'activity'` a `$connectionsToTransact` (fix 2). Aumentare il limit a `getRecent(10)` e aggiungere assert su `$recent->count()`.
-
-
-### `testing-guidelines.md` — Activity Module - Testing Guidelines
-
-
-# Activity Module - Testing Guidelines
-
-## Testing Framework Requirements
-
-### Environment Configuration
-All tests MUST use `.env.testing` configuration:
-```env
-APP_ENV=testing
-DB_CONNECTION=mysql
-DB_DATABASE=<nome progetto>_data_test
-DB_DATABASE_USER=<nome progetto>_user_test
-DB_DATABASE=laravelpizza_data_test
-DB_DATABASE_USER=laravelpizza_user_test
-```
-
-### Pest Framework Usage
-All tests MUST be written in Pest format. Convert any PHPUnit tests to Pest syntax.
-
-## Business Logic Test Coverage
-
-### `testing-phpstan-progress.md` — Activity Module - PHPStan Testing Progress
-
-
-# Activity Module - PHPStan Testing Progress
-
-**Date**: 2025-12-15
-**Date**: [DATE]
-**Objective**: Fix PHPStan errors in test files
-
----
-
-## Current Status
-
-### PHPStan Analysis
-- **Total errors (before)**: ~800+ (including false positives)
-- **False positives (`method.internalClass`)**: Majority of errors
-  - These are Pest expectation methods called from outside Pest namespace
-  - Normal and expected behavior for Pest tests
-  - Can be safely ignored or suppressed
-
-### Real Errors Fixed
-1. **Type narrowing for null checks** ✅
-
-### `testing-rules.md` — Testing Rules Summary
-
-
-# Testing Rules Summary
-
-## Regole Fondamentali dei Test
-
-### 1. **Pest Testing Mandatory**
-- **MAI** usare PHPUnit class-based (`class Test extends TestCase`)
-- **SEMPRE** usare Pest functional syntax (`test()`, `it()`)
-- I test devono essere scritti in formato Pest, non PHPUnit
-
-### 2. **NO RefreshDatabase - MAI**
-- **MAI** usare `use RefreshDatabase` nei test
-- **MAI** usare `RefreshDatabase` trait
-- Utilizzare `.env.testing` con SQLite in-memory
-- Usare `DatabaseTransactions` se necessario (raro)
-
-### 3. **Configurazione Testing**
-- Tutti i test devono leggere `.env.testing`
-- PHPStan usa configurazione da `phpstan.neon` (non passare livello come parametro)
-- Script di conversione vanno in `bashscripts/`, non nella root di Laravel
-
-### `testing-strategy-implementation.md` — Testing Strategy Implementation - Activity Module
-
-
-# Testing Strategy Implementation - Activity Module
-
-## Status
-
-✅ **SnapshotBusinessLogicTest**: Rimosso RefreshDatabase (COMPLETATO)
-⚠️  **Esecuzione Test**: Bloccata da conflitti Git in altri file
-
-## Modifiche Applicate
-
-### SnapshotBusinessLogicTest.php
-
-**PRIMA** (errato):
-```php
-namespace Modules\Activity\Tests\Feature;
-
-use Illuminate\Foundation\Testing\RefreshDatabase;  // ❌ VIETATO!
-```
-
-**DOPO** (corretto):
-
-### `testing-structure-login-analysis.md` — Struttura Corretta dei Test di Login - Analisi Completa
-
-
-# Struttura Corretta dei Test di Login - Analisi Completa
-# Struttura Corretta dei Test di Login - Analisi Completa <nome progetto>
-
-## 🎯 **Struttura del Sistema di Autenticazione**
-
-### **1. PAGINA LOGIN** `/it/auth/login`
-- **Routing**: Laravel Folio automatico
-- **Template**: `laravel/Themes/One/resources/views/pages/auth/login.blade.php`
-- **Component**: Volt component inline
-- **Tipo**: Pagina web frontend con localizzazione
-
-### **2. WIDGET LOGIN** Livewire
-- **Classe**: `Modules\User\Filament\Widgets\Auth\LoginWidget`
-- **Metodo**: `login()` per autenticazione
-- **Tipo**: Widget riutilizzabile Filament/Livewire
-
-### **3. ALTRI COMPONENTI**
-- **Livewire**: `Modules\User\Http\Livewire\Auth\Login`
-- **Volt**: `Modules\Cms\Http\Volt\LoginComponent`
-
-### `testing-testcase-database-connection-fix.md` — Fix: Activity TestCase - Database Connection Configuration
-
-
-# Fix: Activity TestCase - Database Connection Configuration
-
-**Problema**: Test Activity falliscono con "Database connection [activity] not configured"
-**Principio**: Il sito funziona, quindi il test deve riflettere il comportamento reale
-
-## 🔍 Analisi del Problema
-
-### Errore Originale
-- Test Activity falliscono con: `InvalidArgumentException: Database connection [activity] not configured`
-- Il TestCase di Activity tenta di eseguire migrate con `--database => 'activity'`
-- La connessione 'activity' non è configurata nel setUp()
-
-### Causa
-- `Activity/tests/TestCase.php` non configura la connessione 'activity' prima di eseguire migrate
-- Il modello Activity usa esplicitamente `protected $connection = 'activity'`
-- Il test non configura tutte le connessioni necessarie come fa User/tests/T
-
-### `testing.md` — Activity Module — Testing
-
-
-# Activity Module — Testing
-
-## Test Activity Logging
-
-```php
-test('logs activity on user creation', function () {
-    $user = User::factory()->create();
-
-    expect(Activity::where('subject_type', User::class)
-        ->where('subject_id', $user->id)
-        ->count())->toBeGreaterThan(0);
-});
-
-test('logs causer on user action', function () {
-    $admin = User::factory()->create();
-    $this->actingAs($admin);
-
-    (new LogActivityAction)->execute([
-        'description' => 'User updated',
-
-### `third-party-model-patterns.md` — Activity Module - Third-Party Model Patterns
-
-
-# Activity Module - Third-Party Model Patterns
-
-## Spatie Package Integration
-
-### Current Implementation
-
-The Activity module integrates with multiple Spatie packages through direct model extension:
-
-```php
-// ✅ CORRECT - Direct Spatie model extension
-class Activity extends SpatieActivity
-{
-    protected $connection = 'activity';
-    use HasXotFactory;
-}
-
-class StoredEvent extends SpatieStoredEvent
-{
-    protected $connection = 'activity';
-
-### `translations.md` — Traduzioni del Modulo Activity
-
-
-# Traduzioni del Modulo Activity
-
-## Collegamenti
-
-- [Modulo Lang](../../Lang/docs/module_lang.md) - Documentazione principale sulle traduzioni
-- [Regole Generali Traduzioni](../../Xot/docs/translations.md)
-- [Modulo Lang](../../lang/docs/module_lang.md) - Documentazione principale sulle traduzioni
-- [Regole Generali Traduzioni](../../xot/docs/translations.md)
-- [Activity Module Fixes](../../.cursor/rules/activity-module-fixes.mdc) - Correzioni applicate dicembre 2024
-
-## Struttura
-
-```
-Modules/Activity/
-└── lang/
-    ├── it/
-    │   ├── activity.php
-    │   ├── stored_event.php
-    │   ├── snapshots.php
-
-### `troubleshooting/properties-vuote-activity-log.md` — Troubleshooting: Properties Vuote in Activity Log
-
-
-# Troubleshooting: Properties Vuote in Activity Log
-
-## Problema
-
-Le attività vengono create correttamente (description='updated', subject registrato), ma le **properties sono VUOTE** - non vengono salvati i dati dei campi modificati.
-
-## Sintomo
-
-```php
-$activity = Activity::latest()->first();
-echo $activity->description;  // "updated" ✅ OK
-echo $activity->subject_type;  // "Modules\..." ✅ OK
-print_r($activity->properties);  // [] ❌ VUOTO!
-```
-
-**Risultato**: Non puoi vedere QUALI campi sono stati modificati e quali erano i valori vecchi/nuovi.
-
-## Causa Radice
-
-
-### `troubleshooting.md` — Troubleshooting
-
-
-# Troubleshooting
-
-### `untitled-2.md` — untitled-2
-
-
-### `untitled.md` — untitled
-
-
-### `use-cases/tracking-email-sent-schede.md` — Use Case: Tracking Email Sent - Schede Valutazione
-
-
-# Use Case: Tracking Email Sent - Schede Valutazione
-
-## 📋 Overview
-
-Caso d'uso concreto: Tracciamento invio email schede valutazione nel modulo Ptv.
-
-**Modulo:** Ptv (Provincia di Treviso)
-**Action:** `LogSchedaEmailSentAction`
-**Integrazione:** `SendMailByRecord`
-
----
-
-## 🎯 Business Requirements
-
-### Obiettivi
-
-1. **Audit Trail Completo**
-   - Tracciare ogni invio email scheda (successi E fallimenti)
-   - Registrare data/ora precisa
-
-### `use_cases/bank/09-console-commands.md` — Console Commands per Bank (Event Sourcing)
-
-
-# Console Commands per Bank (Event Sourcing)
-
-## Introduzione
-I console commands permettono di gestire operazioni batch, manutenzione, simulazioni e automazioni nel sistema bancario event sourced.
-
-## Struttura Consigliata
-- Tutti i comandi vanno in `app/Console/Commands` del modulo Bank.
-- Naming: usare nomi descrittivi, es: `Bank:close-overdrafts`, `Bank:propose-loans`, `Bank:import-transactions`.
-- Ogni comando deve:
-  - Usare dependency injection per servizi e repository
-  - Gestire errori e logging
-  - Restituire output chiaro e codici di exit
-
-## Esempio di Comando
-```php
-namespace Modules\Bank\Console\Commands;
-
-use Illuminate\Console\Command;
-use Modules\Bank\Services\AccountService;
-
-### `use_cases/bank/aggregate.md` — Aggregate in Larabank
-
-
-# Aggregate in Larabank
-
-## Introduzione
-
-In Larabank, l'aggregate (o radice aggregate) è il cuore della logica di business per la gestione dei conti bancari. Basandosi sull'approccio di Event Sourcing, l'aggregate incapsula lo stato di un conto e applica regole di business attraverso eventi.
-
-## Funzionamento dell'Aggregate
-
-L'aggregate in Larabank, probabilmente chiamato `AccountAggregateRoot`, è responsabile di:
-- **Gestire lo Stato del Conto**: Mantiene il saldo corrente e la storia delle transazioni attraverso eventi come `DepositMade`, `WithdrawalMade`, ecc.
-- **Applicare Regole di Business**: Controlla che il saldo non scenda sotto il limite di -5000. Se questo limite viene raggiunto, registra un evento per tracciare il superamento.
-- **Automatizzare Azioni**: Se il limite di -5000
-
-### `use_cases/bank/analisi-larabank.md` — Analisi di Larabank-Aggregates (Spatie)
-
-# Analisi di Larabank-Aggregates (Spatie)
-
-## Regole Implementate
-- Un conto non può andare sotto -5000
-- Se il limite viene raggiunto 3 volte di seguito, viene proposta un'offerta di prestito
-
-## Pattern Utilizzati
-- Event sourcing con aggregate root per la logica di business
-- Proiettori per generare viste di lettura (saldo, storico)
-- Reattori per gestire effetti collaterali (invio email)
-
-## Punti di Forza
-- Separazione netta tra scrittura (eventi) e lettura (proiezioni)
-- Facilità di audit e tracciabilità
-- Estendibilità tramite nuovi eventi e reattori
-- Esempio didattico chiaro per l'adozione di event sourcing in ambito bancario
-
-## Spunti per il Progetto
-- Utilizzare aggregate per tutte le regole critiche
-- Gestire limiti e notifiche solo tramite eventi
-
-### `use_cases/bank/analysis-aggregates.md` — Analisi di Larabank Aggregates
-
-
-# Analisi di Larabank Aggregates
-
-## Panoramica
-
-Larabank Aggregates è un'implementazione di un sistema bancario semplificato che utilizza il pattern Event Sourcing con un approccio basato sugli aggregati. Questo repository dimostra come gestire le transazioni bancarie utilizzando aggregati per garantire la consistenza dei dati.
-
-## Architettura
-
-### Componenti Principali
-
-1. **Aggregati**
-   - `BankAccount`: Rappresenta un conto bancario con il suo saldo corrente
-   - Gestisce la logica di business per prelievi, depositi e trasferimenti
-   - Mantiene lo stato corrente basandosi sugli eventi applicati
-
-2. **Eventi**
-   - `AccountCreated`: Emesso quando viene creato un nuovo conto
-   - `MoneyAdded`: Emesso quando viene depositato denaro
-   - `MoneySubtracted`: Emesso quando viene prelevato
-
-### `use_cases/bank/analysis-eventsauce.md` — Analisi di Larabank Eventsauce
-
-
-# Analisi di Larabank Eventsauce
-
-## Panoramica
-
-Larabank Eventsauce è un'implementazione di un sistema bancario che utilizza il framework EventSauce per l'Event Sourcing. Questo approccio si concentra sulla chiara separazione tra la logica di business e l'infrastruttura, sfruttando le capacità di EventSauce per la gestione degli eventi.
-
-## Architettura
-
-### Componenti Principali
-
-1. **Aggregati**
-   - `BankAccount`: Rappresenta un conto bancario con le sue operazioni
-   - `AccountId`: Value Object per l'identificatore univoco del conto
-   - `Transaction`: Value Object per rappresentare una transazione
-
-2. **Comandi**
-   - `CreateAccount`: Crea un nuovo conto
-   - `DepositMoney`: Deposita denaro su un conto
-   - `WithdrawMoney`: Preleva denaro da un conto
-
-### `use_cases/bank/analysis-larabank.md` — analysis-larabank
-
-
-See canonical documentation: ../../../../../Themes/docs/shared-components/analisi-larabank.md
-
-### `use_cases/bank/analysis-projectors.md` — Analisi di Larabank Projectors
-
-
-# Analisi di Larabank Projectors
-
-## Panoramica
-
-Larabank Projectors è un'implementazione di un sistema bancario che utilizza il pattern Event Sourcing con un approccio basato su proiettori. Questo approccio separa chiaramente la scrittura degli eventi dalla loro proiezione in viste leggibili, seguendo il principio di responsabilità singola.
-
-## Architettura
-
-### Componenti Principali
-
-1. **Modelli**
-   - `Account`: Modello Eloquent che rappresenta la vista corrente di un conto
-   - `Transaction`: Modello Eloquent che registra le transazioni
-
-2. **Eventi**
-   - `AccountCreated`: Emesso alla creazione di un conto
-   - `MoneyDeposited`: Emesso al deposito di denaro
-   - `MoneyWithdrawn`: Emesso al prelievo di denaro
-   - `MoneyTransferred`: Emesso al trasferimento di denaro
-
-### `use_cases/bank/analysis-traditional.md` — Analisi di Larabank Traditional
-
-
-# Analisi di Larabank Traditional
-
-## Panoramica
-
-Larabank Traditional è un'implementazione di un sistema bancario che utilizza un approccio tradizionale basato su un database relazionale. Questo approccio è diretto e familiare alla maggior parte degli sviluppatori, utilizzando i modelli Eloquent di Laravel per gestire lo stato dell'applicazione.
-
-## Architettura
-
-### Componenti Principali
-
-1. **Modelli**
-   - `Account`: Rappresenta un conto bancario con le relative operazioni
-   - `Transaction`: Registra tutte le transazioni effettuate
-   - `User`: Rappresenta l'utente del sistema
-
-2. **Controller**
-   - `AccountController`: Gestisce le operazioni sui conti
-   - `TransactionController`: Gestisce le transazioni
-   - `TransferController`: Gestisce i trasferimenti tra conti
-
-### `use_cases/bank/approfondimento-eventsauce.md` — Approfondimento: Larabank-Eventsauce
-
-# Approfondimento: Larabank-Eventsauce
-
-## Cos'è Eventsauce
-[Eventsauce](https://eventsauce.io/) è una libreria PHP framework-agnostic per l'event sourcing, che fornisce pattern e astrazioni standard per command, eventi, aggregate root e proiezioni.
-
-## Caratteristiche Principali
-- Separazione netta tra Command, Event, Aggregate, Projector
-- Nessun legame con Laravel: può essere usato in qualsiasi progetto PHP
-- Serializzazione eventi, replay, testabilità avanzata
-- Supporto per snapshot, upcasting eventi, message dispatching
-
-## Differenze rispetto a spatie/laravel-event-sourcing
-- **Integrazione**: Eventsauce è framework-agnostic, spatie/laravel-event-sourcing è pensato per Laravel
-- **Pattern**: Eventsauce impone una struttura più rigorosa (command handler, aggregate, event, projector)
-
-
-### `use_cases/bank/best-practice.md` — best-practice
-
-
-See canonical documentation: ../../../../../Themes/docs/shared-components/.gitkeep
-
-### `use_cases/bank/comparison.md` — Confronto tra le Implementazioni di Larabank
-
-
-# Confronto tra le Implementazioni di Larabank
-
-## Introduzione
-
-Spatie ha creato diverse varianti di Larabank per dimostrare approcci differenti alla costruzione di un'applicazione bancaria. Questo documento confronta queste varianti per evidenziarne i punti di forza, le debolezze e la loro rilevanza per il modulo `Activity`.
-
-## Varianti di Larabank
-
-### 1. Larabank Traditional ([GitHub](https://github.com/spatie/larabank-traditional))
-
-- **Approccio**: Implementazione tradizionale senza Event Sourcing.
-- **Caratteristiche**:
-  - Utilizza modelli Eloquent standard e transazioni di database.
-  - La logica di business è incorporata nei controller o nei modelli.
-  - Non c'è separazione tra logica di comando e query.
-- **Vantaggi**:
-  - Semplicità per sviluppatori abituati al flusso di lavo
-
-### `use_cases/bank/confronto-approcci.md` — Confronto tra Approcci: Traditional, Projectors, Aggregates, Eventsauce
-
-# Confronto tra Approcci: Traditional, Projectors, Aggregates, Eventsauce
-
-## 1. Larabank-Traditional
-- **Architettura**: CRUD classico, stato salvato direttamente nel database, ogni update sovrascrive il valore precedente.
-- **Vantaggi**: Semplicità, immediatezza, adatto a casi d'uso semplici.
-- **Svantaggi**: Nessuna tracciabilità storica, difficile audit, nessuna possibilità di ricostruire lo stato passato.
-- **Pattern**: Eloquent Model, Controller, DB.
-- **Quando usarlo**: Applicazioni semplici senza requisiti di audit o reporting avanzato.
-
-## 2. Larabank-Projectors
-- **Architettura**: Event sourcing parziale. Gli eventi vengono registrati e proiettati su tabelle di lettura tramite projectors.
-- **Vantaggi**: Tracciabilità degli eventi, possibilità di creare nuove proiezioni anche a p
-
-### `use_cases/bank/domain-model.md` — Modello di Dominio - Use Case Bancario
-
-
-# Modello di Dominio - Use Case Bancario
-
-## Aggregate
-- **Account**: rappresenta un conto bancario
-- **Transaction**: rappresenta un'operazione (deposito, prelievo, trasferimento)
-
-## Eventi (Event Sourcing)
-- `AccountOpened`
-- `MoneyDeposited`
-- `MoneyWithdrawn`
-- `MoneyTransferred`
-- `TransferFailed`
-
-## Comandi
-- `OpenAccount`
-- `DepositMoney`
-- `WithdrawMoney`
-- `TransferMoney`
-
-
-### `use_cases/bank/examples.md` — Esempi Pratici - Use Case Bancario
-
-
-# Esempi Pratici - Use Case Bancario
-
-## Approccio Tradizionale (CRUD)
-### Deposito
-```php
-$account = Account::find($accountId);
-$account->balance += 100;
-$account->save();
-```
-
-## Event Sourcing con Projectors/Eventsauce
-### Comando: DepositMoney
-```php
-$command = new DepositMoney(
-    accountUuid: $account->uuid,
-    amount: 100.0
-);
-```
-
-
-### `use_cases/bank/flow.md` — Flussi Principali - Use Case Bancario
-
-
-# Flussi Principali - Use Case Bancario
-
-## 1. Apertura Conto
-```mermaid
-sequenceDiagram
-    participant User
-    participant System
-    User->>System: Richiesta apertura conto
-    System->>System: (Tradizionale) Crea record Account
-    System->>System: (Event Sourcing) Genera evento AccountOpened
-    System->>User: Conferma apertura conto
-```
-
-## 2. Deposito
-```mermaid
-sequenceDiagram
-    participant User
-    participant System
-    User->>System: Richiesta deposito
-
-### `use_cases/bank/projectors.md` — Proiettori in Larabank
-
-
-# Proiettori in Larabank
-
-## Introduzione
-
-I proiettori in Larabank sono utilizzati per trasformare gli eventi registrati dall'aggregate in viste di lettura ottimizzate per query e report. Questo approccio è tipico dell'Event Sourcing e del pattern CQRS (Command Query Responsibility Segregation), dove la logica di scrittura (comandi) è separata dalla logica di lettura (query).
-
-## Funzione dei Proiettori
-
-I proiettori ascoltano gli eventi generati dall'aggregate (es. `DepositMade`, `WithdrawalMade`) e aggiornano tabelle o modelli di lettura nel database. Queste viste di lettura sono progettate per essere efficienti per operazioni di lettura, come mostrare il saldo corrente o generare report.
-
-## Esempi di Proiettori in Larabank
-
-Basandoci sul repository `larabank-aggregates` di Spatie, po
-
-### `use_cases/bank/tips.md` — Consigli e Best Practice - Use Case Bancario
-
-
-# Consigli e Best Practice - Use Case Bancario
-
-## Refactoring e Miglioramenti
-- Separare comandi e query (CQRS)
-- Usare aggregate per la logica di dominio
-- Validare input sia lato comando che evento
-- Implementare proiezioni per query efficienti
-- Usare snapshot per velocizzare il replay
-- Integrare fallback su activitylog per audit trail
-- Gestire la concorrenza sugli aggregate
-
-## Checklist di Implementazione
-- [ ] Definire eventi e comandi principali
-- [ ] Implementare aggregate Account, Transaction
-- [ ] Gestire proiezioni e query
-- [ ] Scrivere test per ogni evento/aggregate
-- [ ] Documentare i flussi principali
-- [ ] Prevedere rollback e replay
-
-
-### `use_cases/prediction_market/04-best-practice.md` — Best Practice <nome progetto>ion Market
-
-
-# Best Practice <nome progetto>ion Market
-
-## Sicurezza
-- Audit trail completo tramite eventi
-- Gestione KYC/AML se richiesto dalla giurisdizione
-- Gestione errori e fallback per oracoli
-
-## Performance
-- Snapshotting per aggregati con molti eventi
-- Proiezioni ottimizzate per query rapide
-- Cache per mercati attivi
-
-## UX/UI
-- Dashboard con mercati attivi, quote aggiornate in tempo reale
-- Storico personale e leaderboard
-- Notifiche per chiusura mercati e payout
-
-## Testing
-- Unit test per ogni evento, proiettore, reattore
-
-### `use_cases/prediction_market/architettura-moduli-vs-domain.md` — Architettura a Moduli vs Domain per <nome progetto>ion Market
-
-
-# Architettura a Moduli vs Domain per <nome progetto>ion Market
-
-## Introduzione
-Un <nome progetto>ion market può essere implementato sia seguendo una struttura a moduli (Laravel Modules) sia una struttura a bounded context (Domain). Qui spieghiamo differenze, vantaggi, svantaggi e best practice.
-
-## Struttura a Moduli (Laravel Modules)
-- Ogni modulo è un dominio funzionale isolato (es. <nome progetto>ionMarket, User, Payment).
-- Ogni modulo ha la sua `app/`, `config/`, `database/`, `resources/`, `routes/`, `tests/`, `composer.json`, `module.json`.
-- Ideale per progetti enterprise, multi-team, multi-prodotto.
-- Esempio:
-```
-Modules/
-  <nome progetto>ionMarket/
-    app/Events/
-    app/Actions/
-    app/Projectors/
-    app/Reactors/
-    app/Models/
-    app/Providers/
-
-### `use_cases/prediction_market/12-console-commands.md` — Console Commands per <nome progetto>ion Market
-
-
-# Console Commands per <nome progetto>ion Market
-
-## Introduzione
-I console commands permettono di gestire operazioni batch, manutenzione, import/export, simulazioni e automazioni nel <nome progetto>ion market.
-
-## Struttura Consigliata
-- Tutti i comandi vanno in `app/Console/Commands` del modulo <nome progetto>ionMarket.
-- Naming: usare nomi descrittivi, es: `CloseExpiredMarkets`, `ImportMarketData`, `SimulateMarketOutcome`.
-- Ogni comando deve:
-  - Usare dependency injection per servizi e repository
-  - Gestire errori e logging
-  - Restituire output chiaro e codici di exit
-
-## Esempio di Comando
-```php
-namespace Modules\<nome progetto>ionMarket\Console\Commands;
-
-use Illuminate\Console\Command;
-use Modules\<nome progetto>ionMarket\Services\MarketService;
-
-### `use_cases/prediction_market/aggregate-root.md` — Radice Aggregate per <nome progetto>ion Market
-
-
-# Radice Aggregate per <nome progetto>ion Market
-
-La radice aggregate `<nome progetto>ionMarketAggregateRoot` è responsabile della gestione della logica di business per un mercato di previsione. Incapsula gli eventi e garantisce che lo stato del mercato rimanga coerente.
-
-## Funzionalità Principali
-
-- Creazione di un nuovo mercato di previsione.
-- Registrazione delle scommesse degli utenti.
-- Aggiornamento delle probabilità del mercato.
-- Risoluzione del mercato e distribuzione dei pagamenti.
-
-## Esempio di Implementazione
-
-```php
-namespace Modules\Activity\Aggregates;
-
-use Modules\Activity\Events\<nome progetto>ionMarket\MarketCreated;
-use Modules\Activity\Events\<nome progetto>ionMarket\BetPlaced;
-use Modules\Activity\Events\<nome progetto>ionMarket\MarketUpdated;
-
-### `use_cases/prediction_market/analisi-siti-esistenti.md` — Analisi dei Principali <nome progetto>ion Market (2024-2025)
-
-# Analisi dei Principali <nome progetto>ion Market (2024-2025)
-
-## Polymarket
-- Blockchain: Ethereum/Polygon
-- Mercati su politica, sport, economia; liquidità elevata; settlement automatico via smart contract
-- Punti di forza: trasparenza, commissioni basse, dati in tempo reale
-
-## Kalshi
-- Regolamentazione: CFTC (USA)
-- Mercati: sport, politica, clima, eventi pop
-- Funzionalità: trading di contratti "Yes/No", payout automatico, bonus di benvenuto
-- User Experience: interfaccia intuitiva, storico prezzi, API pubblica
-
-## Manifold Markets
-- <nome progetto>ion market social, gamificato
-- Mercati: ampia varietà, anche "fun" e cultura pop
-- Tecnologie: web app, token interni, reputazione utenti
-
-## Altri (PlotX, DexWin, Hedgehog, Projection Finance)
-- AMM, DeFi integration, "no-loss markets",
-
-### `use_cases/prediction_market/analysis-siti-esistenti.md` — analysis-siti-esistenti
-
-
-See canonical documentation: ../../../../../Themes/docs/shared-components/analisi-siti-esistenti.md
-
-### `use_cases/prediction_market/architettura-moduli-vs-domain.md` — Architettura a Moduli vs Domain per <nome progetto>ion Market
-
-# Architettura a Moduli vs Domain per <nome progetto>ion Market
-
-## Introduzione
-Un <nome progetto>ion market può essere implementato sia seguendo una struttura a moduli (Laravel Modules) sia una struttura a bounded context (Domain). Qui spieghiamo differenze, vantaggi, svantaggi e best practice.
-
-## Struttura a Moduli (Laravel Modules)
-- Ogni modulo è un dominio funzionale isolato (es. <nome progetto>ionMarket, User, Payment).
-- Ogni modulo ha la sua `app/`, `config/`, `database/`, `resources/`, `routes/`, `tests/`, `composer.json`, `module.json`.
-- Ideale per progetti enterprise, multi-team, multi-prodotto.
-- Esempio:
-```
-Modules/
-  <nome progetto>ionMarket/
-    app/Events/
-    app/Actions/
-    app/Projectors/
-    app/Reactors/
-    app/Models/
-    app/Providers/
-    app/Http/
-
-### `use_cases/prediction_market/challenges.md` — Sfide e Soluzioni per il <nome progetto>ion Market
-
-
-# Sfide e Soluzioni per il <nome progetto>ion Market
-
-L'implementazione di un <nome progetto>ion market con Event Sourcing presenta diverse sfide. Di seguito sono elencate le principali, insieme alle soluzioni proposte.
-
-## 1. Gestione di un Alto Volume di Eventi
-
-- **Sfida**: Un mercato popolare può generare migliaia di scommesse, rallentando la rigiocata degli eventi.
-- **Soluzione**: Implementare snapshot per salvare lo stato corrente del mercato periodicamente (es. ogni 100 eventi). Questo riduce il numero di eventi da rigiocare.
-
-## 2. Calcolo delle Probabilità in Tempo Reale
-
-- **Sfida**: Aggiornare le probabilità del mercato in tempo reale richiede calcoli complessi basati su tutte le scommesse.
-- **Soluzione**: Utilizzare un proiettore dedicato (`MarketProbabilityProjector`) per c
-
-### `use_cases/prediction_market/development.md` — 🛠️ Guida allo Sviluppo del Modulo <nome progetto>ion Market
-
-
-# 🛠️ Guida allo Sviluppo del Modulo <nome progetto>ion Market
-
-## 📋 Prerequisiti
-
-- PHP 8.2+
-- Composer 2.0+
-- Laravel 10.x
-- Redis 6.0+
-- MySQL 8.0+ o PostgreSQL 13+
-- Node.js 16+ (per gli asset frontend)
-
-## 🚀 Configurazione Iniziale
-
-### 1. Installazione delle Dipendenze
-
-```bash
-
-# Installare le dipendenze PHP
-composer require spatie/laravel-event-sourcing laravel/sanctum
-
-### `use_cases/prediction_market/domain-model.md` — Modello di Dominio - <nome progetto>ion Market
-
-
-# Modello di Dominio - <nome progetto>ion Market
-
-## Aggregate
-- **Market**: rappresenta un mercato predittivo
-- **Bet**: rappresenta una scommessa
-- **Outcome**: rappresenta un possibile esito
-
-## Eventi
-- `MarketCreated`
-- `BetPlaced`
-- `MarketClosed`
-- `PayoutProcessed`
-
-## Comandi
-- `CreateMarket`
-- `PlaceBet`
-- `CloseMarket`
-- `ProcessPayout`
-
-
-### `use_cases/prediction_market/examples.md` — Esempi Reali di <nome progetto>ion Market Platforms
-
-
-# Esempi Reali di <nome progetto>ion Market Platforms
-
-Questa sezione fornisce una panoramica di alcune delle principali piattaforme di <nome progetto>ion market esistenti, evidenziando le loro caratteristiche, approcci tecnologici e lezioni che possiamo applicare al nostro sistema nel modulo `Activity`.
-
-## 1. Polymarket
-
-- **Descrizione**: Polymarket è una piattaforma decentralizzata di <nome progetto>ion market costruita su Ethereum e Polygon. Lanciata nel 2020, permette agli utenti di scommettere su eventi reali utilizzando la stablecoin USDC.
-- **Caratteristiche Principali**:
-  - Trasparenza attraverso blockchain, con tutte le transazioni registrate su un ledger pubblico.
-  - Utilizzo di liquidity pools per garantire prezzi equi e valutazioni in tempo reale.
-  - Smart contracts per l
-
-### `use_cases/prediction_market/flow.md` — Flusso degli Eventi - <nome progetto>ion Market
-
-
-# Flusso degli Eventi - <nome progetto>ion Market
-
-## 1. Creazione Mercato
-```mermaid
-sequenceDiagram
-    participant Admin
-    participant MarketMaker
-    participant System
-    Admin->>MarketMaker: Abilita creazione mercato
-    MarketMaker->>System: Crea nuovo mercato
-    System->>System: Genera evento MarketCreated
-```
-
-## 2. Piazzamento Scommessa
-```mermaid
-sequenceDiagram
-    participant User
-    participant System
-    User->>System: PlaceBet
-
-### `use_cases/prediction_market/flusso-utente.md` — Flusso Utente <nome progetto>ion Market
-
-# Flusso Utente <nome progetto>ion Market
-
-1. **Creazione Mercato**: un utente crea un mercato (es. “Vincerà il candidato X?”).
-   - Comando console: `market:create "Vincerà il candidato X?"`
-2. **Partecipazione**: altri utenti acquistano quote (“sì” o “no”) tramite smart contract.
-   - Comando console: `market:bet {marketId} {userId} {outcome} {amount}`
-3. **Chiusura Mercato**: alla scadenza, un oracolo fornisce il risultato.
-   - Comando console: `market:close {marketId} {outcome}`
-4. **Settlement**: i vincitori ricevono automaticamente il payout.
-   - Comando console: `market:settle {marketId}`
-
-## Esempio di Flusso
-- Registrazione utente (`user:register {name}`)
-- Deposito fondi (wallet) (`user:deposit {userId} {amount}`)
-- Scelta del mercato e acquisto quote (`market:bet ...`)
-- Attes
-
-### `use_cases/prediction_market/integration.md` — Integrazione con Laravel e Event Sourcing
-
-
-# Integrazione con Laravel e Event Sourcing
-
-## 1. Configurazione Iniziale
-
-### 1.1 Installazione dei Pacchetti
-```bash
-composer require spatie/laravel-event-sourcing
-composer require spatie/laravel-event-sourcing-projections
-```
-
-### 1.2 Pubblicazione delle Configurazioni
-```bash
-php artisan vendor:publish --provider="Spatie\EventSourcing\EventSourcingServiceProvider" --tag="event-sourcing-config"
-php artisan vendor:publish --provider="Spatie\EventSourcing\ProjectionistServiceProvider" --tag="event-sourcing-projections-config"
-```
-
-## 2. Modellazione degli Eventi
-
-### 2.1 Struttura Base degli Eventi
-
-### `use_cases/prediction_market/introduction.md` — Introduzione al <nome progetto>ion Market
-
-
-# Introduzione al <nome progetto>ion Market
-
-Un **<nome progetto>ion Market** è un mercato in cui i partecipanti possono scommettere su eventi futuri, come risultati elettorali, eventi sportivi o trend di mercato. Questi mercati utilizzano la "saggezza della folla" per prevedere risultati con una precisione spesso superiore ai metodi tradizionali.
-
-## Obiettivo
-
-Nel contesto del modulo `Activity`, un <nome progetto>ion market può essere utilizzato per monitorare e prevedere eventi rilevanti per l'organizzazione, come l'adozione di nuove tecnologie sanitarie o l'esito di campagne di sensibilizzazione.
-
-## Benefici
-
-- **Previsioni Accurate**: Aggregando le opinioni di molti partecipanti, si ottengono previsioni più affidabili.
-- **Engagement**: Coinvolge utenti interni ed esterni in attivit
-
-### `use_cases/prediction_market/lmsr.md` — LMSR – Logarithmic Market Scoring Rule nei <nome progetto>ion Market
-
-
-# LMSR – Logarithmic Market Scoring Rule nei <nome progetto>ion Market
-
-## Cos'è LMSR?
-LMSR (Logarithmic Market Scoring Rule) è un algoritmo di market making ideato da Robin Hanson per <nome progetto>ion market. Permette di fornire liquidità automatica e prezzi sempre aggiornati per ogni possibile esito, senza necessità di una controparte umana.
-
-### Formula e Funzionamento
-- **Funzione di costo**: `C(q) = b * ln(∑_i exp(q_i / b))`
-  - `q_i`: quantità totale di azioni/outcome i acquistate
-  - `b`: parametro di liquidità
-- **Prezzo di ciascun outcome**: `p_i = exp(q_i / b) / ∑_j exp(q_j / b)`
-
-### Proprietà e Vantaggi
-- Prezzi dinamici e sempre disponibili
-- Liquidità garantita anche con pochi utenti
-- Perdita massima limitata per il market maker
-- Incentiva la partecipazione e la scoperta
-
-### `use_cases/prediction_market/projectors.md` — Proiettori per <nome progetto>ion Market
-
-
-# Proiettori per <nome progetto>ion Market
-
-I proiettori sono utilizzati per creare viste di lettura basate sugli eventi del <nome progetto>ion market. Queste viste possono essere utilizzate per report, dashboard o per fornire dati in tempo reale agli utenti.
-
-## Proiettori Principali
-
-1. **MarketSummaryProjector**
-   - **Evento gestito**: `MarketCreated`, `MarketUpdated`, `MarketResolved`
-   - **Descrizione**: Aggiorna una tabella di riepilogo dei mercati con informazioni come stato, probabilità correnti e risultato finale.
-   - **Tabella di destinazione**: `market_summaries`
-
-2. **UserBetProjector**
-   - **Evento gestito**: `BetPlaced`
-   - **Descrizione**: Registra tutte le scommesse degli utenti per permettere di visualizzare lo storico delle scommesse.
-   - **Tabella di destinazione*
-
-### `use_cases/prediction_market/tips.md` — Consigli e Best Practice - <nome progetto>ion Market
-
-
-# Consigli e Best Practice - <nome progetto>ion Market
-
-## Refactoring e Miglioramenti
-- Separare sempre comandi (write) e query (read) secondo CQRS
-- Usare aggregate per incapsulare la logica di dominio
-- Gestire la validazione lato comando e lato evento
-- Implementare proiezioni per query performanti
-- Usare snapshot periodici per mercati molto attivi
-- Integrare fallback su activitylog per audit trail
-
-## Checklist di Implementazione
-- [ ] Definire eventi e comandi principali
-- [ ] Implementare aggregate Market, Bet, Outcome
-- [ ] Gestire proiezioni e query
-- [ ] Scrivere test per ogni evento/aggregate
-- [ ] Documentare i flussi principali
-- [ ] Prevedere rollback e replay
-
-## Errori Comuni
-
-### `use_cases/prediction_market/use-cases.md` — Casi d'Uso del <nome progetto>ion Market
-
-
-# Casi d'Uso del <nome progetto>ion Market
-
-## 1. Previsioni Economiche
-
-### 1.1 Previsioni sui Tassi di Interesse
-- **Descrizione**: Permettere agli investitori di scommettere sulle variazioni dei tassi di interesse.
-- **Flusso Utente**:
-  1. Creazione di un mercato per un determinato tasso di interesse
-  2. Gli utenti acquistano/vendono contratti basati sulle loro previsioni
-  3. Alla scadenza, il mercato si risolve in base al tasso effettivo
-
-### 1.2 Previsioni sul PIL
-- **Descrizione**: Creare mercati per la crescita del PIL trimestrale o annuale.
-- **Metriche Chiave**:
-  - Accuratezza delle previsioni
-  - Volume degli scambi
-  - Numero di partecipanti
-
-## 2. Mercati Politici
-
-### `use_cases/shop/04-best-practice.md` — Best Practice, Zen e Pattern per uno Shop Event Sourced
-
-
-# Best Practice, Zen e Pattern per uno Shop Event Sourced
-
-## 1. Eventi Immutabili e Atomici
-- Ogni evento rappresenta un cambiamento atomico e irreversibile.
-- **Esempio**: `OrderCreated`, `ProductAddedToCart`.
-- **Motivazione**: garantisce audit, rollback, debugging.
-
-## 2. Aggregate Root come Guardiano del Dominio
-- Tutta la logica di business vive nell'aggregate.
-- Nessun comando può bypassare le regole di dominio.
-- **Esempio**: `OrderAggregateRoot::complete()` verifica stato e condizioni.
-
-## 3. Proiezioni Ottimizzate per la Lettura
-- Le proiezioni sono tabelle dedicate solo alla lettura, aggiornate dai projectors.
-- **Motivazione**: performance, UX, scalabilità.
-
-## 4. Separazione tra Comandi e Query (CQRS)
-- Mai mischiare scrittura e lettura nello stesso handler.
-- **Motivazione**
-
-### `use_cases/shop/11-console-commands.md` — Console Commands per Shop Event Sourced
-
-
-# Console Commands per Shop Event Sourced
-
-## Introduzione
-I console commands permettono di gestire operazioni batch, manutenzione, import/export, simulazioni e automazioni nello shop event sourced.
-
-## Struttura Consigliata
-- Tutti i comandi vanno in `app/Console/Commands` del modulo Shop.
-- Naming: usare nomi descrittivi, es: `shop:close-expired-orders`, `shop:import-products`, `shop:simulate-orders`.
-- Ogni comando deve:
-  - Usare dependency injection per servizi e repository
-  - Gestire errori e logging
-  - Restituire output chiaro e codici di exit
-
-## Esempio di Comando
-```php
-namespace Modules\Shop\Console\Commands;
-
-use Illuminate\Console\Command;
-use Modules\Shop\Services\OrderService;
-
-### `use_cases/shop/analisi-laravel-shop-command-bus.md` — Analisi Approfondita: laravel-shop-command-bus
-
-# Analisi Approfondita: laravel-shop-command-bus
-
-## 1. Struttura delle Cartelle e Naming
-- `src/Order/`: dominio ordine, separato dal resto della libreria.
-- Sottocartelle: `Events`, `Projectors`, `Actions`, `DTO`, `State`, `Exceptions`.
-- **Motivazione**: DDD, modularità, riusabilità come package.
-
-## 2. Event Sourcing
-- Ogni cambiamento di stato è un evento (`OrderCreated`, `OrderCompleted`, `OrderCanceled`).
-- Gli eventi sono classi dedicate, immutabili, serializzabili.
-- **Esempio**:
-```php
-class OrderCreated extends ShouldBeStored { ... }
-```
-- **Motivazione**: audit, rollback, debugging, proiezioni flessibili.
-
-## 3. Aggregate Root
-- `OrderAggregateRoot` incapsula la logica di business.
-- Metodi: `create`, `complete`, `cancel`.
-- **Motivazione**: single source of truth per le regole
-
-### `use_cases/shop/analisi-laravel-shop-main.md` — Analisi Approfondita: laravel-shop-main
-
-# Analisi Approfondita: laravel-shop-main
-
-## 1. Struttura delle Cartelle e Naming
-- `app/Domain/Order/`: dominio ordine, separato dal resto dell'applicazione.
-- Sottocartelle: `Events`, `Projectors`, `Actions`, `DTO`, `State`, `Exceptions`.
-- **Motivazione**: DDD, separazione dei bounded context, modularità.
-- **Approccio minimalista** (come in cnastasi/event-sourcing-with-laravel): anche una struttura più semplice, con pochi context e comandi console, può essere efficace per demo e PoC.
-
-## 2. Event Sourcing
-- Ogni cambiamento di stato è un evento (`OrderCreated`, `OrderCompleted`, `OrderCancelled`).
-- Gli eventi sono classi dedicate, immutabili, serializzabili.
-- **Esempio**:
-```php
-class OrderCreated extends ShouldBeStored { ... }
-```
-- **Motivazione**: audit, rollback, debugging, proi
-
-### `use_cases/shop/analysis-laravel-shop-command-bus.md` — analysis-laravel-shop-command-bus
-
-
-See canonical documentation: ../../../../../Themes/docs/shared-components/analisi-laravel-shop-command-bus.md
-
-### `use_cases/shop/analysis-laravel-shop-main.md` — analysis-laravel-shop-main
-
-
-See canonical documentation: ../../../../../Themes/docs/shared-components/analisi-laravel-shop-main.md
-
-### `use_cases/shop/build-from-scratch.md` — Creazione di un Carrello della Spesa da Zero con Event Sourcing
-
-
-# Creazione di un Carrello della Spesa da Zero con Event Sourcing
-
-## Introduzione
-
-Questo documento fornisce una guida dettagliata per creare da zero un carrello della spesa basato su Event Sourcing in Laravel, ispirandosi ai principi e alle scelte dei progetti di Spatie `laravel-shop-main` e `laravel-shop-command-bus`. Spiegheremo ogni scelta tecnologica, filosofica e architetturale, con esempi pratici, come se questi progetti non esistessero. L'obiettivo è costruire un sistema tracciabile, scalabile e adatto al modulo `Activity`.
-
-## Filosofia e Motivazioni
-
-### Perché Event Sourcing?
-
-L'Event Sourcing è una filosofia di design che considera gli eventi come la fonte primaria di verità, piuttosto che lo stato corrente. Le motivazioni per adottarlo sono:
-- **Tracciabilità**: Ogni modific
-
-### `use_cases/shop/comparison.md` — Confronto tra Implementazioni del Carrello della Spesa
-
-
-# Confronto tra Implementazioni del Carrello della Spesa
-
-## Introduzione
-
-Spatie ha sviluppato due progetti principali per dimostrare l'uso dell'Event Sourcing in un carrello della spesa. Questo documento confronta i due approcci per evidenziarne i punti di forza e la loro applicabilità al modulo `Activity`.
-
-## Varianti del Carrello della Spesa
-
-### 1. Laravel Shop Main (``)
-
-- **Approccio**: Applicazione di riferimento completa.
-- **Caratteristiche**:
-  - Include un'installazione pulita di Laravel con codice Event Sourcing per un carrello di base.
-  - La logica di business è organizzata in `Domain` con aggregate, eventi e azioni.
-  - Fornisce controller per interazioni come aggiungere articoli o checkout.
-- **Vantaggi**:
-  - Facile da usare come punto di partenza per un progetto person
-
-### `use_cases/shop/confronto-approcci.md` — Confronto Approfondito: laravel-shop-main vs laravel-shop-command-bus
-
-# Confronto Approfondito: laravel-shop-main vs laravel-shop-command-bus
-
-## 1. Architettura
-- **laravel-shop-main**: struttura classica DDD, event sourcing puro, projectors, aggregate root, CQRS.
-- **laravel-shop-command-bus**: aggiunge un command bus per disaccoppiare la gestione dei comandi, pensato come package riusabile.
-
-## 2. Filosofia
-- **laravel-shop-main**: semplicità, chiarezza, focus sul dominio.
-- **laravel-shop-command-bus**: disaccoppiamento, estendibilità, middleware, logging avanzato.
-
-## 3. Pattern e Tecnologie
-- Entrambi usano event sourcing, aggregate, projectors, DTO, state, eccezioni di dominio.
-- Solo command-bus usa un bus esplicito per i comandi.
-
-## 4. Pro e Contro
-### laravel-shop-main
-- **Pro**: più semplice, meno boilerplate, più diretto.
-- **Contro**: meno fles
-
-### `use_cases/shop/console_commands.md` — console_commands
-
-
-See canonical documentation: ../../../../../Themes/docs/shared-components/.gitkeep-Modules
-
-### `use_cases/shop/domain-vs-modules.md` — Confronto tra Struttura a Domain e Struttura a Moduli
-
-
-# Confronto tra Struttura a Domain e Struttura a Moduli
-
-## Introduzione
-
-Questo documento confronta la struttura a `Domain` utilizzata nei progetti di Spatie come `laravel-shop-main` con la struttura a moduli adottata nel nostro progetto, basata sul pacchetto Laravel Modules. L'obiettivo è comprendere le differenze architetturali, i vantaggi e gli svantaggi di ciascun approccio, e come possono essere applicati o integrati nel modulo `Activity`.
-
-## Struttura a Domain (Spatie)
-
-### Descrizione
-
-Nei progetti di Spatie come `laravel-shop-main`, la logica di business è organizzata in una directory `app/Domain`. Questa struttura riflette un approccio Domain-Driven Design (DDD), dove il dominio è il cuore del sistema.
-
-### Struttura Tipica
-
-- `app/Domain/Cart`: Contiene tutto ciò che riguarda
-
-### `use_cases/shop/flusso-utente.md` — Flusso Utente Shop Event Sourced
-
-# Flusso Utente Shop Event Sourced
-
-## 1. Navigazione e Scoperta Prodotti
-- L'utente esplora il catalogo (proiezione ottimizzata per la lettura).
-- **Motivazione**: separazione tra dati di dominio e viste di lettura per performance.
-
-## 2. Aggiunta al Carrello
-- Comando: `AddProductToCart`
-- Evento: `ProductAddedToCart`
-- **Motivazione**: ogni azione è tracciata, il carrello è uno stream di eventi.
-- **Esempio**:
-```php
-$cartAggregate->addProduct($productId, $qty);
-```
-
-## 3. Checkout
-- Comando: `CheckoutCart`
-- Evento: `OrderCreated`
-- **Motivazione**: la creazione ordine è atomica, il carrello viene "consumato" e nasce un ordine.
-
-
-### `use_cases/shop/philosophy.md` — Filosofia e Scelte di Design del Carrello della Spesa
-
-
-# Filosofia e Scelte di Design del Carrello della Spesa
-
-## Introduzione
-
-Questo documento esplora in profondità le scelte tecnologiche, la filosofia di design, le politiche di sviluppo e gli aspetti concettuali dietro i progetti di Spatie per un carrello della spesa basato su Event Sourcing. Analizziamo i due progetti principali: `laravel-shop-main` e `laravel-shop-command-bus`.
-
-## Filosofia di Design
-
-### Event Sourcing come Principio Fondante
-
-Entrambi i progetti si basano sull'Event Sourcing, una filosofia di design che considera gli eventi come la fonte primaria di verità. Questo approccio si riflette in:
-- **Tracciabilità**: Ogni azione (aggiunta di un articolo, checkout) genera un evento, consentendo di ricostruire lo stato del carrello in qualsiasi momento. Questo è cruciale per
-
-### `user-research-2.md` — Activity Module - User Research
-
-# Activity Module - User Research
-
-**Module:** Activity
-**Version:** 1.0.0
-**Last Updated:** March 12, 2026
-**Owner:** Product Team
-
----
-
-## Research Goals
-
-1. Understand admin needs for activity visibility
-2. Identify compliance requirements
-3. Validate dashboard UX
-4. Determine alert preferences
-
----
-
-## Research Questions
-
-
-### `user-research.md` — user-research
-
-
-### `validation.md` — Validation
-
-
-# Validation
-
-### `wiki/accessor-delegation-pattern.md` — Accessor Delegation Pattern (SACRO)
-
-
-# Accessor Delegation Pattern (SACRO)
-
-Questo documento descrive il pattern di delegazione per gli accessor Eloquent con auto-persistenza, parte degli standard architetturali del modulo.
-
-## Descrizione
-
-Il pattern separa l'orchestrazione dell'accessor dalla logica di calcolo pura. Questo garantisce testabilità, performance e pulizia del codice.
-
-### Struttura
-
-1.  **Accessor (`getSomeValueAttribute`)**: Gestisce il controllo della cache (DB), l'orchestrazione e la persistenza silenziosa.
-2.  **Metodo Puro (`getSomeValue`)**: Contiene la logica di calcolo complessa, senza dipendenze dal DB o effetti collaterali. Deve essere posizionato **vicino** all'accessor per facilità di lettura.
-
-## Esempio
-
-```php
-protected function getSomeValueAttribute(?float $value): ?float
-{
-    if (is_float($va
-
-### `wiki/agent-confidence-discipline.md` — Disciplina agenti per massimizzare la confidenza
-
-
-# Disciplina agenti per massimizzare la confidenza
-
-Regola canonica: [../../Xot/docs/wiki/concepts/agent-confidence-discipline.md](../../Xot/docs/wiki/concepts/agent-confidence-discipline.md).
-
-Sintesi: verificare prima di affermare; riprodurre prima di correggere; documentare prove, dubbi e rischio residuo; rispondere in italiano sintetico.
-
-### `wiki/agent-confidence-protocol.md` — Massima confidenza agente
-
-
-# Massima confidenza agente
-
-Stub DRY. Regola canonica: [../../../../docs/wiki/rules/agent-confidence-protocol.md](../../../../docs/wiki/rules/agent-confidence-protocol.md).
-
-Checklist locale: issue GitHub, wiki owner, file letti a chunk, gate eseguiti, log aggiornato, limiti dichiarati.
-
-### `wiki/analysis/analysis-religion-zen.md` — Activity Module: Complete Analysis (Religion, Philosophy, Politics, Zen)
-
-
-# Activity Module: Complete Analysis (Religion, Philosophy, Politics, Zen)
-
----
-
-## Analisi del modulo
-
-Il modulo Activity gestisce il tracciamento delle attività degli utenti e il log delle azioni, con supporto per event sourcing. Si integra con Spatie Laravel Activitylog e Spatie Laravel Event Sourcing per mantenere un audit trail completo di tutte le operazioni nel sistema.
-
-**Modelli principali**: StoredEvent, Snapshot, Activity
-**Actions**: LogActivityAction, LogUserLogoutAction, RedactModelAttributesAction
-**Dipendenze**: Xot, User
-
----
-
-## Religione
-
-1. **Ogni azione deve essere registrata** — Non esiste operation senza log. Se un'azione viene compiuta, deve esserci un record associato.
-2. **Event Sourcing è sacro** — Gli eventi sono append-only, non cancellabili. Questo garantisce
-
-### `wiki/concepts/activity-domain-focus.md` — Activity Domain Focus
-
-
-# Activity Domain Focus
-
-> Stable summary of what the Activity module is trying to own and what the docs say matters most.
-
-## Role
-
-The Activity module is the repository's audit and event-history layer. The strongest recurring themes in the docs are:
-
-- activity tracking with attribution
-- append-only event history
-- event-sourcing and snapshot concepts
-- reporting and analysis on logged activity
-
-## Guardrails
-
-- Preserve auditability and attribution as non-negotiable behaviors.
-- Favor append-only and traceable activity patterns over convenience mutations.
-- Keep the module aligned with Xot architectural rules for shared implementation standards.
-- Treat duplicate and archive-heavy raw docs as evidence that wiki summaries are mandatory.
-
-### `wiki/concepts/activity-migration-ownership.md` — Activity Migration Ownership
-
-
-# Activity Migration Ownership
-
-- **Owner module**: `Modules\Activity`. The `activity_log` table is the sole persistence for the `Activity` model, therefore the migration lives in the Activity module.
-- **Canonical migration**: `Modules/Activity/database/migrations/2024_01_01_000002_create_activity_table.php` (creates the table) **plus** any schema evolution should be performed inside the same file via `tableUpdate` – **do not** create additional `*_add_*` or `*_fix_*` migration files for the same table.
-- **Why**: Enforcing the **one‑migration‑per‑model** principle (see `docs/wiki/bmad/architecture-one-migration-per-model.md`) guarantees a single source‑of‑truth for the table schema, avoids drift, and respects the **module‑model parity** rule (N models = N migrations).
-- **Procedure**:
-
-
-### `wiki/concepts/claude-audit-static.md` — claude-audit static (Activity)
-
-
-# claude-audit static (Activity)
-
-## Comando
-
-```bash
-bash bashscripts/tools/run-claude-audit-module-static.sh Activity
-```
-
-Equivalente:
-
-```bash
-cd laravel && npx claude-audit --static Modules/Activity/ --max-files 2000
-```
-
-**Obbligatorio `--max-files 2000`**: con default 500 la scan tronca `tests/` e il ratio risulta ~0%.
-
-## Limiti noti dello scanner
-
-| Pattern | Rilevato da claude-audit |
-
-### `wiki/concepts/composer-root-minimal-nwidart.md` — Activity e composer root minimale
-
-
-# Activity e composer root minimale
-
-## Regola
-
-Dipendenze del dominio **Activity** in `Modules/Activity/composer.json`. Il root `laravel/composer.json` resta skeleton; riferimento FixCity con debito noto — canonico Predict in [composer-root-minimal-nwidart](../../../../../../docs/wiki/concepts/composer-root-minimal-nwidart.md).
-
-
-## Merge root — solo moduli
-
-`laravel/composer.json` → merge **solo** `Modules/*/composer.json`. **Vietato** `Themes/*/composer.json` (nwidart owner = modulo; tema = vestito Blade/assets).
-
-Perché: [composer-merge-plugin-modules-only](../../../Xot/docs/wiki/concepts/composer-merge-plugin-modules-only.md).
-
-## Riferimento
-
-[Composer root minimale nwidart](../../../../../../docs/wiki/concepts/composer-root-minimal-nwidart.md)
-
-### `wiki/concepts/context-mode-activity-discipline.md` — Activity Module — Context-Mode Discipline
-
-
-# Activity Module — Context-Mode Discipline
-
-> Activity module context-mode per XotBase resource zen pattern.
-
-## File Wiki Limits — Max 100K
-
-```
-laravel/Modules/Activity/docs/wiki/
-├── index.md                            # ≤30 righe
-├── rules/index.md                      # ≤20 righe
-└── concepts/
-    └── xotbase-resource-zen-pattern.md # ≤200 righe
-```
-
----
-
-## On-Demand Loading
-
-| Trigger | Load |
-
-### `wiki/concepts/context-overflow-prevention.md` — context overflow prevention
-
-
-# context overflow prevention
-
-Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../../../../docs/wiki/how-to/module-docs-deduplication.md).
-
-→ [context-overflow-prevention.md](../../../../Xot/docs/wiki/concepts/context-overflow-prevention.md)
-
-### `wiki/concepts/duplicate-method-bodies.md` — Corpi metodo duplicati: Activity
-
-
-# Corpi metodo duplicati: Activity
-
-> **14** gruppi con corpo identico coinvolgono Activity (su 790 totali progetto).
-> Omonimo con corpo **diverso** = configurazione, e' nel [censimento omonimi](./method-name-homonyms.md); qui solo corpi **identici**.
-
-## Riepilogo (solo Activity)
-
-| Categoria | Gruppi | ~Righe duplicate |
-|-----------|--------|------------------|
-| `A_config_identical` | 6 | 353 |
-| `B_business_duplicate` | 1 | 14 |
-| `C_cross_name` | 4 | 56 |
-| `M_database_layer` | 2 | 10 |
-| `S_trivial_stub` | 1 | 18445 |
-
-## Dettaglio
-
-### B: Business logic con corpo identico (consolidare: 1 owner)
-
-
-### `wiki/concepts/log-viewer-sicurezza.md` — Lettura dei log dal pannello
-
-
-# Lettura dei log dal pannello
-
-Serve a leggere `storage/logs` da dentro il pannello, dove non c'e' accesso SSH o FTP.
-E' **sola lettura**: nessuna Action scrive, rinomina o cancella un file.
-
-## La catena
-
-| Chi | Che cosa fa |
-|-----|-------------|
-| `Filament\Pages\LogViewer` | tiene solo la scelta dell'utente: file, livello, ricerca, finestra, cartelle aperte |
-| `AuthorizeLogAccessAction` | **chi** puo' leggere |
-| `ListLogFilesAction` | elenca i `.log` sotto la cartella base, ricorsivo |
-| `BuildLogFileTreeAction` | ne costruisce l'albero per la colonna di sinistra |
-| `ResolveLogDirectoryAction` | percorso reale della cartella base (`storage/logs` salvo diversa indicazione) |
-| `ResolveLogFilePathAction` | **quale** file, e la sola traduzione da input utente a percorso su disco |
-|
-
-### `wiki/concepts/method-name-homonyms.md` — Censimento omonimi metodi — Activity
-
-
-# Censimento omonimi metodi — Activity
-
-> **39** nomi metodo omonimi coinvolgono questo modulo (su 689 totali progetto).
-
-## Riepilogo categoria (solo Activity)
-
-| Categoria | Metodi |
-|-----------|--------|
-| `A_filament_framework` | 24 |
-| `E_scheda_stack` | 2 |
-| `G_module_local` | 2 |
-| `H_cross_module_homonym` | 11 |
-
-## Dettaglio
-
-### `A_filament_framework` (24 metodi)
-
-Hook Filament/Laravel ripetuti — **non** debito. Elenco omesso.
-
-
-### `wiki/concepts/model-migration-seeder-rule.md` — Regola: 1 Modello = 1 Migration + 1 Seeder — Modulo Activity
-
-
-# Regola: 1 Modello = 1 Migration + 1 Seeder — Modulo Activity
-
-## Stato Attuale (2026-06-30)
-
-| Elemento | Count | Note |
-|----------|-------|------|
-| Modelli Concrete | 3 (Activity, Snapshot, StoredEvent) | BaseModel è astratto |
-| Migrations | 15 | Include 3 duplicate + _bak |
-| Seeders | 3 | Corretto |
-
-## Aree da Risolvere
-
-### 1. Migrations Duplicate
-```
-2023_03_31_103350_create_activity_table.php
-2023_03_31_103351_create_activity_table.php
-2024_01_01_000001_create_activity_table.php
-2024_01_01_000002_create_activity_table.php
-2026_06_10_141000_create_activity_table.php
-
-### `wiki/concepts/no-app-support-queueable-actions.md` — Activity — `app/Support/` eliminato
-
-
-# Activity — `app/Support/` eliminato
-
-| Legacy | Destinazione |
-|--------|--------------|
-| `RedactModelAttributes` | `RedactModelAttributesAction` |
-| `ActivityLogSchema` | `IsActivityLogSchemaWritableAction` |
-| `ActivityLogger` (coordinator) | `Adapters/ActivityLogger` — delega alle Action esistenti |
-
-Zen: il coordinator multi-metodo non è una Action; vive in `Adapters/` e chiama solo `execute()` sulle Action.
-
-### `wiki/concepts/no-services-no-support-queueable-actions.md` — Activity — Services/Support vietati: solo Actions
-
-
-# Activity — Services/Support vietati: solo Actions
-
-## Regola
-
-- **Mai** creare file in `app/Services/` o `app/Support/`
-- **Sempre** `app/Actions/{Contexto}/FooAction.php`
-- **Trait**: `use Spatie\QueueableAction\QueueableAction;`
-- **Entrypoint**: unico metodo `execute(...)`
-- **Chiamata**: `app(FooAction::class)->execute(...)`
-- **Gruppi**: sottocartelle per attore/contesto (`Actions/Log/`, `Actions/Redact/`)
-
-## Conversione
-
-Vedi [no-app-support-queueable-actions.md](no-app-support-queueable-actions.md) per il mapping legacy → Action.
-
-### `wiki/concepts/organizzativa-money.md` — organizzativa money
-
-
-# organizzativa money
-
-Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../../../../docs/wiki/how-to/module-docs-deduplication.md).
-
-→ [organizzativa-money.md](../../../../Xot/docs/wiki/concepts/organizzativa-money.md)
-
-### `wiki/concepts/package-ownership-event-sourcing.md` — Package ownership — Activity
-
-
-# Package ownership — Activity
-
-## Scopo modulo
-
-Activity è il layer **audit + storia eventi**: chi ha fatto cosa, append-only, event store, snapshot per replay.
-
-## Pacchetti owner (require in questo modulo)
-
-| Pacchetto | Ruolo |
-|-----------|--------|
-| `spatie/laravel-activitylog` | Activity log su modelli, causer/subject |
-| `spatie/laravel-event-sourcing` | Stored events, snapshot, projector/reactor |
-
-Entrambi in `Modules/Activity/composer.json` — **mai** nel root `laravel/composer.json`.
-
-## Perché non Xot?
-
-Xot = infrastruttura condivisa (Filament base, Folio, QueueableAction).
-Event sourcing è **dominio** Activity: migrazioni `stored_events`, modelli `StoredEvent`/`Snapshot`, test Pest, config `event-sourcing.php` pubblicata dal modulo.
-
-### `wiki/concepts/pest-bootstrap-extend-ignore.md` — Pest bootstrap — `pest()->extend()` con ignore inline (Activity)
-
-
-# Pest bootstrap — `pest()->extend()` con ignore inline (Activity)
-
-## Perché
-
-`require_once __DIR__.'/PestStubs.php'` caricava stub manuali per `actingAs`/`livewire` solo per
-PHPStan. Con **Pest 5** e i plugin ufficiali (`pest-plugin-laravel`, `pest-plugin-livewire`
-installati via modulo Xot), gli stub non servono più a runtime né nel bootstrap.
-
-La doc Pest 5 raccomanda [`pest()->extend(TestCase::class)`](https://pestphp.com/docs/configuring-tests).
-
-## Soluzione Activity (story 3.10)
-
-```php
-/** @phpstan-ignore method.internalClass */
-pest()->extend(\Modules\Activity\Tests\TestCase::class)->in('Unit/Bootstrap');
-```
-
-- **Non** modificare `laravel/phpstan.neon` — ignore **solo inline** su `tests/Pest.php`.
-- **Non** bindare `XotBaseTestCase` abstract — sempre il `TestCase` concreto del
-
-### `wiki/concepts/ponytail-audit.md` — Ponytail audit — Activity
-
-
-# Ponytail audit — Activity
-
-**Delta modulo only here.** Ranked list, gate e remediation globale negli hub progetto.
-
-- [Hub audit](../../../../../../docs/audit/ponytail-audit.md)
-- [Remediation](../../../../../../docs/project/ponytail-audit-remediation.md)
-- [Findings Activity](../../ponytail-audit-over-engineering.md)
-
-Aggiornare solo finding e stato specifici di questo modulo.
-
-### `wiki/concepts/schemas-tables-pattern.md` — Schemas & Tables Pattern
-
-
-# Schemas & Tables Pattern
-
-## 1. Overview
-The **Schemas & Tables Pattern** is an architectural decision to extract the configuration of Filament forms, tables, and infolists from the main `Resource` class into specialized, reusable classes. This improves maintainability, reduces class size, and facilitates testing.
-
-## 2. Structure
-For a given resource (e.g., `ActivityResource`), the structure is:
-- `ActivityResource.php` (Orchestrator)
-- `ActivityResource/`
-    - `Schemas/`
-        - `ActivityForm.php`
-        - `ActivityInfolist.php`
-    - `Tables/`
-        - `ActivitiesTable.php`
-
-## 3. Implementation Rules
-- **Naming**: Classes in `Schemas/` are singular (`ModelNameForm`), while classes in `Tables/` are pluralized (`ModelNamesTable`) to match `XotBaseResource` auto-resolution.
-- **Ba
-
-### `wiki/concepts/second-brain-local-discipline.md` — Contratto wiki locale — stub Activity
-
-
-# Contratto wiki locale — stub Activity
-
-| Risorsa | Link |
-|---------|------|
-| **Canon** | [Xot second-brain-local-discipline.md](../../../../Xot/docs/wiki/concepts/second-brain-local-discipline.md) |
-| **Harness moduli** | [ai-harness-module-discipline.md](../../../../docs/wiki/concepts/ai-harness-module-discipline.md) |
-| **Tips 001–022** | [hackernoon map](../../../../../../docs/wiki/concepts/hackernoon-ai-coding-tips-fixcity-map.md) |
-| **Prompt router** | [llm-wiki.txt](../../../../../../bashscripts/tools/prompts/llm-wiki.txt) |
-
-Solo decisioni specifiche di **Activity** in `docs/wiki/`; contratto generico in Xot.
-
-### `wiki/concepts/spatie-activitylog-module-dependency.md` — spatie/laravel-activitylog — owner Activity
-
-
-# spatie/laravel-activitylog — owner Activity
-
-## Regola
-
-| Pacchetto | Owner | Vietato in |
-|-----------|-------|------------|
-| `spatie/laravel-activitylog` | `Modules/Activity/composer.json` | `laravel/composer.json` |
-
-## Perché Activity
-
-- Modulo dedicato ad audit trail, event sourcing, log utente
-- Modelli `Activity`, `StoredEvent`, `Snapshot` estendono/consumano Spatie Activity Log
-- Il dominio **è** il pacchetto — non appartiene alla shell Laravel
-
-## Require canonico
-
-```json
-"require": {
-    "spatie/laravel-activitylog": "*",
-
-### `wiki/concepts/testcase-hierarchy-architecture.md` — Activity TestCase Hierarchy Architecture
-
-
-# Activity TestCase Hierarchy Architecture
-
-## Decision
-
-`Modules\Activity\Tests\TestCase` extends `Modules\Xot\Tests\XotBaseTestCase`.
-
-It must not extend `Nwidart\Modules\Tests\BaseTestCase` because that class is not present in the installed `nwidart/laravel-modules v13.0.0` package.
-
-```text
-Modules\Activity\Tests\TestCase
-  -> Modules\Xot\Tests\XotBaseTestCase
-  -> Illuminate\Foundation\Testing\TestCase
-```
-
-## Why
-
-Activity needs Laraxot bootstrap from Xot, but must keep Activity-specific concerns local:
-
-- `DatabaseTransactions` remains in Activity `TestCase`.
-
-### `wiki/concepts/xotbase-resource-zen-pattern.md` — XotBaseResource Zen Pattern
-
-
-# XotBaseResource Zen Pattern
-
-## Zen Philosophy (2026-05-06)
-
-**Core Rule**: `XotBaseResource` base class owns the `form()` and `table()` methods. Subclasses MUST NOT override them.
-
-La frontiera vale per tutto il codice del modulo, inclusi test e fixture: una classe di supporto non puo estendere `Filament\*` direttamente. Deve usare la base dello stesso percorso in `Modules\Xot\Filament\*`, cosi i test esercitano lo stesso contratto architetturale della produzione.
-The base class performs auto-discovery:
-- `form()` → looks for `Schemas/<Model>Form::configure($schema)`
-- `table()` → looks for `Tables/<Model>Table::configure($table)`
-
-## Anti-Pattern (NEVER DO THIS)
-
-```php
-// WRONG: Overriding form()/table() - breaks Zen pattern
-class ActivityResource extends XotBaseResource
-{
-    public
-
-### `wiki/coverage-coordination-workflow.md` — Activity Coverage Coordination Workflow
-
-
-# Activity Coverage Coordination Workflow
+Ordine permanente dell'utente (2026-10-20): "migliora qualità codice , fa tutto con bmad + second brain + filament blueprint". Qui: dire quanto della suite di Activity prova davvero qualcosa e che cosa serve per farla girare. Epic: [epic-code-quality-ratchet](../../../../Xot/docs/wiki/reference/raccolta-storie-e-requisiti.md#epic-code-quality-ratchet-4fcd9d7551). La causa dei 605 errori PHPStan di test e le decisioni sulle specifiche fantasma sono in [phpstan-test-wave-activity](./phpstan-test-wave-activity.story.md) (status done): questa story parte da li' e tiene solo il lavoro rimasto.
 
 ## Scopo
 
-Usare `coverage-plan.md` come registro condiviso tra agenti per arrivare a 100% coverage del modulo Activity senza collisioni.
+- Il modulo registra il log delle azioni (`Activity`, tabella `activity_log`), gli eventi (`StoredEvent`, `stored_events`) e gli snapshot (`Snapshot`, `snapshots`) per l'audit e per la prova di accountability del Gdpr. I test devono provare creazione, immutabilita' del log, ritenzione e visualizzazione (`LogViewer`).
+- I test con scrittura hanno bisogno di quelle tre tabelle nel DB di test: senza, falliscono per colpa dell'ambiente, non del codice.
 
-## Regole operative
+## Stato misurato
 
-1. Prima di editare test, fare claim su GitHub Issue/Discussion.
-2. Aggiornare `coverage-plan.md` con:
-   - blocco preso in carico;
-   - file test aggiunti/modificati;
-   - comando di verifica eseguito;
-   - esito (pass/fail) e punti aperti.
-3. Evitare batch contigui se altri agenti stanno già toccando la stessa area.
-4. Chiudere ogni batch con release comment su Issue e Discussion.
+## Diagnosi aggiornata — 2026-10-30
 
-## Scope consigliato per batch
+La failure `laravel/database/test_data.sqlite` assente è riproducibile staticamente e
+non nasce dal dominio Activity:
+
+1. `Modules\Activity\Tests\TestCase::setUp()` invoca
+   `prepareSharedSqliteForTesting()` **prima** di `parent::setUp()`.
+2. `XotBaseTestCase::sharedSqlitePath()` cerca `config('xot.testing.sqlite_file')`,
+   poi un unico `laravel/database/*.sqlite`, e infine ricade su
+   `database_path('test_data.sqlite')`.
+3. `laravel/config/xot.php` non definisce `xot.testing.sqlite_file`; la chiave
+   `config/testing.php:database.connections.sqlite_file` è un’altra struttura e non
+   viene letta da quel resolver.
+4. `laravel/database` contiene solo `.gitignore` per `*.sqlite*`; il target di
+   fallback non esiste nel checkout.
+5. Il TestCase quindi punta le connessioni SQLite a un artefatto locale ignorato da
+   Git, ma nessun bootstrap sicuro ne costruisce lo schema prima dell’avvio dei test.
+
+Il comando esistente `php artisan xot:build-test-sqlite` è il meccanismo previsto per
+costruire lo schema, ma il suo sorgente dimostra che:
+
+- crea il file se manca e applica le migration dei moduli;
+- `--fresh` esegue `unlink()` sul target esistente;
+- anche senza `--fresh` modifica il database SQLite indicato.
+
+Per rispetto dei dati sacri non è stato eseguito: manca una verifica esplicita che il
+target sia disposable e non esiste nel repository un database Activity di test già
+pronto. Non è quindi corretto risolvere la failure creando automaticamente un file o
+aggiungendo una migration al `setUp()`.
+
+### Esito della diagnosi
+
+- **Causa primaria:** contratto incoerente: Activity forza SQLite condiviso, mentre
+  `.env.testing` dichiara MySQL (`techplanner_data_test`) e `APP_ENV=local`.
+- **Causa secondaria:** resolver Xot con fallback implicito a un file ignorato e non
+  materializzato.
+- **Codice Activity:** nessuna correzione sicura da applicare senza decidere il banco
+  di test e il suo ciclo di vita.
+- **Blocker:** owner dell’ambiente deve scegliere un database `_test` MySQL oppure
+  autorizzare un target SQLite disposable e il comando non-fresh di build.
+
+### Verifiche eseguite
+
+- letti `Activity/tests/TestCase.php`, `Xot/tests/XotBaseTestCase.php`,
+  `Xot/tests/CreatesApplication.php`, `.env.testing`, `config/testing.php` e
+  `config/xot.php`;
+- verificata l’assenza di `laravel/database/test_data.sqlite` e di qualunque SQLite
+  nella directory `laravel/database`;
+- verificato il sorgente di `xot:build-test-sqlite` senza invocarlo;
+- nessun `migrate`, `migrate:fresh`, `reset`, Pest o connessione al database eseguita;
+- nessun file applicativo modificato e nessun commit creato.
+
+### Prossima azione autorizzabile
+
+Dopo la scelta dell’owner, eseguire una sola lane isolata e tracciata: o test Activity
+su connessioni MySQL con suffisso `_test`, oppure build SQLite su un percorso esplicito
+usa-e-getta, senza `--fresh` alla prima costruzione. Solo dopo rilanciare Pest e
+distinguere failure d’ambiente da failure del dominio.
+
+Misura del 2026-10-20 tra le 13:35 e le 14:05 UTC. Cifre volatili. Il DB non e' stato interrogato in questa sessione.
+
+- 100 file `*Test.php` (`/usr/bin/find laravel/Modules/Activity/tests -type f -name '*Test.php' | wc -l`).
+- `SQLSTATE[42S02]`: la story `phpstan-test-wave-activity` (sezione Verifica) elenca 7 file che falliscono con tabelle assenti in `quaeris_data_test` e `quaeris_user_test`: `ActivityManagementTest`, `SnapshotBusinessLogicTest`, `ActivityEventSourcingTest`, `ActivityBusinessLogicTest`, `StoredEventBusinessLogicTest`, `ActivityTest`, `ActivityIntegrationTest`. Su disco i primi sei hanno un file in `tests/Feature/`, e `ActivityTest` e' `tests/Unit/Models/ActivityTest.php`; tre nomi esistono anche in `tests/Unit/Models/` come classi PHPUnit, e la story non dice quale dei due fallisca. Le tre migrazioni esistono (`database/migrations/2023_03_31_103350_create_activity_table.php`, `2023_10_30_103350_create_stored_events_table.php`, `2023_10_31_103350_create_snapshots_table.php`): non risulta che siano applicate ai DB di test. Non verificato a runtime (nessun accesso al DB).
+- `RefreshDatabase`: il censimento attribuiva 2 file `StoredEvent*` a questo difetto, ma `rg -nP '^\s*use\s+RefreshDatabase\s*;|uses\([^)]*RefreshDatabase' laravel/Modules/Activity/tests` stampa 0 (controprova: lo stesso comando su `laravel/Modules/Notify/tests` stampa 4). I due hit sono commenti che lo vietano: `Feature/StoredEventEdgeCasesTest.php:7`, `Feature/StoredEventBusinessLogicExtendedTest.php:7`. Fatto smentito: Activity non ha `RefreshDatabase` attivo.
+- 3 classi PHPUnit: `Unit/Models/SnapshotBusinessLogicTest.php:19`, `StoredEventBusinessLogicTest.php:19`, `ActivityBusinessLogicTest.php:15` (`final class ... extends TestCase`; `rg -lP '^(final |abstract )?class \w+Test extends' laravel/Modules/Activity/tests`).
+- 12 file estendono il `Tests\TestCase` di radice invece di quello di modulo (`rg -lP '^use Tests\\TestCase;' laravel/Modules/Activity/tests | wc -l`), tra cui 8 in `Unit/Actions/Log/`, `Feature/Filament/LogViewerPageTest.php`, `LogDownloadPageTest.php`.
+- 20 skip (`rg -n -e '(->|\b)(skip|todo|markTestSkipped)\w*\(' laravel/Modules/Activity/tests | wc -l`): 16 stub senza SUT, di cui `Unit/Listeners/LoginListenerTest.php:46-52` (7), `Feature/Actions/ListLogActivitiesActionTest.php:49-55` (7) e `Feature/Filament/Actions/ListLogActivitiesActionTest.php:50-51` (2); 4 condizionali (`Unit/Actions/Log/ListLogFilesActionTest.php:97`, `ResolveLogFilePathActionTest.php:79,91`, `Unit/ListLogActivitiesPageCoverageTest.php:65`). Causa degli stub: `Listeners/LoginListener.php:12` ha `handle(): void` con corpo `// ...` ed e' registrato in `Providers/EventServiceProvider.php:22`; `Filament/Actions/ListLogActivitiesAction.php` ha 4 funzioni e non i metodi che i test chiamavano.
+- 6 test finti, tutti `assertGreaterThanOrEqual(0, ...)`: `Unit/Actions/CoverageHundredActionsTest.php:176,193,227` e `Unit/Actions/ActivityLoggerTest.php:186,196,208`.
+- sqlite: `tests/TestCase.php:55,59` (`$connectionsToTransact = ['sqlite', 'activity', 'user']` e `prepareSharedSqliteForTesting()`). Il docblock (riga 22) e `Feature/StoredEventEdgeCasesTest.php:13` citano `fixcity_data.sqlite`, nome di un altro progetto.
+- Contratto Filament: gia' conforme. `rg -nP '^(abstract |final )?class \w+ extends ' laravel/Modules/Activity/app/Filament -g '*.php' | rg -v 'extends XotBase'` stampa 0; zero stringhe di testo (`rg` del censimento); `Pages/LogViewer.php:58` dichiara `canAccess()`. Il blueprint elenca `ActivityResource`, `SnapshotResource`, `StoredEventResource` e tutti esistono.
+
+## Lavoro
+
+1. Decisione sul DB di test (non e' codice): applicare le tre migrazioni a `quaeris_data_test` e `quaeris_user_test`, oppure usare tabelle temporanee MySQL per i test di Activity (modello: Quaeris `GetAnswersByQuestionChartTest.php`). Regola di progetto: non creare tabelle senza chiedere. Dipende dalle decisioni 7.1 e 7.2 dell'epic. Decisione 1.
+2. Dopo il punto 1 e dopo che la guardia e' dentro: rilanciare i 7 file uno alla volta e annotare l'output reale in coda a questa story; per ogni fallimento distinguere ambiente, SUT assente o difetto vero. Senza il punto 1 non si tocca nulla.
+3. Le 3 classi PHPUnit in Pest con `php laravel/Modules/Xot/tools/convert-phpunit-to-pest.php Activity` e i 12 file da `Tests\TestCase` a `Modules\Activity\Tests\TestCase`. Rischio basso; si puo' fare prima del DB.
+4. Gli stub: `LoginListener::handle()` e' un segnaposto registrato come listener (decisione 2 gia' aperta in `phpstan-test-wave-activity`): se il login va tracciato, implementare con `LogUserLoginAction` e riscrivere i 7 test; se no, togliere il listener e i 7 stub. Idem `ListLogActivitiesAction` (9 stub). Mai creare il metodo per far passare il test.
+5. Sostituire le 6 tautologie con asserzioni esatte (conteggio atteso dopo una scrittura nota). Richiede il DB. Rischio basso.
+6. sqlite: portare `TestCase` a MySQL dopo la decisione 7.4 dell'epic; intanto correggere i due docblock che citano `fixcity_data.sqlite`.
+7. Cricchetto: aggiungere Activity ai contatori di `laravel/tests/Architecture/` (skip, tautologie, `Tests\TestCase` di radice) con baseline 20, 6, 12.
+
+## Acceptance criteria
+
+- [ ] Esiste una decisione scritta sul DB di test, con i tre nomi di tabella (`activity_log`, `stored_events`, `snapshots`) e la risposta dell'utente.
+- [ ] Ognuno dei 7 file ha in coda a questa story un esito reale (passa / fallisce per ambiente / fallisce per SUT), con l'output allegato.
+- [ ] `rg -lP '^(final |abstract )?class \w+Test extends' laravel/Modules/Activity/tests` stampa 0 file (prima: 3).
+- [ ] `rg -lP '^use Tests\\TestCase;' laravel/Modules/Activity/tests` stampa 0 file (prima: 12).
+- [ ] `rg -n 'assertGreaterThanOrEqual\(0' laravel/Modules/Activity/tests` stampa 0 righe (prima: 6).
+- [ ] `rg -n -e '(->|\b)skip\(' laravel/Modules/Activity/tests` stampa 0 righe senza una story che motivi il SUT assente (prima: 16).
+- [ ] `phpstan analyse` mirato sui file toccati: `[OK] No errors`; nessun ignore, nessun `mixed` nuovo.
+
+## Verifica
+
+Da `laravel/`, solo lettura: i comandi di "Stato misurato". Ogni zero va controprovato con il comando gemello. Nessun test eseguito da questa story.
+
+## Vincoli
+
+Nessun Pest/PHPUnit finche' la guardia DB (`Xot/tests/Support/TestDatabaseGuard.php`) non e' dentro e l'utente non ha confermato che i DB `*_test` sono usa-e-getta. PHPStan solo mirato, in coda `flock` di `bashscripts/docs/prompts/11-phpstan.md`; un solo run completo, a swarm fermo e a RAM libera. Un solo agente per modulo che edita PHP. `laravel/phpstan.neon` immutabile. Forward-only. Pest resta Pest (le 3 classi PHPUnit vanno convertite, non il contrario). Niente nuovi `*Service`. Niente `mixed`, `@var` o ignore di comodo. Nessuna migration o tabella senza chiedere. Il `docs/` di Activity e' di un'altra sessione.
+
+## Decisioni aperte
+
+1. DB di test di Activity: migrazioni sui `*_test`, tabelle temporanee MySQL o altro?
+2. Il login va tracciato (listener) o il listener si ritira?
+3. Una sola linea canonica dei test (decisione 1 di `phpstan-test-wave-activity`): il ramo remoto torna a `c49eef12` o si accetta di ripetere il lavoro?
+
+## Come ripartire
+
+1. Portare le decisioni 1 e 2 all'utente con questa lista di 7 file e 3 tabelle.
+2. Nel frattempo fare i punti 3 e 6 (conversione a Pest, TestCase di modulo, docblock): non toccano il DB.
+3. Dopo il via sulla guardia, rilanciare i 7 file uno per volta e allegare l'output in coda.
 
 
-### `wiki/factory-coverage-report.md` — Factory Coverage Report - Activity Module
+<a id="activity-tests-bound-to-testcase-story-12bdfe7c9e"></a>
+
+## Activity: ogni file di test legato al TestCase del modulo
+
+Fonte `stories/activity-tests-bound-to-testcase.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Activity: ogni file di test legato al TestCase del modulo"
+type: story
+status: done
+created: 2026-10-26
+updated: 2026-10-26
+module: Activity
+related:
+  - ./3.10.activity-pest-extend-bootstrap.story.md
+  - ../wiki/concepts/pest-bootstrap-extend-ignore.md
+tags: [activity, pest, testcase, mockery, bootstrap]
+~~~
+
+</details>
+
+# Activity: ogni file di test legato al TestCase del modulo
+
+Fase BMAD: Dev, poi Verify.
+
+## Problema
+
+Il commit `63a67a3054` ha tolto `pest()->extend(TestCase::class)->in('Feature', 'Unit')` da `tests/Pest.php`. Da allora vale la convenzione "ogni file dichiara `uses()`", ma 23 file su 98 non lo facevano. Quei test giravano senza app Laravel. Un `new Activity` lanciava `Target class [config]` a metà del boot. Il flag di boot di Eloquent restava attivo, e tutti i test successivi fallivano con `bootIfNotBooted ... while it is being booted` (48 casi). Isolati, passavano.
+
+In più `mockeryExpect()` dichiarava come ritorno `Expectation`, mentre Mockery 1.6 restituisce sempre `CompositeExpectation` da `shouldReceive()`.
+
+## Correzioni
+
+- Aggiunto `uses(TestCase::class)` ai 23 file senza binding. L'`extend` globale non torna: collide (`TestCaseAlreadyInUse`) con i 75 file che hanno già il proprio `uses()`.
+- `mockeryExpect()` (anche in `Modules/User/tests/Helpers.php`): se riceve un composite con un solo metodo, restituisce la sua `Expectation`. Il tipo resta preciso, senza `mixed` e senza `@var`.
+
+## Verifica
+
+Dalla root: `PEST_OUT=<file> bash bashscripts/tools/pest-scratch-db.sh --test-directory=Modules/Activity/tests Modules/Activity/tests`.
+Prima: 114 falliti, 406 superati. Dopo: 23 falliti, 497 superati. PHPStan su `Modules/Activity/tests`: 0 errori.
+
+## Aperto
+
+I 23 rimasti: permessi e ruoli non creati nel DB scratch (`activity.viewAny`, `super-admin`), tabella di fixture `activity_subject_harness` mancante, `Model::newQuery()` chiamato staticamente, asserzioni su array vuoti.
 
 
-# Factory Coverage Report - Activity Module
+<a id="blade-i18n-no-hardcoded-text-story-b5a327b667"></a>
 
-## 📊 Status Report
-**Date:** 2025-08-22
-**Module:** Activity
+## Niente testi fissi nelle Blade del modulo Activity (multilingua it/en/de/es)
 
-## ✅ Factory Coverage Complete
+Fonte `stories/blade-i18n-no-hardcoded-text.story.md`
 
-### Models with Factories:
-- **Activity** - ✅ `ActivityFactory.php` (existing)
-- **Snapshot** - ✅ `SnapshotFactory.php` (newly created)
-- **StoredEvent** - ✅ `StoredEvent.php` (newly created)
+<details><summary>Metadati della fonte</summary>
 
-### Factory Details:
+~~~yaml
+title: "Niente testi fissi nelle Blade del modulo Activity (multilingua it/en/de/es)"
+type: story
+status: implemented
+module: Activity
+updated: 2026-10-30
+tags: [i18n, blade, multilingua]
+~~~
 
-#### SnapshotFactory
-- **Location:** `Modules/Activity/database/factories/SnapshotFactory.php`
-- **Purpose:** Generates event sourcing snapshots
-- **Fields:** aggregate_uuid, aggregate_version, state, timestamps
+</details>
 
-### `wiki/features/activity-pdf-reports.md` — Activity Log PDF Reports
+# Niente testi fissi nelle Blade del modulo Activity
 
+## Scopo
 
-# Activity Log PDF Reports
+Il sito risponde in italiano, inglese, tedesco e spagnolo: un testo scritto dentro una Blade esce uguale in ogni lingua. Il `fallback_locale` e' `it`, quindi una chiave mancante in `en`/`de`/`es` non da' errore e mostra l'italiano.
 
-## 📋 Overview
+## Regola operativa
 
-Guida completa per generare report PDF delle attività utente utilizzando HTML2PDF con integrazione nativa nel modulo Activity.
+- Ogni testo visibile passa da `{{ __('activity::contesto.collezione.chiave.tipo') }}`: cinque elementi, dove `contesto` e' il nome del file lingua e `tipo` il genere di testo (`label`, `title`, `description`, `placeholder`, `tooltip`, `helper_text`, `message`, `aria_label`, `alt`; [regola 008](../../../../../docs/wiki/rules/008-translation-5-level-protocol.md)). Mai la frase come chiave: nessun file la traduce, e il traduttore ignora `['default' => ...]`.
+- La stringa va in `Modules/Activity/lang/{it,en,de,es}/<contesto>.php`, con le stesse chiavi e gli stessi `:parametri` nelle quattro lingue. `it` e' l'originale; `en`, `de`, `es` sono traduzioni vere.
+- Vale anche per `aria-label`, `placeholder`, `title`, `alt` e, in PHP, per `->label()`, `->placeholder()`, `->tooltip()`, `->helperText()`.
+- Frasi con variabili: segnaposto `:param` e `trans_choice` per i plurali; il markup resta nella Blade e la frase si spezza solo dove serve.
+- Link a pagine CMS: niente `href="/it/..."`, niente `url('/...')`, niente nomi di rotta inventati per pagina. Si usa la rotta generica della shell Folio, `route('container0.view', ['container0' => 'area-personale', 'slug0' => 'notifiche'])`: il prefisso lingua lo aggiunge Folio. L'indice ha un nome diverso per tema (`container0` in Two e Meetup, `container0.index` in Sixteen e TwentyOne): una vista di modulo condivisa tra temi usa `view` oppure riceve l'URL dal chiamante. I nomi Folio veri (`home`, `login`, `logout`) restano validi.
+- Non sono errori: marchi e nomi propri, sigle, numeri, valori che arrivano dal modello.
 
----
+## Cosa e' stato fatto
 
-## 🎯 Funzionalità PDF
+- Rilevatore `bashscripts/tools/i18n/find-hardcoded-blade-text.py` sul modulo: da 10 occorrenze in 5 file a 9 in 4 file (stesso strumento, commit di partenza contro stato attuale).
+- 1 Blade convertita: la pagina di elenco dei log di attivita' (etichetta `Batch:`).
+- Nuovo file lingua `list_log_activities` in `it`, `en`, `de`, `es` (1 chiave per lingua).
+- `log_viewer`, che esisteva solo in `it`/`en`, completato in `de` ed `es` (23 chiavi per lingua).
 
-### 1. Report Attività Utente
+## Residui dichiarati (9 occorrenze)
 
-Genera report completi delle attività di un utente specifico:
+| Categoria | N |
+|---|---:|
+| Elemento di dashboard con dati d'esempio (scaffold) non instradato | 5 |
+| Scaffold nWidart non instradato (indice e layout master) | 3 |
+| Attributo che e' gia' una chiave: falso positivo | 1 |
 
-```php
-use Modules\Activity\Actions\GenerateActivityPdfAction;
+Testi in PHP: non cercati in questa campagna sul modulo, quindi non toccati.
 
-// Generate PDF for user activities
-$pdf = app(GenerateActivityPdfAction::class)->execute(
+## Limiti
 
-### `wiki/how-to/gitmodules-sync-session.md` — Gitmodules sync session
+- Nessuna verifica a video: chiavi e compilazione sono controllate in modo statico.
+- Il prefisso dinamico `activity::activities.events.` e' costruito a runtime: il controllo statico delle chiavi non puo' verificarlo.
+- Verifica del 2026-10-30: PHPStan sui moduli senza errori, compilazione Blade dei file convertiti senza errori, nessuna chiave usata dalla campagna manca in `it`, `en`, `de`, `es`.
 
+## Riferimenti
 
-# Gitmodules sync session
+Metodo e regola completa: [story del tema Two](../../../../Themes/Two/docs/stories/blade-i18n-no-hardcoded-text.story.md); protocollo a cinque elementi: [regola 008](../../../../../docs/wiki/rules/008-translation-5-level-protocol.md). Il dettaglio per file e' nel repo privato di audit.
 
-Sessione orchestrata dal prompt `bashscripts/tools/prompts/02-gitmodules-sync.md` (v5.1) e da **STORY-003**.
+### Passata 2026-10-30 (sessione 97f16a39, i18n-small-modules: Activity)
 
-## Cosa fare su questo owner
+Scanner `Modules/Activity`: prima 9 occorrenze in 4 file (8 text, 1 attr), dopo 9 in 4 file (invariato).
 
-1. `git remote -v`: sync **tutte** le organizzazioni (`fetch` + `pull --ff-only` + `push`, mai `--force`).
-2. Quality gates da `laravel/`: phpstan → phpmd → phpinsights (`--composer=composer.lock`).
-3. Marker Git: risoluzione manuale forward-only (no `git restore`).
-
-## Canon
-
-- Story: [../../../../../../docs/stories/STORY-003-gitmodules-sync-conflict-sweep.md](../../../../../../docs/stories/STORY-003-gitmodules-sync-conflict-sweep.md)
-- Report: [../../../../../../docs/chat/gitmodules-sync.md](../../../../../../docs/chat/gitmodules-sync.md)
-- Issue base: https://github.com/provtv/base_ptv_fila5/issues/201
-
-### `wiki/memories/phpstan-bootstrap-marker-blocker.md` — PHPStan: bootstrap bloccato da marker Activity
-
-
-# PHPStan: bootstrap bloccato da marker Activity
-
-Il 2026-09-28 `cd laravel && ./vendor/bin/phpstan analyse Modules` ha trovato 51 finding
-dopo il bootstrap iniziale. I fix mirati hanno poi esposto il blocco precedente: il working
-tree contiene marker di conflitto in 380 file PHP sotto Activity/Themes e 136 parse error.
-
-Non risolvere blocchi annidati cancellando soltanto `<<<<<<<`, `=======`, `>>>>>>>`: si
-concatenano due varianti e il file resta sintatticamente invalido. Prima del prossimo gate
-occorre identificare il proprietario del WIP e recuperare ogni file da una revisione integra,
-con confronto contenuto per contenuto. `phpstan.neon` resta immutabile.
-
-Riesecuzione successiva: il blocco si è spostato su `Modules/Xot/helpers/Helper.php:16`
-e la scansione è salita a 1.452 file PHP m
-
-### `wiki/memories/testcase-hierarchy-decision.md` — Activity TestCase Hierarchy Decision
+- Nessuna modifica. `check-blade-keys` su `Modules/Activity`: 22 usi, 0 mancanti; compilazione 9 file OK.
+- Residui (9): `admin/dashboard/item` con dati di esempio (5, nessuna vista o classe lo richiama), stub `index` e `layouts/master` (3), `placeholder=__('activity::log_viewer.placeholders.search')` (1, e' gia' una chiave).
+- Non verificato: nessuna pagina guardata.
 
 
-# Activity TestCase Hierarchy Decision
+<a id="bmad-activity-phpstan-story-ec483d7706"></a>
 
-## Rule
+## bmad activity phpstan.story
 
-Use this hierarchy:
+Fonte `stories/bmad-activity-phpstan.story.md`
 
-```text
-Module tests/TestCase
-  -> Modules\Xot\Tests\XotBaseTestCase
-  -> Illuminate\Foundation\Testing\TestCase
+=== BMAD Story Created: Activity ===
+- Fixed syntax error (ternary precedence)
+- Fixed deprecated Filament methods
+- Updated docs/stories
+
+
+<a id="consolidation-activity-docs-story-story-94811beebb"></a>
+
+## Consolidation activity docs 2026 10 06.story
+
+Fonte `stories/consolidation-activity-docs-story.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: Consolidation activity docs 2026 10 06.story
+module: Activity
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Activity Module Documentation Consolidation (Phase 1)](../argomenti/storie-aperte.md#0009-consolidation-activity-docs-12b9e5fe9a), [Consolidation activity docs 2026 10 06.story](raccolta-storie-e-requisiti.md#0009-consolidation-activity-docs-story-31a7d0c664). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**Problem Statement**
+
+- 3 variant index files (`00-index.md`, `00-index.md`, `00-INDEX.md`)
+
+**Created**
+
+- `docs/stories/consolidation-activity-docs-story.story.md` — This story
+
+
+<a id="consolidation-activity-docs-story-206f66c8f5"></a>
+
+## Consolidation activity docs 2026 10 06.story
+
+Fonte `stories/consolidation-activity-docs.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: Consolidation activity docs 2026 10 06.story
+module: Activity
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: Activity Module Documentation Consolidation (Phase 1)](../argomenti/storie-aperte.md#0009-consolidation-activity-docs-12b9e5fe9a), [Consolidation activity docs 2026 10 06.story](raccolta-storie-e-requisiti.md#0009-consolidation-activity-docs-story-31a7d0c664), [Consolidation activity docs 2026 10 06.story](#consolidation-activity-docs-story-story-94811beebb). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**Created**
+
+- `docs/stories/consolidation-activity-docs.story.md` — This story
+
+
+<a id="docs-index-audit-story-c3fe3fa749"></a>
+
+## Story: Audit indice documentazione — Activity
+
+Fonte `stories/docs-index-audit.story.md`
+
+# Story: Audit indice documentazione — Activity
+
+**Modulo**: Activity
+**Tipo**: docs-only (nessuna modifica a codice/PHPStan/Pest)
+**Data**: 2026-09-03
+
+## Cosa ho trovato
+
+`Modules/Activity/docs/` contiene 755 file `.md` (non 362 come indicato inizialmente),
+con 92 cluster di duplicati quasi identici (227 file, varianti maiuscole/minuscole,
+underscore/trattino, numerazioni `-1`/`-2`/`-duplicate`), 49 file completamente vuoti,
+73 stub con frontmatter `canonical:` che puntano a `Themes/docs/shared-components/`
+(pattern architetturale voluto, non incidente), quattro copie parallele di un batch di
+import "grezzo" (`root-md-files/`, `root-txt-files/`, `raw/root-import/` + originali in
+root), e una duplicazione sistemica serie-numerata/alias-senza-numero in `roadmap/` e
+nei tre alberi `use_cases/{bank,prediction_market,shop}/`. Il problema era gia' noto
+(`docs-health.md`, `case-variant-collisions.md`, `task-consolidare-documentazione.md`)
+ma mai risolto: il conteggio e' cresciuto da 130 (stimato) a 755.
+
+## Cosa ho fatto
+
+Riscritto `docs/index.md` come indice organizzato per argomento (architettura, database,
+Filament/UI, PDF/grafici, event sourcing, casi d'uso, testing, PHPStan/qualita',
+errori/troubleshooting, roadmap/prodotto, BMAD story, task, wiki, governance,
+traduzioni, sicurezza, ambiente/tooling, git/conflitti, prompt), con link relativi
+verificati (414 link, tutti risolti). Aggiunta sezione "Storico / da consolidare" che
+elenca tutti i cluster di duplicati con nota sul perche', senza toccare, rinominare o
+cancellare alcun file esistente. Nessuna modifica al codice del modulo.
+
+## Cosa resta da fare
+
+- Consolidamento vero e proprio dei 92 cluster (task gia' tracciato in
+  `task-consolidare-documentazione.md`, fermo al 30%): richiede lettura a mano dei
+  duplicati a "contenuto diverso nonostante nome simile" (es. `module-analysis.md` vs
+  `module_analysis.md`) prima di unire qualunque cosa.
+- Aggiornare `tasks/tasks-index.md`, che copre solo 3 dei 36 file sotto `tasks/`.
+- Decidere il destino delle 4 cartelle di import grezzo (`root-md-files/`,
+  `root-txt-files/`, `raw/root-import/`, file orfani in root) — candidate a rimozione
+  ma richiede conferma esplicita, non decisa in questo audit.
+- Valutare se `llm-wiki/` (scaffold vuoto) va dismesso a favore di `wiki/` (attivo e
+  gia' indicizzato).
+
+
+<a id="docs-ingressi-activity-story-ea479ab223"></a>
+
+## STORY  Ingressi di docs/ del modulo Activity allineati al codice
+
+Fonte `stories/docs-ingressi-activity.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "[STORY] Ingressi di docs/ del modulo Activity allineati al codice"
+type: story
+status: done
+priority: medium
+created: 2026-10-14
+updated: 2026-10-14
+module: Activity
+tags: [docs, bmad, indice, readme, link, doc-010, doc-002]
+qmd: "activity docs ingressi readme 00-index indice canonico stale link non risolti famiglie radice 890 file"
+related:
+  - ../../../Fixcity/docs/stories/dcp-56-organizzazione-docs-moduli-e-temi.story.md
+  - ../../../../../bmad-output/docs-architecture/module-theme-docs-contract.md
+~~~
+
+</details>
+
+# Ingressi di docs/ del modulo Activity allineati al codice
+
+Fase BMAD: documentazione e qualita' (DOC-010 e DOC-002 del piano `bmad-output/stories/docs-organization/`).
+
+## Richiesta
+
+Studiare il modulo Activity, confrontare con il codice gli ingressi di `docs/` (`README.md`, `00-INDEX.md`, `index.md`, `INDEX.md`, wiki di primo livello) e correggerli solo con fatti verificati. L'indice deve dichiarare le directory canoniche, evidence e legacy e linkare solo file esistenti. Niente spostamenti, rinomine o cancellazioni; niente `dups --fix`. Contratto: `bmad-output/docs-architecture/module-theme-docs-contract.md`.
+
+## Analisi
+
+Cosa fa il modulo (da `app/`, non dai docs): registra e mostra l'activity log di Spatie ActivityLog (`Models\Activity`, connessione `activity`, tabella `activity_log`), espone modelli e Resource per event sourcing (`StoredEvent`, `Snapshot`), 29 Action in `app/Actions` (tra cui `LogActivityAction`, usata da `Fixcity/.../ChangeTicketPriorityAction.php`) e la pagina Log che legge `storage/logs`. Non ha rotte attive, non ha Widget.
+
+Stato dei docs il 2026-10-14: 890 `.md` (377 nella radice, 513 in 40 sottocartelle), 68 senza frontmatter, 101 segnaposto con `canonical:`, 63 gruppi di nomi in collisione nella radice (148 file).
+
+Falsi trovati negli ingressi, confrontati con il codice:
+
+| File | Affermazione falsa | Prova |
+|---|---|---|
+| `docs/README.md` | tre versioni concatenate, nessun frontmatter, segnaposto "[DESCRIZIONE SPECIFICA DA COMPLETARE]" | lettura del file |
+| `docs/architecture.md` | Repositories, Services, Commands, Projections | `app/` ha Actions, Adapters, Console, Contracts, Datas, Enums, Events, Exceptions, Filament, Http, Listeners, Models, Providers, Support, Traits, View |
+| `docs/API.md` | `execute(array $data): Activity` | `LogActivityAction` prende i dati nel costruttore, `execute(): Activity` |
+| `docs/readme.md` | `ActivityStatsWidget`, `EventStore`, tempo reale, punteggio qualita' 85% | `app/Filament` non ha `Widgets`; `routes/*.php` sono solo commenti |
+| `docs/00-INDEX.md` | link a `actions-calling-actions-pattern.md` e a 5 file di `docs/` radice del repo inesistenti; "Module Version 2.3.0" | `module.json` non ha versione |
+| `docs/index.md` | 40 link a `tasks/` e `roadmap/tasks/`, piu' `docs-archive-policy.md` | file rimossi nei commit `7e00cedf` e `a871d44e` (2026-10-08) |
+| `docs/index.md` | "698 file, Root 292, Tasks 36" | conteggio reale 890, 377, 0 |
+| `docs/wiki/INDEX.md` | "Total Pages: 5"; 3 link rotti | `wiki/` ha 118 `.md` |
+| `docs/wiki/README.md` | badge e testo "Core module for the FixCity Platform" copiati dal README del modulo | lettura |
+
+## Modifiche
+
+Riscritti (sostituzione dell'intero contenuto guardata da sha1 e mtime; versione precedente in `git show HEAD:<percorso>`): `docs/README.md` (identita', cosa contiene davvero con percorsi, quick start, limiti), `docs/00-INDEX.md` (misure, lettura essenziale, stato delle cartelle, famiglie della radice con conteggi, documenti non attendibili), `docs/index.md` (solo inventario numerico), `docs/wiki/README.md`.
+
+Modificati con sostituzioni mirate: `docs/index.md` (le voci `tasks/` e `roadmap/tasks/` e `docs-archive-policy.md` sono una nota con commit e comando `git show` per recuperarle; conteggio file aggiornato), `docs/wiki/INDEX.md` (3 link, piede di pagina), `docs/readme.md` (3 link annotati), `docs/wiki/log.md` (4 link annotati, nuova voce del 2026-10-14), `docs/architecture.md` (aggiunto frontmatter, un link annotato).
+
+Marcati `stale` con `docs-organizer.py stale --fix` (contenuto non riscritto): `API.md`, `readme.md`, `ARCHITECTURE.md` (a mano, mancava il frontmatter), `00-index.md`, `wiki/00-INDEX.md`, `wiki/00-index.md`, `wiki/index.md`; come `stub`: `00-index.md`, `wiki/00-index-documentation.md`.
+
+## Verifica
+
+Link non risolti (`docs-organizer.py --busy-minutes 0 links docs --by-name`, sola lettura), solo sui file toccati:
+
+| File | Prima | Dopo |
+|---|---|---|
+| `README.md`, `00-INDEX.md`, `INDEX.md`, `index.md`, `wiki/INDEX.md`, `wiki/README.md` (ingressi canonici) | 50 | 0 |
+| `readme.md`, `wiki/log.md` (annotati: lo strumento li conta ancora) | 7 | 7 |
+| `ARCHITECTURE.md` (annotato) | 1 | 1 |
+| copie stale `00-index.md`, `wiki/00-INDEX.md`, `wiki/00-index.md`, `wiki/index.md` | 50 | 50 |
+| Totale file toccati | 108 | 58 |
+
+Intero modulo: 1.195 prima, 1.145 dopo. Nota: alle 07:38 lo stesso comando senza `--busy-minutes 0` riportava 5 eventi, perche' salta in silenzio i file modificati da meno di 10 minuti.
+
+- PHPStan: `cd laravel && ./vendor/bin/phpstan analyse Modules/Activity --memory-limit=3G` esce con 0 (2026-10-14, `phpstan.neon` del progetto).
+- Frontmatter YAML: i 16 file riscritti o marcati si leggono con `yaml.safe_load`. Restano blocchi `---` spuri nel corpo di `readme.md` (1), `wiki/00-index.md` (2) e `wiki/log.md` (1): `frontmatter` li elenca come interventi manuali e non sono stati toccati.
+- Tutti i link dei quattro file riscritti verificati con `os.path.exists` prima della scrittura (0 mancanti).
+- Pest non rieseguito: non verificato che i 100 file di test passino.
+
+## Decisioni
+
+- `00-INDEX.md` e' l'unico indice canonico; nessun indice con nome alternativo e' stato creato. Le copie con altre maiuscole sono marcate, non cancellate.
+- `links --annotate` non e' stato lanciato: lo strumento lavora sull'intera cartella (nessun filtro per file) e avrebbe toccato centinaia di file non miei. Le 8 annotazioni sono state fatte a mano.
+- I link morti delle copie stale non sono stati riscritti: sono copie, la loro sorte (superseded o rimozione) spetta a DOC-004 e DOC-006.
+
+## Aperto
+
+- Codice: `LoginListener::handle()` vuoto (gli accessi non sono registrati); con `user` nullo `LogActivityAction` scrive `causer_id` ma non `causer_type`; quattro migrazioni `create_activity_table` accanto a quella "unica"; la connessione `activity` e' dichiarata nei modelli ma non trovata in `laravel/config/database.php`.
+- Docs: 1.145 riferimenti non risolti nel resto della cartella (193 in `duplicate-methods-analysis.md`, 64 in `lang-link.md`); 63 file ancora senza frontmatter e 90 per cui `frontmatter` in dry-run vuole ancora aggiungere chiavi; 36 file di `tasks/` da decidere se ripristinare dalla storia git.
+- `use_cases/` (119 file) descrive progetti esterni (bank, shop, prediction market): da valutare in DOC-004.
+
+
+<a id="lang-files-pipe-corruption-story-4fedb83303"></a>
+
+## Story: file di lingua corrotti da una pipe prima di ogni carattere
+
+Fonte `stories/lang-files-pipe-corruption.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+
+~~~
+
+</details>
+
+Testo uguale o quasi a [Story: file di lingua corrotti da una pipe prima di ogni carattere](../argomenti/storie-aperte.md#0004-lang-files-pipe-corruption-fb8983a34a). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**Story: file di lingua corrotti da una pipe prima di ogni carattere**
+
+
+<a id="phpstan-activity-fix-23b51961cb"></a>
+
+## phpstan activity fix
+
+Fonte `stories/phpstan-activity-fix.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+id: phpstan-activity-fix
+slug: phpstan-activity
+scope: [module:Activity, project:base_workorder_fila5]
+status: Pending
+priority: High
+created: 2026-09-06
+~~~
+
+</details>
+
+## Problema
+PHPStan errors in Modules/Activity
+
+## Errori Stimati
+~30 errori
+
+## Solution
+1. Analyze with phpstan
+2. Fix pattern errors
+3. Verify with phpmd + phpinsights + pest
+4. Git sync
+
+
+<a id="phpstan-fix-story-ece7a3a498"></a>
+
+## BMAD Story — Activity PHPStan Fix
+
+Fonte `stories/phpstan-fix.story.md`
+
+# BMAD Story — Activity PHPStan Fix
+
+## Understand
+- **Modulo**: Activity
+- **Errori**: 71 (analisi aggiornata)
+- **Tipologia**: mixed cast, method calls
+- **Regola**: `mixed` -> tipi concreti; cast sicuri
+
+## Plan
+1. Analizzare errori in dettaglio
+2. Sistematizzare fix
+3. Verificare con phpstan + git sync
+
+## Implement
+
+### Step 1: Analisi
+```bash
+./vendor/bin/phpstan analyse Modules/Activity --error-format=table 2>&1 | head -100
 ```
 
-Do not use `Nwidart\Modules\Tests\BaseTestCase` unless a future installed package version actually provides that class.
+### Step 2: Fix Pattern
+```php
+// Mixed cast
+is_numeric($value) ? (int) $value : 0
 
-## Reason
+// Method call su mixed
+if ($obj instanceof Class) {
+    $obj->method();
+}
+```
 
-The current package is `nwidart/laravel-modules v13.0.0`. The installed vendor tree does not contain `Nwidart\Modules\Tests\BaseTestCase`. A rule that references it is not architecture; it is a false memory.
+## Verify
+- [ ] Activity: 0 errori
+- [ ] Git sync completato
 
-## Activity Application
+## Status
+- [ ] Da iniziare
 
-### `wiki/overviews/completion-status.md` — Activity — stato completamento
+
+<a id="phpstan-ignore-removal-story-f0473d16d5"></a>
+
+## Rimozione @phpstan-ignore da Activity (trait.unused)
+
+Fonte `stories/phpstan-ignore-removal.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Rimozione @phpstan-ignore da Activity (trait.unused)"
+type: story
+module: Activity
+status: partial
+created: 2026-10-30
+updated: 2026-10-30
+tags: [phpstan, activity, trait, phpstan-ignore]
+qmd: "phpstan-ignore-removal activity"
+~~~
+
+</details>
+
+# Rimozione @phpstan-ignore da Activity
+
+Regola del progetto: mai `@phpstan-ignore`, mai baseline.
+
+## Esito
+
+| File | Prima | Dopo | Correzione |
+|---|---|---|---|
+| `app/Traits/HasEvents.php` | 1 | 0 | `trait.unused` obsoleto: il trait e' usato dal fixture `tests/Fixtures/HasEventsDummyModel.php`, dentro `Modules/` e quindi analizzato. PHPStan pulito su entrambi. |
+| `app/Traits/HasSnapshots.php` | 1 | 0 | Usa la relazione degli snapshot condivisa con `HasEvents`. |
+
+## Verifica mirata
+
+Il [contratto degli aggregati](raccolta-conoscenza-parte-a.md#package-ownership-event-sourcing-8f84fbe92c) segue la colonna `aggregate_uuid` delle migrazioni. PHPStan mirato su trait, modello, fixture e test ha restituito codice 0. Pint ha verificato i tre file PHP modificati. Pest ha superato i tre casi di `HasEventsTest` con sette asserzioni e una tabella SQLite temporanea per gli snapshot.
+
+## Non verificato
+
+- Analisi completa `analyse Modules` (spetta al coordinatore).
+- Uso del trait `HasSnapshots` in progetti esterni: non verificabile da qui.
 
 
-# Activity — stato completamento
+<a id="phpstan-zero-errors-activity-dev-70aa74bdc3"></a>
 
-## Scopo modulo
+## DEV  PHPStan a zero su Modules/Activity
 
-Tracciamento eventi utente/modello (audit log) per Fixcity e piattaforma. Business: **sapere chi ha fatto cosa e quando** senza duplicare logica in ogni modulo.
+Fonte `stories/phpstan-zero-errors-activity.dev.md`
 
-## Qualità (2026-06-13)
+<details><summary>Metadati della fonte</summary>
 
-| Gate | Stato |
+~~~yaml
+title: "[DEV] PHPStan a zero su Modules/Activity"
+type: dev-story
+status: done
+created: 2026-10-28
+updated: 2026-10-28
+tags: [phpstan, activity, rebase, log-viewer]
+~~~
+
+</details>
+
+# Dev story: PHPStan a zero su Modules/Activity
+
+Storia: [phpstan-zero-errors-activity.story.md](#phpstan-zero-errors-activity-story-2bf80d86af).
+
+## Metodo
+1. `git -C laravel/Modules/Activity status/log/show/diff` (sola lettura): HEAD detached in rebase, `36463864` = auto-commit di un conflitto.
+2. `git archive 7083148f` in scratchpad per leggere il modulo com'era prima del rebase (nessuna copia cieca nel working tree).
+3. Per ogni gruppo di errori: causa → classe/funzione attesa → riscritta sullo stato corrente.
+
+## Gruppi di errori → fix
+| Errori | Causa | Fix |
+|---|---|---|
+| 43 `Adapters\ActivityLogger` | file cancellato dal rebase | `app/Adapters/ActivityLogger.php` rimesso (coordinatore: delega alle Action con costruttore) |
+| 86+25+8 LogViewer / `BuildLogViewerStateAction` / `LogViewerStateData` | 9 Action `Log/`, 6 Data, `InvalidLogFileException`, `Pages/LogViewer` cancellati | rimessi; aggiunti `lang/{it,en}/log_viewer.php` e la pagina Folio di download (senza, la pagina mostrava chiavi grezze e il download dava 404) |
+| ~110 nei due `ListLogActivities*CoverageTest` + parte di `CoverageHundredActionsTest` (`ListLogActivitiesPageHarness`, `ActivitySubjectHarness`, ...) | 19 fixture cancellate | rimesse in `tests/Fixtures/` (page harness che espone i metodi privati via `ReflectionMethod`, subject con/senza `activities()`, risorsa `canRestore` controllabile, Action `RestoreActivityAction` no-op/che fallisce) |
+| `new.noConstructor`, `arguments.count` (Action `LogModel*`, `LogUser*`) | Action tornate a `execute($model)` | costruttore `(?Model $model, ?Model $user)` + `execute(?Model $model = null)`; `LogUser*` con `UserContract` |
+| `json_encode` unsafe, `return.type` (`ListLogActivities`) | `use function Safe\json_encode` perso | import ripristinato |
+| `mixed` in `EventSourcingBusinessLogicTest` | i dati arrivano da `(object) $array` | narrowing esplicito dei dati nei test, non cast |
+| `HasFactory`/`Factory` in `TestActivityModel` | `use` persi | ripristinati |
+| (regressione trovata leggendo i diff) | `LogActivityAction`/`Actions\ActivityLogger` con classe concreta `User`; `created/updated/deleted` ignoravano `$user` | `UserContract` (come da `decision-log.md` 2026-10-08), `$user` passato alle Action |
+
+## Regola da ricordare
+Se un modulo ha centinaia di `class.notFound` e il suo repo mostra `rebase in progress`, **non riscrivere i test**: guarda `git status` del modulo e
+`git diff <onto> HEAD --name-status`. Un albero uguale a `onto` (`git diff <orig-head> <onto>` vuoto) dice qual e' lo stato corretto da raggiungere.
+
+## Verifiche
+- `php -l` sui file toccati: pulito.
+- `./vendor/bin/phpstan analyse Modules/Activity --memory-limit=-1 --no-progress --error-format=raw`: 0 errori.
+- Pest: non eseguito (`.env.testing` = MySQL). I test di `Unit/Actions/Log/*` e `LogDownloadPageTest` ripristinati non sono stati lanciati.
+
+
+<a id="phpstan-zero-errors-activity-story-2bf80d86af"></a>
+
+## STORY  PHPStan a zero su Modules/Activity (rebase in corso che ha sovrascritto il modulo)
+
+Fonte `stories/phpstan-zero-errors-activity.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "[STORY] PHPStan a zero su Modules/Activity (rebase in corso che ha sovrascritto il modulo)"
+type: story
+status: done
+priority: high
+created: 2026-10-28
+updated: 2026-10-28
+tags: [phpstan, activity, rebase, log-viewer, fixtures, swarm]
+~~~
+
+</details>
+
+# Story: PHPStan a zero su Modules/Activity
+
+## User Request
+Swarm PHPStan sui Modules: zero errori risolvendo la causa, non l'errore. Per Activity: 383 errori in 16 file, 343 nei test.
+Domande esplicite: perche' `Adapters\ActivityLogger` e `LogViewer` non esistono piu', se la rimozione e' voluta, e dove sono le fixture `*Harness`.
+
+## Analysis
+**Causa radice unica: il repo del modulo e' in un rebase interattivo fermo** (`git -C laravel/Modules/Activity status` →
+"interactive rebase in progress; onto 7083148f", ancora 4 `pick` da fare). Il commit `36463864` (28/10 15:32, messaggio ".") e'
+un auto-commit del working tree *durante* il conflitto sul `pick 83de853d` (24/09). Rispetto a `onto` (cartelle `app tests resources lang routes config database`)
+mancavano 71 file e altri 135 erano tornati a versioni di fine settembre (`git diff --name-status 7083148f HEAD`). Nessuno spostamento voluto.
+
+Prove:
+- `git diff e7fdd97b 7083148f` e' vuoto: `dev` locale (`orig-head`) e `onto` hanno lo stesso albero, quindi l'albero giusto a fine rebase e' `7083148f`.
+- In `7083148f` esistono ancora `Adapters\ActivityLogger` (coordinatore che delega alle Action) **e** `Actions\ActivityLogger` (duplicato legacy: vedi
+  `activity-mixed-type-reduction.story.md`), il `LogViewer` con le 9 Action `Log/`, i 6 Data + `InvalidLogFileException`, le fixture `*Harness`, `README`/`docs/README.md` che
+  li descrivono e la voce `wiki/log.md` del 2026-09-20 che documenta la pagina `/activity/admin/log-viewer`.
+- Il commit lasciava mezzo restaurato: `BuildLogViewerStateAction`, `LogViewerStateData`, `log-viewer.blade.php` e `LogViewerPageTest` erano rimasti, ma senza le classi da cui dipendono (25 + 8 + 13 + 86 errori `class.notFound`).
+- Cosi' si spiegano le famiglie di errore: `class.notFound` (Adapters, LogViewer, Log/*, Datas, fixture), `new.noConstructor`/`arguments.count`
+  (le Action `LogModel*`/`LogUser*` tornate a `execute($model)` senza costruttore mentre i test usano `new X($model, $user)`), `mixed`
+  a cascata (da `class.notFound` a monte), `json_encode` non-Safe (import `Safe\json_encode` perso in `ListLogActivities`).
+- Gia' documentato un incidente analogo il 2026-10-08 (`decision-log.md`: "copia vecchia fusa"): le firme con `UserContract` (non la classe concreta `User`) servono agli utenti `Quaeris`.
+
+Decisione (c) del brief: **la funzionalita' manca per errore** → ricostruita in avanti (letta la history, riscritta sullo stato corrente; nessun `checkout/restore`).
+
+## Result
+`phpstan analyse Modules/Activity` (config `laravel/phpstan.neon`, nessun `-c`/`--level`): **383 (baseline) / 380 (misurato all'inizio) → 0 errori** (verificato dopo l'ultima modifica).
+Pest **non eseguito**: `.env.testing` punta a MySQL.
+
+Cosa e' cambiato (vedi `.dev.md` per il dettaglio):
+- Log viewer ricostruito: `lang/{it,en}/log_viewer.php`, pagina Folio `resources/views/pages/api/log-download.blade.php`, 7 test `Unit/Actions/Log/*` + `Feature/Filament/LogDownloadPageTest.php` riscritti dallo stato precedente; Action/Data/Page/fixture sono stati rimessi nel working tree da un altro attore durante la sessione (non da questo agent).
+- `LogActivityAction` e `Actions\ActivityLogger` allineati a `UserContract` (prima: classe concreta `User`, il parametro `$user` di `created/updated/deleted` veniva ignorato).
+
+## Acceptance Criteria
+- [x] `phpstan analyse Modules/Activity` = 0 errori, senza `@phpstan-ignore`, baseline o `ignoreErrors`
+- [x] Nessun file cancellato da questo intervento; `phpstan.neon` non toccato
+- [x] LogViewer: Action, Data, eccezione, pagina, lang, download Folio e test presenti
+- [x] `Actions\LogActivityAction` accetta `UserContract` (messaggio `User must implement UserContract`, atteso da `QueryAndValidationTest`)
+- [ ] Pest in sqlite (non eseguito)
+- [ ] Rebase del repo del modulo concluso/abortito dall'utente e ~120 file ancora diversi da `7083148f` riallineati (vedi Decisioni aperte)
+
+## Decisioni aperte
+1. **Rebase fermo**: l'esito corretto e' l'albero di `7083148f`. Resta diverso: migrazioni, ~25 file `lang/*`, viste, `routes/*`, ~100 test e alcuni file `app/` (Filament Resources, Models, Listener). Va deciso dall'utente (`git rebase --abort` o `--skip` dei pick rimanenti); gli agent non lo fanno (regola `git-forward-only`).
+2. **Due `ActivityLogger`** (`Adapters\` e `Actions\`): duplicato noto, non unificato (fuori scopo).
+3. Le Action `LogModelCreated/Updated/Deleted/LogUserLogin/Logout` accettano ora **sia** il costruttore sia `execute($model)` (compatibilita' fra test di due epoche): una volta scelto l'albero finale va tenuta una sola forma.
+4. `docs/wiki/log.md` contiene ancora marcatori di conflitto (`<<<<<<< HEAD`) dal rebase: non risolto qui.
+
+## GitHub
+### Issues
+- TODO (`gh` non installato)
+### Discussions
+- TODO
+
+Owner: AI Agent (swarm PHPStan)
+
+
+<a id="placeholder-translations-cleanup-story-b8b56ad661"></a>
+
+## Via le traduzioni segnaposto dai file di lingua
+
+Fonte `stories/placeholder-translations-cleanup.story.md` · stato done
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+type: story
+slug: placeholder-translations-cleanup
+title: "Via le traduzioni segnaposto dai file di lingua"
+status: done
+created: 2026-11-10
+updated: 2026-11-10
+related:
+  - "../../../Lang/docs/stories/placeholder-translations.story.md"
+~~~
+
+</details>
+
+Testo uguale o quasi a [Via le traduzioni segnaposto dai file di lingua](../argomenti/storie-concluse.md#0048-placeholder-translations-cleanup-d9c7171452). Originale: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-storie-e-requisiti-parte-a.md`.
+
+Righe presenti solo qui:
+
+
+**Via le traduzioni segnaposto dai file di lingua**
+
+
+<a id="snapshot-list-page-table-class-story-70d187a52e"></a>
+
+## ListSnapshots, tabella nella Table class e non nella List page
+
+Fonte `stories/snapshot-list-page-table-class.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: ListSnapshots, tabella nella Table class e non nella List page
+status: done
+module: Activity (owner)
+created: 2026-11-04
+related:
+  - ../../../Xot/docs/bmad/stories/setting-page-tutti-i-moduli.story.md
+~~~
+
+</details>
+
+# ListSnapshots, tabella nella Table class e non nella List page
+
+## Fase BMAD
+
+Bugfix (blocca Pest e PHPStan di tutta la suite). Claim: sessione `setting-page-tutti-i-moduli`,
+2026-11-04. Chi lavora su `Activity/app/Filament/Resources/SnapshotResource` sospenda le modifiche
+a questi file fino a `status: done`.
+
+## Problema
+
+`ListSnapshots extends XotBaseListRecords` dichiarava `getTableColumns()`, `getTableFilters()`,
+`getTableActions()`, `getTableBulkActions()`. La base li dichiara `final` (vedi
+`Xot/app/Filament/Resources/Pages/XotBaseListRecords.php`). Risultato: `PHP Fatal error: Cannot override
+final method` al caricamento della classe, che blocca ogni run di Pest e PHPStan sul monorepo.
+
+## Regola (gia' nel progetto)
+
+La tabella si costruisce nella `*Table` class (`XotBaseResourceTable`). La List page non dichiara
+metodi di tabella. Esempio: `Activity/.../ActivityResource/Tables/ActivitiesTable.php` e
+`Xot/.../ExtraResource/Tables/ExtrasTable.php`.
+
+## Intervento
+
+- `SnapshotsTable`: aggiunti `getTableFilters()` (SelectFilter `aggregate_type`),
+  `getTableActions()` (view, edit, delete), `getTableBulkActions()` (delete). Colonne gia' presenti.
+- `ListSnapshots`: rimossi i quattro override. Resta `$resource` e la classe base.
+
+## Verifica
+
+- Guardie gia' in Xot: `tests/Unit/ListPageHasTableClassTest.php`.
+- Pest della suite, PHPStan livello 10 sui file toccati, Pint.
+
+## Esteso 2026-11-04: StoredEvents
+
+Stessa violazione in `StoredEventResource/Pages/ListStoredEvents.php` (override `final` di
+`getTableColumns()`). Colonne spostate in `StoredEventsTable`, con `event_properties` come
+`ViewColumn` (vista `activity::filament.tables.columns.event-properties`, attributo reale del
+modello). La colonna `properties` della Table non corrispondeva a nessun attributo: rimossa.
+
+## Esito
+
+- `ListPageHasTableClassTest` (Xot): verde.
+- `EveryModuleHasSettingPageTest` + test di convenzione: 76 passati.
+
+
+<a id="tests-green-and-config-fixes-story-1999ccab11"></a>
+
+## Activity — suite verde e difetti reali emersi
+
+Fonte `stories/tests-green-and-config-fixes.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Activity — suite verde e difetti reali emersi"
+type: story
+status: done
+module: Activity
+issues: [244]
+~~~
+
+</details>
+
+# Activity — suite verde e difetti reali emersi
+
+## Difetti reali corretti
+
+- **Impostazioni mai applicate**: `ActivityConfigData` leggeva `config/{tenant}/activity.php`, ma il file (e la
+  chiave letta dal pacchetto spatie) e' `activitylog.php`. Ora `tenantConfigName()` = `activitylog`;
+  `BaseSettingPage::getConfigName()` chiede il nome alla Data. Default `include_soft_deleted_subjects` = false come il pacchetto.
+- **Download dei log rotto**: la rotta `{unlocalized}` di `app/Providers/FolioServiceProvider.php` catturava `/api/*`
+  e rimandava `/api/log-download` alla home. Ora `/api` e' escluso: guest 403, super-admin scarica il file.
+- **Policy in 500**: le policy Activity/Snapshot/StoredEvent chiamavano `hasPermissionTo()`, che lancia
+  `PermissionDoesNotExist` se il permesso non e' nel DB (in produzione non c'e'). Ora `hasPermissionToOrCreate()`.
+- **Infolist Snapshot**: mostrava `model_type`, `model_id`, `created_by_*`, colonne che la tabella non ha. Ora
+  `aggregate_uuid`, `aggregate_version`, `state`.
+- `ActivityLogger`: un `Auth::id()` non scalare finiva in `causer_id`.
+- `log_level_enum`: etichette mancanti (si vedeva `fix:activity::...`).
+
+## Test
+
+- Test di tabella su `Resource::table()` (la pagina non costruisce piu' le colonne).
+- Pest.php del modulo senza `require_once` (helper caricati da composer).
+- Esito: 528 passati, 16 saltati, 0 falliti (prima 36 falliti).
+
+
+<a id="xotbaseresourcetable-model-audit-batch-activity-story-1ad5aa5316"></a>
+
+## XotBaseResourceTable model audit — batch-activity
+
+Fonte `stories/xotbaseresourcetable-model-audit-batch-activity.story.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: XotBaseResourceTable model audit — batch-activity
+slug: xotbaseresourcetable-model-audit-batch-activity
+status: done
+scope: module:Activity
+github_issue: https://github.com/laraxot/module_activity_fila5/issues/49
+date: 2026-09-11
+~~~
+
+</details>
+
+# Story: XotBaseResourceTable model audit (batch-activity)
+
+## Status: Done
+
+## Context
+
+Audit cross-modulo (batch parallelo, nome batch `batch-activity`) su tutte le classi
+`XotBaseResourceTable` del modulo Activity: verifica della property `$model`, verifica
+delle colonne di `getTableColumns()` contro lo schema reale, migliorie UX additive a
+basso rischio. Nessuna operazione distruttiva, nessun file fuori scopo toccato.
+
+## File in scope
+
+- `app/Filament/Resources/ActivityResource/Tables/ActivitiesTable.php`
+- `app/Filament/Resources/ActivityResource/Tables/ActivitysTable.php`
+- `app/Filament/Resources/SnapshotResource/Tables/SnapshotsTable.php`
+- `app/Filament/Resources/StoredEventResource/Tables/StoredEventsTable.php`
+
+## Task 1 — `protected static string $model`
+
+Verificato contro le Resource sorelle (fonte autorevole):
+
+| File | Model dichiarato | Resource sorella | Model in Resource | Esito |
+|---|---|---|---|---|
+| `ActivitiesTable` | `Modules\Activity\Models\Activity` | `ActivityResource` | `Activity::class` | gia' corretto, nessuna modifica |
+| `ActivitysTable` | `Modules\Activity\Models\Activity` | `ActivityResource` | `Activity::class` | gia' corretto, nessuna modifica |
+| `SnapshotsTable` | `Modules\Activity\Models\Snapshot` | `SnapshotResource` | `Snapshot::class` | gia' corretto, nessuna modifica |
+| `StoredEventsTable` | `Modules\Activity\Models\StoredEvent` | `StoredEventResource` | `StoredEvent::class` | gia' corretto, nessuna modifica |
+
+Tutti e 4 i file avevano gia' `protected static string $model = X::class;` con il
+valore corretto (con tanto di `@var class-string<X>` phpdoc). Nessuna azione richiesta
+per il Task 1.
+
+## Task 2 — verifica colonne vs schema reale
+
+Colonne lette in sola lettura via tinker (`Schema::getColumnListing()`), nessuna
+scrittura sul DB:
+
+- `Activity` → tabella `activity_log` (connessione `activity`): `id, log_name,
+  description, subject_type, subject_id, causer_type, causer_id, properties,
+  batch_uuid, event, created_at, updated_at, updated_by, created_by, deleted_at,
+  deleted_by, attribute_changes`.
+- `Snapshot` → tabella `snapshots`: `id, aggregate_uuid, aggregate_version, state,
+  created_at, updated_at, updated_by, created_by`.
+- `StoredEvent` → tabella `stored_events`: `id, aggregate_uuid, aggregate_version,
+  event_version, event_class, event_properties, meta_data, created_at, updated_by,
+  created_by` (nota: **niente `updated_at`** su questa tabella).
+
+Tutte le chiavi dirette (senza punto, quindi non relazioni) usate nei 4
+`getTableColumns()` esistono nello schema reale corrispondente. Nessuna colonna
+sospetta/rimossa trovata. Nessuna relazione (chiave con punto) presente in questi 4
+file, quindi nessun salto da segnalare.
+
+## Task 3 — migliorie UX additive (basso rischio)
+
+- `ActivitiesTable.php`:
+  - `log_name` → aggiunto `->sortable()` (era solo `searchable()`).
+  - `event` → aggiunto `->sortable()` (era solo `searchable()`).
+  - `batch_uuid` → aggiunto `->copyable()` (e' un UUID, stesso pattern gia' usato per
+    `aggregate_uuid` in `SnapshotsTable`/`StoredEventsTable`).
+  - `updated_at` → aggiunto `->sortable()` (simmetria con `created_at`, che gia' lo
+    aveva).
+- `ActivitysTable.php`:
+  - `log_name` → aggiunto `->sortable()`, per coerenza con `ActivitiesTable` (vedi
+    nota dead-code sotto: file toccato ma verosimilmente non renderizzato mai).
+- `SnapshotsTable.php`:
+  - `id` → aggiunto `->searchable()` (aveva gia' `sortable()`+`toggleable()`), per
+    coerenza con `ActivitiesTable.id`.
+- `StoredEventsTable.php`:
+  - `id` → aggiunto `->searchable()` (stesso motivo).
+
+Nessuna colonna rimossa. Nessuna nuova classe Column condivisa creata (regola del
+batch: non introdurre `PersonColumn`-like nuove in questo giro).
+Una chiave per riga rispettata in tutti gli array toccati (gia' cosi' nei file
+originali).
+
+## Dead code — followup: `ActivitysTable.php` RIMOSSA (2026-09-11, seconda passata)
+
+`Modules\Xot\Filament\Resources\XotBaseResource::getTableClass()` risolve la classe
+table per convenzione:
+
+```php
+$name = Str::plural(class_basename(static::getModel()));
+$class = static::class.'\Tables\\'.$name.'Table';
+```
+
+Per `Activity`, `Str::plural('Activity')` restituisce `'Activities'` (verificato con
+`php artisan tinker`), quindi la classe realmente risolta e usata da
+`ActivityResource::table()` e' **`ActivitiesTable`**. `ActivitysTable` (con il typo
+singolare "Activitys") non e' risolta da nessuna convenzione.
+
+Nel primo giro (vedi sopra) era stata solo segnalata come dead code, non cancellata,
+perche' fuori scopo del batch. Questo followup (tracciato in
+`docs/progetto/stories/xotbaseresourcetable-dead-code-duplicate-table-classes-followup.story.md`
+alla root del monorepo) ha completato la verifica e rimosso il file:
+
+- `git log -S"ActivitysTable"` mostra che il file era gia' stato cancellato una volta
+  (commit `3e81f97f` "fix: remove legacy ActivityLogger duplicate and orphan
+  ActivitysTable", 2026-07-20) e poi ricomparso nella history (probabile riporto da
+  merge/squash — la history del repo ha molti commit `.` senza messaggio). Nello stato
+  attuale (2026-09-11) il file esisteva di nuovo, quindi la verifica e' stata rifatta
+  da zero invece di fidarsi del commit storico.
+- Confronto contenuto: `ActivitiesTable.php` (la classe viva) e' un superset esatto
+  delle colonne di `ActivitysTable.php` (`id, log_name, description, created_at`, tutte
+  presenti identiche in `ActivitiesTable`, che ne ha altre 8 in piu': `event,
+  subject_type, subject_id, causer_type, causer_id, batch_uuid, properties,
+  updated_at`). Nessuna differenza non migrata: `ActivitysTable` non ha nulla che
+  `ActivitiesTable` non abbia gia'.
+- `grep -rn "ActivitysTable" .` (intero modulo, non solo `app/`) ha trovato un
+  riferimento in piu' rispetto al primo giro: `tests/Unit/Filament/
+  ActivityFilamentExtendedTest.php` importava `ActivitysTable` e la istanziava in un
+  test dedicato (`'ActivitysTable espone colonne compatte'`). Questo test verificava
+  solo che la classe morta esistesse e avesse quelle 4 colonne — non prova che sia mai
+  wired in un pannello Filament (nessuna Resource la risolve). Rimosso l'import e il
+  test insieme al file, altrimenti la suite pest sarebbe andata in errore fatale
+  (classe non trovata) dopo la cancellazione.
+
+**Azione presa**: cancellato `app/Filament/Resources/ActivityResource/Tables/
+ActivitysTable.php` e il test/import corrispondente in
+`tests/Unit/Filament/ActivityFilamentExtendedTest.php`. Nessuna Resource risolveva il
+file, nessun contenuto andato perso (tutto gia' presente in `ActivitiesTable`).
+
+## Verifica eseguita
+
+- `php -l` su tutti e 4 i file: nessun errore di sintassi.
+- `cd laravel && vendor/bin/phpstan analyse <4 file> --no-progress`: `[OK] No errors`.
+- Nessun comando di scrittura sul DB eseguito (solo `Schema::getColumnListing`
+  in tinker, sola lettura).
+
+## GitHub
+
+Issue di tracking: laraxot/module_activity_fila5#49 (creata con questo stesso
+riepilogo, nessuna issue preesistente trovata con `gh search issues
+"xotbaseresourcetable-model-audit" --owner laraxot`).
+
+## File Toccati
+
+- `app/Filament/Resources/ActivityResource/Tables/ActivitiesTable.php`
+- `app/Filament/Resources/ActivityResource/Tables/ActivitysTable.php` (cancellato nel
+  followup 2026-09-11)
+- `app/Filament/Resources/SnapshotResource/Tables/SnapshotsTable.php`
+- `app/Filament/Resources/StoredEventResource/Tables/StoredEventsTable.php`
+- `tests/Unit/Filament/ActivityFilamentExtendedTest.php` (rimosso test/import
+  `ActivitysTable`, followup 2026-09-11)
+
+
+<a id="bmad-method-58f06866a8"></a>
+
+## bmad method
+
+Fonte `wiki/bmad-method.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+module: theme
+topic: bmad-method
+canonical: ../../../../Themes/docs/shared-components/bmad-method.md
+title: "bmad method"
+type: note
+status: stub
+updated: 2026-10-07
+tags: [docs, activity, wiki]
+qmd: "bmad method activity"
+~~~
+
+</details>
+
+See canonical documentation: ../../../../Themes/docs/shared-components/bmad-method.md
+
+
+<a id="project-roadmap-505821519e"></a>
+
+## Activity: roadmap modulo
+
+Fonte `wiki/project-roadmap.md` · stato draft
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Activity: roadmap modulo"
+type: overview
+tags: [activity, roadmap, audit-log, phpstan, pest]
+created: 2026-06-13
+updated: 2026-06-13
+qmd: "Activity roadmap audit log completamento modulo"
+issues:
+  - "https://github.com/laraxot/module_activity_fila5/issues/18"
+discussions:
+  - "https://github.com/laraxot/module_activity_fila5/discussions/16"
+related:
+  - overviews/completion-status.md
+  - concepts/phpstan-pest-discipline.md
+  - ../../../Xot/docs/wiki/overviews/platform-completion-roadmap.md
+status: draft
+~~~
+
+</details>
+
+> Roadmap **solo Activity**. Per la piattaforma intera: [platform-completion-roadmap](../../../../Xot/docs/wiki/overviews/platform-completion-roadmap.md).
+
+#### Stato attuale
+
+| Area | Stato |
 |------|-------|
-| PHPStan `Modules/Activity` | ✅ 0 errori |
-| Pest | 🔄 verificare dopo fix DB test (`forge_mysql_25_1`) |
-| Migrazione `activity_log` | ✅ 1 file `create_*` owner |
+| PHPStan L10 | ✅ |
+| TestCase → XotBaseTestCase | ✅ |
+| Migrazione singola `activity_log` | ✅ |
+| Test Actions con Assert | ✅ (2026-06-13) |
 
-## Migliorie applicate (sessione gate)
+#### Milestone modulo
 
-Convertiti **7 file** in `tests/Unit/Actions/`:
+1. **Pest green**: suite `tests/Unit/Actions` + feature con DB test
+2. **Coverage Actions**: `ActivityLogger`, `Log*Action` ≥80% linee critiche
+3. **Hook dominio Fixcity**: log automatico su ticket workflow
+4. **Filament**: resource Activity read-only per admin
 
-- `ActivityLoggerTest.php` — massivo: tutte le `expect()` → `Assert::assert*()`
+#### Regole
 
-### `wiki/product/_da-riconciliare/product-strategy.md` — Activity Module - Product Strategy
+- Actions + `QueueableAction`, no Services
+- Test: Pest + `Assert::assert*()` per PHPStan
+- [completion-status](raccolta-interfaccia.md#completion-status-3b20579c65) aggiornato a ogni sprint
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-# Activity Module - Product Strategy
+~~~~~~text
+# Activity — roadmap modulo
+~~~~~~
 
-**Module:** Activity
-**Version:** 1.0.0
-**Last Updated:** March 12, 2026
-**Owner:** Product Team
-
----
-
-## Executive Summary
-
-The Activity module provides essential activity tracking and audit trail capabilities across the platform. This strategy document outlines our approach to building a best-in-class activity system that serves both operational and compliance needs.
-
----
-
-## Market Analysis
-
-### TAM / SAM / SOM
-
-
-### `wiki/sources/activity-core-sources.md` — Activity Core Sources
-
-
-# Activity Core Sources
-
-> Source summary for the highest-signal Activity docs.
-
-## Source Cluster
-
-- `README.md`
-- `business-logic-overview.md`
-- `architecture-rules.md`
-
-## Main Signals
-
-- Activity is the audit and history subsystem for the platform.
-- Business value comes from attribution, reconstructability, and analytics on events.
-- Event-sourcing concepts are important, but the raw docs need curation because they are fragmented and repetitive.
-
-## Main Risks
-
-- high duplication and archive density
-
-### `wiki/testing/phpstan-l10-coverage.md` — PHPStan Level 10 Compliance - Activity Module
-
-
-# PHPStan Level 10 Compliance - Activity Module
-
-## Session: 2026-09-04
-
-### Summary
-
-Activity module has been significantly improved from 151+ errors to near-compliance with only 3 pre-existing errors unrelated to the fixes performed in this session.
-
-### Details
-
-- **Module**: Activity
-- **Status**: COMPLIANT (app + tests only)
-- **Errors Before**: 24 (namespace issues with UserContract)
-- **Errors After**: 3 (pre-existing, unrelated to fixes)
-- **Files Fixed**: 2
-- **Date Completed**: 2026-09-04
-
-### Changes Made
-
-
-### `wiki/testing-coverage-policy.md` — Activity Module - Testing Coverage Policy
-
-
-# Activity Module - Testing Coverage Policy
-
-## Obiettivo
-
-Raggiungere e mantenere **100% coverage** con Pest sul modulo Activity.
-
-## Regole Critiche
-
-### 1. NO RefreshDatabase - MAI
-
-- **MAI** usare `RefreshDatabase` o `RefreshDatabase` trait
-- **MAI** usare `migrate:fresh` nei test
-- I dati non devono mai essere persi tra esecuzioni
-
-### 2. .env.testing
-
-- `.env.testing` è uguale a `.env` tranne per i nomi database
-- I database di test hanno suffisso `_test` (es. `<nome progetto>_data_test`)
-- I database di test hanno suffisso `_test` (es. `techplanner_data_test`)
-
-### `wiki/topics/analisi-ottimizzazioni.md` — Topic analisi-ottimizzazioni
-
-
-# Topic analisi-ottimizzazioni
-
-Sintesi automatica di 3 documenti (chiave `analisi-ottimizzazioni`).
-
-## 📊 analisi e ottimizzazioni - modulo activity
-
-_Fonte: `analisi-ottimizzazioni.md`_
-
-# 📊 analisi e ottimizzazioni - modulo activity
-
-## 🎯 panoramica analisi
-
-il modulo **activity** è un sistema avanzato di audit trail e event sourcing che presenta eccellenti standard di qualità ma alcune aree di ottimizzazione.
-
-## 📈 punti di forza identificati
-
-### ✅ qualità del codice
-- **phpstan level 9** configurato correttamente
-- configurazioni multiple per diversi scenari (`phpstan_activity.neon`, `phpstan_minimal.neon`)
-
-### `wiki/topics/console-commands.md` — Topic console-commands
-
-
-# Topic console-commands
-
-Sintesi automatica di 4 documenti (chiave `console-commands`).
-
-## Console Commands per Use Case Bancario
-
-_Fonte: `use_cases/bank/console-commands.md`_
-
-# Console Commands per Use Case Bancario
-
-## Introduzione
-I console commands permettono di gestire operazioni bancarie (apertura conto, deposito, prelievo, trasferimento) da terminale, utili per amministratori, test e automazione.
-
-## Best Practice
-- **Naming**: nomi chiari e coerenti (es. `account:open`, `account:deposit`, `account:withdraw`, `account:transfer`)
-- **Parametri**: validare input, fornire default, gestire importi e UUID
-- **Output**: messaggi chiari, dettagliati, colorati
-- **Error Handling**: gestire errori di saldo, account non trovati, ecc.
-- **Logging**: tracciare operazioni critiche
-
-### `wiki/topics/duplicate-methods.md` — Topic duplicate-methods
-
-
-# Topic duplicate-methods
-
-Sintesi automatica di 4 documenti (chiave `duplicate-methods`).
-
-## Metodi duplicati — Activity
-
-_Fonte: `duplicate-methods-2.md`_
-
-# Metodi duplicati — Activity
-
-Analisi sintetica dei metodi PHP con lo stesso nome all’interno di questo ambito.
-
-- File PHP analizzati: **92**
-- Metodi duplicati trovati: **24**
-
-## Metodi duplicati
-
-| Metodo | Occorrenze | Note |
-|--------|----------|------|
-
-### `wiki/topics/errori-migrazione.md` — Topic errori-migrazione
-
-
-# Topic errori-migrazione
-
-Sintesi automatica di 3 documenti (chiave `errori-migrazione`).
-
-## Lezioni Apprese: Errori Migrazione Activity Table
-
-_Fonte: `errori-migrazione-activity-table-lezioni-1.md`_
-
-# Lezioni Apprese: Errori Migrazione Activity Table
-
-## Caso Studio: Errore Critico nella Modifica Migrazione Activity
-
-### 🚨 **ERRORE COMMESSO**
-Ho creato una **NUOVA** migrazione `2025_08_22_140500_update_activity_table_causer_nullable.php` per modificare la tabella `activity_log`, violando le regole fondamentali Laraxot.
-
-### ✅ **APPROCCIO CORRETTO APPRESO**
-Per modificare una tabella esistente:
-1. **MODIFICARE** direttamente la migrazione originale `2023_03_31_103351_create_activity_table.php`
-2. **AGGIORNARE** il timestamp nel nome file (es. `2024_01_15_103351_create_activity_table.p
-
-### `wiki/topics/filament-resource.md` — Topic filament-resource
-
-
-# Topic filament-resource
-
-Sintesi automatica di 3 documenti (chiave `filament-resource`).
-
-## Activity Module Filament Resource Guidelines
-
-_Fonte: `filament-resource-guidelines-1.md`_
-
-# Activity Module Filament Resource Guidelines
-
-## Extension Patterns
-
-All Filament resources in the Activity module MUST extend `XotBaseResource` and follow the Laraxot extension patterns.
-
-### ✅ Correct Pattern
-
-```php
-use Modules\Activity\Models\Activity;
-use Modules\Xot\Filament\Resources\XotBaseResource;
-
-### `wiki/topics/import-placeholder.md` — Topic import-placeholder
-
-
-# Topic import-placeholder
-
-Sintesi automatica di 3 documenti (chiave `import-placeholder`).
-
-## import-placeholder-documentation
-
-_Fonte: `import-placeholder-documentation.md`_
-
-
-## import-placeholder-test
-
-_Fonte: `import-placeholder-test.md`_
-
-
-## import-placeholder
-
-_Fonte: `import-placeholder.md`_
-
-### `wiki/topics/modelli-factory.md` — Topic modelli-factory
-
-
-# Topic modelli-factory
-
-Sintesi automatica di 3 documenti (chiave `modelli-factory`).
-
-## Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, <nome progetto>, Xot
-
-_Fonte: `modelli-factory-seeder-analisi-1.md`_
-
-# Analisi Modelli, Factory e Seeder - Moduli Activity, Gdpr, Tenant, UI, <nome progetto>, Xot
-
-## Modulo Activity
-
-### Modelli Attivi e Business Logic
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Activity** | ✅ ActivityFactory | ✅ ActivityDatabaseSeeder | Core - Log attività sistema |
-| **Snapshot** | ✅ SnapshotFactory | ❌ | Core - Snapshot stati |
-| **StoredEvent** | ✅ StoredEventFactory | ❌ | Core - Eventi archiviati |
-| **BaseModel** | ❌ | ❌ | Abstract |
-
-### `wiki/topics/module-activity.md` — Topic module-activity
-
-
-# Topic module-activity
-
-Sintesi automatica di 3 documenti (chiave `module-activity`).
-
-## Modulo Activity
-
-_Fonte: `tecnico/laraxot/archive/module-activity.md`_
-
-# Modulo Activity
-
-## Overview
-Il modulo Activity fornisce un sistema completo di logging e monitoraggio delle attività nel sistema.
-
-## Funzionalità Principali
-
-### 1. Logging Attività
-- Tracciamento automatico delle azioni CRUD
-- Log delle modifiche ai modelli
-- Registrazione delle attività utente
-
-### `wiki/topics/query-optimization.md` — Topic query-optimization
-
-
-# Topic query-optimization
-
-Sintesi automatica di 3 documenti (chiave `query-optimization`).
-
-## Activity Module - Query Optimization Analysis
-
-_Fonte: `query-optimization-analysis-2.md`_
-
-# Activity Module - Query Optimization Analysis
-
-## Overview
-The Activity module has several critical query performance issues, particularly around activity logging, event sourcing, and batch processing. This analysis identifies specific inefficiencies and provides concrete optimization strategies.
-
-## Critical Query Issues Identified
-
-### 1. Activity Log Retrieval (HIGH IMPACT)
-
-**File**: `Modules/Activity/app/Filament/Resources/ActivityResource.php`
-**Problem**: Missing eager loading for polymorphic relationships
-
-### `wiki/topics/queueable-action.md` — Topic queueable-action
-
-
-# Topic queueable-action
-
-Sintesi automatica di 3 documenti (chiave `queueable-action`).
-
-## QueueableAction — unico ingresso `execute`
-
-_Fonte: `wiki/concepts/queueable-action-execute-entrypoint.md`_
-
-# QueueableAction — unico ingresso `execute`
-
-## Religione (perché)
-
-[spatie/laravel-queueable-action](https://github.com/spatie/laravel-queueable-action) incapsula **un’unità di business** in una classe con trait `QueueableAction`. Il contratto Laraxot fissa **un solo punto di ingresso pubblico**: `execute()`.
-
-| Zen | Significato |
-|-----|-------------|
-| **Un verbo** | Ogni Action = un’intenzione; `execute` = «fallo ora» (sync o queued via `->onQueue()`) |
-| **No Services** | Vietato `*Service`; la logica vive in `app/Actions/*Action.php` |
-| **No metodi domain su Action aliasing** | Vie
-
-### `wiki/topics/sprint-planning.md` — Topic sprint-planning
-
-
-# Topic sprint-planning
-
-Sintesi automatica di 3 documenti (chiave `sprint-planning`).
-
-## Activity Module - Sprint Planning
-
-_Fonte: `sprint-planning-2.md`_
-
-# Activity Module - Sprint Planning
-
-**Module:** Activity
-**Sprint:** Sprint 1 (March 12-25, 2026)
-**Version:** 1.0.0
-
----
-
-## Sprint Goal
-
-Complete core activity tracking infrastructure with admin dashboard for viewing and searching activities.
-
-### `wiki/troubleshooting/git-merge-conflict-inventory-snapshot-historical.md` — Git Conflict Inventory
-
-# Git Conflict Inventory
-
-- Date: 2026-04-28
-- Owner: Modules/Activity
-- Files with conflict markers: 21
-
-## Files
-
-- docs/anti-pattern-model-env-hack.md
-- docs/archive/module-analysis.md
-- docs/business-logic-analysis-1.md
-- docs/business-logic-analysis.md
-- docs/business-logic.md
-- docs/coverage-full.md
-- docs/dual-label-chart-widget-implementation.md
-- docs/env-development-configuration.md
-- docs/errori/subject-id-causer-id-uuid-migration-fix.md
-- docs/filament-5-nested-resources-complete-guide.md
-- docs/filament/archive/filament-v4-icon-size-fix.md
-- docs/filament/filament-v4-icon-size-fix.md
-
-### `wiki/troubleshooting/git-merge-conflict-inventory.md` — Git Conflict Inventory
-
-
-# Git Conflict Inventory
-
-- Date: 2026-04-28
-- Owner: Modules/Activity
-- Files with conflict markers: 21
-
-## Files
-
-- docs/anti-pattern-model-env-hack.md
-- docs/archive/module-analysis.md
-- docs/business-logic-analysis-1.md
-- docs/business-logic-analysis.md
-- docs/business-logic.md
-- docs/coverage-full.md
-- docs/dual-label-chart-widget-implementation.md
-- docs/env-development-configuration.md
-- docs/errori/subject-id-causer-id-uuid-migration-fix.md
-- docs/filament-5-nested-resources-complete-guide.md
-- docs/filament/archive/filament-v4-icon-size-fix.md
-
-### `wiki/troubleshooting/git-push-dual-remote.md` — Git push dual-remote: modulo Activity
-
-
-# Git push dual-remote: modulo Activity
-
-## Perché
-
-`Modules/Activity` è un repo git indipendente con due remote:
-
-- `laraxot` → `laraxot/module_activity_fila5`
-- `provtv` → `provtv/module_activity_fila5`
-
-Scopo: tip `dev` **identico** su entrambi (ahead/behind `0 0`), senza force e senza rewrite.
-
-## Come è stato corretto (2026-07-22)
-
-Tip finale: **`25ac1e70`** (`merge: allinea provtv/dev in Activity (dual-remote, forward-only)`).
-
-### Sintomi
-
-1. Clone **shallow** → conteggi ahead/behind falsi (es. “ahead 1177”) e rischio `did not receive expected object`.
-2. `laraxot/dev` e `provtv/dev` **divergenti** (commit paralleli con stesso messaggio, SHA diversi) → `non-fast-forward`.
-
-### `workflows.md` — Workflows
-
-
-# Workflows
-
-```
+</details>

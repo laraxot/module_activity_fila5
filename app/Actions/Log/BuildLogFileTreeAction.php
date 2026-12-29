@@ -16,9 +16,9 @@ use Spatie\QueueableAction\QueueableAction;
  * - i file di ogni cartella sono dal piu' recente al piu' vecchio (nei log conta l'ultimo);
  * - ogni cartella riporta quanti file contiene, sottocartelle comprese.
  *
- * @see docs/contracts/build-log-file-tree-action.md
+ * @see docs/contracts/log.md
  *
- * @contract docs/contracts/build-log-file-tree-action.md
+ * @contract docs/contracts/log.md
  */
 class BuildLogFileTreeAction
 {

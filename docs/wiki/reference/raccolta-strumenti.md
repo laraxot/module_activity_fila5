@@ -3,7 +3,8 @@ title: "Activity · Strumenti"
 type: reference
 qmd: "Activity Strumenti indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Activity · Strumenti
@@ -16,30 +17,29 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Disciplina agenti per massimizzare la confidenza](#agent-confidence-discipline-48e1c9807b) · `agent-confidence-discipline.md`
 - [Massima confidenza agente](#agent-confidence-protocol-90e3946804) · `agent-confidence-protocol.md`
 - [agent edit discipline: puntatore](#agent-edit-discipline-b255247561) · `agent-edit-discipline.md`
-- [Configurazione .env.development - Ambiente di Sviluppo](#env-development-configuration-793dce3545) · `env-development-configuration.md`
-- [Risoluzione Conflitti Git - Modulo Activity](#git-conflicts-resolution-summary-9fda2151cf) · `git-conflicts-resolution-summary.md`
-- [git conflicts resolution sumy](#git-conflicts-resolution-sumy-bc198487ee) · `git-conflicts-resolution-sumy.md`
+- [Configurazione .env.development - Ambiente di Sviluppo](#env-development-configuration-793dce3545) · `env-development-configuration.md` · stato draft
+- [Risoluzione Conflitti Git - Modulo Activity](#git-conflicts-resolution-summary-9fda2151cf) · `git-conflicts-resolution-summary.md` · stato draft
+- [Risoluzione Conflitti Git - Modulo Activity](#git-conflicts-resolution-sumy-bc198487ee) · `git-conflicts-resolution-sumy.md`
 - [Handoff multi-org sync (STORY-003)](#git-multi-org-sync-handoff-caa8b356a5) · `git-multi-org-sync-handoff.md`
 - [Agent instructions](#agents-5697e42d78) · `llm-wiki/AGENTS.md`
-- [Agenti: wiki Activity](#agents-06e19313a1) · `llm-wiki/agents.md`
-- [MCP Server Configuration - Activity Module](#mcp-configuration-c715fd125d) · `mcp-configuration.md`
-- [MCP Server Consigliati per il Modulo Activity](#mcp-server-recommended-f8a928a871) · `mcp-server-recommended.md`
-- [mcp_server_recommended](#mcp-server-recommended-99e55cb8ea) · `mcp_server_recommended.md`
-- [No AI/tool scaffold directories in module tree](#no-ai-tool-scaffold-dirs-00691c6c10) · `no-ai-tool-scaffold-dirs.md`
-- [Git LFS vietato: linea guida e prototipo .gitattributes](#no-git-lfs-d89610fbd1) · `no-git-lfs.md`
+- [AGENTS.md — wiki Activity](#agents-06e19313a1) · `llm-wiki/agents.md`
+- [MCP Server Configuration - Activity Module](#mcp-configuration-c715fd125d) · `mcp-configuration.md` · stato draft
+- [MCP Server Consigliati per il Modulo Activity](#mcp-server-recommended-f8a928a871) · `mcp-server-recommended.md` · stato stub
+- [Perché queste cartelle non devono esistere qui](#no-ai-tool-scaffold-dirs-00691c6c10) · `no-ai-tool-scaffold-dirs.md` · stato draft
+- [Git LFS non si usa in questo progetto](#no-git-lfs-d89610fbd1) · `no-git-lfs.md` · stato draft
 - [Fix](#fix-c7c111792a) · `prompts/fix.md`
 - [Fix: Connessione database 'activity' - Regola corretta](#fix01-3e19755bd8) · `prompts/fix01.md`
 - [Fix: Rimuovere 'activity' da database.php](#fix02-4523ca5534) · `prompts/fix02.md`
-- [Fix: .env.testing - NON usare variabili DB_*_ACTIVITY](#fix03-bc3021bfba) · `prompts/fix03.md`
-- [QMD Setup — Module Activity](#qmd-setup-aae4857211) · `qmd-setup.md`
+- [Fix: .env.testing - NON usare variabili DB_*_ACTIVITY](#fix03-bc3021bfba) · `prompts/fix03.md` · stato draft
+- [QMD Setup per Module **Activity**](#qmd-setup-aae4857211) · `qmd-setup.md` · stato draft
 - [Massima confidenza agente](#agent-confidence-protocol-022cefdbef) · `wiki/agent-confidence-protocol.md`
-- [Agenti: wiki Activity](#agents-34947056f5) · `wiki/agents.md`
+- [AGENTS.md — wiki Activity](#agents-34947056f5) · `wiki/agents.md`
 - [Disciplina agenti per massimizzare la confidenza](#agent-confidence-discipline-40df40d419) · `wiki/howto/agent-confidence-discipline.md`
 - [Massima confidenza agente](#agent-confidence-protocol-6d8e80a0af) · `wiki/howto/agent-confidence-protocol.md`
 - [agent edit discipline — puntatore](#agent-edit-discipline-ccfe80a495) · `wiki/howto/agent-edit-discipline.md`
 - [Topic agent-edit](#agent-edit-1b90040499) · `wiki/topics/agent-edit.md`
-- [Git Conflict Inventory](#git-merge-conflict-inventory-537ef5e8b0) · `wiki/troubleshooting/git-merge-conflict-inventory.md`
-- [Git push dual-remote Activity (shallow + divergenza laraxot/provtv)](#git-push-dual-remote-e68cf03e81) · `wiki/troubleshooting/git-push-dual-remote.md`
+- [Git Conflict Inventory](#git-merge-conflict-inventory-537ef5e8b0) · `wiki/troubleshooting/git-merge-conflict-inventory.md` · stato draft
+- [Git push dual-remote: modulo Activity](#git-push-dual-remote-e68cf03e81) · `wiki/troubleshooting/git-push-dual-remote.md` · stato draft
 
 <a id="mcp-server-recommended-c8404265f6"></a>
 
@@ -78,16 +78,6 @@ Gestione delle attività utente, log, cron e tracciamento eventi.
 
 Fonte `MCP_SERVER_RECOMMENDED.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-module: theme
-topic: MCP_SERVER_RECOMMENDED
-canonical: ../../../Themes/docs/shared-components/MCP-SERVER-RECOMMENDED.md
-~~~
-
-</details>
-
 See canonical documentation: ../../../Themes/docs/shared-components/MCP-SERVER-RECOMMENDED.md
 
 
@@ -96,20 +86,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/MCP-SERVER-R
 ## QMD Setup — Module Activity
 
 Fonte `QMD-SETUP.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "QMD Setup — Module Activity"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [qmd, search, docs, performance]
-related:
-  - ../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-~~~
-
-</details>
 
 # QMD Setup per Module **Activity**
 
@@ -231,23 +207,7 @@ Sintesi: verificare prima di affermare; riprodurre prima di correggere; document
 
 ## Massima confidenza agente
 
-Fonte `agent-confidence-protocol.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Massima confidenza agente"
-type: reference
-status: approved
-tags: [agents, confidence, verification]
-created: "2026-05-26"
-updated: "2026-05-26"
-related:
-  - "../../../../docs/wiki/rules/agent-confidence-protocol.md"
-qmd: "massima confidenza agente activity"
-~~~
-
-</details>
+Fonte `agent-confidence-protocol.md` · stato approved
 
 # Massima confidenza agente
 
@@ -262,51 +222,14 @@ Checklist locale: issue GitHub, wiki owner, file letti a chunk, gate eseguiti, l
 
 Fonte `agent-edit-discipline.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: agent edit discipline: puntatore
-type: reference
-updated: 2026-05-21
-status: draft
-tags: [docs, activity]
-qmd: "disciplina edit e qualità (puntatore) activity"
-~~~
-
-</details>
-
-# Disciplina edit e qualità (puntatore)
-
-Stub **DRY**: policy nella wiki di progetto; discussioni GitHub issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124) e [#138](https://github.com/provtv/base_ptv_fila5_mono/issues/138).
-
-## Link operativi
-
-- Regola canonica: [../../../../docs/wiki/rules/validation-post-edit-rule.md](../../../../docs/wiki/rules/validation-post-edit-rule.md)
-- How-to issue ↔ wiki: [../../../../docs/wiki/how-to/github-issue-agent-discipline.md](../../../../docs/wiki/how-to/github-issue-agent-discipline.md)
-- Context overflow / Autocompact: [../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md](../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md)
-- Deduplica docs: [../../../../docs/wiki/how-to/module-docs-deduplication.md](../../../../docs/wiki/how-to/module-docs-deduplication.md)
-- Prompt LLM: [../../../../bashscripts/tools/prompts/llm-wiki.txt](../../../../../../bashscripts/tools/prompts/llm-wiki.txt) §2.1
-- Autocompact thrashing (recovery): [../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md](../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md)
+Testo uguale o quasi a [Disciplina edit e qualità (puntatore)](../argomenti/documentazione-e-agenti.md#agent-edit-discipline-c992ed0ba2). Originale: `git cat-file -p ac34d975d0ba2bcddce5854e0ecc86667a7274ba`.
 
 
 <a id="env-development-configuration-793dce3545"></a>
 
 ## Configurazione .env.development - Ambiente di Sviluppo
 
-Fonte `env-development-configuration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Configurazione .env.development - Ambiente di Sviluppo"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "configurazione .env.development - ambiente di sviluppo activity"
-~~~
-
-</details>
+Fonte `env-development-configuration.md` · stato draft
 
 # Configurazione .env.development - Ambiente di Sviluppo
 
@@ -577,64 +500,88 @@ SESSION_DOMAIN=null
 Il file `.env.development` rappresenta la configurazione ottimale per lo sviluppo rapido e efficiente di Quaeris Fila5 Mono. La sua struttura differenzia significativamente dalla produzione per favorire setup zero-setup, performance ottimizzate e debugging più semplice. Questa configurazione è essenziale per mantenere un ambiente di sviluppo fluido e produttivo.
 Il file `.env.development` rappresenta la configurazione ottimale per lo sviluppo rapido e efficiente di healthcare_app Fila5 Mono. La sua struttura differenzia significativamente dalla produzione per favorire setup zero-setup, performance ottimizzate e debugging più semplice. Questa configurazione è essenziale per mantenere un ambiente di sviluppo fluido e produttivo.
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+##### 3. Compatibilità con Laravel 12.x
+- Configurazione conforme alle best practices Laravel 12.x
+#### Compatibilità con Laravel 12.x
+- Tutte le funzionalità Laravel 12.x
+- Laravel 12.x riconosce automaticamente SQLite
+~~~~~~
+
+</details>
+
 
 <a id="git-conflicts-resolution-summary-9fda2151cf"></a>
 
 ## Risoluzione Conflitti Git - Modulo Activity
 
-Fonte `git-conflicts-resolution-summary.md`
+Fonte `git-conflicts-resolution-summary.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Risoluzione Conflitti Git - Modulo Activity](#git-conflicts-resolution-sumy-bc198487ee). Originale: `git cat-file -p ad0790bd35cb96a90fe02f2e1decb5e8f25c491f`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-title: "Risoluzione Conflitti Git - Modulo Activity"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "risoluzione conflitti git - modulo activity activity"
-~~~
+Righe presenti solo qui:
+
+
+**Risoluzione Conflitti Git - Modulo Activity**
+
+
+**Collegamenti**
+
+*Aggiornato automaticamente dopo risoluzione conflitti Git*
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+##### Prediction Market Use Cases
+~~~~~~
 
 </details>
 
-# Risoluzione Conflitti Git - Modulo Activity
 
-## Data Risoluzione
+<a id="git-conflicts-resolution-sumy-bc198487ee"></a>
+
+## Risoluzione Conflitti Git - Modulo Activity
+
+Fonte `git-conflicts-resolution-sumy.md`
+
+#### Data Risoluzione
 4 Agosto 2025 - 11:23:36
 
-## File Risolti
+#### File Risolti
 
-### File di Traduzione
+##### File di Traduzione
 - `lang/it/activity.php` - Traduzioni complete per navigazione, campi e azioni
 - `lang/it/stored_event.php` - Traduzioni per eventi memorizzati
 
-### Documentazione
+##### Documentazione
 - `docs/README.md` - Documentazione principale del modulo
 - `docs/event-sourcing.md` - Architettura event sourcing
 - `docs/use_cases/<nome progetto>ion_market/` - Documentazione completa casi d'uso
 
-## Modifiche Applicate
+#### Modifiche Applicate
 
-### Traduzioni Activity
+##### Traduzioni Activity
 Il file `lang/it/activity.php` ora contiene la struttura espansa completa:
 - **Navigation**: Nome, plurale, gruppo, label, sort, icon
 - **Fields**: Struttura gerarchica per user (name, email, role), action (con opzioni), timestamps
 - **Actions**: Create, update, delete con label, icon, color
 - **Messages**: Success, error, validation
 
-### Architettura Event Sourcing
+##### Architettura Event Sourcing
 La documentazione è stata aggiornata per riflettere:
 - Pattern di event sourcing implementati
 - Gestione degli stored events
 - Integrazione con il sistema di attività
 
-### <nome progetto>ion Market Use Cases
+##### <nome progetto>ion Market Use Cases
 Documentazione completa per:
 - Introduzione e architettura
 - Esempi pratici di implementazione
 - Best practices e glossario
 
-## Conformità Standards
+#### Conformità Standards
 
 Tutti i file risolti rispettano:
 - ✅ Struttura espansa per traduzioni
@@ -642,37 +589,17 @@ Tutti i file risolti rispettano:
 - ✅ PHPDoc completi dove applicabile
 - ✅ Principi DRY e KISS
 
-## Collegamenti
+#### Collegamenti
 
-- [Documentazione Root Activity](../../../../docs/modules/activity.md)
-- [Event Sourcing Architecture](raccolta-funzionalita-parte-a.md#event-sourcing-af5d5c03b3)
+- [Documentazione Root Activity](../../../../../../docs/modules/activity.md)
+- [Event Sourcing Architecture](raccolta-funzionalita.md#event-sourcing-af5d5c03b3)
 - [<nome progetto>ion Market Use Cases](./use_cases/<nome progetto>ion_market/index.md)
 
 ---
-*Aggiornato automaticamente dopo risoluzione conflitti Git*
-
-
-<a id="git-conflicts-resolution-sumy-bc198487ee"></a>
-
-## git conflicts resolution sumy
-
-Fonte `git-conflicts-resolution-sumy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
 module: theme
 topic: git-conflicts-resolution-sumy
 canonical: ../../../Themes/docs/shared-components/git-conflicts-resolution-summary-Modules.md
-title: "git conflicts resolution sumy"
-type: note
-status: stub
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "git conflicts resolution sumy activity"
-~~~
-
-</details>
+---
 
 See canonical documentation: ../../../Themes/docs/shared-components/git-conflicts-resolution-summary-Modules.md
 
@@ -682,23 +609,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/git-conflict
 ## Handoff multi-org sync (STORY-003)
 
 Fonte `git-multi-org-sync-handoff.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Handoff multi-org sync (STORY-003)"
-type: handoff
-tags: [git, multi-org, bmad, story-003]
-created: 2026-07-21
-updated: 2026-07-23
-module: "Activity"
-issues:
-  - "https://github.com/provtv/module_activity_fila5/issues/15"
-discussions:
-  - "https://github.com/provtv/base_ptv_fila5/discussions/204"
-~~~
-
-</details>
 
 # Handoff — multi-org sync (STORY-003)
 
@@ -747,23 +657,6 @@ Playbook: [wiki/troubleshooting/git-push-dual-remote.md](raccolta-strumenti.md#g
 ## Agent instructions
 
 Fonte `llm-wiki/AGENTS.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Agent instructions"
-type: reference
-tags: [agents, coding-agent, llm-wiki]
-created: 2026-07-01
-updated: 2026-07-01
-qmd: "istruzioni agenti LLM wiki modulo"
-issues: []
-discussions: []
-related:
-  - ./coding-agent-manifests.md
-~~~
-
-</details>
 
 # Activity Module LLM Wiki Agent Instructions
 
@@ -826,44 +719,18 @@ related:
 
 <a id="agents-06e19313a1"></a>
 
-## Agenti: wiki Activity
+## AGENTS.md — wiki Activity
 
 Fonte `llm-wiki/agents.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Agenti: wiki Activity"
-type: reference
-created: 2026-12-16
-updated: 2026-12-16
-~~~
-
-</details>
-
-# AGENTS.md — wiki Activity
-
-Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#documenti-condensati-a67bf47cb7).
+Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../Xot/docs/wiki/AGENTS.md).
 
 
 <a id="mcp-configuration-c715fd125d"></a>
 
 ## MCP Server Configuration - Activity Module
 
-Fonte `mcp-configuration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "MCP Server Configuration - Activity Module"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity]
-qmd: "mcp server configuration - activity module activity"
-~~~
-
-</details>
+Fonte `mcp-configuration.md` · stato draft
 
 # MCP Server Configuration - Activity Module
 
@@ -997,69 +864,35 @@ The Activity module's MCP configuration enables AI assistants to interact with:
 **MCP Version**: 2.0.0
 **Last Review**: 31 Gennaio 2026
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/var/www/_bases/base_<nome progetto>/laravel"],
+        "DATABASE_URL": "sqlite:///var/www/_bases/base_<nome progetto>/laravel/database/database.sqlite"
+~~~~~~
+
+</details>
+
 
 <a id="mcp-server-recommended-f8a928a871"></a>
 
 ## MCP Server Consigliati per il Modulo Activity
 
-Fonte `mcp-server-recommended.md`
+Fonte `mcp-server-recommended.md` · stato stub
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [MCP Server Consigliati per il Modulo Activity](#mcp-server-recommended-c8404265f6), [MCP_SERVER_RECOMMENDED](#mcp-server-recommended-99e55cb8ea). Originale: `git cat-file -p 0109e374d1765d73bb2f38b1b51af82a2e2dd94f`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-module: theme
-topic: MCP_SERVER_RECOMMENDED
-canonical: ../../../Themes/docs/shared-components/MCP-SERVER-RECOMMENDED.md
+Righe presenti solo qui:
+
 title: "MCP Server Consigliati per il Modulo Activity"
-type: note
-status: stub
-updated: 2026-10-08
-tags: [docs, activity]
 qmd: "mcp server consigliati per il modulo activity activity"
-~~~
-
-</details>
-
-See canonical documentation: ../../../Themes/docs/shared-components/MCP-SERVER-RECOMMENDED.md
-
-# MCP Server Consigliati per il Modulo Activity
-
-## Scopo del Modulo
-Gestione delle attività utente, log, cron e tracciamento eventi.
-
-## Server MCP Consigliati
-- `memory`: Per tracciare lo stato temporaneo delle attività.
-- `filesystem`: Per log persistenti e archiviazione file attività.
-- `fetch`: Per invio/ricezione di eventi da servizi esterni.
-
-## Configurazione Minima Esempio
-```json
-{
-  "mcpServers": {
-    "memory": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-memory"] },
-    "filesystem": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem"] },
-    "fetch": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-fetch"] }
-  }
-}
-```
-
-## Note
-- Adatta la configurazione se il modulo interagisce con sistemi di terze parti.
 
 
 <a id="no-ai-tool-scaffold-dirs-00691c6c10"></a>
 
-## No AI/tool scaffold directories in module tree
+## Perché queste cartelle non devono esistere qui
 
-Fonte `no-ai-tool-scaffold-dirs.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: No AI/tool scaffold directories in module tree
-~~~
-
-</details>
+Fonte `no-ai-tool-scaffold-dirs.md` · stato draft
 
 # Perché queste cartelle non devono esistere qui
 
@@ -1072,41 +905,19 @@ Rimosse in questo modulo: `_docs/`, `scripts/`, `bashscripts/`, `docs/archive|ar
 
 <a id="no-git-lfs-d89610fbd1"></a>
 
-## Git LFS vietato: linea guida e prototipo .gitattributes
+## Git LFS non si usa in questo progetto
 
-Fonte `no-git-lfs.md`
+Fonte `no-git-lfs.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Vale anche per il modulo Activity: i binari (immagini, font, PDF, archivi) sono blob git
+normali, il `.gitattributes` del modulo e' la copia del prototipo e non si modifica a mano.
 
-~~~yaml
-title: "Git LFS vietato: linea guida e prototipo .gitattributes"
-type: guideline
-module: Activity
-updated: 2026-09-01
-qmd: "git lfs vietato gitattributes prototipo binari blob normali activity puntatori immagini"
-~~~
+Regola completa, perche', prototipo, verifica e bonifica:
+[docs/agenti-e-operazioni/rules/no-git-lfs-rule.md](../../../../../../docs/agenti-e-operazioni/rules/no-git-lfs-rule.md).
 
-</details>
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-# Git LFS non si usa in questo progetto
-
-Vale per il repo root, per `bashscripts/` e per ogni modulo e tema. Questo modulo non fa
-eccezione.
-
-## La regola
-
-I binari — immagini, font, PDF, archivi — si versionano come **blob git normali**.
-
-Vietato:
-
-- aggiungere `filter=lfs diff=lfs merge=lfs` in un qualunque `.gitattributes`;
-- eseguire `git lfs install` o `git lfs track` dentro questo repo;
-- committare come contenuto di un file il testo `version https://git-lfs.github.com/spec/v1`.
-
-## Perche'
-
-Non e' una preferenza di stile, e' il risultato di incidenti ripetuti.
-
+~~~~~~text
 - **Gli asset sono piccoli.** Circa 10 MB in tutto il progetto: LFS non porta nessun
   beneficio e aggiunge un punto di rottura.
 - **I puntatori orfani.** LFS ha prodotto piu' volte file il cui contenuto committato era
@@ -1115,32 +926,22 @@ Non e' una preferenza di stile, e' il risultato di incidenti ripetuti.
 - **Il workflow multi-org lo rende irrecuperabile.** Questo progetto pubblica su due
   organizzazioni (`laraxot` e `provtv`). Gli oggetti LFS non erano presenti su entrambe:
   un puntatore che punta a un oggetto che nessun remote ha e' un file perduto.
-
 ## Il prototipo
-
 Fonte unica: `bashscripts/templates/gitattributes.module`. Il `.gitattributes` di questo
 modulo ne e' una copia identica e **non va modificato a mano**: si modifica il prototipo e
 si rilancia il sync, altrimenti alla propagazione successiva la modifica sparisce.
-
-```bash
 bash bashscripts/templates/sync-gitattributes-modules.sh
-```
-
 ```gitattributes
 # Prototipo .gitattributes per laravel/Modules/* e laravel/Themes/*
 # Canon: bashscripts/ai/wiki/rules/no-git-lfs.md
 # Sync:  bash bashscripts/templates/sync-gitattributes-modules.sh
-#
 # Git LFS VIETATO. I binari sono blob git normali.
 # Mai: filter=lfs / diff=lfs / merge=lfs
-
 * text=auto
-
 *.css linguist-vendored
 *.scss linguist-vendored
 *.js linguist-vendored
 CHANGELOG.md export-ignore
-
 # Binari come blob git normali — NIENTE git-lfs.
 # `binary` disattiva diff e normalizzazione di fine riga.
 # `!filter` annulla un eventuale filter.lfs ereditato dalla configurazione di sistema:
@@ -1165,98 +966,67 @@ CHANGELOG.md export-ignore
 *.phar binary !filter
 *.db binary !filter
 *.sqlite binary !filter
-```
-
 ### Perche' `binary !filter` e non solo `binary`
-
 `binary` disattiva diff e normalizzazione di fine riga, ma **non** impedisce a un filtro
 LFS di intervenire. `!filter` annulla per path qualunque `filter.lfs` ereditato.
-
 Serve davvero: su questa macchina `filter.lfs.*` e' installato a livello **system**
 (`git config --system`) e serve ad altri progetti — `base_predict_fila5` ha 38 file
 legittimamente in LFS. Non si disinstalla il pacchetto. Cio' che tiene questo monorepo
 fuori da LFS non e' l'assenza del filtro, e' il `!filter` del prototipo.
-
 ### Una sola `.gitattributes` per modulo
-
 Solo la root del modulo puo' averne una. Una `.gitattributes` in una sottocartella
 sovrascrive la policy per i path che copre, ed e' il modo in cui LFS e' rientrato dalla
 finestra le altre volte. Lo script di sync le cancella.
-
-## Verifica
-
-```bash
 bash bashscripts/tools/check-no-git-lfs.sh
-```
-
 Esce 0 se pulito, 1 con l'elenco. Controlla sei cose: righe `filter=lfs` attive nei
 `.gitattributes` (le righe di commento del prototipo citano la stringa e sono escluse),
 marker di conflitto negli stessi file, puntatori nei file committati, file tracciati da
 LFS, hook LFS in `.git/hooks/`, e testo di puntatore annegato dentro artefatti di build.
-
 Due trappole che quel controllo evita e che a mano si sbagliano:
-
 1. **`grep filter=lfs` da 12 risultati anche quando tutto e' pulito**, perche' il
    prototipo cita la stringa nella propria intestazione. Va cercata la riga *attiva*:
    `grep "^[^#]*filter=lfs"`.
 2. **Invocare `git lfs` ricrea cio' che si sta verificando.** Un `git lfs ls-files` di
    controllo riscrive `lfs.repositoryformatversion` nel config locale. Se la sezione
    `[lfs]` ricompare dopo un check, l'ha creata il check.
-
 ## Se LFS e' rientrato
-
 Ripulire i `.gitattributes` non basta: `git lfs install` lascia hook e configurazione
 dentro `.git/`, che nessuna ricerca sui file versionati trova. Il monorepo ha un repo per
 la root, uno per `laravel/`, uno per `bashscripts/` e uno per ogni modulo e tema: la
 bonifica va ripetuta su ognuno.
-
-```bash
 for d in . laravel bashscripts laravel/Modules/*/ laravel/Themes/*/; do
   [ -e "$d/.git" ] || continue
   (cd "$d" && git lfs uninstall --local)
   (cd "$d" && git config --local --remove-section lfs 2>/dev/null)
-done
-```
-
 `--local` e' la parola chiave: agisce sul singolo repository e non tocca l'installazione
 di sistema.
-
 ## Se un file e' diventato un puntatore
-
 In un conflitto fra un lato puntatore e un lato con contenuto reale, si tiene **sempre il
 contenuto reale**. Se entrambi i lati sono puntatori, si recupera dalla cache locale:
-
-```bash
 oid=$(sed -n 's|^oid sha256:||p' path/al/file.svg | head -1)
 cp ".git/lfs/objects/${oid:0:2}/${oid:2:2}/$oid" path/al/file.svg
-```
-
 Il caso peggiore non e' il puntatore ma il **blob ibrido**: le tre righe del puntatore e,
 subito sotto, il payload reale, nato da un merge risolto concatenando invece di scegliere.
 `git lfs ls-files` non lo elenca perche' non e' un puntatore valido, il file si apre e
 sembra pieno, ma nessun parser lo accetta. Si riconosce dalla dimensione: pesa esattamente
 il payload piu' l'intestazione.
-
 ## Non tutto cio' che sembra rotto viene da LFS
-
 Verificato su questo progetto il 1 settembre 2026: **1355 fra immagini e PDF esaminati per
 magic number, zero puntatori**. Le 43 immagini con header non valido avevano due cause
 diverse, nessuna delle due LFS:
-
 - **39** erano placeholder da 3 byte con dentro la stringa `png`, artefatti di un test
   finiti committati;
 - **4** erano stub markdown a cui era rimasta l'estensione `.png` / `.jpg`, prodotti da una
   de-duplicazione che aveva sostituito il binario con un rimando a un percorso canonico
   mai esistito. Recuperate dalla storia del modulo.
-
 Prima di dare la colpa a LFS conviene guardare i primi byte del file: un puntatore comincia
 con `version https://git-lfs.github.com/spec/v1`, e qualunque altra cosa e' un altro
-problema.
-
 ## Canone
-
 `bashscripts/ai/wiki/rules/no-git-lfs.md` — regola completa, storico degli incidenti e
 procedura per gli oggetti mancanti in push.
+~~~~~~
+
+</details>
 
 
 <a id="fix-c7c111792a"></a>
@@ -1264,22 +1034,6 @@ procedura per gli oggetti mancanti in push.
 ## Fix
 
 Fonte `prompts/fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: 'Fix'
-module: Activity
-type: reference
-slug: fix
-description: "in laravel/Modules/Activity/tests/TestCase.php ci sono collisioni git, ma entrambe fan schifo , non dobbiamo usare migrated , perche' sempre facciamo la migrazione senza force completa ovvero php arti"
-tags: [migrato-da-txt, activity]
-converted_from: fix.txt
-created: 2026-08-24
-updated: 2026-08-24
-~~~
-
-</details>
 
 in laravel/Modules/Activity/tests/TestCase.php  ci sono collisioni git, ma entrambe fan schifo , non dobbiamo usare migrated , perche' sempre facciamo la migrazione senza force completa ovvero php artisan migrate , senza specificare modulo, la vogliamo completa, tanto i test devono usare la configurazione .env.testing che deve essere la copia carbone di .env tranne che i nomi dei database son concatenati a _test , tutto questo lo trovi gia' nelle cartelle docs, nelle tue rules, nelle tue memories , se non trovi aggiorna, non dobbiamo neppure fare
 config(['xra.pub_theme' => 'Meetup']);
@@ -1304,22 +1058,6 @@ hai fatto un sacco di errori, devi cercare di andare molto a fondo con la tua an
 ## Fix: Connessione database 'activity' - Regola corretta
 
 Fonte `prompts/fix01.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Fix: Connessione database 'activity' - Regola corretta"
-module: Activity
-type: reference
-slug: fix01
-description: "1. **database.php**: NON aggiungere 'activity' in config/database.php 2. **Modelli**: DEVONO avere `protected $connection = 'activity'`"
-tags: [migrato-da-txt, activity]
-converted_from: fix01.txt
-created: 2026-08-24
-updated: 2026-08-24
-~~~
-
-</details>
 
 # Fix: Connessione database 'activity' - Regola corretta
 
@@ -1366,22 +1104,6 @@ Vedi [basemodel-connection-why-activity-not-null](raccolta-architettura.md#basem
 
 Fonte `prompts/fix02.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Fix: Rimuovere 'activity' da database.php"
-module: Activity
-type: reference
-slug: fix02
-description: "Rimuovere la connessione `'activity'` da `laravel/config/database.php` (se presente)."
-tags: [migrato-da-txt, activity]
-converted_from: fix02.txt
-created: 2026-08-24
-updated: 2026-08-24
-~~~
-
-</details>
-
 # Fix: Rimuovere 'activity' da database.php
 
 ## Azione
@@ -1426,36 +1148,16 @@ grep -n "activity" laravel/config/database.php
 
 ## Fix: .env.testing - NON usare variabili DB_*_ACTIVITY
 
-Fonte `prompts/fix03.md`
+Fonte `prompts/fix03.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: 'Fix: .env.testing - NON usare variabili DB_*_ACTIVITY'
-module: Activity
-type: reference
-slug: fix03
-description: 'NON aggiungere (o rimuovere se presenti) in `.env.testing`: - DB_DATABASE_ACTIVITY - DB_USERNAME_ACTIVITY - DB_PASSWORD_ACTIVITY'
-tags: [migrato-da-txt, activity]
-converted_from: fix03.txt
-created: 2026-08-24
-updated: 2026-08-24
-status: draft
-qmd: "fix: .env.testing - non usare variabili db_*_activity activity"
-~~~
-
-</details>
-
-# Fix: .env.testing - NON usare variabili DB_*_ACTIVITY
-
-## Azione
+#### Azione
 
 NON aggiungere (o rimuovere se presenti) in `.env.testing`:
 - DB_DATABASE_ACTIVITY
 - DB_USERNAME_ACTIVITY
 - DB_PASSWORD_ACTIVITY
 
-## Perché
+#### Perché
 
 TenantServiceProvider crea la connessione 'activity' a runtime. Per ogni modulo usa:
 ```php
@@ -1465,22 +1167,25 @@ env("DB_PASSWORD_ACTIVITY", $passwordFallback)
 ```
 
 Se le variabili non sono impostate, usa i valori della connessione default (mysql). In testing:
-- **DRY**: stesso DB per tutto (<nome progetto>_data_test)=======
+- **DRY**: stesso DB per tutto (<nome progetto>_data_test)
+
 - **DRY**: stesso DB per tutto (techplanner_data_test)
+
+- **DRY**: stesso DB per tutto (<nome progetto>_data_test)=======
 - **Semplicità**: una sola configurazione DB da gestire
 - **Coerenza**: activity e mysql puntano allo stesso database di test
 
-## Regola
+#### Regola
 
 .env.testing deve avere solo DB_DATABASE, DB_USERNAME, DB_PASSWORD (e DB_DATABASE_USER per modulo User). NON aggiungere DB_*_ACTIVITY.
 
-## Collegamenti
+#### Collegamenti
 
-- [fix01](fix01.txt)
-- [fix02](fix02.txt)
-- [testing-coverage-policy](raccolta-verifiche-parte-c.md#testing-coverage-policy-cea5b8c103)
+- [fix01](../../prompts/fix01.txt)
+- [fix02](../../prompts/fix02.txt)
+- [testing-coverage-policy](raccolta-verifiche-parte-b.md#testing-coverage-policy-cea5b8c103)
 
-## Modelli Activity - $connection obbligatoria
+#### Modelli Activity - $connection obbligatoria
 
 Nei file Activity.php, BaseModel.php, Snapshot.php, StoredEvent.php deve esserci:
 ```php
@@ -1493,131 +1198,27 @@ Regola: fix01. TenantServiceProvider crea la connessione; i modelli la dichiaran
 
 <a id="qmd-setup-aae4857211"></a>
 
-## QMD Setup — Module Activity
+## QMD Setup per Module **Activity**
 
-Fonte `qmd-setup.md`
+Fonte `qmd-setup.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [QMD Setup — Module Activity](#qmd-setup-b64aa36846). Originale: `git cat-file -p bf7161464210232091b3e7c1335a52cae599c69b`.
 
-~~~yaml
-title: "QMD Setup — Module Activity"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [qmd, search, docs, performance]
-related:
-  - ../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# QMD Setup per Module **Activity**
+**Collection Configuration**
 
-## Configurazione QMD per Questo Module
-
-### Collection Configuration
-
-Il progetto usa una collection QMD centralizzata in  che include:
-
-```yaml
-collection:
+```text
   name: fixcity
-  source: docs/wiki  # Include tutti i moduli
-
-paths:
-  include:
-    - docs/wiki/rules/**/*.md
-    - docs/wiki/skills/**/*.md
-    - docs/wiki/commands/**/*.md
-    - docs/wiki/memories/**/*.md
-    - ./laravel/Modules/Activity/docs/wiki/**/*.md  # ← Questo modulo
 ```
-
-### Ricerca Locale vs Globale
-
-**Ricerca locale** (solo questo modulo):
-```bash
-qmd search "<topic>" -c Activity
-# Cerca solo in ./laravel/Modules/Activity/docs/wiki/
-```
-
-**Ricerca globale** (tutto il progetto):
-```bash
-qmd search "<topic>"
-# Cerca in docs/wiki/ + tutti i moduli
-```
-
-### Cache Location
-
-- **Cache path**: ${HOME}/.cache/qmd-cache/
-- **Fuori dal repo**: ✅ OK — non committata
-- **Pulizia cache**: `rm -rf ~/.cache/qmd-cache/`
-
-### Performance Tips
-
-1. **Rebuild index dopo modifiche**:
-```bash
-qmd index rebuild --force
-```
-
-2. **Usa -c per limitare scope**:
-```bash
-qmd search "form" -c Activity   # Solo questo modulo
-```
-
-3. **Evita query troppo generiche** — più specifico = risultati migliori
-
-## Integrazione con l'On-Demand Pattern
-
-```mermaid
-graph TD
-    A[Task Trigger] --> B{Consult<br/>Trigger Map}
-    B -->|Match| C[Load Specific File]
-    B -->|No Match| D[qmd Search]
-    D --> E[BM25 Retrieval]
-    E --> C
-    C --> F[Apply Rule/Skill]
-```
-
-## Troubleshooting
-
-| Problema | Soluzione |
-|----------|-----------|
-| Risultati non aggiornati | `qmd index rebuild --force` |
-| Ricerca lenta | Limita con `-c Activity` |
-| Cache corrotta | `rm -rf ~/.cache/qmd-cache/` |
-
-## Riferimenti
-
-- [Global QMD Config](../qmd.md) (root docs)
-- [Operational Discipline](../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
-- [On-Demand Pattern](raccolta-architettura.md#on-demand-pattern-f9bad3ffd7)
-
----
-*Cache: ~/.cache/qmd-cache/ | Index: ~/.cache/qmd-cache/index*
 
 
 <a id="agent-confidence-protocol-022cefdbef"></a>
 
 ## Massima confidenza agente
 
-Fonte `wiki/agent-confidence-protocol.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Massima confidenza agente"
-type: reference
-status: approved
-tags: [agents, confidence, verification]
-created: "2026-05-26"
-updated: "2026-05-26"
-related:
-  - "../../../../../docs/wiki/rules/agent-confidence-protocol.md"
-qmd: "massima confidenza agente activity"
-~~~
-
-</details>
+Fonte `wiki/agent-confidence-protocol.md` · stato approved
 
 # Massima confidenza agente
 
@@ -1628,24 +1229,19 @@ Checklist locale: issue GitHub, wiki owner, file letti a chunk, gate eseguiti, l
 
 <a id="agents-34947056f5"></a>
 
-## Agenti: wiki Activity
+## AGENTS.md — wiki Activity
 
 Fonte `wiki/agents.md`
 
-<details><summary>Metadati della fonte</summary>
+Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../Xot/docs/wiki/AGENTS.md). Indice di questa wiki: [index.md](../index.md).
 
-~~~yaml
-title: "Agenti: wiki Activity"
-type: reference
-created: 2026-07-01
-updated: 2026-12-16
-~~~
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# AGENTS.md — wiki Activity
+~~~~~~
 
 </details>
-
-# AGENTS.md — wiki Activity
-
-Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#documenti-condensati-a67bf47cb7). Indice di questa wiki: index.md.
 
 
 <a id="agent-confidence-discipline-40df40d419"></a>
@@ -1666,8 +1262,7 @@ related:
   - "../../Xot/docs/wiki/concepts/agent-confidence-discipline.md"
 issue: "https://github.com/provtv/base_ptv_fila5_mono/issues/152"
 qmd: "disciplina agenti per massimizzare la confidenza activity"
-status: superseded
-superseded_by: ../../agent-confidence-discipline.md
+status: approved
 ~~~
 
 </details>
@@ -1683,23 +1278,7 @@ Sintesi: verificare prima di affermare; riprodurre prima di correggere; document
 
 ## Massima confidenza agente
 
-Fonte `wiki/howto/agent-confidence-protocol.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Massima confidenza agente"
-type: reference
-status: approved
-tags: [agents, confidence, verification]
-created: "2026-05-26"
-updated: "2026-05-26"
-related:
-  - "../../../../../../docs/wiki/rules/agent-confidence-protocol.md"
-qmd: "massima confidenza agente activity"
-~~~
-
-</details>
+Fonte `wiki/howto/agent-confidence-protocol.md` · stato approved
 
 # Massima confidenza agente
 
@@ -1714,31 +1293,7 @@ Checklist locale: issue GitHub, wiki owner, file letti a chunk, gate eseguiti, l
 
 Fonte `wiki/howto/agent-edit-discipline.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: agent edit discipline — puntatore
-type: reference
-updated: 2026-05-21
-status: draft
-tags: [docs, activity, wiki]
-qmd: "disciplina edit e qualità (puntatore) activity"
-~~~
-
-</details>
-
-# Disciplina edit e qualità (puntatore)
-
-Stub **DRY**: policy nella wiki di progetto; discussioni GitHub issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124) e [#138](https://github.com/provtv/base_ptv_fila5_mono/issues/138).
-
-## Link operativi
-
-- Regola canonica: [../../../../docs/wiki/rules/validation-post-edit-rule.md](../../../../../../docs/wiki/rules/validation-post-edit-rule.md)
-- How-to issue ↔ wiki: [../../../../docs/wiki/how-to/github-issue-agent-discipline.md](../../../../../../docs/wiki/how-to/github-issue-agent-discipline.md)
-- Context overflow / Autocompact: [../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md](../../../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md)
-- Deduplica docs: [../../../../docs/wiki/how-to/module-docs-deduplication.md](../../../../../../docs/wiki/how-to/module-docs-deduplication.md)
-- Prompt LLM: [../../../../bashscripts/tools/prompts/llm-wiki.txt](../../../../bashscripts/tools/prompts/llm-wiki.txt) §2.1
-- Autocompact thrashing (recovery): [../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md](../../../../../../docs/wiki/how-to/autocompact-thrashing-recovery.md)
+Testo uguale o quasi a [Disciplina edit e qualità (puntatore)](../argomenti/documentazione-e-agenti.md#agent-edit-discipline-c992ed0ba2). Originale: `git cat-file -p de062c2b9dbf154395c5344476e66f9c0bf8fdd3`.
 
 
 <a id="agent-edit-1b90040499"></a>
@@ -1818,62 +1373,35 @@ Stub **DRY**: policy nella wiki di progetto; discussioni GitHub issue [#124](htt
 
 ## Git Conflict Inventory
 
-Fonte `wiki/troubleshooting/git-merge-conflict-inventory.md`
+Fonte `wiki/troubleshooting/git-merge-conflict-inventory.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Git Conflict Inventory](../argomenti/git-e-conflitti.md#git-merge-conflict-inventory-april-3f269392ba). Originale: `git cat-file -p f7d4832d16ebd9957cdd8fcc14ead32b18a71591`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Activity/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-title: "Git Conflict Inventory"
-type: note
-status: draft
-updated: 2026-10-07
-tags: [docs, activity, wiki]
-qmd: "git conflict inventory activity"
-~~~
+Righe presenti solo qui:
+
+
+**Git Conflict Inventory**
+
+
+**Files**
+
+- docs/business-logic-analysis-activity-module.md
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+#### Contenuto unito da `git-merge-conflict-inventory.md`
+### git merge conflict inventory
+~~~~~~
 
 </details>
-
-# Git Conflict Inventory
-
-- Date: 2026-04-28
-- Owner: Modules/Activity
-- Files with conflict markers: 21
-
-## Files
-
-- docs/anti-pattern-model-env-hack.md
-- docs/archive/module-analysis.md
-- docs/business-logic-analysis-activity-module.md
-- docs/business-logic-analysis.md
-- docs/business-logic.md
-- docs/coverage-full.md
-- docs/dual-label-chart-widget-implementation.md
-- docs/env-development-configuration.md
-- docs/errori/subject-id-causer-id-uuid-migration-fix.md
-- docs/filament-5-nested-resources-complete-guide.md
-- docs/filament/archive/filament-v4-icon-size-fix.md
-- docs/filament/filament-v4-icon-size-fix.md
-- docs/index.md
-- docs/jpgraph-class-reference-comprehensive-analysis.md
-- docs/module.md
-- docs/nested-resources.md
-- docs/prd.md
-- docs/roadmap/README.md
-- docs/roadmap/legacy/legacy-roadmap-vision.md
-- docs/simplechartwidget-quality-analysis.md
-- docs/testing.md
-
-## Notes
-
-- Inventory generated from `rg -l "^(<<<<<<<|=======|>>>>>>>)"`.
-- Use this list as a volatile coordination map; re-open each file before editing because other agents may resolve items in parallel.
 
 
 <a id="git-push-dual-remote-e68cf03e81"></a>
 
-## Git push dual-remote Activity (shallow + divergenza laraxot/provtv)
+## Git push dual-remote: modulo Activity
 
-Fonte `wiki/troubleshooting/git-push-dual-remote.md`
+Fonte `wiki/troubleshooting/git-push-dual-remote.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1890,17 +1418,16 @@ issues:
 discussions:
   - https://github.com/provtv/base_ptv_fila5/discussions/204
 related:
-  - "../../multi-org-sync-laraxot-provtv.md"
-  - "../../git-multi-org-sync-handoff.md"
-  - "../../second-brain.md"
+  - "../reference/raccolta-funzionalita-parte-a.md#multi-org-sync-laraxot-provtv-95a6ff3265"
+  - "../reference/raccolta-strumenti.md#git-multi-org-sync-handoff-caa8b356a5"
+  - "../reference/raccolta-funzionalita-parte-b.md#second-brain-b687e71ed3"
   - "../../../../UI/docs/wiki/troubleshooting/git-push-lfs-missing-objects.md"
+status: draft
 ~~~
 
 </details>
 
-# Git push dual-remote — modulo Activity
-
-## Perché
+#### Perché
 
 `Modules/Activity` è un repo git indipendente con due remote:
 
@@ -1909,18 +1436,18 @@ related:
 
 Scopo: tip `dev` **identico** su entrambi (ahead/behind `0 0`), senza force e senza rewrite.
 
-## Come è stato corretto (2026-07-22)
+#### Come è stato corretto (2026-07-22)
 
 Tip finale: **`25ac1e70`** (`merge: allinea provtv/dev in Activity (dual-remote, forward-only)`).
 
-### Sintomi
+##### Sintomi
 
 1. Clone **shallow** → conteggi ahead/behind falsi (es. “ahead 1177”) e rischio `did not receive expected object`.
 2. `laraxot/dev` e `provtv/dev` **divergenti** (commit paralleli con stesso messaggio, SHA diversi) → `non-fast-forward`.
 3. Push FF su un solo remote lasciava l’altro dietro.
-4. Race multi-agente: i tip cambiano in corsa — sempre re-fetch prima di agire.
+4. Race multi-agente: i tip cambiano in corsa: sempre re-fetch prima di agire.
 
-### Fix (ordine)
+##### Fix (ordine)
 
 ```bash
 cd laravel/Modules/Activity
@@ -1934,7 +1461,7 @@ git fetch provtv --deepen=2000
 git fetch laraxot && git status -sb
 # vs laraxot: 0 0
 
-# 3) Integra l’altro org (forward-only — NO rebase cieco, NO force)
+# 3) Integra l’altro org (forward-only: NO rebase cieco, NO force)
 git merge provtv/dev -m "merge: allinea provtv/dev in Activity (dual-remote, forward-only)"
 # conflitti: risolvere a mano; tip↔tip aveva solo fix quality-gate minori
 
@@ -1948,7 +1475,7 @@ git rev-list --left-right --count laraxot/dev...HEAD   # 0 0
 git rev-list --left-right --count provtv/dev...HEAD    # 0 0
 ```
 
-### Esito
+##### Esito
 
 | Remote | Dopo |
 |--------|------|
@@ -1957,15 +1484,15 @@ git rev-list --left-right --count provtv/dev...HEAD    # 0 0
 
 Verifica sessione: entrambi **Everything up-to-date**. Niente LFS in questo modulo (`git lfs ls-files` = 0). Per LFS vedi playbook UI.
 
-### Cosa non fare
+##### Cosa non fare
 
 - `git push --force` / `reset --soft` / `git restore` per “aggiustare”
 - Push su un solo remote lasciando tip divergenti
 - Fidarsi dei conteggi “ahead N” su clone shallow senza deepen
 - Rebase cieco tra org quando ci sono commit paralleli omonimi
 
-## Cross-reference
+#### Cross-reference
 
-- Multi-org: [../../multi-org-sync-laraxot-provtv.md](raccolta-funzionalita-parte-a.md#multi-org-sync-laraxot-provtv-95a6ff3265)
+- Multi-org: [../../multi-org-sync-laraxot-provtv.md](raccolta-funzionalita.md#multi-org-sync-laraxot-provtv-95a6ff3265)
 - Handoff: [../../git-multi-org-sync-handoff.md](raccolta-strumenti.md#git-multi-org-sync-handoff-caa8b356a5)
 - LFS / `--no-thin` (UI SSoT): [../../../../UI/docs/wiki/troubleshooting/git-push-lfs-missing-objects.md](../../../../UI/docs/wiki/troubleshooting/git-push-lfs-missing-objects.md)

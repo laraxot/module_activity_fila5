@@ -12,7 +12,7 @@ qmd: "indice documentazione modulo activity architecture naming debt kebab-case"
 Indice per argomento sotto `Modules/Activity/docs/` (755 file `.md` al 2026-09-03). Vedi [docs-health.md](wiki/reference/raccolta-funzionalita.md#docs-health-886fe905e7).
 Nomi: kebab-case, senza date nel filename ([55-md-conventions](../../../../bashscripts/docs/prompts/55-md-conventions.md)).
 
-Punti di ingresso: [README.md](README.md) (panoramica e quick start), [purpose.md](purpose.md) (perche' il modulo esiste), [philosophy.md](philosophy.md) (audit trail, event sourcing), [rules-index.md](wiki/reference/raccolta-funzionalita-parte-b.md#rules-index-f0aca9f681) (regole operative), [wiki/index.md](wiki/index.md) (second brain: concetti, regole, memorie), [glossary.md](glossary.md) (termini e classi).
+Punti di ingresso: [README.md](README.md) (panoramica e quick start), [purpose.md](wiki/reference/raccolta-funzionalita-parte-a.md#purpose-8379d77865) (perche' il modulo esiste), [philosophy.md](wiki/reference/raccolta-conoscenza-parte-a.md#philosophy-7b0270b522) (audit trail, event sourcing), [rules-index.md](wiki/reference/raccolta-funzionalita-parte-a.md#rules-index-f0aca9f681) (regole operative), [wiki/index.md](wiki/index.md) (second brain: concetti, regole, memorie), [glossary.md](wiki/argomenti/altri-argomenti.md#glossary-d3ab3df725) (termini e classi).
 
 ## Key Features
 - **Activity Logging**: Automatic logging of user and system activities
@@ -34,31 +34,31 @@ The module follows the Laraxot architecture principles:
 - `Activity` - Main activity model
 - `ActivityLog` - Detailed activity logging
 
-- [architecture.md](architecture.md) — architettura generale del modulo.
-- [architecture/structure.md](architecture/structure.md) — organizzazione interna dettagliata.
-- [structure.md](structure.md) — nota: contenuto quasi identico a `architecture/structure.md` (stesso titolo "Modulo Activity", 414 vs 413 righe); vedi Storico.
-- [architecture-rules.md](architecture-rules.md) — puntatore alle regole architetturali generali.
-- [architecture/dedicated-connection.md](architecture/dedicated-connection.md) — pattern corretto per la connessione DB dedicata.
+- [architecture.md](wiki/reference/raccolta-architettura.md#architecture-4e03c430fc) — architettura generale del modulo.
+- [architecture/structure.md](wiki/reference/raccolta-architettura.md#structure-21124eb80b) — organizzazione interna dettagliata.
+- [structure.md](wiki/reference/raccolta-funzionalita-parte-a.md#structure-762facfb81) — nota: contenuto quasi identico a `architecture/structure.md` (stesso titolo "Modulo Activity", 414 vs 413 righe); vedi Storico.
+- [architecture-rules.md](wiki/reference/raccolta-architettura.md#architecture-rules-0166b43811) — puntatore alle regole architetturali generali.
+- [architecture/dedicated-connection.md](wiki/reference/raccolta-architettura.md#dedicated-connection-59823a1dcb) — pattern corretto per la connessione DB dedicata.
 - [contracts-naming.md](wiki/reference/raccolta-architettura.md#contracts-naming-8570a3aea6) — naming e posizionamento dei Contracts.
-- [patterns.md](patterns.md) — pattern architetturali del modulo (PATTERNS.md e' un duplicato per sola maiuscola, vedi Storico).
-- [accessor-delegation-pattern.md](accessor-delegation-pattern.md) — pattern "sacro" di delega degli accessor.
+- [patterns.md](wiki/argomenti/architettura.md#patterns-25969847e2) — pattern architetturali del modulo (PATTERNS.md e' un duplicato per sola maiuscola, vedi Storico).
+- [accessor-delegation-pattern.md](wiki/reference/raccolta-architettura.md#accessor-delegation-pattern-015ad1a796) — pattern "sacro" di delega degli accessor.
 - [actions-convention.md](wiki/reference/raccolta-architettura.md#actions-convention-cc2493b974) — convenzione Actions (Spatie QueueableAction).
-- [queueable-actions.md](queueable-actions.md) — dottrina Queueable Actions nel modulo.
+- [queueable-actions.md](wiki/reference/raccolta-architettura.md#queueable-actions-c2ff2aa791) — dottrina Queueable Actions nel modulo.
 - [actions/list-log-activities-action.md](wiki/reference/raccolta-architettura.md#list-log-activities-action-6c8a67fd3c) — documentazione completa di `ListLogActivitiesAction`.
 - [model-classification.md](wiki/reference/raccolta-architettura.md#model-classification-7fb745de86) — classificazione dei modelli del modulo.
-- [model-factory-seeder-audit.md](model-factory-seeder-audit.md) — audit modelli/factory/seeder.
+- [model-factory-seeder-audit.md](wiki/reference/raccolta-verifiche-parte-a.md#model-factory-seeder-audit-4aea3aa282) — audit modelli/factory/seeder.
 - [third-party-model-patterns.md](wiki/reference/raccolta-architettura.md#third-party-model-patterns-87f4543169) — pattern per modelli di terze parti.
 - [business-logic-overview.md](wiki/reference/raccolta-interfaccia.md#business-logic-overview-08162978a7) — panoramica sintetica della business logic.
-- [business-logic-analysis.md](business-logic-analysis.md) — analisi estesa (392 righe, versione piu' completa; varianti in Storico).
-- [module.md](module.md) — "Modulo Activity - Logging e Event Sourcing" (vedi nota Storico su `module_analysis.md`).
-- [module-analysis.md](module-analysis.md) — analisi comprensiva del modulo (contenuto diverso da `module.md`/`module_analysis.md` nonostante il nome simile — collisione di naming, non duplicato di contenuto).
-- [module-root-hygiene.md](wiki/reference/raccolta-funzionalita-parte-a.md#module-root-hygiene-ef8f5449d8) — perche' la root del modulo resta pulita.
+- [business-logic-analysis.md](wiki/reference/raccolta-funzionalita.md#business-logic-analysis-68cf2e2019) — analisi estesa (392 righe, versione piu' completa; varianti in Storico).
+- [module.md](wiki/reference/raccolta-funzionalita.md#module-3ab378938e) — "Modulo Activity - Logging e Event Sourcing" (vedi nota Storico su `module_analysis.md`).
+- [module-analysis.md](wiki/reference/raccolta-funzionalita.md#module-analysis-987766f69c) — analisi comprensiva del modulo (contenuto diverso da `module.md`/`module_analysis.md` nonostante il nome simile — collisione di naming, non duplicato di contenuto).
+- [module-root-hygiene.md](wiki/reference/raccolta-funzionalita.md#module-root-hygiene-ef8f5449d8) — perche' la root del modulo resta pulita.
 - [module-path-assets-resolution.md](wiki/reference/raccolta-diagnostica.md#module-path-assets-resolution-71a5d700b0) — risoluzione path/assets del modulo.
 - [anti-pattern-model-env-hack.md](anti-pattern-model-env-hack.md) — anti-pattern: logica env-specifica nei model.
 - [anti-pattern-redundant-property-override.md](wiki/reference/raccolta-architettura.md#anti-pattern-redundant-property-override-3c168bc221) — anti-pattern: override ridondante di proprieta'.
 - [concepts/xotbase-never-extend-filament.md](wiki/reference/raccolta-interfaccia.md#xotbase-never-extend-filament-3208a4e383) — mai estendere `Filament\*` direttamente, sempre `XotBase*`.
 - [_integration/filament.md](wiki/reference/raccolta-interfaccia.md#filament-01dfcca7d5) — nota minima con link esterno di confronto pacchetti activity log.
-- [domain-logic.md](wiki/reference/raccolta-funzionalita.md#domain-logic-5dd1b3efa7), [data-models.md](wiki/reference/raccolta-architettura.md#data-models-597474d653), [validation.md](validation.md), [integration.md](wiki/reference/raccolta-funzionalita-parte-a.md#integration-12f4702b8c), [workflows.md](wiki/reference/raccolta-funzionalita-parte-c.md#workflows-56644bf197), [troubleshooting.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) — placeholder vuoti (solo titolo, nessun contenuto); non cancellati, da popolare o rimuovere in un task dedicato.
+- [domain-logic.md](wiki/reference/raccolta-funzionalita.md#domain-logic-5dd1b3efa7), [data-models.md](wiki/reference/raccolta-architettura.md#data-models-597474d653), [validation.md](wiki/reference/raccolta-funzionalita-parte-a.md#validation-28249010c9), [integration.md](wiki/reference/raccolta-funzionalita.md#integration-12f4702b8c), [workflows.md](wiki/reference/raccolta-funzionalita-parte-a.md#workflows-56644bf197), [troubleshooting.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) — placeholder vuoti (solo titolo, nessun contenuto); non cancellati, da popolare o rimuovere in un task dedicato.
 
 ### Services
 - `ActivityService` - Core activity management logic
@@ -72,50 +72,50 @@ The module follows the Laraxot architecture principles:
 activity()->log('User logged in');
 
 - [filament.md](wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd) — nota minima (2 righe).
-- [filament-resources.md](filament-resources.md) — risorse Filament nel modulo (versione piu' estesa, 339 righe; `filament_resources.md` duplicato in Storico).
-- [filament-resource-guidelines.md](filament-resource-guidelines.md) — linee guida risorse (versione piu' estesa, 221 righe; varianti in Storico).
+- [filament-resources.md](wiki/reference/raccolta-interfaccia.md#filament-resources-6175c283df) — risorse Filament nel modulo (versione piu' estesa, 339 righe; `filament_resources.md` duplicato in Storico).
+- [filament-resource-guidelines.md](wiki/reference/raccolta-interfaccia.md#filament-resource-guidelines-cacbc45fe3) — linee guida risorse (versione piu' estesa, 221 righe; varianti in Storico).
 - [filament-5-nested-resources-complete-guide.md](wiki/reference/raccolta-interfaccia.md#filament-5-nested-resources-complete-guide-48dfa34323) — guida completa risorse annidate Filament 5.x.
 - [filament-5-nested-resources.md](wiki/reference/raccolta-interfaccia.md#filament-5-nested-resources-3e7a5637b0) — guida piu' breve, stesso argomento (da valutare fusione con la guida completa, non e' un duplicato letterale).
-- [nested-resources.md](wiki/reference/raccolta-funzionalita-parte-a.md#nested-resources-86d5902fb4) — guida implementazione risorse annidate.
-- [filament-table-architecture.md](filament-table-architecture.md) — la tabella si configura nella classe Table, non nella Page.
+- [nested-resources.md](wiki/reference/raccolta-funzionalita.md#nested-resources-86d5902fb4) — guida implementazione risorse annidate.
+- [filament-table-architecture.md](wiki/reference/raccolta-interfaccia.md#filament-table-architecture-6fd8db3506) — la tabella si configura nella classe Table, non nella Page.
 - [filament-actions-usage.md](wiki/reference/raccolta-interfaccia.md#filament-actions-usage-aa6ebdd4db) — uso delle Filament Actions nel modulo.
 - [filament5-pattern-migration.md](wiki/reference/raccolta-interfaccia.md#filament5-pattern-migration-898bc69744) — migrazione pattern verso Filament 5.
-- [migration-filament.md](migration-filament.md) / [migration-filament-4.md](migration-filament.md) / [migrazione-filament.md](migrazione-filament.md) / [migrazione-filament-4.md](migrazione-filament.md) — stub quasi vuoti (6-7 righe) su migrazione Filament 4; contenuto reale nella guida `guida-migrazione-step-by-step.md`.
-- [guida-migrazione-step-by-step.md](wiki/reference/raccolta-conoscenza.md#guida-migrazione-step-by-step-43b16640f8) — guida step-by-step migrazione Filament 4.
-- [filament-version.md](filament-version.md) — dichiarazione versione Filament del modulo.
-- [filament-errors.md](filament-errors.md) — errori comuni Filament (versione piu' estesa, 330 righe; varianti in Storico).
+- [migration-filament.md](wiki/reference/raccolta-interfaccia.md#migration-filament-c0862b262b) / [migration-filament-4.md](wiki/reference/raccolta-interfaccia.md#migration-filament-c0862b262b) / [migrazione-filament.md](wiki/reference/raccolta-interfaccia.md#migrazione-filament-73d39e7ad7) / [migrazione-filament-4.md](wiki/reference/raccolta-interfaccia.md#migrazione-filament-73d39e7ad7) — stub quasi vuoti (6-7 righe) su migrazione Filament 4; contenuto reale nella guida `guida-migrazione-step-by-step.md`.
+- [guida-migrazione-step-by-step.md](wiki/reference/raccolta-conoscenza-parte-a.md#guida-migrazione-step-by-step-43b16640f8) — guida step-by-step migrazione Filament 4.
+- [filament-version.md](wiki/reference/raccolta-interfaccia.md#filament-version-da0eaa2acc) — dichiarazione versione Filament del modulo.
+- [filament-errors.md](wiki/reference/raccolta-interfaccia.md#filament-errors-43c87feda9) — errori comuni Filament (versione piu' estesa, 330 righe; varianti in Storico).
 - [filament/errors/label-usage-error.md](wiki/reference/raccolta-interfaccia.md#label-usage-error-7c898b6f6b) — mai usare `->label()` nei componenti Filament.
 - [filament/errors/static-instance-method-incompatibility.md](wiki/reference/raccolta-interfaccia.md#static-instance-method-incompatibility-a1f0f3bdcf) — incompatibilita' metodi statici/istanza in Filament.
 - [bugfix-filament-facade-namespace.md](wiki/reference/raccolta-interfaccia.md#bugfix-filament-facade-namespace-a3b8c38b12) — bugfix namespace facade Filament.
-- [bugfix-getTablePage-mixed-return.md](bugfix-gettablepage-mixed-return.md) — bugfix `getTablePage()` ritorna `mixed` (PHPStan).
-- [bugfix-getUrl-signature-mismatch.md](bugfix-geturl-signature-mismatch.md) — bugfix signature `getUrl()` + drift enum/colonne.
-- [filament/filament-v4-icon-size-fix.md](filament/filament-v4-icon-size-fix.md) — fix dimensione icone Filament v4 (versione piu' estesa 138 righe; varianti in Storico).
+- [bugfix-getTablePage-mixed-return.md](wiki/argomenti/errori-risolti.md#bugfix-gettablepage-mixed-return-c4942be2ce) — bugfix `getTablePage()` ritorna `mixed` (PHPStan).
+- [bugfix-getUrl-signature-mismatch.md](wiki/argomenti/errori-risolti.md#bugfix-geturl-signature-mismatch-96a111e9db) — bugfix signature `getUrl()` + drift enum/colonne.
+- [filament/filament-v4-icon-size-fix.md](wiki/reference/raccolta-interfaccia.md#filament-v4-icon-size-fix-aca2c21e98) — fix dimensione icone Filament v4 (versione piu' estesa 138 righe; varianti in Storico).
 - [filament/filament-v4-upgrade-documentation.md](filament/filament-v4-upgrade-documentation.md) — upgrade Filament v4 (varianti in Storico).
-- [filament/archive/filament-v4-icon-size-fix.md](filament/filament-v4-icon-size-fix.md), [filament/archive/filament-v4-upgrade.md](wiki/reference/raccolta-interfaccia.md#filament-v4-upgrade-7cbe068361) — copie archiviate degli stessi documenti (vedi Storico).
-- [list-log-activities-improvements.md](wiki/reference/raccolta-funzionalita-parte-a.md#list-log-activities-improvements-4f68f8b8a2) — miglioramenti UI/UX di `ListLogActivities` (2025-12-04).
-- [activity-log-ui-improvements.md](activity-log-ui-improvements.md) — riepilogo miglioramenti UI/UX log attivita' (documento distinto dal precedente, sovrapposizione di argomento non di contenuto).
-- [ui-ux/activity-log-enhancement.md](wiki/reference/raccolta-funzionalita-parte-b.md#activity-log-enhancement-551cbaba5c) — enhancement UI/UX log attivita'.
+- [filament/archive/filament-v4-icon-size-fix.md](wiki/reference/raccolta-interfaccia.md#filament-v4-icon-size-fix-aca2c21e98), [filament/archive/filament-v4-upgrade.md](wiki/reference/raccolta-interfaccia.md#filament-v4-upgrade-7cbe068361) — copie archiviate degli stessi documenti (vedi Storico).
+- [list-log-activities-improvements.md](wiki/reference/raccolta-funzionalita.md#list-log-activities-improvements-4f68f8b8a2) — miglioramenti UI/UX di `ListLogActivities` (2025-12-04).
+- [activity-log-ui-improvements.md](wiki/reference/raccolta-funzionalita.md#activity-log-ui-improvements-f935a80525) — riepilogo miglioramenti UI/UX log attivita' (documento distinto dal precedente, sovrapposizione di argomento non di contenuto).
+- [ui-ux/activity-log-enhancement.md](wiki/reference/raccolta-funzionalita-parte-a.md#activity-log-enhancement-551cbaba5c) — enhancement UI/UX log attivita'.
 
 ## Report PDF e grafici (JpGraph / html2pdf / chart widget)
 
 - [activity-pdf-reports.md](wiki/reference/raccolta-funzionalita.md#activity-pdf-reports-d7810a19ab) — report PDF del log attivita'.
-- [html2pdf/index.md](html2pdf/index.md) — indice pacchetto html2pdf.
-- [html2pdf/usage.md](html2pdf/usage.md), [html2pdf/advanced.md](html2pdf/advanced.md), [html2pdf/laravel.md](html2pdf/laravel.md), [html2pdf/SECURITY.md](html2pdf/security.md), [html2pdf/styling.md](html2pdf/styling.md) — guide specifiche html2pdf.
-- [charts/README.md](charts/README.md) — integrazione widget Filament per i grafici.
+- [html2pdf/index.md](wiki/reference/raccolta-funzionalita.md#index-186cf443ba) — indice pacchetto html2pdf.
+- [html2pdf/usage.md](wiki/reference/raccolta-funzionalita.md#usage-d586d31a41), [html2pdf/advanced.md](wiki/reference/raccolta-funzionalita.md#advanced-6832084d7e), [html2pdf/laravel.md](wiki/reference/raccolta-funzionalita.md#laravel-fcf9868e36), [html2pdf/SECURITY.md](wiki/reference/raccolta-sicurezza.md#security-dec9d5b1ab), [html2pdf/styling.md](wiki/reference/raccolta-funzionalita.md#styling-b6f1fd2379) — guide specifiche html2pdf.
+- [charts/README.md](wiki/reference/raccolta-interfaccia.md#readme-eb42cbabeb) — integrazione widget Filament per i grafici.
 - [dual-label-chart-widget-implementation.md](wiki/reference/raccolta-interfaccia.md#dual-label-chart-widget-implementation-bb57a3d079) — analisi qualita' `SimpleChartWidget` a doppia etichetta.
 - [simplechartwidget-problems-analysis.md](wiki/reference/raccolta-interfaccia.md#simplechartwidget-problems-analysis-8f98de9ee1) — analisi problemi/miglioramenti UI/UX `SimpleChartWidget`.
-- [simplechartwidget-quality-analysis.md](simplechartwidget-quality-analysis.md) — stub puntatore a documentazione condivisa Themes (vedi sezione puntatori).
-- [jpgraph-guide.md](wiki/reference/raccolta-conoscenza.md#jpgraph-guide-e18a25a590) — guida JpGraph 4.4.2.
+- [simplechartwidget-quality-analysis.md](wiki/reference/raccolta-verifiche-parte-b.md#simplechartwidget-quality-analysis-03be3da0f2) — stub puntatore a documentazione condivisa Themes (vedi sezione puntatori).
+- [jpgraph-guide.md](wiki/reference/raccolta-conoscenza-parte-a.md#jpgraph-guide-e18a25a590) — guida JpGraph 4.4.2.
 - [jpgraph-class-reference-comprehensive-analysis.md](wiki/reference/raccolta-architettura.md#jpgraph-class-reference-comprehensive-analysis-45639cae85) — riferimento classi JpGraph.
-- [jpgraph.md](wiki/reference/raccolta-funzionalita-parte-a.md#jpgraph-f919268e2f) — stub puntatore a documentazione condivisa Themes.
+- [jpgraph.md](wiki/reference/raccolta-funzionalita.md#jpgraph-f919268e2f) — stub puntatore a documentazione condivisa Themes.
 
 ## Event sourcing — teoria e pattern generali
 
-- [module.md](module.md) — vedi sopra (logging + event sourcing).
-- [event-sourcing-duplicate.md](event-sourcing-duplicate.md) — "Event Sourcing in Laravel" (nome storico "duplicate" ma e' l'unica versione con contenuto reale; `event-sourcing.md` e' uno stub puntatore, vedi Storico).
-- [event_sourcing_examples.md](wiki/reference/raccolta-funzionalita-parte-a.md#event-sourcing-examples-21613d9513) — esempi pratici di event sourcing per healthcare (`event-sourcing-examples-duplicate.md` identico, vedi Storico).
-- [event_sourcing_introduction.md](wiki/reference/raccolta-funzionalita-parte-a.md#event-sourcing-introduction-3c57e53df0) — introduzione event sourcing (`event-sourcing-introduction-duplicate.md` variante, vedi Storico).
-- [advanced-event-sourcing-patterns.md](advanced-event-sourcing-patterns.md) — pattern avanzati per applicazioni healthcare (versione piu' estesa 224 righe; 4 varianti quasi identiche in Storico).
+- [module.md](wiki/reference/raccolta-funzionalita.md#module-3ab378938e) — vedi sopra (logging + event sourcing).
+- [event-sourcing-duplicate.md](wiki/reference/raccolta-funzionalita.md#event-sourcing-duplicate-9239194b37) — "Event Sourcing in Laravel" (nome storico "duplicate" ma e' l'unica versione con contenuto reale; `event-sourcing.md` e' uno stub puntatore, vedi Storico).
+- [event_sourcing_examples.md](wiki/reference/raccolta-funzionalita.md#event-sourcing-examples-21613d9513) — esempi pratici di event sourcing per healthcare (`event-sourcing-examples-duplicate.md` identico, vedi Storico).
+- [event_sourcing_introduction.md](wiki/reference/raccolta-funzionalita.md#event-sourcing-introduction-3c57e53df0) — introduzione event sourcing (`event-sourcing-introduction-duplicate.md` variante, vedi Storico).
+- [advanced-event-sourcing-patterns.md](wiki/reference/raccolta-architettura.md#advanced-event-sourcing-patterns-7d105d0e06) — pattern avanzati per applicazioni healthcare (versione piu' estesa 224 righe; 4 varianti quasi identiche in Storico).
 - [advanced-event-sourcings.md](wiki/reference/raccolta-funzionalita.md#advanced-event-sourcings-4e3026aee9) — variante con titolo identico ma nome file diverso (non intercettata dal raggruppamento automatico; contenuto da confrontare con `advanced-event-sourcing-patterns.md`).
 - [guides/archive/event-sourcing.md](guides/archive/event-sourcing.md) — guida completa event sourcing, archiviata (`guides/event-sourcing.md` e `guides/event_sourcing.md` sono stub puntatori vuoti, vedi Storico).
 
@@ -128,40 +128,40 @@ numero con contenuto quasi identico (`introduzione.md`, `architettura.md`, ...).
 serie numerata e' quella da considerare canonica per la lettura sequenziale; gli alias
 sono elencati nello Storico.
 
-- [use_cases/bank/README.md](use_cases/bank/README.md) e [use_cases/bank/index.md](use_cases/bank/index.md) — Larabank: caso d'uso bancario con event sourcing (aggregate, projectors, eventsauce).
-- [use_cases/prediction_market/README.md](use_cases/prediction_market/README.md) e [use_cases/prediction_market/index.md](use_cases/prediction_market/index.md) — prediction market, LMSR, architettura a moduli vs domain.
-- [use_cases/shop/README.md](use_cases/shop/README.md) e [use_cases/shop/index.md](use_cases/shop/index.md) — carrello della spesa event sourced, confronto `laravel-shop-main` vs `command-bus`.
-- [use-cases/tracking-email-sent-schede.md](wiki/reference/raccolta-funzionalita-parte-b.md#tracking-email-sent-schede-5e531aebd7) — caso d'uso: tracking invio email per schede di valutazione (nota: cartella singolare `use-cases/`, distinta da `use_cases/`).
+- [use_cases/bank/README.md](wiki/reference/raccolta-funzionalita-parte-a.md#readme-444aeaf33a) e [use_cases/bank/index.md](wiki/reference/raccolta-funzionalita-parte-a.md#index-584e71d7e8) — Larabank: caso d'uso bancario con event sourcing (aggregate, projectors, eventsauce).
+- [use_cases/prediction_market/README.md](wiki/reference/raccolta-funzionalita-parte-a.md#readme-aefc7e9958) e [use_cases/prediction_market/index.md](wiki/reference/raccolta-funzionalita-parte-a.md#index-c41223de82) — prediction market, LMSR, architettura a moduli vs domain.
+- [use_cases/shop/README.md](wiki/reference/raccolta-funzionalita-parte-a.md#readme-3e3fefbc52) e [use_cases/shop/index.md](wiki/reference/raccolta-funzionalita-parte-a.md#index-80d6835213) — carrello della spesa event sourced, confronto `laravel-shop-main` vs `command-bus`.
+- [use-cases/tracking-email-sent-schede.md](wiki/reference/raccolta-funzionalita-parte-a.md#tracking-email-sent-schede-5e531aebd7) — caso d'uso: tracking invio email per schede di valutazione (nota: cartella singolare `use-cases/`, distinta da `use_cases/`).
 
 ## Testing
 
-- [testing.md](testing.md) — documentazione testing generale del modulo.
+- [testing.md](wiki/reference/raccolta-verifiche-parte-b.md#testing-c7f6993de0) — documentazione testing generale del modulo.
 - [testing-guidelines.md](testing-guidelines.md) — linee guida testing.
-- [testing-rules.md](testing-rules.md) — riepilogo regole di testing.
-- [testing-coverage-policy.md](wiki/reference/raccolta-verifiche-parte-c.md#testing-coverage-policy-cea5b8c103) — policy di coverage.
-- [testing-strategy-implementation.md](wiki/reference/raccolta-verifiche-parte-d.md#testing-strategy-implementation-ccb60761db) — implementazione strategia di test.
-- [testcase.md](testcase.md) — configurazione TestCase.
-- [testing/no-refresh-database-policy.md](wiki/reference/raccolta-verifiche-parte-c.md#no-refresh-database-policy-fcbe504151) — policy: mai `RefreshDatabase` nei test.
-- [testing/snapshot-testing-patterns.md](wiki/reference/raccolta-verifiche-parte-c.md#snapshot-testing-patterns-a7746c2993) — pattern di snapshot testing.
-- [testing/testing-connection-hack.md](wiki/reference/raccolta-verifiche-parte-c.md#testing-connection-hack-2df9969402) — hack di connessione nei test dei model Activity.
-- [testing/test-naming-convention.md](wiki/reference/raccolta-verifiche-parte-c.md#test-naming-convention-e7c33f9a06) — convenzione di naming dei file di test.
-- [architecture/testing-structure-login-analysis.md](wiki/reference/raccolta-verifiche.md#testing-structure-login-analysis-6cb21277c1) — analisi struttura test di login (contenuto quasi identico a `testing-structure-login-analysis.md` in root, vedi Storico).
-- [brainstorm-testcase-architecture.md](brainstorm-testcase-architecture.md) — brainstorm architettura TestCase per moduli Laravel (variante `-2026-06-10` in Storico).
-- [testcase-sqlite-to-mysql-fix.md](wiki/reference/raccolta-verifiche-parte-c.md#testcase-sqlite-to-mysql-fix-8e21309e55) — fix passaggio SQLite→MySQL nei test.
-- [testing-testcase-database-connection-fix.md](wiki/reference/raccolta-verifiche-parte-d.md#testing-testcase-database-connection-fix-e9bff7812a) — fix configurazione connessione DB in TestCase.
-- [aws-test-vs-database-connection.md](aws-test-vs-database-connection.md) — bugfix test AWS vs configurazione connessione DB.
-- [snapshot-test-fix.md](wiki/reference/raccolta-verifiche-parte-c.md#snapshot-test-fix-b28ad82142) — fix test di business logic su snapshot.
-- [stored-event-test-fix.md](wiki/reference/raccolta-verifiche-parte-c.md#stored-event-test-fix-78ed54ea19) — fix test business logic su `StoredEvent`.
-- [test-errors.md](test-errors.md) / [testing-errors-fixes.md](wiki/reference/raccolta-verifiche-parte-d.md#testing-errors-fixes-ada1cb5193) — errori di test e correzioni.
-- [testing-phpstan-progress.md](wiki/reference/raccolta-verifiche-parte-d.md#testing-phpstan-progress-a1645d1d0d) — avanzamento PHPStan lato test.
+- [testing-rules.md](wiki/reference/raccolta-verifiche-parte-b.md#testing-rules-8ae8bc8cc1) — riepilogo regole di testing.
+- [testing-coverage-policy.md](wiki/reference/raccolta-verifiche-parte-b.md#testing-coverage-policy-cea5b8c103) — policy di coverage.
+- [testing-strategy-implementation.md](wiki/reference/raccolta-verifiche-parte-b.md#testing-strategy-implementation-ccb60761db) — implementazione strategia di test.
+- [testcase.md](wiki/reference/raccolta-verifiche-parte-b.md#testcase-2a7a4d73f1) — configurazione TestCase.
+- [testing/no-refresh-database-policy.md](wiki/reference/raccolta-verifiche-parte-b.md#no-refresh-database-policy-fcbe504151) — policy: mai `RefreshDatabase` nei test.
+- [testing/snapshot-testing-patterns.md](wiki/reference/raccolta-verifiche-parte-b.md#snapshot-testing-patterns-a7746c2993) — pattern di snapshot testing.
+- [testing/testing-connection-hack.md](wiki/reference/raccolta-verifiche-parte-b.md#testing-connection-hack-2df9969402) — hack di connessione nei test dei model Activity.
+- [testing/test-naming-convention.md](wiki/reference/raccolta-verifiche-parte-b.md#test-naming-convention-e7c33f9a06) — convenzione di naming dei file di test.
+- [architecture/testing-structure-login-analysis.md](wiki/reference/raccolta-verifiche-parte-b.md#testing-structure-login-analysis-6cb21277c1) — analisi struttura test di login (contenuto quasi identico a `testing-structure-login-analysis.md` in root, vedi Storico).
+- [brainstorm-testcase-architecture.md](wiki/reference/raccolta-verifiche-parte-b.md#brainstorm-testcase-architecture-685e751ebe) — brainstorm architettura TestCase per moduli Laravel (variante `-2026-06-10` in Storico).
+- [testcase-sqlite-to-mysql-fix.md](wiki/reference/raccolta-verifiche-parte-b.md#testcase-sqlite-to-mysql-fix-8e21309e55) — fix passaggio SQLite→MySQL nei test.
+- [testing-testcase-database-connection-fix.md](wiki/reference/raccolta-verifiche-parte-b.md#testing-testcase-database-connection-fix-e9bff7812a) — fix configurazione connessione DB in TestCase.
+- [aws-test-vs-database-connection.md](wiki/reference/raccolta-verifiche-parte-b.md#aws-test-vs-database-connection-e3bc93cbe4) — bugfix test AWS vs configurazione connessione DB.
+- [snapshot-test-fix.md](wiki/reference/raccolta-verifiche-parte-b.md#snapshot-test-fix-b28ad82142) — fix test di business logic su snapshot.
+- [stored-event-test-fix.md](wiki/reference/raccolta-verifiche-parte-b.md#stored-event-test-fix-78ed54ea19) — fix test business logic su `StoredEvent`.
+- [test-errors.md](wiki/reference/raccolta-verifiche-parte-b.md#test-errors-7572cee226) / [testing-errors-fixes.md](wiki/reference/raccolta-verifiche-parte-b.md#testing-errors-fixes-ada1cb5193) — errori di test e correzioni.
+- [testing-phpstan-progress.md](wiki/reference/raccolta-verifiche-parte-b.md#testing-phpstan-progress-a1645d1d0d) — avanzamento PHPStan lato test.
 - [tests/phpstan-pest-fixes.md](tests/phpstan-pest-fixes.md) — risoluzione errori PHPStan nei test Pest.
-- [factory-coverage-report.md](wiki/reference/raccolta-verifiche-parte-b.md#factory-coverage-report-7f4ca4332f) — copertura delle factory.
-- [coverage-analysis.md](wiki/reference/raccolta-verifiche.md#coverage-analysis-b15066dfa2), [coverage-plan.md](coverage-plan.md), [coverage-status.md](wiki/reference/raccolta-verifiche-parte-b.md#coverage-status-354bae70c1), [coverage-coordination-workflow.md](wiki/reference/raccolta-verifiche.md#coverage-coordination-workflow-a93d6cc006) — analisi, piano e stato coverage.
-- [coverage.md](coverage.md) — nota di sessione PHPStan 2026-09-02 (contiene anche un puntatore boilerplate a Themes; il contenuto rilevante e' la nota di sessione in fondo al file).
+- [factory-coverage-report.md](wiki/reference/raccolta-verifiche-parte-a.md#factory-coverage-report-7f4ca4332f) — copertura delle factory.
+- [coverage-analysis.md](wiki/reference/raccolta-verifiche-parte-b.md#coverage-analysis-b15066dfa2), [coverage-plan.md](wiki/reference/raccolta-verifiche-parte-a.md#coverage-plan-b20a86f68f), [coverage-status.md](wiki/reference/raccolta-verifiche-parte-a.md#coverage-status-354bae70c1), [coverage-coordination-workflow.md](wiki/reference/raccolta-verifiche-parte-b.md#coverage-coordination-workflow-a93d6cc006) — analisi, piano e stato coverage.
+- [coverage.md](wiki/reference/raccolta-verifiche-parte-a.md#coverage-24dc28a0db) — nota di sessione PHPStan 2026-09-02 (contiene anche un puntatore boilerplate a Themes; il contenuto rilevante e' la nota di sessione in fondo al file).
 - [coverage-full.md](coverage-full.md) — output esteso (2930 righe) di una run di coverage/PHPStan; da trattare come log grezzo, non come guida.
-- [coverage-clean.md](wiki/reference/raccolta-verifiche.md#coverage-clean-986e892a42) / [coverage_clean.md](wiki/reference/raccolta-verifiche-parte-b.md#coverage-clean-cebbcbcd71) — varianti dello stesso log ripulito (vedi Storico).
-- [login-test-implementation-summary.md](wiki/reference/raccolta-verifiche-parte-b.md#login-test-implementation-summary-8f3c0acef6) — login test implementation summary (versione piu' estesa 429 righe; 4 varianti in Storico).
-- [testing-structure-login-analysis.md](wiki/reference/raccolta-verifiche-parte-d.md#testing-structure-login-analysis-6c5f1c85a9) — vedi sopra.
+- [coverage-clean.md](wiki/reference/raccolta-verifiche-parte-b.md#coverage-clean-986e892a42) / [coverage_clean.md](wiki/reference/raccolta-verifiche-parte-a.md#coverage-clean-cebbcbcd71) — varianti dello stesso log ripulito (vedi Storico).
+- [login-test-implementation-summary.md](wiki/reference/raccolta-verifiche-parte-a.md#login-test-implementation-summary-8f3c0acef6) — login test implementation summary (versione piu' estesa 429 righe; 4 varianti in Storico).
+- [testing-structure-login-analysis.md](wiki/reference/raccolta-verifiche-parte-b.md#testing-structure-login-analysis-6c5f1c85a9) — vedi sopra.
 
 ## Qualita' del codice, PHPStan, PHPMD
 
@@ -176,80 +176,80 @@ sono elencati nello Storico.
 - [phpstan-syntax-fixes.md](phpstan-syntax-fixes.md), [phpstan-baseline-fixes.md](phpstan-baseline-fixes.md), [phpstan-complete-fixes.md](phpstan-complete-fixes.md), [phpstan-tests-corrections.md](phpstan-tests-corrections.md) — correzioni per area.
 - [phpstan-override-fix-roadmap.md](phpstan-override-fix-roadmap.md), [phpstan-roadmap.md](phpstan-roadmap.md), [phpstan-stabilization.md](phpstan-stabilization.md) — roadmap di stabilizzazione.
 - [wiki/concepts/phpstan-module-config-zero.md](wiki/concepts/phpstan-module-config-zero.md), [wiki/concepts/phpstan-pest-discipline.md](wiki/concepts/phpstan-pest-discipline.md) — regole PHPStan modulo/config e disciplina Pest.
-- [wiki/concepts/pest-bootstrap-extend-ignore.md](wiki/reference/raccolta-verifiche-parte-d.md#pest-bootstrap-extend-ignore-7242c43c76) — bootstrap Pest con `pest()->extend()` e ignore inline.
-- Cronologia interventi PHPStan (snapshot puntuali, non duplicati tra loro): [phpstan-activity-fix.md](phpstan-activity-fix.md), [phpstan-analysis-november.md](phpstan-analysis-november.md), [phpstan-compliance-dec.md](phpstan-compliance-dec.md), [phpstan-corrections-january.md](phpstan-corrections-january.md), [phpstan-corrections.md](phpstan-corrections.md), [phpstan-fixes.md](phpstan-fixes.md), [phpstan-fixes-1.md](phpstan-fixes-correzioni-modulo-activity.md), [phpstan-fixes-activity.md](wiki/reference/raccolta-verifiche-parte-c.md#phpstan-fixes-activity-eb871c5d19), [phpstan-fixes-activity-1.md](phpstan-fixes-activity-correzioni-modulo.md).
-- [phpmd-analysis.md](wiki/reference/raccolta-verifiche-parte-b.md#phpmd-analysis-0b5f6ff266) — analisi e fix PHPMD (PHPMD-ANALYSIS.md duplicato maiuscolo, vedi Storico).
-- [phpmd-fixes.md](wiki/reference/raccolta-verifiche-parte-b.md#phpmd-fixes-9f4c35e87d), [phpmd-errors.md](wiki/reference/raccolta-verifiche-parte-b.md#phpmd-errors-7a22ebb6fa) — fix ed errori PHPMD.
-- [phpinsights-errors.md](wiki/reference/raccolta-verifiche-parte-b.md#phpinsights-errors-7cd89d4a01) — errori PHPInsights.
+- [wiki/concepts/pest-bootstrap-extend-ignore.md](wiki/reference/raccolta-verifiche-parte-b.md#pest-bootstrap-extend-ignore-7242c43c76) — bootstrap Pest con `pest()->extend()` e ignore inline.
+- Cronologia interventi PHPStan (snapshot puntuali, non duplicati tra loro): [phpstan-activity-fix.md](phpstan-activity-fix.md), [phpstan-analysis-november.md](wiki/reference/raccolta-verifiche-parte-a.md#phpstan-analysis-november-e8eff6f447), [phpstan-compliance-dec.md](phpstan-compliance-dec.md), [phpstan-corrections-january.md](phpstan-corrections-january.md), [phpstan-corrections.md](phpstan-corrections.md), [phpstan-fixes.md](wiki/reference/raccolta-verifiche-parte-a.md#phpstan-fixes-90094e7873), [phpstan-fixes-1.md](phpstan-fixes-correzioni-modulo-activity.md), [phpstan-fixes-activity.md](wiki/reference/raccolta-verifiche-parte-a.md#phpstan-fixes-activity-eb871c5d19), [phpstan-fixes-activity-1.md](phpstan-fixes-activity-correzioni-modulo.md).
+- [phpmd-analysis.md](wiki/reference/raccolta-verifiche-parte-a.md#phpmd-analysis-0b5f6ff266) — analisi e fix PHPMD (PHPMD-ANALYSIS.md duplicato maiuscolo, vedi Storico).
+- [phpmd-fixes.md](wiki/reference/raccolta-verifiche-parte-a.md#phpmd-fixes-9f4c35e87d), [phpmd-errors.md](wiki/reference/raccolta-verifiche-parte-a.md#phpmd-errors-7a22ebb6fa) — fix ed errori PHPMD.
+- [phpinsights-errors.md](wiki/reference/raccolta-verifiche-parte-a.md#phpinsights-errors-7cd89d4a01) — errori PHPInsights.
 - [cyclomatic-complexity-report.md](wiki/reference/raccolta-funzionalita.md#cyclomatic-complexity-report-021c74e22e) — report complessita' ciclomatica.
-- [code-quality-analysis.md](code-quality-analysis.md) — analisi qualita' del codice (versione piu' estesa 818 righe; varianti in Storico).
-- [code-quality-improvement-report.md](code-quality-improvement-report.md), [code-quality-report.md](code-quality-report.md) — report di miglioramento qualita'.
-- [code-redundancy-audit.md](code-redundancy-audit.md) — audit ridondanza codice.
+- [code-quality-analysis.md](wiki/reference/raccolta-verifiche-parte-b.md#code-quality-analysis-b338575519) — analisi qualita' del codice (versione piu' estesa 818 righe; varianti in Storico).
+- [code-quality-improvement-report.md](wiki/reference/raccolta-verifiche-parte-b.md#code-quality-improvement-report-60ee276c3c), [code-quality-report.md](wiki/reference/raccolta-verifiche-parte-b.md#code-quality-report-8a6fa1e0a7) — report di miglioramento qualita'.
+- [code-redundancy-audit.md](wiki/reference/raccolta-verifiche-parte-b.md#code-redundancy-audit-a490640bbe) — audit ridondanza codice.
 - [duplicate-methods-analysis.md](wiki/reference/raccolta-funzionalita.md#duplicate-methods-analysis-2ce5b65c3c) — analisi metodi duplicati (documento principale in inglese).
-- [metodi-duplicati-analisi.md](metodi-duplicati-analisi.md) — "SUPER MUCCA EDITION", 1098 righe, versione piu' estesa dell'analisi in italiano (varianti in Storico).
-- [duplicate_methods.md](duplicate_methods.md), [duplicate-methods-report.md](duplicate-methods-report.md) — report correlati su metodi con nome duplicato nei moduli/temi.
-- [wiki/concepts/duplicate-method-bodies.md](wiki/concepts/duplicate-method-bodies.md), [wiki/concepts/method-name-homonyms.md](wiki/concepts/method-name-homonyms.md) — censimento corpi/metodi omonimi (wiki, piu' recenti).
-- [redundancy-audit.md](redundancy-audit.md) — audit ridondanza 2026-05-21 (`redundancy-audit-activity.md` e' lo stesso contenuto con nome datato, vedi Storico).
-- [copilot-redundancy-audit.md](copilot-redundancy-audit.md) — audit ridondanza (variante `-2026-05-25` identica, vedi Storico).
-- [consolidation-analysis.md](consolidation-analysis.md) — analisi di consolidamento (CONSOLIDATION_ANALYSIS.md duplicato maiuscolo, vedi Storico).
-- [dry-kiss-analysis.md](dry-kiss-analysis.md) — analisi DRY & KISS (varianti `-latest`/`-.md` identiche, vedi Storico).
-- [dry-kiss.md](dry-kiss.md) — versione piu' corta, stesso argomento.
-- [ottimizzazioni-dry-kiss.md](ottimizzazioni-dry-kiss.md) — ottimizzazioni DRY+KISS (documento distinto, piu' esteso).
-- [optimization-analysis.md](wiki/reference/raccolta-funzionalita-parte-a.md#optimization-analysis-ef2845b0e8), [analisi-ottimizzazioni.md](analisi-ottimizzazioni.md), [ottimizzazioni-correzioni.md](wiki/reference/raccolta-funzionalita-parte-a.md#ottimizzazioni-correzioni-7ef73e62af), [modules-optimization-analysis.md](wiki/reference/raccolta-funzionalita-parte-a.md#modules-optimization-analysis-c0f55b25c0) — quattro audit di ottimizzazione distinti nel tempo, forte sovrapposizione tematica ma non identici: candidati a consolidamento futuro (vedi `task-consolidare-documentazione.md`).
-- [bottlenecks.md](bottlenecks.md) — colli di bottiglia e soluzioni.
-- [query-optimization-analysis.md](query-optimization-analysis.md) — nota: file quasi vuoto (7 righe); il contenuto reale (316 righe) e' in `query_optimization_analysis.md` (vedi Storico).
-- [logging-optimization.md](logging-optimization.md) — ottimizzazione logging (`logging_optimization.md` e' uno stub puntatore vuoto, vedi Storico).
-- [quality-analysis/activity-module-quality-report.md](wiki/reference/raccolta-verifiche-parte-c.md#activity-module-quality-report-dc85b431aa) — report qualita' modulo.
-- [quality-audit.md](quality-audit.md) — audit di qualita'.
-- [quality_report.md](quality_report.md) — quality report (QUALITY_REPORT.md duplicato maiuscolo, vedi Storico).
-- [quality-status.md](quality-status.md) — stato qualita' novembre 2025 (`quality-status-.md` identico, `quality-status-activity-module-november.md` quasi identico, `quality-status-nov.md` e' stub puntatore vuoto; vedi Storico).
-- [psr4-autoloading-fix.md](psr4-autoloading-fix.md) — fix compliance PSR-4.
+- [metodi-duplicati-analisi.md](wiki/reference/raccolta-funzionalita.md#metodi-duplicati-analisi-aba23186d4) — "SUPER MUCCA EDITION", 1098 righe, versione piu' estesa dell'analisi in italiano (varianti in Storico).
+- [duplicate_methods.md](wiki/reference/raccolta-funzionalita.md#duplicate-methods-c6d1b33d8d), [duplicate-methods-report.md](wiki/reference/raccolta-funzionalita.md#duplicate-methods-report-d6ff6cdb6d) — report correlati su metodi con nome duplicato nei moduli/temi.
+- [wiki/concepts/duplicate-method-bodies.md](wiki/reference/raccolta-conoscenza-parte-a.md#duplicate-method-bodies-c883e659c6), [wiki/concepts/method-name-homonyms.md](wiki/reference/raccolta-conoscenza-parte-a.md#method-name-homonyms-baee367848) — censimento corpi/metodi omonimi (wiki, piu' recenti).
+- [redundancy-audit.md](wiki/reference/raccolta-verifiche-parte-b.md#redundancy-audit-f3b78cc8fc) — audit ridondanza 2026-05-21 (`redundancy-audit-activity.md` e' lo stesso contenuto con nome datato, vedi Storico).
+- [copilot-redundancy-audit.md](wiki/reference/raccolta-verifiche-parte-b.md#copilot-redundancy-audit-62abfb03e3) — audit ridondanza (variante `-2026-05-25` identica, vedi Storico).
+- [consolidation-analysis.md](wiki/argomenti/documentazione-e-agenti.md#consolidation-analysis-5b8ef33d44) — analisi di consolidamento (CONSOLIDATION_ANALYSIS.md duplicato maiuscolo, vedi Storico).
+- [dry-kiss-analysis.md](wiki/reference/raccolta-funzionalita.md#dry-kiss-analysis-91afb28b93) — analisi DRY & KISS (varianti `-latest`/`-.md` identiche, vedi Storico).
+- [dry-kiss.md](wiki/reference/raccolta-funzionalita.md#dry-kiss-ed9fed8ff9) — versione piu' corta, stesso argomento.
+- [ottimizzazioni-dry-kiss.md](wiki/reference/raccolta-funzionalita.md#ottimizzazioni-dry-kiss-bc9cb8fe60) — ottimizzazioni DRY+KISS (documento distinto, piu' esteso).
+- [optimization-analysis.md](wiki/reference/raccolta-funzionalita.md#optimization-analysis-ef2845b0e8), [analisi-ottimizzazioni.md](wiki/reference/raccolta-funzionalita.md#analisi-ottimizzazioni-5ab2c2afd0), [ottimizzazioni-correzioni.md](wiki/reference/raccolta-funzionalita.md#ottimizzazioni-correzioni-7ef73e62af), [modules-optimization-analysis.md](wiki/reference/raccolta-funzionalita.md#modules-optimization-analysis-c0f55b25c0) — quattro audit di ottimizzazione distinti nel tempo, forte sovrapposizione tematica ma non identici: candidati a consolidamento futuro (vedi `task-consolidare-documentazione.md`).
+- [bottlenecks.md](wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51) — colli di bottiglia e soluzioni.
+- [query-optimization-analysis.md](wiki/reference/raccolta-funzionalita-parte-a.md#query-optimization-analysis-54448bb92d) — nota: file quasi vuoto (7 righe); il contenuto reale (316 righe) e' in `query_optimization_analysis.md` (vedi Storico).
+- [logging-optimization.md](wiki/reference/raccolta-funzionalita.md#logging-optimization-82700c0f91) — ottimizzazione logging (`logging_optimization.md` e' uno stub puntatore vuoto, vedi Storico).
+- [quality-analysis/activity-module-quality-report.md](wiki/reference/raccolta-verifiche-parte-b.md#activity-module-quality-report-dc85b431aa) — report qualita' modulo.
+- [quality-audit.md](wiki/reference/raccolta-verifiche-parte-b.md#quality-audit-4f847766f7) — audit di qualita'.
+- [quality_report.md](wiki/argomenti/qualita-del-codice.md#quality-report-cafe163515) — quality report (QUALITY_REPORT.md duplicato maiuscolo, vedi Storico).
+- [quality-status.md](wiki/reference/raccolta-verifiche-parte-b.md#quality-status-ffc3f94bc5) — stato qualita' novembre 2025 (`quality-status-.md` identico, `quality-status-activity-module-november.md` quasi identico, `quality-status-nov.md` e' stub puntatore vuoto; vedi Storico).
+- [psr4-autoloading-fix.md](wiki/reference/raccolta-funzionalita-parte-a.md#psr4-autoloading-fix-51dce86ef5) — fix compliance PSR-4.
 - [case-variant-collisions.md](wiki/reference/raccolta-funzionalita.md#case-variant-collisions-c048a665e8) — collisioni di nome file per sola differenza di maiuscole nel codice PHP del modulo (documento gemello di questo problema, ma sui sorgenti, non sui docs).
-- [ponytail-audit-over-engineering.md](ponytail-audit-over-engineering.md) e [wiki/concepts/ponytail-audit.md](wiki/concepts/ponytail-audit.md) — audit over-engineering.
+- [ponytail-audit-over-engineering.md](wiki/reference/raccolta-verifiche-parte-b.md#ponytail-audit-over-engineering-3b0962b141) e [wiki/concepts/ponytail-audit.md](wiki/reference/raccolta-verifiche-parte-b.md#ponytail-audit-d481ec70c6) — audit over-engineering.
 
 ## Errori noti e troubleshooting
 
-- [errors-and-fixes.md](errors-and-fixes.md) — errori rilevati e soluzioni.
-- [errori/attributerawvalues-null-firstorcreate.md](errori/attributerawvalues-null-firstorcreate.md) — errore `attributeRawValues` null durante `firstOrCreate`.
-- [errori/duplicate-entry-accessor-save.md](errori/duplicate-entry-accessor-save.md) — errore duplicate entry durante l'activity log.
-- [errori/modulo-disabilitato.md](errori/modulo-disabilitato.md) — errore modulo Activity disabilitato.
+- [errors-and-fixes.md](wiki/reference/raccolta-diagnostica.md#errors-and-fixes-90873155ea) — errori rilevati e soluzioni.
+- [errori/attributerawvalues-null-firstorcreate.md](wiki/reference/raccolta-diagnostica.md#attributerawvalues-null-firstorcreate-034724d6c9) — errore `attributeRawValues` null durante `firstOrCreate`.
+- [errori/duplicate-entry-accessor-save.md](wiki/reference/raccolta-diagnostica.md#duplicate-entry-accessor-save-9774726864) — errore duplicate entry durante l'activity log.
+- [errori/modulo-disabilitato.md](wiki/reference/raccolta-diagnostica.md#modulo-disabilitato-24aaa2d565) — errore modulo Activity disabilitato.
 - [errori/no-hint-path-defined.md](wiki/reference/raccolta-diagnostica.md#no-hint-path-defined-52f4bfed30) — errore "No hint path defined for [activity]".
-- [errori/route-method-does-not-exist.md](errori/route-method-does-not-exist.md) — errore `::route` non esiste.
-- [troubleshooting/properties-vuote-activity-log.md](troubleshooting/properties-vuote-activity-log.md) — troubleshooting properties vuote nel log.
-- [filament-errors.md](filament-errors.md) — vedi sezione Filament.
+- [errori/route-method-does-not-exist.md](wiki/reference/raccolta-diagnostica.md#route-method-does-not-exist-9f7e4c603b) — errore `::route` non esiste.
+- [troubleshooting/properties-vuote-activity-log.md](wiki/reference/raccolta-diagnostica.md#properties-vuote-activity-log-d0e8b02755) — troubleshooting properties vuote nel log.
+- [filament-errors.md](wiki/reference/raccolta-interfaccia.md#filament-errors-43c87feda9) — vedi sezione Filament.
 - [codex-error-fix.md](wiki/reference/raccolta-diagnostica.md#codex-error-fix-f27ee691d0) — stub puntatore a documentazione condivisa Themes.
-- [wiki/troubleshooting/git-push-dual-remote.md](wiki/troubleshooting/git-push-dual-remote.md) — troubleshooting push su doppio remote.
+- [wiki/troubleshooting/git-push-dual-remote.md](wiki/reference/raccolta-strumenti.md#git-push-dual-remote-e68cf03e81) — troubleshooting push su doppio remote.
 
 ## Roadmap e prodotto
 
-- [roadmap/README.md](roadmap/README.md) — roadmap del modulo (entry point principale).
-- [roadmap.md](roadmap.md) — "Roadmap Modulo Activity - Audit Trail & Intelligence" (documento distinto).
-- [roadmap-vision.md](roadmap-vision.md) — roadmap completa 2026 (527 righe).
-- [roadmap-miglioramenti.md](roadmap-miglioramenti.md), [cosa-migliorare.md](cosa-migliorare.md) — cosa migliorare (visione).
-- [roadmap-and-issues.md](roadmap-and-issues.md) — roadmap e ottimizzazioni.
-- [roadmap/index.md](roadmap/index.md) — indice della serie numerata `roadmap/01-current-state.md` … `roadmap/05-risks.md` (`roadmap/00-index.md` e' duplicato, vedi Storico). La serie numerata ha alias senza numero con contenuto identico (`roadmap/current-state.md`, `roadmap/goals.md`, `roadmap/workstreams.md`, `roadmap/milestones.md`, `roadmap/risks.md`, `roadmap/now.md`, `roadmap/next.md`, `roadmap/later.md`, `roadmap/overview.md`) — vedi Storico.
-- [roadmap/legacy-roadmap.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#legacy-roadmap-9e5b0f5a5c) — roadmap legacy, gia' marcata come tale.
-- [roadmap/acceptance-criteria.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#acceptance-criteria-74aafe3c5f), [roadmap/dependencies.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#dependencies-2a44bdd0ac), [roadmap/metrics.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#metrics-385ed1e6f5), [roadmap/phases.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#phases-81f59e1e87), [roadmap/quality.md](roadmap/quality.md), [roadmap/vision.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#vision-319851775c) — sezioni tematiche della roadmap.
+- [roadmap/README.md](wiki/reference/raccolta-storie-e-requisiti.md#readme-c274e4859c) — roadmap del modulo (entry point principale).
+- [roadmap.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4) — "Roadmap Modulo Activity - Audit Trail & Intelligence" (documento distinto).
+- [roadmap-vision.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-vision-8f3d56feca) — roadmap completa 2026 (527 righe).
+- [roadmap-miglioramenti.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-miglioramenti-0dec695414), [cosa-migliorare.md](wiki/reference/raccolta-funzionalita.md#cosa-migliorare-ba0501b14d) — cosa migliorare (visione).
+- [roadmap-and-issues.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-and-issues-94626972c0) — roadmap e ottimizzazioni.
+- [roadmap/index.md](wiki/argomenti/prodotto-e-roadmap.md#index-b9770007b1) — indice della serie numerata `roadmap/01-current-state.md` … `roadmap/05-risks.md` (`roadmap/00-index.md` e' duplicato, vedi Storico). La serie numerata ha alias senza numero con contenuto identico (`roadmap/current-state.md`, `roadmap/goals.md`, `roadmap/workstreams.md`, `roadmap/milestones.md`, `roadmap/risks.md`, `roadmap/now.md`, `roadmap/next.md`, `roadmap/later.md`, `roadmap/overview.md`) — vedi Storico.
+- [roadmap/legacy-roadmap.md](wiki/reference/raccolta-storie-e-requisiti.md#legacy-roadmap-9e5b0f5a5c) — roadmap legacy, gia' marcata come tale.
+- [roadmap/acceptance-criteria.md](wiki/reference/raccolta-storie-e-requisiti.md#acceptance-criteria-74aafe3c5f), [roadmap/dependencies.md](wiki/reference/raccolta-storie-e-requisiti.md#dependencies-2a44bdd0ac), [roadmap/metrics.md](wiki/reference/raccolta-storie-e-requisiti.md#metrics-385ed1e6f5), [roadmap/phases.md](wiki/reference/raccolta-storie-e-requisiti.md#phases-81f59e1e87), [roadmap/quality.md](wiki/reference/raccolta-storie-e-requisiti.md#quality-15f87b2da9), [roadmap/vision.md](wiki/reference/raccolta-storie-e-requisiti.md#vision-319851775c) — sezioni tematiche della roadmap.
 - `roadmap/tasks/` (enhanced-activity-filtering, gdpr-compliance-enhancement, realtime-monitoring-dashboard): i tre file non esistono piu' (rimossi nel commit `7e00cedf` del 2026-10-08, verificato 2026-10-14); recuperabili con `git show 7e00cedf^:docs/roadmap/tasks/<nome>.md`.
-- [development/roadmap.md](development/roadmap.md) — roadmap orientata allo sviluppo (documento distinto da `roadmap/README.md`).
-- [stabilization-roadmap.md](stabilization-roadmap.md) — roadmap di stabilizzazione.
-- [prd.md](prd.md) — PRD del modulo.
-- [product-requirements.md](wiki/reference/raccolta-funzionalita-parte-b.md#product-requirements-5109dfdff4) — product requirements document esteso.
-- [product-roadmap.md](product-roadmap.md) — product roadmap (product_roadmap.md/product_roadmap.md duplicati, vedi Storico).
-- [product-strategy.md](product-strategy.md) — product strategy (varianti maiuscole/underscore in Storico).
-- [product-launch-plan.md](product-launch-plan.md) — piano di lancio (varianti in Storico).
-- [launch-plan.md](wiki/reference/raccolta-funzionalita-parte-a.md#launch-plan-022a725e18) — piano di lancio sintetico (documento distinto, molto piu' corto).
-- [tech-spec.md](wiki/reference/raccolta-funzionalita-parte-b.md#tech-spec-f13ef1e743) — technical specification (TECH_SPEC.md duplicato maiuscolo, vedi Storico).
-- [sprint-planning-meeting.md](sprint-planning-meeting.md) — verbale sprint planning.
-- [sprint_planning.md](sprint_planning.md) — sprint planning esteso (sprint_planning.md duplicato, `sprint-planning.md` e' una versione molto piu' corta dello stesso argomento, vedi Storico).
-- [user-research.md](user-research.md) / [user_research.md](user_research.md) — user research (versione estesa in underscore, 101 righe; vedi Storico).
-- [release-marketing-standard.md](release-marketing-standard.md) — standard release/README marketing.
-- [readme-en.md](readme-en.md) — presentazione in inglese del modulo.
-- [readme-update.md](readme-update.md) — aggiornamento README, sezione testing (readme_update.md duplicato, vedi Storico).
+- [development/roadmap.md](wiki/reference/raccolta-storie-e-requisiti.md#roadmap-9733d1b51b) — roadmap orientata allo sviluppo (documento distinto da `roadmap/README.md`).
+- [stabilization-roadmap.md](wiki/reference/raccolta-storie-e-requisiti.md#stabilization-roadmap-fbe04c47fa) — roadmap di stabilizzazione.
+- [prd.md](wiki/reference/raccolta-funzionalita.md#prd-6e41214146) — PRD del modulo.
+- [product-requirements.md](wiki/reference/raccolta-funzionalita.md#product-requirements-5109dfdff4) — product requirements document esteso.
+- [product-roadmap.md](wiki/reference/raccolta-storie-e-requisiti.md#product-roadmap-9f2205f37a) — product roadmap (product_roadmap.md/product_roadmap.md duplicati, vedi Storico).
+- [product-strategy.md](wiki/reference/raccolta-funzionalita.md#product-strategy-cf7b020e8f) — product strategy (varianti maiuscole/underscore in Storico).
+- [product-launch-plan.md](wiki/reference/raccolta-funzionalita.md#product-launch-plan-bcc5aa03ad) — piano di lancio (varianti in Storico).
+- [launch-plan.md](wiki/reference/raccolta-funzionalita.md#launch-plan-022a725e18) — piano di lancio sintetico (documento distinto, molto piu' corto).
+- [tech-spec.md](wiki/reference/raccolta-funzionalita-parte-a.md#tech-spec-f13ef1e743) — technical specification (TECH_SPEC.md duplicato maiuscolo, vedi Storico).
+- [sprint-planning-meeting.md](wiki/reference/raccolta-storie-e-requisiti.md#sprint-planning-meeting-44941cb7d2) — verbale sprint planning.
+- [sprint_planning.md](wiki/reference/raccolta-storie-e-requisiti.md#sprint-planning-785295358b) — sprint planning esteso (sprint_planning.md duplicato, `sprint-planning.md` e' una versione molto piu' corta dello stesso argomento, vedi Storico).
+- [user-research.md](wiki/reference/raccolta-funzionalita-parte-a.md#user-research-5e269cacf7) / [user_research.md](wiki/reference/raccolta-funzionalita-parte-a.md#user-research-48c8d57f4a) — user research (versione estesa in underscore, 101 righe; vedi Storico).
+- [release-marketing-standard.md](wiki/reference/raccolta-funzionalita-parte-a.md#release-marketing-standard-742b16730d) — standard release/README marketing.
+- [readme-en.md](wiki/reference/raccolta-funzionalita-parte-a.md#readme-en-38825943c4) — presentazione in inglese del modulo.
+- [readme-update.md](wiki/reference/raccolta-funzionalita-parte-a.md#readme-update-4f040510e7) — aggiornamento README, sezione testing (readme_update.md duplicato, vedi Storico).
 
 ## BMAD — Epic e Story
 
-- [epics/activity-epics-and-stories.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#activity-epics-and-stories-382b968c79) — epic e user story del modulo.
+- [epics/activity-epics-and-stories.md](wiki/reference/raccolta-storie-e-requisiti.md#activity-epics-and-stories-382b968c79) — epic e user story del modulo.
 - [stories/01.08.connection-property-safety.story.md](stories/01.08.connection-property-safety.story.md)
 - [stories/16-3-restore-corrupted-var-docblocks.md](stories/16-3-restore-corrupted-var-docblocks.md)
 - [stories/3.7.gdpr-export.story.md](stories/3.7.gdpr-export.story.md)
@@ -267,8 +267,8 @@ sono elencati nello Storico.
 ## Task e backlog dettagliato
 
 - `tasks/` (36 file: `tasks-index.md`, `001`..`005`, `activity-ai-detection`, `activity-filament-v5`, `cleanup-activity-docs`, `documentation/*`, `features/*`, `refactoring/*`, `testing/*`): la cartella non contiene piu' nessun `.md` (rimossa nel commit `7e00cedf` del 2026-10-08, verificato 2026-10-14; resta un solo file `.lock`). Ogni file e' recuperabile con `git show 7e00cedf^:docs/tasks/<percorso>`. I link a questi file sono stati tolti da questo elenco.
-- [task-consolidare-documentazione.md](wiki/reference/raccolta-funzionalita-parte-b.md#task-consolidare-documentazione-1646e9da81) — task gemello nella root di `docs/` (30% completo secondo il file stesso).
-- [task-migliorare-report-pdf.md](wiki/reference/raccolta-funzionalita-parte-b.md#task-migliorare-report-pdf-0693d0cc5f), [task-ridurre-phpstan-test.md](wiki/reference/raccolta-verifiche-parte-c.md#task-ridurre-phpstan-test-657daf689c) — altri task nella root di `docs/`.
+- [task-consolidare-documentazione.md](wiki/reference/raccolta-funzionalita-parte-a.md#task-consolidare-documentazione-1646e9da81) — task gemello nella root di `docs/` (30% completo secondo il file stesso).
+- [task-migliorare-report-pdf.md](wiki/reference/raccolta-funzionalita-parte-a.md#task-migliorare-report-pdf-0693d0cc5f), [task-ridurre-phpstan-test.md](wiki/reference/raccolta-verifiche-parte-b.md#task-ridurre-phpstan-test-657daf689c) — altri task nella root di `docs/`.
 
 Le voci `tasks/` rimosse sopra avevano lo stesso template ma contenuto distinto; i tre file `task-*.md` della radice di `docs/` esistono ancora.
 
@@ -279,95 +279,95 @@ tematico gia' mantenuto: [wiki/index.md](wiki/index.md) (concetti, regole, memor
 troubleshooting, integrazioni, fonti). Punti di rilievo:
 
 - [wiki/README.md](wiki/README.md) — introduzione al wiki di modulo.
-- [wiki/overview.md](wiki/reference/raccolta-interfaccia.md#overview-a7c4ded483), [wiki/overviews/completion-status.md](wiki/overviews/completion-status.md) — panoramica e stato di completamento.
-- [wiki/concepts/index.md](wiki/concepts/index.md) — indice dei concetti (index.md duplicato maiuscolo, vedi Storico).
-- [wiki/concepts/xotbase-resource-zen-pattern.md](wiki/reference/raccolta-architettura.md#xotbase-resource-zen-pattern-a36b3b0bb7), [wiki/concepts/queueable-action-execute-entrypoint.md](wiki/concepts/queueable-action-execute-entrypoint.md), [wiki/concepts/queueable-action-trait-mandatory.md](wiki/concepts/queueable-action-trait-mandatory.md) — pattern architetturali chiave.
-- [wiki/concepts/activity-domain-focus.md](wiki/reference/raccolta-conoscenza.md#activity-domain-focus-38490dd38b), [wiki/concepts/activity-migration-ownership.md](wiki/reference/raccolta-architettura.md#activity-migration-ownership-94aad52f3b), [wiki/concepts/activity-log-attribute-changes-column.md](wiki/concepts/activity-log-attribute-changes-column.md), [wiki/concepts/activity-log-single-migration-contract.md](wiki/concepts/activity-log-single-migration-contract.md) — regole di dominio specifiche Activity.
-- [wiki/concepts/spatie-activitylog-module-dependency.md](wiki/concepts/spatie-activitylog-module-dependency.md), [wiki/concepts/package-ownership-event-sourcing.md](wiki/reference/raccolta-conoscenza-parte-a.md#package-ownership-event-sourcing-8f84fbe92c) — ownership pacchetti.
-- [wiki/concepts/testcase-hierarchy-architecture.md](wiki/concepts/testcase-hierarchy-architecture.md), [wiki/memories/testcase-hierarchy-decision.md](wiki/memories/testcase-hierarchy-decision.md) — decisione architetturale TestCase (variante datata `-2026-06-10` identica in Storico).
-- [wiki/concepts/no-app-support-queueable-actions.md](wiki/concepts/no-app-support-queueable-actions.md), [wiki/concepts/no-services-no-support-queueable-actions.md](wiki/reference/raccolta-architettura.md#no-services-no-support-queueable-actions-5a3c50107f) — divieto `Services`/`Support`, solo Actions.
-- [wiki/concepts/schemas-tables-pattern.md](wiki/concepts/schemas-tables-pattern.md), [wiki/concepts/model-migration-seeder-rule.md](wiki/concepts/model-migration-seeder-rule.md) — regola 1 modello = 1 migration + 1 seeder.
-- [wiki/concepts/second-brain-local-discipline.md](wiki/concepts/second-brain-local-discipline.md), [wiki/concepts/context-mode-activity-discipline.md](wiki/concepts/context-mode-activity-discipline.md), [wiki/concepts/context-overflow-prevention.md](wiki/reference/raccolta-conoscenza-parte-a.md#context-overflow-prevention-4338d12e44) — disciplina agente e contesto.
-- [wiki/concepts/claude-audit-static.md](wiki/concepts/claude-audit-static.md), [wiki/concepts/ponytail-audit.md](wiki/concepts/ponytail-audit.md) — audit statici.
-- [wiki/concepts/composer-root-minimal-nwidart.md](wiki/reference/raccolta-conoscenza-parte-a.md#composer-root-minimal-nwidart-c5951a656e), [wiki/concepts/organizzativa-money.md](wiki/reference/raccolta-conoscenza-parte-a.md#organizzativa-money-a937a371c7), [wiki/concepts/jpgraph-guide.md](wiki/reference/raccolta-conoscenza-parte-a.md#jpgraph-guide-40fec0fb77) (variante di `jpgraph-guide.md` in root), [wiki/concepts/duplicate-method-bodies.md](wiki/concepts/duplicate-method-bodies.md), [wiki/concepts/method-name-homonyms.md](wiki/concepts/method-name-homonyms.md), [wiki/concepts/phpstan-compliance.md](wiki/concepts/phpstan-compliance.md), [wiki/concepts/phpstan-module-config-zero.md](wiki/concepts/phpstan-module-config-zero.md), [wiki/concepts/phpstan-pest-discipline.md](wiki/concepts/phpstan-pest-discipline.md), [wiki/concepts/pest-bootstrap-extend-ignore.md](wiki/reference/raccolta-verifiche-parte-d.md#pest-bootstrap-extend-ignore-7242c43c76), [wiki/concepts/testing.md](wiki/concepts/testing.md) — vari concetti puntuali.
-- [wiki/rules/index.md](wiki/rules/index.md) (index.md duplicato, Storico), [wiki/rules/best-practices.md](wiki/rules/best-practices.md), [wiki/rules/queueable-action-execute-entrypoint.md](wiki/reference/raccolta-architettura.md#queueable-action-execute-entrypoint-f4f685020c).
-- [wiki/skills/index.md](wiki/skills/index.md), [wiki/commands/index.md](wiki/commands/index.md), [wiki/memories/index.md](wiki/memories/index.md) — indici delle rispettive sotto-sezioni (ognuno con gemello index.md maiuscolo, vedi Storico).
+- [wiki/overview.md](wiki/reference/raccolta-interfaccia.md#overview-a7c4ded483), [wiki/overviews/completion-status.md](wiki/reference/raccolta-interfaccia.md#completion-status-3b20579c65) — panoramica e stato di completamento.
+- [wiki/concepts/index.md](wiki/reference/raccolta-conoscenza-parte-a.md#index-8b9cfb3d76) — indice dei concetti (index.md duplicato maiuscolo, vedi Storico).
+- [wiki/concepts/xotbase-resource-zen-pattern.md](wiki/reference/raccolta-architettura.md#xotbase-resource-zen-pattern-a36b3b0bb7), [wiki/concepts/queueable-action-execute-entrypoint.md](wiki/reference/raccolta-architettura.md#queueable-action-execute-entrypoint-fdf71edc8e), [wiki/concepts/queueable-action-trait-mandatory.md](wiki/reference/raccolta-architettura.md#queueable-action-trait-mandatory-bd87d37d25) — pattern architetturali chiave.
+- [wiki/concepts/activity-domain-focus.md](wiki/reference/raccolta-conoscenza-parte-a.md#activity-domain-focus-38490dd38b), [wiki/concepts/activity-migration-ownership.md](wiki/reference/raccolta-architettura.md#activity-migration-ownership-94aad52f3b), [wiki/concepts/activity-log-attribute-changes-column.md](wiki/reference/raccolta-conoscenza-parte-a.md#activity-log-attribute-changes-column-b19101b025), [wiki/concepts/activity-log-single-migration-contract.md](wiki/concepts/activity-log-single-migration-contract.md) — regole di dominio specifiche Activity.
+- [wiki/concepts/spatie-activitylog-module-dependency.md](wiki/reference/raccolta-conoscenza-parte-a.md#spatie-activitylog-module-dependency-6e54d161d1), [wiki/concepts/package-ownership-event-sourcing.md](wiki/reference/raccolta-conoscenza-parte-a.md#package-ownership-event-sourcing-8f84fbe92c) — ownership pacchetti.
+- [wiki/concepts/testcase-hierarchy-architecture.md](wiki/reference/raccolta-verifiche-parte-b.md#testcase-hierarchy-architecture-12ac0a4277), [wiki/memories/testcase-hierarchy-decision.md](wiki/reference/raccolta-verifiche-parte-b.md#testcase-hierarchy-decision-e9551a9b04) — decisione architetturale TestCase (variante datata `-2026-06-10` identica in Storico).
+- [wiki/concepts/no-app-support-queueable-actions.md](wiki/reference/raccolta-architettura.md#no-app-support-queueable-actions-1051fd06fd), [wiki/concepts/no-services-no-support-queueable-actions.md](wiki/reference/raccolta-architettura.md#no-services-no-support-queueable-actions-5a3c50107f) — divieto `Services`/`Support`, solo Actions.
+- [wiki/concepts/schemas-tables-pattern.md](wiki/reference/raccolta-architettura.md#schemas-tables-pattern-dd855b94fe), [wiki/concepts/model-migration-seeder-rule.md](wiki/reference/raccolta-architettura.md#model-migration-seeder-rule-d3e2ee0c7c) — regola 1 modello = 1 migration + 1 seeder.
+- [wiki/concepts/second-brain-local-discipline.md](wiki/reference/raccolta-conoscenza-parte-a.md#second-brain-local-discipline-3dfc91984d), [wiki/concepts/context-mode-activity-discipline.md](wiki/reference/raccolta-conoscenza-parte-a.md#context-mode-activity-discipline-ab5879fd9a), [wiki/concepts/context-overflow-prevention.md](wiki/reference/raccolta-conoscenza-parte-a.md#context-overflow-prevention-4338d12e44) — disciplina agente e contesto.
+- [wiki/concepts/claude-audit-static.md](wiki/concepts/claude-audit-static.md), [wiki/concepts/ponytail-audit.md](wiki/reference/raccolta-verifiche-parte-b.md#ponytail-audit-d481ec70c6) — audit statici.
+- [wiki/concepts/composer-root-minimal-nwidart.md](wiki/reference/raccolta-conoscenza-parte-a.md#composer-root-minimal-nwidart-c5951a656e), [wiki/concepts/organizzativa-money.md](wiki/reference/raccolta-conoscenza-parte-a.md#organizzativa-money-a937a371c7), [wiki/concepts/jpgraph-guide.md](wiki/reference/raccolta-conoscenza-parte-a.md#jpgraph-guide-40fec0fb77) (variante di `jpgraph-guide.md` in root), [wiki/concepts/duplicate-method-bodies.md](wiki/reference/raccolta-conoscenza-parte-a.md#duplicate-method-bodies-c883e659c6), [wiki/concepts/method-name-homonyms.md](wiki/reference/raccolta-conoscenza-parte-a.md#method-name-homonyms-baee367848), [wiki/concepts/phpstan-compliance.md](wiki/concepts/phpstan-compliance.md), [wiki/concepts/phpstan-module-config-zero.md](wiki/concepts/phpstan-module-config-zero.md), [wiki/concepts/phpstan-pest-discipline.md](wiki/concepts/phpstan-pest-discipline.md), [wiki/concepts/pest-bootstrap-extend-ignore.md](wiki/reference/raccolta-verifiche-parte-b.md#pest-bootstrap-extend-ignore-7242c43c76), [wiki/concepts/testing.md](wiki/argomenti/test.md#testing-4cb1e93da5) — vari concetti puntuali.
+- [wiki/rules/index.md](wiki/reference/raccolta-conoscenza-parte-a.md#index-fb08723a83) (index.md duplicato, Storico), [wiki/rules/best-practices.md](wiki/reference/raccolta-conoscenza-parte-a.md#best-practices-1df6d44747), [wiki/rules/queueable-action-execute-entrypoint.md](wiki/reference/raccolta-architettura.md#queueable-action-execute-entrypoint-f4f685020c).
+- [wiki/skills/index.md](wiki/skills/index.md), [wiki/commands/index.md](wiki/commands/index.md), [wiki/memories/index.md](wiki/reference/raccolta-conoscenza-parte-a.md#index-ea9abe25cb) — indici delle rispettive sotto-sezioni (ognuno con gemello index.md maiuscolo, vedi Storico).
 - [wiki/sources/activity-core-sources.md](wiki/reference/raccolta-conoscenza-parte-a.md#activity-core-sources-15768b03ff) — fonti primarie del modulo.
-- [wiki/how-to/gitmodules-sync-session.md](wiki/how-to/gitmodules-sync-session.md), [wiki/troubleshooting/git-merge-conflict-inventory.md](wiki/troubleshooting/git-merge-conflict-inventory.md), [wiki/troubleshooting/git-push-dual-remote.md](wiki/troubleshooting/git-push-dual-remote.md), [wiki/integrations/integration.md](wiki/reference/raccolta-conoscenza-parte-a.md#integration-bd31f05167), [wiki/integrations/laravel-13-upgrade.md](wiki/integrations/laravel-13-upgrade.md).
-- [wiki/schema.md](wiki/schema.md), [wiki/log.md](wiki/log.md), [wiki/AGENTS.md](wiki/agents.md), [wiki/bmad-method.md](wiki/reference/raccolta-storie-e-requisiti-parte-c.md#bmad-method-58f06866a8) (stub puntatore), [wiki/project-roadmap.md](wiki/project-roadmap.md).
-- [wiki/product/_da-riconciliare/product-strategy.md](wiki/product/_da-riconciliare/product-strategy.md) — gia' esplicitamente marcato "da riconciliare" dal path stesso.
+- [wiki/how-to/gitmodules-sync-session.md](wiki/reference/raccolta-conoscenza-parte-a.md#gitmodules-sync-session-b904326997), [wiki/troubleshooting/git-merge-conflict-inventory.md](wiki/reference/raccolta-strumenti.md#git-merge-conflict-inventory-537ef5e8b0), [wiki/troubleshooting/git-push-dual-remote.md](wiki/reference/raccolta-strumenti.md#git-push-dual-remote-e68cf03e81), [wiki/integrations/integration.md](wiki/reference/raccolta-conoscenza-parte-a.md#integration-bd31f05167), [wiki/integrations/laravel-13-upgrade.md](wiki/reference/raccolta-conoscenza-parte-a.md#laravel-13-upgrade-09aec60b79).
+- [wiki/schema.md](wiki/schema.md), [wiki/log.md](wiki/log.md), [wiki/AGENTS.md](wiki/reference/raccolta-strumenti.md#agents-34947056f5), [wiki/bmad-method.md](wiki/reference/raccolta-storie-e-requisiti-parte-a.md#bmad-method-58f06866a8) (stub puntatore), [wiki/project-roadmap.md](wiki/reference/raccolta-storie-e-requisiti-parte-a.md#project-roadmap-505821519e).
+- [wiki/product/_da-riconciliare/product-strategy.md](wiki/reference/raccolta-conoscenza-parte-a.md#product-strategy-285d152f93) — gia' esplicitamente marcato "da riconciliare" dal path stesso.
 - [wiki/_templates/concept.md](wiki/_templates/concept.md), [wiki/_templates/entity.md](wiki/_templates/entity.md), [wiki/_templates/source.md](wiki/_templates/source.md) — template per nuove pagine wiki, non contenuto.
 
-`llm-wiki/` e' uno scaffold parallelo, in gran parte vuoto: [llm-wiki/index.md](llm-wiki/index.md)
+`llm-wiki/` e' uno scaffold parallelo, in gran parte vuoto: [llm-wiki/index.md](wiki/reference/raccolta-conoscenza-parte-a.md#index-f8a87b09f0)
 dichiara esplicitamente "no concept/entity/source pages created yet". Contenuto reale
-solo in [llm-wiki/AGENTS.md](llm-wiki/agents.md) e [llm-wiki/log.md](llm-wiki/log.md)
+solo in [llm-wiki/AGENTS.md](wiki/reference/raccolta-strumenti.md#agents-06e19313a1) e [llm-wiki/log.md](wiki/reference/raccolta-conoscenza-parte-a.md#log-83653df804)
 (`llm-wiki/AGENTS.md` duplicato maiuscolo, vedi Storico). I template
 `llm-wiki/_templates/*.md` sono stub identici a quelli di `wiki/_templates/`.
 
 ## Governance, regole del modulo e igiene della documentazione
 
-- [rules-index.md](wiki/reference/raccolta-funzionalita-parte-b.md#rules-index-f0aca9f681) — indice regole.
+- [rules-index.md](wiki/reference/raccolta-funzionalita-parte-a.md#rules-index-f0aca9f681) — indice regole.
 - [docs-health.md](wiki/reference/raccolta-funzionalita.md#docs-health-886fe905e7) — stato di salute della documentazione (gia' segnalava 190 file "top-level" prima di questo audit; ora sono 755).
 - `docs-archive-policy.md`: file rimosso nel commit `a871d44e` del 2026-10-08 (verificato 2026-10-14); non esiste piu' in `docs/`.
 - [module-root-hygiene.md](module-root-hygiene.md), [root-file-policy.md](root-file-policy.md), [root-files-hygiene.md](root-files-hygiene.md) — igiene della root del modulo (tre documenti distinti ma tematicamente sovrapposti).
-- [no-ai-tool-scaffold-dirs.md](no-ai-tool-scaffold-dirs.md) — perche' certe cartelle scaffold da tool AI non devono esistere qui.
-- [no-git-lfs.md](no-git-lfs.md) — Git LFS non si usa in questo progetto.
+- [no-ai-tool-scaffold-dirs.md](wiki/reference/raccolta-strumenti.md#no-ai-tool-scaffold-dirs-00691c6c10) — perche' certe cartelle scaffold da tool AI non devono esistere qui.
+- [no-git-lfs.md](wiki/reference/raccolta-strumenti.md#no-git-lfs-d89610fbd1) — Git LFS non si usa in questo progetto.
 - [case-variant-collisions.md](wiki/reference/raccolta-funzionalita.md#case-variant-collisions-c048a665e8) — collisioni di nome per sola differenza di maiuscole (nel codice sorgente; vedi anche la sezione Storico di questo stesso indice per il fenomeno equivalente nei `.md`).
-- [second-brain.md](wiki/reference/raccolta-funzionalita-parte-b.md#second-brain-b687e71ed3) — nota sul second brain di modulo.
-- [agent-confidence-discipline.md](wiki/reference/raccolta-strumenti.md#agent-confidence-discipline-48e1c9807b), [agent-confidence-protocol.md](wiki/reference/raccolta-strumenti.md#agent-confidence-protocol-90e3946804), [confidence-guidelines.md](wiki/reference/raccolta-conoscenza.md#confidence-guidelines-610b14ddfd) — tre documenti quasi gemelli sulla disciplina di confidenza dell'agente (contenuto simile ma non identico, candidati a fusione futura).
+- [second-brain.md](wiki/reference/raccolta-funzionalita-parte-a.md#second-brain-b687e71ed3) — nota sul second brain di modulo.
+- [agent-confidence-discipline.md](wiki/reference/raccolta-strumenti.md#agent-confidence-discipline-48e1c9807b), [agent-confidence-protocol.md](wiki/reference/raccolta-strumenti.md#agent-confidence-protocol-90e3946804), [confidence-guidelines.md](wiki/reference/raccolta-conoscenza-parte-a.md#confidence-guidelines-610b14ddfd) — tre documenti quasi gemelli sulla disciplina di confidenza dell'agente (contenuto simile ma non identico, candidati a fusione futura).
 - [agent-edit-discipline.md](wiki/reference/raccolta-strumenti.md#agent-edit-discipline-b255247561) — puntatore a disciplina edit/qualita'.
-- [architecture-rules.md](architecture-rules.md) — puntatore regole architetturali.
+- [architecture-rules.md](wiki/reference/raccolta-architettura.md#architecture-rules-0166b43811) — puntatore regole architetturali.
 - [dependencies.md](wiki/reference/raccolta-funzionalita.md#dependencies-1bdc56ae5b), [dependency-intelligence.md](wiki/reference/raccolta-funzionalita.md#dependency-intelligence-535a24e29f) — dipendenze del modulo.
-- [gestionale-platform-activity-audit.md](gestionale-platform-activity-audit.md), [gestionale-platform-audit-mapping.md](wiki/reference/raccolta-verifiche-parte-b.md#gestionale-platform-audit-mapping-e9aa747630) — mappatura Activity vs Platform.AuditLog.
+- [gestionale-platform-activity-audit.md](wiki/reference/raccolta-verifiche-parte-a.md#gestionale-platform-activity-audit-ccacc020bd), [gestionale-platform-audit-mapping.md](wiki/reference/raccolta-verifiche-parte-a.md#gestionale-platform-audit-mapping-e9aa747630) — mappatura Activity vs Platform.AuditLog.
 
 ## Traduzioni
 
-- [translations.md](translations.md) — traduzioni del modulo.
-- [lang-link.md](lang-link.md) — collegamento alle traduzioni (versione piu' estesa 121 righe; varianti in Storico).
+- [translations.md](wiki/reference/raccolta-funzionalita-parte-a.md#translations-103e91a802) — traduzioni del modulo.
+- [lang-link.md](wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265) — collegamento alle traduzioni (versione piu' estesa 121 righe; varianti in Storico).
 
 ## Sicurezza
 
-- [SECURITY.md](security.md) — documentazione di sicurezza (SECURITY.md duplicato maiuscolo, vedi Storico).
+- [SECURITY.md](wiki/reference/raccolta-sicurezza.md#security-013c61324b) — documentazione di sicurezza (SECURITY.md duplicato maiuscolo, vedi Storico).
 
 ## Ambiente, tooling, MCP e QMD
 
-- [env-development-configuration.md](env-development-configuration.md) — configurazione ambiente di sviluppo.
-- [mcp-configuration.md](mcp-configuration.md) — configurazione server MCP.
-- [mcp-server-recommended.md](mcp-server-recommended.md) — MCP consigliati per il modulo (MCP-SERVER-RECOMMENDED.md duplicato maiuscolo; `mcp_server_recommended.md`/`mcp-server-recommended.md` sono invece stub puntatori a Themes, vedi Storico — attenzione: 4 file quasi omonimi con due ruoli diversi).
-- [qmd-setup.md](qmd-setup.md) — setup QMD per il modulo (qmd-setup.md duplicato maiuscolo, vedi Storico).
-- [boost-skill-fix-summary.md](boost-skill-fix-summary.md) — fix skill Boost (`boost_skill_fix_summary.md` e' invece uno stub puntatore Themes, vedi Storico).
-- [laravel-13-upgrade.md](laravel-13-upgrade.md) — upgrade Laravel 13 (contenuto simile a `wiki/integrations/laravel-13-upgrade.md`, non identico).
+- [env-development-configuration.md](wiki/reference/raccolta-strumenti.md#env-development-configuration-793dce3545) — configurazione ambiente di sviluppo.
+- [mcp-configuration.md](wiki/reference/raccolta-strumenti.md#mcp-configuration-c715fd125d) — configurazione server MCP.
+- [mcp-server-recommended.md](wiki/reference/raccolta-strumenti.md#mcp-server-recommended-f8a928a871) — MCP consigliati per il modulo (MCP-SERVER-RECOMMENDED.md duplicato maiuscolo; `mcp_server_recommended.md`/`mcp-server-recommended.md` sono invece stub puntatori a Themes, vedi Storico — attenzione: 4 file quasi omonimi con due ruoli diversi).
+- [qmd-setup.md](wiki/reference/raccolta-strumenti.md#qmd-setup-aae4857211) — setup QMD per il modulo (qmd-setup.md duplicato maiuscolo, vedi Storico).
+- [boost-skill-fix-summary.md](wiki/reference/raccolta-diagnostica.md#boost-skill-fix-summary-7b3ff449f5) — fix skill Boost (`boost_skill_fix_summary.md` e' invece uno stub puntatore Themes, vedi Storico).
+- [laravel-13-upgrade.md](wiki/reference/raccolta-funzionalita.md#laravel-13-upgrade-9bdb8658fb) — upgrade Laravel 13 (contenuto simile a `wiki/integrations/laravel-13-upgrade.md`, non identico).
 
 ## Git, conflitti e sync multi-organizzazione
 
-- [git-conflicts-resolution-summary.md](git-conflicts-resolution-summary.md) — risoluzione conflitti Git (`git-conflicts-resolution-sumy.md` e' uno stub puntatore Themes con refuso nel nome, vedi Storico).
-- [conflict-resolution.md](conflict-resolution.md) — nota generale di conflict resolution.
-- [merge-conflicts-list.md](merge-conflicts-list.md) — elenco file con marker di conflitto (`merge-conflict-files-list.md` e' uno stub puntatore Themes, nome quasi omonimo, vedi Storico).
+- [git-conflicts-resolution-summary.md](wiki/reference/raccolta-strumenti.md#git-conflicts-resolution-summary-9fda2151cf) — risoluzione conflitti Git (`git-conflicts-resolution-sumy.md` e' uno stub puntatore Themes con refuso nel nome, vedi Storico).
+- [conflict-resolution.md](wiki/reference/raccolta-diagnostica.md#conflict-resolution-a4141ba3a2) — nota generale di conflict resolution.
+- [merge-conflicts-list.md](wiki/reference/raccolta-funzionalita.md#merge-conflicts-list-f2fe391da4) — elenco file con marker di conflitto (`merge-conflict-files-list.md` e' uno stub puntatore Themes, nome quasi omonimo, vedi Storico).
 - [git-multi-org-sync-handoff.md](wiki/reference/raccolta-strumenti.md#git-multi-org-sync-handoff-caa8b356a5) — handoff sync multi-org (STORY-003).
-- [multi-org-sync-laraxot-provtv.md](wiki/reference/raccolta-funzionalita-parte-a.md#multi-org-sync-laraxot-provtv-95a6ff3265) — sincronizzazione laraxot + provtv.
-- [wiki/how-to/gitmodules-sync-session.md](wiki/how-to/gitmodules-sync-session.md) — sessione di sync `.gitmodules`.
-- [wiki/troubleshooting/git-merge-conflict-inventory.md](wiki/troubleshooting/git-merge-conflict-inventory.md) — inventario conflitti (variante datata `-2026-04-28` identica in Storico).
-- [wiki/troubleshooting/git-push-dual-remote.md](wiki/troubleshooting/git-push-dual-remote.md) — push su doppio remote.
+- [multi-org-sync-laraxot-provtv.md](wiki/reference/raccolta-funzionalita.md#multi-org-sync-laraxot-provtv-95a6ff3265) — sincronizzazione laraxot + provtv.
+- [wiki/how-to/gitmodules-sync-session.md](wiki/reference/raccolta-conoscenza-parte-a.md#gitmodules-sync-session-b904326997) — sessione di sync `.gitmodules`.
+- [wiki/troubleshooting/git-merge-conflict-inventory.md](wiki/reference/raccolta-strumenti.md#git-merge-conflict-inventory-537ef5e8b0) — inventario conflitti (variante datata `-2026-04-28` identica in Storico).
+- [wiki/troubleshooting/git-push-dual-remote.md](wiki/reference/raccolta-strumenti.md#git-push-dual-remote-e68cf03e81) — push su doppio remote.
 
 ## Prompt operativi
 
-- [prompts/fix.md](wiki/reference/raccolta-strumenti.md#fix-c7c111792a), [prompts/fix01.md](wiki/reference/raccolta-strumenti.md#fix01-3e19755bd8), [prompts/fix02.md](wiki/reference/raccolta-strumenti.md#fix02-4523ca5534), [prompts/fix03.md](prompts/fix03.md) — prompt di fix su connessione DB `activity`.
-- [prompts/test01.md](wiki/reference/raccolta-verifiche-parte-c.md#test01-5eb92c738f) — prompt di test.
+- [prompts/fix.md](wiki/reference/raccolta-strumenti.md#fix-c7c111792a), [prompts/fix01.md](wiki/reference/raccolta-strumenti.md#fix01-3e19755bd8), [prompts/fix02.md](wiki/reference/raccolta-strumenti.md#fix02-4523ca5534), [prompts/fix03.md](wiki/reference/raccolta-strumenti.md#fix03-bc3021bfba) — prompt di fix su connessione DB `activity`.
+- [prompts/test01.md](wiki/reference/raccolta-verifiche-parte-b.md#test01-5eb92c738f) — prompt di test.
 
 ## Analisi storiche di dominio / modelli
 
 - [modelli-factory-seeder-analisi.md](wiki/reference/raccolta-architettura.md#modelli-factory-seeder-analisi-b248e73702) — analisi modelli/factory/seeder multi-modulo (versione piu' estesa 373 righe; varianti in Storico).
 - [models-analysis.md](wiki/reference/raccolta-architettura.md#models-analysis-fc6afa5bd5), [models-factory-seeder-analysis.md](wiki/reference/raccolta-architettura.md#models-factory-seeder-analysis-54cbe33bc4) — analisi equivalenti in inglese, scope solo Activity.
-- [folio-volt-best-practices.md](wiki/reference/raccolta-conoscenza.md#folio-volt-best-practices-c484da2994) — best practice Folio + Volt.
-- [frameworks.md](frameworks.md) — note di integrazione framework (FRAMEWORKS.md duplicato maiuscolo, vedi Storico).
-- [project-structure.md](project-structure.md) — struttura di progetto (project-structure.md duplicato, vedi Storico).
-- [quick-start.md](quick-start.md) — quick start (quick-start.md duplicato, vedi Storico).
-- [on-demand-pattern.md](on-demand-pattern.md) — pattern on-demand del modulo (on-demand-pattern.md duplicato, vedi Storico).
-- [performance-optimization.md](performance-optimization.md) — performance optimization (performance-optimization.md duplicato, vedi Storico).
-- [performance/activity-log-optimization.md](performance/activity-log-optimization.md) — ottimizzazione log attivita' (versione piu' estesa 567 righe; 3 varianti + 3 copie in `performance/archive/` in Storico).
-- [pandoc_guide.md](pandoc_guide.md) — generazione documentazione con Pandoc (PANDOC_GUIDE.md duplicato maiuscolo, vedi Storico).
-- [tecnico/laraxot/module-activity.md](wiki/reference/raccolta-funzionalita-parte-b.md#module-activity-e1121f749a) — overview tecnica modulo (contiene anche un puntatore Themes in testa; `tecnico/laraxot/archive/module-activity.md` e' una versione archiviata piu' corta, vedi Storico).
-- [CHANGELOG.md](CHANGELOG.md) — changelog del modulo (CHANGELOG.md e' un "documento unificato" diverso, non lo stesso changelog: verificarne il ruolo prima di consolidare).
+- [folio-volt-best-practices.md](wiki/reference/raccolta-conoscenza-parte-a.md#folio-volt-best-practices-c484da2994) — best practice Folio + Volt.
+- [frameworks.md](wiki/reference/raccolta-funzionalita.md#frameworks-9f77f3c979) — note di integrazione framework (FRAMEWORKS.md duplicato maiuscolo, vedi Storico).
+- [project-structure.md](wiki/reference/raccolta-funzionalita-parte-a.md#project-structure-a57cabbf6c) — struttura di progetto (project-structure.md duplicato, vedi Storico).
+- [quick-start.md](wiki/reference/raccolta-funzionalita.md#quick-start-b9473c6adc) — quick start (quick-start.md duplicato, vedi Storico).
+- [on-demand-pattern.md](wiki/reference/raccolta-architettura.md#on-demand-pattern-1df90351a0) — pattern on-demand del modulo (on-demand-pattern.md duplicato, vedi Storico).
+- [performance-optimization.md](wiki/reference/raccolta-interfaccia.md#performance-optimization-8c37e64ed5) — performance optimization (performance-optimization.md duplicato, vedi Storico).
+- [performance/activity-log-optimization.md](wiki/reference/raccolta-interfaccia.md#activity-log-optimization-e123532053) — ottimizzazione log attivita' (versione piu' estesa 567 righe; 3 varianti + 3 copie in `performance/archive/` in Storico).
+- [pandoc_guide.md](wiki/argomenti/documentazione-e-agenti.md#pandoc-guide-2d59870709) — generazione documentazione con Pandoc (PANDOC_GUIDE.md duplicato maiuscolo, vedi Storico).
+- [tecnico/laraxot/module-activity.md](wiki/reference/raccolta-funzionalita-parte-a.md#module-activity-e1121f749a) — overview tecnica modulo (contiene anche un puntatore Themes in testa; `tecnico/laraxot/archive/module-activity.md` e' una versione archiviata piu' corta, vedi Storico).
+- [CHANGELOG.md](CHANGELOG.md) — changelog del modulo.
 
 ## Storico / da consolidare
 
@@ -536,7 +536,7 @@ cartelle di import grezzo sopra citate (49 file a 0 righe in tutto il modulo).
 Audit qualita' #64: tutti i `.md` con data/timestamp nel nome sono stati rinominati
 (la data e' ora nel frontmatter `created:`) oppure uniti al file canonico omonimo;
 i placeholder vuoti datati di `raw/root-import/` sono stati rimossi.
-Dettagli: [stories/0011-audit-qualita.story.md](stories/0011-audit-qualita.story.md). Verifica:
+Dettagli: [stories/0011-audit-qualita.story.md](wiki/argomenti/storie-aperte.md#0011-audit-qualita-74892475f8). Verifica:
 
 ```bash
 python3 -I bashscripts/tools/docs/md-filenames.py check --paths laravel/Modules/Activity/docs
@@ -559,31 +559,31 @@ Le cartelle di import grezzo (`raw/`, `root-*-files/`), immagini e log sono escl
 
 | Cartella | File .md |
 |---|---|
-| [`actions/`](actions/) | 1 |
-| [`architecture/`](architecture/) | 3 |
+| [`actions/`](wiki/reference/raccolta-architettura.md) | 1 |
+| [`architecture/`](wiki/reference/raccolta-architettura.md) | 3 |
 | [`archive/`](archive/) | 34 |
 | [`bmad/`](bmad/index.md) | 56 |
-| [`charts/`](charts/README.md) | 1 |
-| [`concepts/`](concepts/) | 1 |
-| [`database/`](database/) | 1 |
-| [`development/`](development/) | 1 |
-| [`ecc/`](ecc/) | 2 |
-| [`epics/`](epics/) | 1 |
-| [`errori/`](errori/) | 7 |
-| [`filament/`](filament/) | 10 |
-| [`guides/`](guides/) | 4 |
-| [`investigation/`](investigation/) | 2 |
-| [`llm-wiki/`](llm-wiki/index.md) | 6 |
-| [`performance/`](performance/) | 4 |
-| [`prompts/`](prompts/) | 6 |
-| [`quality-analysis/`](quality-analysis/) | 1 |
-| [`roadmap/`](roadmap/index.md) | 32 |
+| [`charts/`](wiki/reference/raccolta-interfaccia.md#readme-eb42cbabeb) | 1 |
+| [`concepts/`](wiki/reference/raccolta-interfaccia.md) | 1 |
+| [`database/`](wiki/reference/raccolta-architettura.md) | 1 |
+| [`development/`](wiki/reference/raccolta-storie-e-requisiti.md) | 1 |
+| [`ecc/`](wiki/argomenti/documentazione-e-agenti.md) | 2 |
+| [`epics/`](wiki/reference/raccolta-storie-e-requisiti.md) | 1 |
+| [`errori/`](wiki/reference/raccolta-diagnostica.md) | 7 |
+| [`filament/`](wiki/reference/raccolta-interfaccia.md) | 10 |
+| [`guides/`](wiki/reference/raccolta-conoscenza-parte-a.md) | 4 |
+| [`investigation/`](wiki/reference/raccolta-funzionalita.md) | 2 |
+| [`llm-wiki/`](wiki/reference/raccolta-conoscenza-parte-a.md#index-f8a87b09f0) | 6 |
+| [`performance/`](wiki/reference/raccolta-interfaccia.md) | 4 |
+| [`prompts/`](wiki/reference/raccolta-strumenti.md) | 6 |
+| [`quality-analysis/`](wiki/reference/raccolta-verifiche-parte-b.md) | 1 |
+| [`roadmap/`](wiki/argomenti/prodotto-e-roadmap.md#index-b9770007b1) | 32 |
 | [`stories/`](stories/) | 9 |
 | [`tasks/`](tasks/) | 36 |
-| [`tecnico/`](tecnico/) | 4 |
-| [`testing/`](testing/) | 4 |
-| [`troubleshooting/`](troubleshooting/) | 1 |
-| [`ui-ux/`](ui-ux/) | 1 |
-| [`use-cases/`](use-cases/) | 1 |
-| [`use_cases/`](use_cases/) | 116 |
+| [`tecnico/`](wiki/reference/raccolta-funzionalita-parte-a.md) | 4 |
+| [`testing/`](wiki/reference/raccolta-verifiche-parte-b.md) | 4 |
+| [`troubleshooting/`](wiki/reference/raccolta-diagnostica.md) | 1 |
+| [`ui-ux/`](wiki/reference/raccolta-funzionalita-parte-a.md) | 1 |
+| [`use-cases/`](wiki/reference/raccolta-funzionalita-parte-a.md) | 1 |
+| [`use_cases/`](wiki/reference/raccolta-funzionalita-parte-a.md) | 116 |
 | [`wiki/`](wiki/index.md) | 105 |

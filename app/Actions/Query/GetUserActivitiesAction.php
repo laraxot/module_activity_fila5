@@ -14,9 +14,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Get activities caused by a user.
  *
- * @see docs/contracts/get-user-activities-action.md
+ * @see docs/contracts/query.md
  *
- * @contract docs/contracts/get-user-activities-action.md
+ * @contract docs/contracts/query.md
  */
 class GetUserActivitiesAction
 {

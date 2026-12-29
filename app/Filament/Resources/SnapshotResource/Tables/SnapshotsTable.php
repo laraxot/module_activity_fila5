@@ -8,9 +8,11 @@ use Filament\Tables\Columns\Column;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\BaseFilter;
 use Filament\Tables\Filters\SelectFilter;
+use Filament\Tables\Table;
 use Modules\Activity\Models\Snapshot;
 use Modules\UI\Filament\Tables\Columns\IDColumn;
 use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
+use Override;
 
 use function Safe\json_encode;
 
@@ -52,6 +54,7 @@ class SnapshotsTable extends XotBaseResourceTable
     {
         return [
             'aggregate_uuid' => SelectFilter::make('aggregate_uuid')
+                ->label(__('activity::snapshots.filters.aggregate_uuid.label'))
                 ->searchable()
                 ->getSearchResultsUsing(fn (string $search): array => (new Snapshot)->newQuery()
                     ->where('aggregate_uuid', 'like', "%{$search}%")
@@ -62,5 +65,14 @@ class SnapshotsTable extends XotBaseResourceTable
                     ->all())
                 ->getOptionLabelUsing(fn (string $value): string => $value),
         ];
+    }
+
+    #[Override]
+    public function table(Table $table): Table
+    {
+        return parent::table($table)
+            ->emptyStateHeading(__('activity::snapshots.table.empty_heading'))
+            ->emptyStateDescription(__('activity::snapshots.table.empty_description'))
+            ->emptyStateIcon('heroicon-o-inbox');
     }
 }

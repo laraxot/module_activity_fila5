@@ -8,9 +8,9 @@ created: 2026-11-24
 updated: 2026-12-15
 related:
   - ../../app/Filament/Pages/LogViewer.php
-  - ../contracts/get-log-file-path-action.md
-  - ../contracts/authorize-log-access-action.md
-  - ../contracts/download-log-file-action.md
+  - ../contracts/log.md
+  - ../contracts/log.md
+  - ../contracts/log.md
 qmd: "log viewer single path resolver visualizzatore"
 decision-makers: [team back office]
 ---

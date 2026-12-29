@@ -30,7 +30,7 @@ Core module for the FixCity Platform.
 | Lingua | Link |
 |--------|------|
 | 🇮🇹 Presentazione | Questo file (`README.md`) |
-| 🇬🇧 Business card | [docs/readme-en.md](../readme-en.md) |
+| 🇬🇧 Business card | [docs/readme-en.md](reference/raccolta-funzionalita-parte-a.md#readme-en-38825943c4) |
 | 📚 Wiki tecnica | [index.md](./index.md) |
 
 ---
@@ -56,16 +56,16 @@ Pagine brevi e riusabili (concetti, regole, memorie) che completano le story. Mi
 
 | Cartella | File | Indice |
 |---|---|---|
-| `concepts/` | 37 | [concepts/index.md](./concepts/index.md) |
+| `concepts/` | 37 | [concepts/index.md](reference/raccolta-conoscenza-parte-a.md#index-8b9cfb3d76) |
 | `testing/` | 11 | nessuno |
-| `rules/` | 4 | [rules/index.md](./rules/index.md) |
-| `memories/` | 4 | [memories/index.md](./memories/index.md) |
+| `rules/` | 4 | [rules/index.md](reference/raccolta-conoscenza-parte-a.md#index-fb08723a83) |
+| `memories/` | 4 | [memories/index.md](reference/raccolta-conoscenza-parte-a.md#index-ea9abe25cb) |
 | `skills/` | 2 | [skills/index.md](reference/raccolta-conoscenza-parte-a.md#index-2816e1273d) |
 | `howto/`, `_templates/` | 3 ciascuna | nessuno |
 | `troubleshooting/`, `integrations/`, `features/`, `commands/`, `analysis/` | 2 ciascuna | nessuno |
 | `sources/`, `product/`, `patterns/`, `overviews/`, `how-to/` | 1 ciascuna | nessuno |
 
-Cartelle previste dal modello ma senza alcun `.md`: `decisions/`, `entities/`, `glossary/`, `comparisons/`, `queries/`, `reference/`, `summaries/`, `lint/`, `index/`. Le decisioni del modulo stanno in [../decision-log.md](../decision-log.md) e in [../adr/README.md](../adr/README.md).
+Cartelle previste dal modello ma senza alcun `.md`: `decisions/`, `entities/`, `glossary/`, `comparisons/`, `queries/`, `reference/`, `summaries/`, `lint/`, `index/`. Le decisioni del modulo stanno in [../decision-log.md](reference/raccolta-conoscenza-parte-a.md#decision-log-bb8b5a454e) e in [../adr/README.md](../adr/README.md).
 
 ## Come cercare
 

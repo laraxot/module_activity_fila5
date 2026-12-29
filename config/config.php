@@ -6,7 +6,8 @@ return [
     'name' => 'Activity',
     'description' => 'Modulo per il tracciamento delle attività degli utenti',
     // 'icon' => 'heroicon-o-clock',
-    'icon' => 'activity-icon',
+    'icon' => 'heroicon-o-clock', // registro PanelModuleAdapter (#1315)
+    'navigation_sort' => 50,
     'navigation' => [
         'enabled' => true,
         'sort' => 20,

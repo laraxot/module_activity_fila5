@@ -326,7 +326,7 @@ Vedi [wiki/concepts/queueable-action-execute-entrypoint.md](wiki/concepts/queuea
 
 # Audit BMAD — Activity
 
-SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/activity-audit.md](../bmad/audits/activity-audit.md).
+SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/activity-audit.md](../wiki/argomenti/documentazione-e-agenti.md#activity-audit-e957df117f).
 
 **Scopo in una frase:** Activity risponde a "chi ha cambiato cosa, quando e com'era prima" — in una PA è un obbligo ([purpose.md](./purpose.md)).
 
@@ -362,7 +362,7 @@ modulo, vedi P1-5); l'esito Pest è nella sezione [Gate](#gate).
 ## Scopo (perché esiste)
 
 Activity risponde a "chi ha cambiato cosa, quando e com'era prima". In una PA è un obbligo
-di accountability, non una curiosità. Vedi [purpose.md](../purpose.md). Conseguenza
+di accountability, non una curiosità. Vedi [purpose.md](../wiki/reference/raccolta-funzionalita-parte-a.md#purpose-8379d77865). Conseguenza
 progettuale che l'audit usa come criterio: **il registro deve
 
 ### `bmad/bmad-dossier.md` — Activity — BMAD dossier
@@ -409,8 +409,8 @@ Modulo per il tracciamento delle attività degli utenti e la gestione di log del
 
 ## Shard
 
-- [module-opportunities.md](../bmad/brainstorming/module-opportunities.md) — brainstorming preesistente del modulo.
-- [module-map.md](../bmad/architecture/module-map.md) — mappa file -> responsabilita del modulo.
+- [module-opportunities.md](../wiki/reference/raccolta-storie-e-requisiti.md#module-opportunities-7f8b1a9f86) — brainstorming preesistente del modulo.
+- [module-map.md](../wiki/reference/raccolta-storie-e-requisiti.md#module-map-11334046f9) — mappa file -> responsabilita del modulo.
 
 I problemi aperti verificati sono elencati direttamente in [Problemi aperti](#problemi-aperti-verificati-2026-09-28) sotto, perche non esiste uno shard `open-problems.md` in questo modulo.
 
@@ -461,7 +461,7 @@ Collegare ogni decisione a story BMAD, mantenere il second brain e chiudere i du
 
 # Epics — Activity
 
-Derivate dai finding dell'[audit profondo](../bmad/audits/activity-audit.md). Roadmap storica: [epics/module-roadmap.md](../bmad/epics/module-roadmap.md).
+Derivate dai finding dell'[audit profondo](../wiki/argomenti/documentazione-e-agenti.md#activity-audit-e957df117f). Roadmap storica: [epics/module-roadmap.md](../wiki/reference/raccolta-storie-e-requisiti.md#module-roadmap-2025dc0a4b).
 Ogni epic diventa una story BMAD prima di toccare il codice.
 
 ## E1 — Registro append-only (P1-2)
@@ -486,7 +486,7 @@ Ogni epic diventa una story BMAD prima di toccare il codice.
 
 **Solo documentazione. Nessun PHP toccato in questo audit.**
 
-Questo file è la SSoT del modulo Activity per la campagna di conversione Livewire → Filament widget. Formato e metodo sono ripresi da [Modules/Cms/docs/bmad/livewire-inventory.md](../../../Cms/docs/bmad/livewire-inventory.md), con la differenza che qui non esiste nemmeno una classe da classificare: il risultato verificato è **zero componenti Livewire**.
+Questo file è la SSoT del modulo Activity per la campagna di conversione Livewire → Filament widget. Formato e metodo sono ripresi da [Modules/Cms/docs/bmad/livewire-inventory.md](../../../Cms/docs/wiki/reference/raccolta-storie-e-requisiti.md#livewire-inventory-2296922195), con la differenza che qui non esiste nemmeno una classe da classificare: il risultato verificato è **zero componenti Livewire**.
 
 ## Metodo (codice, non assunzione)
 
@@ -501,7 +501,7 @@ grep -rn "@livewire"
 
 # Piano di miglioramento — Activity
 
-Derivato dall'[audit](../bmad/audits/activity-audit.md).
+Derivato dall'[audit](../wiki/argomenti/documentazione-e-agenti.md#activity-audit-e957df117f).
 
 ## P0
 
@@ -612,7 +612,7 @@ TODO: story description
 
 ## Inventario
 
-Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../brainstorming/), [`epics`](../wiki/reference/raccolta-storie-e-requisiti-parte-b.md), [`stories`](../stories/), [`docs/wiki`](../../wiki/).
+Canoniche: [`docs/bmad/architecture`](../wiki/reference/raccolta-architettura.md), [`brainstorming`](../brainstorming/), [`epics`](../wiki/reference/raccolta-storie-e-requisiti-parte-a.md), [`stories`](../stories/), [`docs/wiki`](../../wiki/).
 
 Legacy: [`docs/archive`](../../archive/), [`docs/archived`](../../archived/), [`docs/superseded`](../../superseded/), [`docs/raw`](../../raw/), [`docs/chat`](../..
 
@@ -700,7 +700,7 @@ Il gate PHPStan su `Modules/Activity` era a **151 file_errors** (inventario
 contratto, non silenziare PHPStan.
 
 Supersede il debito typing residuo di
-[phpstan-conflict-markers-bootstrap](../stories/0025-phpstan-conflict-markers-bootstrap.story.md)
+[phpstan-conflict-markers-bootstrap](../wiki/argomenti/storie-concluse.md#0025-phpstan-conflict-markers-bootstrap-fccf5c4bb5)
 (app già a 0).
 
 ## Acceptance criteria
@@ -2105,7 +2105,7 @@ Usare `uuid()` per entrambi:
 
 ## Riferimenti
 
-- [subject-id-causer-id-uuid-migration-fix.md](../errori/subject-id-causer-id-uuid-migration-fix.md)
+- [subject-id-causer-id-uuid-migration-fix.md](../wiki/reference/raccolta-architettura.md#subject-id-causer-id-uuid-migration-fix-d6a03777a1)
 
 ### `errori/attributerawvalues-null-firstorcreate.md` — Errore: Attempt to read property "attributeRawValues" on null durante firstOrCreate
 
@@ -2319,7 +2319,7 @@ SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list'
 
 # Documento unificato
 
-Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [filament_v4_upgrade.md](../filament/filament_v4_upgrade.md).
+Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [filament_v4_upgrade.md](../wiki/argomenti/filament.md#filament-v4-upgrade-7312ac4305).
 # Filament v4 Upgrade Documentation
 
 ## Overview
@@ -2771,7 +2771,7 @@ composer show spatie/laravel-activitylog
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [advanced.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#advanced-6832084d7e)
+→ [advanced.md](../../../Media/docs/wiki/reference/raccolta-funzionalita.md#advanced-6832084d7e)
 
 ### `html2pdf/laravel.md` — Html2Pdf — laravel
 
@@ -2780,7 +2780,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [laravel.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#laravel-fcf9868e36)
+→ [laravel.md](../../../Media/docs/wiki/reference/raccolta-funzionalita.md#laravel-fcf9868e36)
 
 ### `html2pdf/security.md` — Html2Pdf — security
 
@@ -2789,7 +2789,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [SECURITY.md](../../../Media/docs/html2pdf/security.md)
+→ [SECURITY.md](../../../Media/docs/wiki/reference/raccolta-sicurezza.md#security-dec9d5b1ab)
 
 ### `html2pdf/styling.md` — Html2Pdf — styling
 
@@ -2798,7 +2798,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [styling.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#styling-b6f1fd2379)
+→ [styling.md](../../../Media/docs/wiki/reference/raccolta-funzionalita.md#styling-b6f1fd2379)
 
 ### `html2pdf/usage.md` — Html2Pdf — usage
 
@@ -2807,7 +2807,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [usage.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#usage-d586d31a41)
+→ [usage.md](../../../Media/docs/wiki/reference/raccolta-funzionalita.md#usage-d586d31a41)
 
 ### `index-generated-2.md` — Activity Module Documentation Index
 
@@ -2852,8 +2852,8 @@ Strategic, foundational, and consolidated documentation at module level:
 **Core Documentation** (Key files)
   - [architecture.md](architecture.md): System architecture and design patterns
   - [api-2.md](api.md): API reference and endpoints
-  - [database-schema.md](../database-schema.md): Database schema definitions
-  - [quick-start.md](../quick-start.md): Quick start guide
+  - [database-schema.md](../wiki/argomenti/dati.md#database-schema-80f76cc847): Database schema definitions
+  - [quick-start.md](../wiki/reference/raccolta-funzionalita.md#quick-start-b9473c6adc): Quick start guide
 
 ### `integration.md` — Integration
 
@@ -3937,7 +3937,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/phpstan-repo
 
 Lean già sul perimetro codice principale. Nessun finding P0–P1 nel run repo-wide.
 
-Eventuali voci storiche (ActivityLogger, contratti Geo) sono in [docs/audit/ponytail-audit.md](../../../../docs/audit/ponytail-audi
+Eventuali voci storiche (ActivityLogger, contratti Geo) sono in [docs/qualita/audit/ponytail-audit.md](../../../../docs/audit/ponytail-audi
 
 ### `prd.md` — PRD - Activity Module
 
@@ -4837,7 +4837,7 @@ Evolvere il sistema di audit trail e logging verso:
 # Activity: cosa migliorare (visione, non lamento)
 
 I numeri misurati (PHPStan, PHPMD, PHPInsights, coverage, casi di test) sono
-in [`docs/cosa-migliorare.md`](../cosa-migliorare.md), rilevati il 2026-09-01
+in [`docs/cosa-migliorare.md`](../wiki/reference/raccolta-funzionalita.md#cosa-migliorare-ba0501b14d), rilevati il 2026-09-01
 da un altro agente dopo il ripristino di `vendor/`. Questo documento non li
 ripete: li legge, e ci aggiunge quello che un grep sull'anagrafica del
 modulo (composer.json, struttura `docs/`) fa emergere e che una tabella di
@@ -6159,7 +6159,7 @@ Optimize activity module performance by improving database queries, caching stra
 
 # Indice task - Modulo Activity
 
-Lista dei task del modulo con link ai file .md separati. Ogni task è un file nella cartella `tasks/`. Dettagli dalla [roadmap](../roadmap.md).
+Lista dei task del modulo con link ai file .md separati. Ogni task è un file nella cartella `tasks/`. Dettagli dalla [roadmap](../wiki/reference/raccolta-storie-e-requisiti.md#roadmap-51abe96bc4).
 
 ## Fase 1: Qualità e Pulizia
 
@@ -7944,7 +7944,7 @@ Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../..
 # Corpi metodo duplicati: Activity
 
 > **14** gruppi con corpo identico coinvolgono Activity (su 790 totali progetto).
-> Omonimo con corpo **diverso** = configurazione, e' nel [censimento omonimi](../wiki/concepts/method-name-homonyms.md); qui solo corpi **identici**.
+> Omonimo con corpo **diverso** = configurazione, e' nel [censimento omonimi](../wiki/reference/raccolta-conoscenza-parte-a.md#method-name-homonyms-baee367848); qui solo corpi **identici**.
 
 ## Riepilogo (solo Activity)
 
@@ -8056,7 +8056,7 @@ Zen: il coordinator multi-metodo non è una Action; vive in `Adapters/` e chiama
 
 ## Conversione
 
-Vedi [no-app-support-queueable-actions.md](../wiki/concepts/no-app-support-queueable-actions.md) per il mapping legacy → Action.
+Vedi [no-app-support-queueable-actions.md](../wiki/reference/raccolta-architettura.md#no-app-support-queueable-actions-1051fd06fd) per il mapping legacy → Action.
 
 ### `wiki/concepts/organizzativa-money.md` — organizzativa money
 
@@ -8122,7 +8122,7 @@ pest()->extend(\Modules\Activity\Tests\TestCase::class)->in('Unit/Bootstrap');
 
 - [Hub audit](../../../../../../docs/audit/ponytail-audit.md)
 - [Remediation](../../../../../../docs/project/ponytail-audit-remediation.md)
-- [Findings Activity](../ponytail-audit-over-engineering.md)
+- [Findings Activity](../wiki/reference/raccolta-verifiche-parte-b.md#ponytail-audit-over-engineering-3b0962b141)
 
 Aggiornare solo finding e stato specifici di questo modulo.
 

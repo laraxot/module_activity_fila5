@@ -13,7 +13,7 @@ return [
             'description' => '',
         ],
         'aggregate_uuid' => [
-            'label' => 'UUID Aggregato',
+            'label' => 'UUID dell\'aggregato',
             'placeholder' => 'UUID dell\'aggregato',
             'helper_text' => 'Identificativo univoco dell\'aggregato',
             'tooltip' => '',
@@ -34,13 +34,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'helper_text' => 'Data di creazione dello snapshot',
             'tooltip' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'helper_text' => 'Data dell\'ultima modifica',
             'tooltip' => '',
             'description' => '',
@@ -48,7 +48,7 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Nuovo Snapshot',
+            'label' => 'Nuovo snapshot',
             'tooltip' => 'Crea un nuovo snapshot',
         ],
         'edit' => [
@@ -65,7 +65,7 @@ return [
             'tooltip' => 'Visualizza i dettagli dello snapshot',
         ],
         'layout' => [
-            'label' => 'layout',
+            'label' => 'Layout',
         ],
     ],
     'messages' => [
@@ -84,8 +84,11 @@ return [
         ],
     ],
     'filters' => [
+        'aggregate_uuid' => [
+            'label' => 'Aggregato',
+        ],
         'aggregate_type' => [
-            'label' => 'Tipo Aggregato',
+            'label' => 'Tipo aggregato',
             'options' => [
                 'user' => 'Utente',
                 'profile' => 'Profilo',
@@ -105,5 +108,9 @@ return [
         'label' => 'Snapshots',
         'sort' => 1,
         'icon' => 'heroicon-o-collection',
+    ],
+    'table' => [
+        'empty_heading' => 'Nessuno snapshot',
+        'empty_description' => 'Non ci sono snapshot da mostrare: rimuovi i filtri attivi.',
     ],
 ];

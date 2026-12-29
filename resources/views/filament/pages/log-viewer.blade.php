@@ -49,9 +49,9 @@ $labelStyle = 'display:block;font-size:.875rem;font-weight:500;margin-bottom:.25
             <x-filament::section>
                 <div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-end;">
                     <div style="flex:1 1 12rem;min-width:0;">
-                        <label style="{{ $labelStyle }}">{{ __('activity::log_viewer.fields.window') }}</label>
+                        <label for="log-viewer-window" style="{{ $labelStyle }}">{{ __('activity::log_viewer.fields.window') }}</label>
                         <x-filament::input.wrapper>
-                            <x-filament::input.select wire:model.live="window">
+                            <x-filament::input.select id="log-viewer-window" wire:model.live="window">
                                 @foreach ($state->windows as $kb)
                                     <option value="{{ $kb }}">{{ __('activity::log_viewer.window_option', ['size' => Number::fileSize($kb * 1024)]) }}</option>
                                 @endforeach
@@ -60,9 +60,9 @@ $labelStyle = 'display:block;font-size:.875rem;font-weight:500;margin-bottom:.25
                     </div>
 
                     <div style="flex:1 1 10rem;min-width:0;">
-                        <label style="{{ $labelStyle }}">{{ __('activity::log_viewer.fields.level') }}</label>
+                        <label for="log-viewer-level" style="{{ $labelStyle }}">{{ __('activity::log_viewer.fields.level') }}</label>
                         <x-filament::input.wrapper>
-                            <x-filament::input.select wire:model.live="level">
+                            <x-filament::input.select id="log-viewer-level" wire:model.live="level">
                                 <option value="">{{ __('activity::log_viewer.placeholders.all_levels') }}</option>
                                 @foreach ($state->levels as $levelCase)
                                     <option value="{{ $levelCase->value }}">{{ $levelCase->getLabel() }}</option>

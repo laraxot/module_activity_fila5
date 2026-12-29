@@ -11,7 +11,7 @@ related:
   - ../../app/Models/Activity.php
   - ../../../Tenant/app/Providers/TenantServiceProvider.php
   - ../../tests/Unit/BaseModelTest.php
-  - ../basemodel-connection-why-activity-not-null.md
+  - ../wiki/reference/raccolta-architettura.md
 superseded_by: ./0002-activity-models-on-dedicated-connection.md
 ---
 
@@ -29,7 +29,7 @@ Superseded da [0002-activity-models-on-dedicated-connection.md](0002-activity-mo
 - I test transazionali annullano solo le connessioni elencate: `tests/TestCase.php` ha
   `$connectionsToTransact = ['sqlite', 'activity', 'user']`.
 - Un agente che "semplifica" vede `protected $connection = 'activity'` come ridondante e lo toglie o lo mette a `null`
-  (documentato in [basemodel-connection-why-activity-not-null](../basemodel-connection-why-activity-not-null.md)).
+  (documentato in [basemodel-connection-why-activity-not-null](../wiki/reference/raccolta-architettura.md#basemodel-connection-why-activity-not-null-d0e5a3a403)).
 
 Domanda: su quale connessione stanno `Activity`, `Snapshot`, `StoredEvent` e i modelli del modulo?
 

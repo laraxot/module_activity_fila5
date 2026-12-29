@@ -10,7 +10,7 @@ return [
             'name' => 'Monitoraggio',
             'description' => 'Gestione degli eventi di sistema archiviati',
         ],
-        'label' => 'Eventi Archiviati',
+        'label' => 'Eventi archiviati',
         'sort' => 62,
         'icon' => 'activity-stored-event-animated',
     ],
@@ -75,7 +75,7 @@ return [
             'tooltip' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'placeholder' => 'Seleziona data e ora',
             'help' => 'Timestamp di quando l\'evento è stato creato',
             'validation' => 'required|date',
@@ -103,7 +103,7 @@ return [
             'description' => '',
         ],
         'stream_name' => [
-            'label' => 'Nome Stream',
+            'label' => 'Nome stream',
             'placeholder' => 'Nome del flusso di eventi',
             'help' => 'Identificativo del flusso a cui appartiene l\'evento',
             'validation' => 'nullable|string|max:255',
@@ -169,7 +169,7 @@ return [
             ],
         ],
         'stream_name' => [
-            'label' => 'Nome Stream',
+            'label' => 'Nome stream',
             'placeholder' => 'Filtra per stream',
             'help' => 'Filtra per nome del flusso di eventi',
             'type' => 'select',
@@ -213,13 +213,13 @@ return [
             'requires_permission' => 'events.replay_from',
         ],
         'export' => [
-            'label' => 'Esporta Eventi',
+            'label' => 'Esporta eventi',
             'success' => 'Eventi esportati con successo',
             'error' => 'Errore durante l\'esportazione',
             'confirmation' => 'Vuoi esportare gli eventi selezionati?',
         ],
         'snapshot_create' => [
-            'label' => 'Crea Snapshot',
+            'label' => 'Crea snapshot',
             'icon' => 'heroicon-o-camera',
             'color' => 'primary',
             'success' => 'Snapshot creato con successo',
@@ -240,22 +240,22 @@ return [
             'label' => 'create',
         ],
         'createAnother' => [
-            'label' => 'createAnother',
+            'label' => 'Crea e aggiungi un altro',
         ],
         'cancel' => [
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
         'add' => [
             'label' => 'add',
         ],
         'delete' => [
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'reorder' => [
             'label' => 'reorder',
         ],
         'resetColumnManager' => [
-            'label' => 'resetColumnManager',
+            'label' => 'Ripristina colonne',
         ],
     ],
     'messages' => [
@@ -372,6 +372,6 @@ return [
         'performance_tracking' => true,
         'audit_trail' => true,
     ],
-    'label' => 'Stored Event',
-    'plural_label' => 'Stored Event (Plurale)',
+    'label' => 'Evento archiviato',
+    'plural_label' => 'Eventi archiviati',
 ];

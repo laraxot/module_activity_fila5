@@ -7,7 +7,7 @@ return [
         'name' => 'Dashboard',
         'plural' => 'Dashboard',
         'group' => [
-            'name' => 'Monitoraggio',
+            'name' => 'Überwachung',
             'description' => 'Panoramica delle attività',
         ],
         'label' => 'Dashboard',
